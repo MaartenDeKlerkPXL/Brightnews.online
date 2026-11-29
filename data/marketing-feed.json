@@ -1,17 +1,17 @@
 {
- "gegenereerd": "2026-11-29T00:19:15.169Z",
+ "gegenereerd": "2026-11-29T12:18:31.342Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
     {
-     "id": "1795738798564stcv9igjd",
-     "titel": "Moeder bakt allergievriendelijk Girl Scout-koekje, haalt 30 miljoen op",
-     "teaser": "Denise Woodard begon met bakken nadat haar dochter Vivienne na een snack met pinda's en maïs naar de spoedeisende hulp moest. Vivienne bleek allergisch voor maïs, eieren, noten en bananen. Omdat de bestaande allergievriendelijke opties haar niet bevielen, richtte Woodard in 2016 Partake op en verliet later haar baan bij Coca-Cola. Na 86 afwijzingen investeerde Marcy Venture Partners, mede opgericht...",
-     "score": 10,
+     "id": "17959547043037d89u3q4x",
+     "titel": "Banana Man zorgt voor glimlachen in Linton",
+     "teaser": "In het Amerikaanse plaatsje Linton, Indiana, is een opmerkelijke figuur opgedoken: Banana Man. Een paar maanden geleden begon een jongen van middelbareschoolleeftijd door de stad te fietsen in een bananenpak. Video's van zijn tochten gingen rond op sociale media en al snel kende iedereen in Linton hem. Banana Man steekt vaak zijn gele duim omhoog als groet en deelt zelfgemaakte...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/moeder-bakt-allergievriendelijk-girl-scout-koekje-haalt-30-miljoen-op-1795738798564stcv9igjd.html"
+     "url": "https://brightnews.online/articles/nl/banana-man-zorgt-voor-glimlachen-in-linton-17959547043037d89u3q4x.html"
     },
     {
      "id": "1795911509143vgu8cywps",
@@ -38,12 +38,12 @@
      "url": "https://brightnews.online/articles/nl/janis-ian-schreef-met-at-seventeen-een-lied-dat-generaties-troostte-1795825089054pe86wukr5.html"
     },
     {
-     "id": "1795781889522im1v7e6is",
-     "titel": "Texaanse gemeenschap schenkt Gloria Kennard nieuwe Kia na 37 jaar Thanksgiving-maaltijden",
-     "teaser": "Na 37 jaar waarin Gloria Kennard jaarlijks een Thanksgiving-maaltijd kookt voor 2.000 mensen, verraste haar gemeenschap in Texas haar met een nieuwe auto. Nadat haar truck op 29 juli total loss raakte bij een aanrijding, startte The Bridge Ministries een GoFundMe-actie met een doel van 15.000 dollar. Uiteindelijk doneerden 174 mensen samen meer dan 17.700 dollar, aangevuld met een gift...",
-     "score": 9,
+     "id": "17959114842001cwsd59n0",
+     "titel": "Hondentrainer troost man die lege riem uitlaat",
+     "teaser": "Hondentrainer Jerri Scherff zag een man in haar buurt steeds met een hondenriem lopen, maar zonder hond. Na meerdere keren voorbijrijden stopte ze en vroeg hem ernaar. Hij bevestigde dat hij zijn hond had verloren, net als Scherff zelf kort daarvoor haar hond Enzo op zijn negende verjaardag. De twee omhelsden elkaar. De man vertelde dat mensen hem uitlachten om...",
+     "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/texaanse-gemeenschap-schenkt-gloria-kennard-nieuwe-kia-na-37-jaar-thanksgiving-m-1795781889522im1v7e6is.html"
+     "url": "https://brightnews.online/articles/nl/hondentrainer-troost-man-die-lege-riem-uitlaat-17959114842001cwsd59n0.html"
     }
    ],
    "dagoverzichten": [
@@ -60,25 +60,18 @@
      "categorie": null,
      "dag": "2026-11-27",
      "url": "https://brightnews.online/articles/nl/doorzetters-en-gulle-gemeenschappen-bepalen-het-nieuws-dg-20261127-dag.html"
-    },
-    {
-     "id": "dg-20261126-dag",
-     "titel": "Teruggeven aan land, dier en buren staat centraal",
-     "categorie": null,
-     "dag": "2026-11-26",
-     "url": "https://brightnews.online/articles/nl/teruggeven-aan-land-dier-en-buren-staat-centraal-dg-20261126-dag.html"
     }
    ]
   },
   "en": {
    "top": [
     {
-     "id": "1795738798564stcv9igjd",
-     "titel": "Mother bakes allergy-friendly Girl Scout cookie, raises 30 million",
-     "teaser": "Denise Woodard started baking after her daughter Vivienne had to go to the emergency room following a snack containing peanuts and corn. Vivienne turned out to be allergic to corn, eggs, nuts and bananas. Because existing allergy-friendly options didn't appeal to her, Woodard founded Partake in 2016 and later left her job at Coca-Cola. After 86 rejections, Marcy Venture Partners,...",
-     "score": 10,
+     "id": "17959547043037d89u3q4x",
+     "titel": "Banana Man brings smiles to Linton",
+     "teaser": "In the small American town of Linton, Indiana, a remarkable figure has appeared: Banana Man. A few months ago, a middle school-aged boy began cycling through town in a banana suit. Videos of his rides circulated on social media, and soon everyone in Linton knew him. Banana Man often gives a yellow thumbs up as a greeting and hands out...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/mother-bakes-allergy-friendly-girl-scout-cookie-raises-30-million-1795738798564stcv9igjd.html"
+     "url": "https://brightnews.online/articles/en/banana-man-brings-smiles-to-linton-17959547043037d89u3q4x.html"
     },
     {
      "id": "1795911509143vgu8cywps",
@@ -105,12 +98,12 @@
      "url": "https://brightnews.online/articles/en/janis-ian-wrote-at-seventeen-a-song-that-comforted-generations-1795825089054pe86wukr5.html"
     },
     {
-     "id": "1795781889522im1v7e6is",
-     "titel": "Texas community gifts Gloria Kennard new Kia after 37 years of Thanksgiving meals",
-     "teaser": "After 37 years of cooking Thanksgiving dinner for 2,000 people annually, Gloria Kennard's Texas community surprised her with a new car. When her truck was totaled in a collision on July 29, The Bridge Ministries launched a GoFundMe campaign with a $15,000 goal. Ultimately, 174 donors contributed more than $17,700, supplemented by a $10,000 gift from Kent Moore Cabinets, totaling...",
-     "score": 9,
+     "id": "17959114842001cwsd59n0",
+     "titel": "Dog trainer comforts man walking empty leash",
+     "teaser": "Dog trainer Jerri Scherff noticed a man in her neighborhood repeatedly walking with a dog leash, but without a dog. After seeing him pass by several times, she stopped and asked him about it. He confirmed that he had lost his dog, just as Scherff herself had lost her dog Enzo shortly before on his ninth birthday. The two embraced...",
+     "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/texas-community-gifts-gloria-kennard-new-kia-after-37-years-of-thanksgiving-meal-1795781889522im1v7e6is.html"
+     "url": "https://brightnews.online/articles/en/dog-trainer-comforts-man-walking-empty-leash-17959114842001cwsd59n0.html"
     }
    ],
    "dagoverzichten": [
@@ -127,25 +120,18 @@
      "categorie": null,
      "dag": "2026-11-27",
      "url": "https://brightnews.online/articles/en/perseverance-and-generous-communities-shape-the-news-dg-20261127-dag.html"
-    },
-    {
-     "id": "dg-20261126-dag",
-     "titel": "Giving back to land, animals and neighbors takes center stage",
-     "categorie": null,
-     "dag": "2026-11-26",
-     "url": "https://brightnews.online/articles/en/giving-back-to-land-animals-and-neighbors-takes-center-stage-dg-20261126-dag.html"
     }
    ]
   },
   "de": {
    "top": [
     {
-     "id": "1795738798564stcv9igjd",
-     "titel": "Mutter backt allergieverträgliches Girl Scout-Keks, sammelt 30 Millionen ein",
-     "teaser": "Denise Woodard begann zu backen, nachdem ihre Tochter Vivienne nach einem Snack mit Erdnüssen und Mais in die Notaufnahme musste. Vivienne stellte sich als allergisch gegen Mais, Eier, Nüsse und Bananen heraus. Da die bestehenden allergieverträglichen Optionen ihr nicht gefielen, gründete Woodard 2016 Partake und verließ später ihren Job bei Coca-Cola. Nach 86 Ablehnungen investierte Marcy Venture Partners, mitbegründet von...",
-     "score": 10,
+     "id": "17959547043037d89u3q4x",
+     "titel": "Banana Man sorgt für Lächeln in Linton",
+     "teaser": "In der amerikanischen Kleinstadt Linton, Indiana, ist eine bemerkenswerte Figur aufgetaucht: Banana Man. Vor ein paar Monaten begann ein Junge im Schulalter, in einem Bananenkostüm durch die Stadt zu fahren. Videos seiner Fahrten verbreiteten sich in den sozialen Medien, und bald kannte ihn jeder in Linton. Banana Man hebt oft seinen gelben Daumen als Gruß und verteilt selbstgemachte Karten mit...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/mutter-backt-allergievertragliches-girl-scout-keks-sammelt-30-millionen-ein-1795738798564stcv9igjd.html"
+     "url": "https://brightnews.online/articles/de/banana-man-sorgt-fur-lacheln-in-linton-17959547043037d89u3q4x.html"
     },
     {
      "id": "1795911509143vgu8cywps",
@@ -172,12 +158,12 @@
      "url": "https://brightnews.online/articles/de/janis-ian-schrieb-mit-at-seventeen-einen-song-der-generationen-trostete-1795825089054pe86wukr5.html"
     },
     {
-     "id": "1795781889522im1v7e6is",
-     "titel": "Texanische Gemeinde schenkt Gloria Kennard neuen Kia nach 37 Jahren Thanksgiving-Mahlzeiten",
-     "teaser": "Nach 37 Jahren, in denen Gloria Kennard jährlich eine Thanksgiving-Mahlzeit für 2.000 Menschen kocht, überraschte ihre Gemeinde in Texas sie mit einem neuen Auto. Nachdem ihr Lastwagen am 29. Juli bei einem Unfall Totalschaden erlitt, startete The Bridge Ministries eine GoFundMe-Aktion mit einem Ziel von 15.000 Dollar. Letztendlich spendeten 174 Menschen zusammen mehr als 17.700 Dollar, ergänzt durch eine Spende...",
-     "score": 9,
+     "id": "17959114842001cwsd59n0",
+     "titel": "Hundetrainerin tröstet Mann, der an leerer Leine spaziert",
+     "teaser": "Hundetrainerin Jerri Scherff beobachtete einen Mann in ihrer Nachbarschaft, der regelmäßig mit einer Hundeleine spazierte, aber ohne Hund. Nach mehrmaligem Vorbeigehen hielt sie an und fragte ihn danach. Er bestätigte, dass er seinen Hund verloren hatte — genau wie Scherff selbst kurz zuvor ihren Hund Enzo an seinem neunten Geburtstag. Die beiden umarmten sich. Der Mann erzählte, dass Menschen ihn...",
+     "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/texanische-gemeinde-schenkt-gloria-kennard-neuen-kia-nach-37-jahren-thanksgiving-1795781889522im1v7e6is.html"
+     "url": "https://brightnews.online/articles/de/hundetrainerin-trostet-mann-der-an-leerer-leine-spaziert-17959114842001cwsd59n0.html"
     }
    ],
    "dagoverzichten": [
@@ -194,25 +180,18 @@
      "categorie": null,
      "dag": "2026-11-27",
      "url": "https://brightnews.online/articles/de/durchhaltevermogen-und-gro-zugige-gemeinschaften-bestimmen-die-nachrichten-dg-20261127-dag.html"
-    },
-    {
-     "id": "dg-20261126-dag",
-     "titel": "Zurückgeben an Land, Tier und Nachbarn steht im Mittelpunkt",
-     "categorie": null,
-     "dag": "2026-11-26",
-     "url": "https://brightnews.online/articles/de/zuruckgeben-an-land-tier-und-nachbarn-steht-im-mittelpunkt-dg-20261126-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
     {
-     "id": "1795738798564stcv9igjd",
-     "titel": "Mère fabrique des biscuits Girl Scout sans allergènes, lève 30 millions",
-     "teaser": "Denise Woodard a commencé à faire de la pâtisserie après que sa fille Vivienne ait dû se rendre aux urgences suite à une collation contenant des cacahuètes et du maïs. Vivienne s'est avérée allergique au maïs, aux œufs, aux noix et aux bananes. Comme les options sans allergènes existantes ne lui plaisaient pas, Woodard a fondé Partake en 2016 et...",
-     "score": 10,
+     "id": "17959547043037d89u3q4x",
+     "titel": "Banana Man fait sourire les habitants de Linton",
+     "teaser": "Dans la petite ville américaine de Linton, en Indiana, une figure remarquable a fait son apparition : Banana Man. Il y a quelques mois, un adolescent a commencé à parcourir la ville à vélo vêtu d'un costume de banane. Des vidéos de ses trajets ont circulé sur les réseaux sociaux et très vite, tout le monde à Linton le connaissait....",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/mere-fabrique-des-biscuits-girl-scout-sans-allergenes-leve-30-millions-1795738798564stcv9igjd.html"
+     "url": "https://brightnews.online/articles/fr/banana-man-fait-sourire-les-habitants-de-linton-17959547043037d89u3q4x.html"
     },
     {
      "id": "1795911509143vgu8cywps",
@@ -239,12 +218,12 @@
      "url": "https://brightnews.online/articles/fr/janis-ian-a-ecrit-at-seventeen-une-chanson-qui-a-reconforte-des-generations-1795825089054pe86wukr5.html"
     },
     {
-     "id": "1795781889522im1v7e6is",
-     "titel": "Une communauté du Texas offre une nouvelle Kia à Gloria Kennard après 37 ans de repas de Thanksgiving",
-     "teaser": "Après 37 ans de préparation d'un repas de Thanksgiving annuel pour 2 000 personnes, Gloria Kennard a été surprise par sa communauté au Texas qui lui a offert une nouvelle voiture. Suite à la perte totale de son camion dans un accident le 29 juillet, The Bridge Ministries a lancé une collecte GoFundMe avec un objectif de 15 000 dollars....",
-     "score": 9,
+     "id": "17959114842001cwsd59n0",
+     "titel": "Une dresseure de chiens réconforte un homme qui promène une laisse vide",
+     "teaser": "La dresseure de chiens Jerri Scherff a remarqué un homme dans son quartier qui promenait régulièrement une laisse de chien, mais sans chien. Après l'avoir vu passer plusieurs fois, elle s'est arrêtée et lui a posé la question. Il a confirmé qu'il avait perdu son chien, tout comme Scherff elle-même qui venait de perdre son chien Enzo à son neuvième...",
+     "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/une-communaute-du-texas-offre-une-nouvelle-kia-a-gloria-kennard-apres-37-ans-de-1795781889522im1v7e6is.html"
+     "url": "https://brightnews.online/articles/fr/une-dresseure-de-chiens-reconforte-un-homme-qui-promene-une-laisse-vide-17959114842001cwsd59n0.html"
     }
    ],
    "dagoverzichten": [
@@ -261,25 +240,18 @@
      "categorie": null,
      "dag": "2026-11-27",
      "url": "https://brightnews.online/articles/fr/les-perseverants-et-les-communautes-genereuses-font-l-actualite-dg-20261127-dag.html"
-    },
-    {
-     "id": "dg-20261126-dag",
-     "titel": "Redonner à la terre, aux animaux et aux voisins est au cœur de l'actualité",
-     "categorie": null,
-     "dag": "2026-11-26",
-     "url": "https://brightnews.online/articles/fr/redonner-a-la-terre-aux-animaux-et-aux-voisins-est-au-c-ur-de-l-actualite-dg-20261126-dag.html"
     }
    ]
   },
   "es": {
    "top": [
     {
-     "id": "1795738798564stcv9igjd",
-     "titel": "Madre hornea galleta Girl Scout sin alérgenos y recauda 30 millones",
-     "teaser": "Denise Woodard comenzó a hornear después de que su hija Vivienne tuvo que ir a urgencias tras consumir un snack con cacahuetes y maíz. Vivienne resultó ser alérgica al maíz, huevos, frutos secos y plátanos. Como las opciones sin alérgenos existentes no le gustaron, Woodard fundó Partake en 2016 y posteriormente dejó su trabajo en Coca-Cola. Tras 86 rechazos, Marcy...",
-     "score": 10,
+     "id": "17959547043037d89u3q4x",
+     "titel": "Banana Man trae sonrisas a Linton",
+     "teaser": "En el pequeño pueblo de Linton, Indiana, ha aparecido una figura notable: Banana Man. Hace unos meses, un chico de edad de secundaria comenzó a recorrer la ciudad en bicicleta vistiendo un traje de plátano. Los videos de sus recorridos se difundieron en las redes sociales y pronto todos en Linton lo conocían. Banana Man frecuentemente levanta su pulgar amarillo...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/madre-hornea-galleta-girl-scout-sin-alergenos-y-recauda-30-millones-1795738798564stcv9igjd.html"
+     "url": "https://brightnews.online/articles/es/banana-man-trae-sonrisas-a-linton-17959547043037d89u3q4x.html"
     },
     {
      "id": "1795911509143vgu8cywps",
@@ -306,12 +278,12 @@
      "url": "https://brightnews.online/articles/es/janis-ian-escribio-at-seventeen-una-cancion-que-consolo-a-generaciones-1795825089054pe86wukr5.html"
     },
     {
-     "id": "1795781889522im1v7e6is",
-     "titel": "Comunidad texana regala un nuevo Kia a Gloria Kennard tras 37 años de comidas de Acción de Gracias",
-     "teaser": "Tras 37 años cocinando una comida de Acción de Gracias para 2.000 personas cada año, la comunidad de Gloria Kennard en Texas la sorprendió con un automóvil nuevo. Después de que su camioneta sufriera pérdida total en un accidente el 29 de julio, The Bridge Ministries lanzó una campaña en GoFundMe con un objetivo de 15.000 dólares. Finalmente, 174 personas...",
-     "score": 9,
+     "id": "17959114842001cwsd59n0",
+     "titel": "Adiestrador de perros consuela a hombre que pasea con correa vacía",
+     "teaser": "La adiestadora Jerri Scherff vio a un hombre en su barrio paseando repetidamente con una correa de perro, pero sin perro. Después de verlo varias veces, se detuvo y le preguntó al respecto. Él confirmó que había perdido a su perro, al igual que Scherff había perdido a su propio perro Enzo poco antes, en su noveno cumpleaños. Los dos...",
+     "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/comunidad-texana-regala-un-nuevo-kia-a-gloria-kennard-tras-37-anos-de-comidas-de-1795781889522im1v7e6is.html"
+     "url": "https://brightnews.online/articles/es/adiestrador-de-perros-consuela-a-hombre-que-pasea-con-correa-vacia-17959114842001cwsd59n0.html"
     }
    ],
    "dagoverzichten": [
@@ -328,13 +300,6 @@
      "categorie": null,
      "dag": "2026-11-27",
      "url": "https://brightnews.online/articles/es/los-perseverantes-y-comunidades-generosas-definen-las-noticias-del-dia-dg-20261127-dag.html"
-    },
-    {
-     "id": "dg-20261126-dag",
-     "titel": "Devolver a la tierra, los animales y los vecinos es lo central",
-     "categorie": null,
-     "dag": "2026-11-26",
-     "url": "https://brightnews.online/articles/es/devolver-a-la-tierra-los-animales-y-los-vecinos-es-lo-central-dg-20261126-dag.html"
     }
    ]
   }

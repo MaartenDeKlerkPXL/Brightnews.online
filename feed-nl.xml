@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-nl.xml" rel="self" type="application/rss+xml"/>
         <description>Elke dag een verse selectie goed nieuws uit de hele wereld, veel leesplezier!</description>
         <language>nl-nl</language>
-        <lastBuildDate>Sun, 29 Nov 2026 00:19:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 12:18:27 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Jouw Dagelijkse Dosis Positiviteit</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Banana Man zorgt voor glimlachen in Linton</title>
+            <link>https://brightnews.online/articles/nl/banana-man-zorgt-voor-glimlachen-in-linton-17959547043037d89u3q4x.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/nl/banana-man-zorgt-voor-glimlachen-in-linton-17959547043037d89u3q4x.html</guid>
+            <pubDate>Sun, 29 Nov 2026 12:18:27 GMT</pubDate>
+            <description>In het Amerikaanse plaatsje Linton, Indiana, is een opmerkelijke figuur opgedoken: Banana Man. Een paar maanden geleden begon een jongen van middelbareschoolleeftijd door de stad te fietsen in een bananenpak. Video&apos;s van zijn tochten gingen rond op sociale media en al snel kende iedereen in Linton hem. Banana Man steekt vaak zijn gele duim omhoog als groet en deelt zelfgemaakte...</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Banana-Man-of-Linton-Indiana.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Kleur op straat en herkenning in muziek</title>
             <link>https://brightnews.online/articles/nl/kleur-op-straat-en-herkenning-in-muziek-dg-20261128-dag.html</link>
@@ -237,14 +245,6 @@
             <pubDate>Wed, 25 Nov 2026 12:18:39 GMT</pubDate>
             <description>Psychologen van UC Berkeley en de University of Edinburgh lieten kleuters van vier à vijf jaar oud en universiteitsstudenten raden hoe een mysterieuze &apos;blicketdetector&apos; werkte, een doosje dat ging oplichten en muziek maken bij de juiste kleivormen. De kleuters wonnen overtuigend: zij durfden eerder ongewone combinaties uit te proberen, terwijl studenten vasthielden aan de voor de hand liggende reg</description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/kids-vs-adults-puzzle.jpg?w=1200&amp;quality=82" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Miki Kawamura brengt PeaceCream naar Nobel-top in Rome</title>
-            <link>https://brightnews.online/articles/nl/miki-kawamura-brengt-peacecream-naar-nobel-top-in-rome-1795609093085zeg3l9l2z.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/nl/miki-kawamura-brengt-peacecream-naar-nobel-top-in-rome-1795609093085zeg3l9l2z.html</guid>
-            <pubDate>Wed, 25 Nov 2026 12:18:15 GMT</pubDate>
-            <description>Op de 20ste World Summit of Nobel Peace Laureates in Rome, van 1 tot 4 december, presenteert de 19-jarige Miki Kawamura PeaceCream. Deze pop-up, ontwikkeld via haar Youth Peace Ambassadors-programma in samenwerking met Japans Goi Peace Foundation, koppelt elke ijssmaak aan een waarde als liefde, hoop, dankbaarheid of compassie. Bezoekers denken na over wat vrede voor hen betekent en stellen...</description>
-            <enclosure url="https://www.optimistdaily.com/wp-content/uploads/Local-Changemakers-Story-Covers-15.png" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

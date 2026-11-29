@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-en.xml" rel="self" type="application/rss+xml"/>
         <description>A fresh pick of good news from around the world, every day. Enjoy the read!</description>
         <language>en-us</language>
-        <lastBuildDate>Sun, 29 Nov 2026 00:19:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 12:18:27 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Your Daily Dose of Positivity</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Banana Man brings smiles to Linton</title>
+            <link>https://brightnews.online/articles/en/banana-man-brings-smiles-to-linton-17959547043037d89u3q4x.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/en/banana-man-brings-smiles-to-linton-17959547043037d89u3q4x.html</guid>
+            <pubDate>Sun, 29 Nov 2026 12:18:27 GMT</pubDate>
+            <description>In the small American town of Linton, Indiana, a remarkable figure has appeared: Banana Man. A few months ago, a middle school-aged boy began cycling through town in a banana suit. Videos of his rides circulated on social media, and soon everyone in Linton knew him. Banana Man often gives a yellow thumbs up as a greeting and hands out...</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Banana-Man-of-Linton-Indiana.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Color on the street and recognition in music</title>
             <link>https://brightnews.online/articles/en/color-on-the-street-and-recognition-in-music-dg-20261128-dag.html</link>
@@ -237,14 +245,6 @@
             <pubDate>Wed, 25 Nov 2026 12:18:39 GMT</pubDate>
             <description>Psychologists from UC Berkeley and the University of Edinburgh had four- to five-year-old toddlers and university students guess how a mysterious &apos;blicket detector&apos; worked—a box that lit up and played music when given the right clay shapes. The toddlers won decisively: they were more willing to try unusual combinations, while students stuck to the obvious rule. A follow-up study from...</description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/kids-vs-adults-puzzle.jpg?w=1200&amp;quality=82" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Miki Kawamura brings PeaceCream to Nobel Summit in Rome</title>
-            <link>https://brightnews.online/articles/en/miki-kawamura-brings-peacecream-to-nobel-summit-in-rome-1795609093085zeg3l9l2z.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/en/miki-kawamura-brings-peacecream-to-nobel-summit-in-rome-1795609093085zeg3l9l2z.html</guid>
-            <pubDate>Wed, 25 Nov 2026 12:18:15 GMT</pubDate>
-            <description>At the 20th World Summit of Nobel Peace Laureates in Rome, from December 1 to 4, 19-year-old Miki Kawamura will present PeaceCream. This pop-up, developed through her Youth Peace Ambassadors programme in collaboration with Japan&apos;s Goi Peace Foundation, links each ice cream flavour to a value such as love, hope, gratitude or compassion. Visitors reflect on what peace means to...</description>
-            <enclosure url="https://www.optimistdaily.com/wp-content/uploads/Local-Changemakers-Story-Covers-15.png" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

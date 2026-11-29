@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-fr.xml" rel="self" type="application/rss+xml"/>
         <description>Chaque jour une sélection fraîche de bonnes nouvelles du monde entier. Bonne lecture !</description>
         <language>fr-fr</language>
-        <lastBuildDate>Sun, 29 Nov 2026 00:19:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 12:18:27 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Votre dose quotidienne de positivité</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Banana Man fait sourire les habitants de Linton</title>
+            <link>https://brightnews.online/articles/fr/banana-man-fait-sourire-les-habitants-de-linton-17959547043037d89u3q4x.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/fr/banana-man-fait-sourire-les-habitants-de-linton-17959547043037d89u3q4x.html</guid>
+            <pubDate>Sun, 29 Nov 2026 12:18:27 GMT</pubDate>
+            <description>Dans la petite ville américaine de Linton, en Indiana, une figure remarquable a fait son apparition : Banana Man. Il y a quelques mois, un adolescent a commencé à parcourir la ville à vélo vêtu d&apos;un costume de banane. Des vidéos de ses trajets ont circulé sur les réseaux sociaux et très vite, tout le monde à Linton le connaissait....</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Banana-Man-of-Linton-Indiana.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>De la couleur dans la rue et la reconnaissance en musique</title>
             <link>https://brightnews.online/articles/fr/de-la-couleur-dans-la-rue-et-la-reconnaissance-en-musique-dg-20261128-dag.html</link>
@@ -237,14 +245,6 @@
             <pubDate>Wed, 25 Nov 2026 12:18:39 GMT</pubDate>
             <description>Des psychologues de UC Berkeley et de l&apos;University of Edinburgh ont demandé à des enfants de quatre à cinq ans et à des étudiants universitaires de deviner le fonctionnement d&apos;un mystérieux « blicketdetector », une boîte qui s&apos;illuminait et jouait de la musique avec les bonnes formes d&apos;argile. Les tout-petits ont remporté une victoire convaincante : ils ont osé essayer...</description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/kids-vs-adults-puzzle.jpg?w=1200&amp;quality=82" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Miki Kawamura présente PeaceCream au sommet Nobel de Rome</title>
-            <link>https://brightnews.online/articles/fr/miki-kawamura-presente-peacecream-au-sommet-nobel-de-rome-1795609093085zeg3l9l2z.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/fr/miki-kawamura-presente-peacecream-au-sommet-nobel-de-rome-1795609093085zeg3l9l2z.html</guid>
-            <pubDate>Wed, 25 Nov 2026 12:18:15 GMT</pubDate>
-            <description>Lors du 20e World Summit of Nobel Peace Laureates à Rome, du 1er au 4 décembre, Miki Kawamura, 19 ans, présente PeaceCream. Ce pop-up, développé via son programme Youth Peace Ambassadors en collaboration avec la Goi Peace Foundation japonaise, associe chaque saveur de glace à une valeur comme l&apos;amour, l&apos;espoir, la gratitude ou la compassion. Les visiteurs réfléchissent à ce...</description>
-            <enclosure url="https://www.optimistdaily.com/wp-content/uploads/Local-Changemakers-Story-Covers-15.png" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

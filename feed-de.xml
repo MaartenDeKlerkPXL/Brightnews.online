@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-de.xml" rel="self" type="application/rss+xml"/>
         <description>Jeden Tag eine frische Auswahl guter Nachrichten aus aller Welt. Viel Spaß beim Lesen!</description>
         <language>de-de</language>
-        <lastBuildDate>Sun, 29 Nov 2026 00:19:11 GMT</lastBuildDate>
+        <lastBuildDate>Sun, 29 Nov 2026 12:18:27 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Deine tägliche Dosis Positivität</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Banana Man sorgt für Lächeln in Linton</title>
+            <link>https://brightnews.online/articles/de/banana-man-sorgt-fur-lacheln-in-linton-17959547043037d89u3q4x.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/de/banana-man-sorgt-fur-lacheln-in-linton-17959547043037d89u3q4x.html</guid>
+            <pubDate>Sun, 29 Nov 2026 12:18:27 GMT</pubDate>
+            <description>In der amerikanischen Kleinstadt Linton, Indiana, ist eine bemerkenswerte Figur aufgetaucht: Banana Man. Vor ein paar Monaten begann ein Junge im Schulalter, in einem Bananenkostüm durch die Stadt zu fahren. Videos seiner Fahrten verbreiteten sich in den sozialen Medien, und bald kannte ihn jeder in Linton. Banana Man hebt oft seinen gelben Daumen als Gruß und verteilt selbstgemachte Karten mit...</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Banana-Man-of-Linton-Indiana.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Farbe auf der Straße und Wiederkennung in der Musik</title>
             <link>https://brightnews.online/articles/de/farbe-auf-der-stra-e-und-wiederkennung-in-der-musik-dg-20261128-dag.html</link>
@@ -237,14 +245,6 @@
             <pubDate>Wed, 25 Nov 2026 12:18:39 GMT</pubDate>
             <description>Psychologen der UC Berkeley und der University of Edinburgh ließen Kleinkinder im Alter von vier bis fünf Jahren und Universitätsstudenten erraten, wie ein mysteriöser »Blicket-Detektor« funktioniert – ein Kästchen, das bei den richtigen Tonformen aufleuchtet und Musik macht. Die Kleinkinder gewannen überzeugend: Sie wagten es eher, ungewöhnliche Kombinationen auszuprobieren, während Studenten an </description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/kids-vs-adults-puzzle.jpg?w=1200&amp;quality=82" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Miki Kawamura bringt PeaceCream zum Nobelgipfel nach Rom</title>
-            <link>https://brightnews.online/articles/de/miki-kawamura-bringt-peacecream-zum-nobelgipfel-nach-rom-1795609093085zeg3l9l2z.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/de/miki-kawamura-bringt-peacecream-zum-nobelgipfel-nach-rom-1795609093085zeg3l9l2z.html</guid>
-            <pubDate>Wed, 25 Nov 2026 12:18:15 GMT</pubDate>
-            <description>Auf dem 20. World Summit of Nobel Peace Laureates in Rom vom 1. bis 4. Dezember präsentiert die 19-jährige Miki Kawamura PeaceCream. Dieses Pop-up-Projekt wurde über ihr Youth Peace Ambassadors-Programm in Zusammenarbeit mit der japanischen Goi Peace Foundation entwickelt und verbindet jede Eissorte mit einem Wert wie Liebe, Hoffnung, Dankbarkeit oder Mitgefühl. Besucher reflektieren darüber, was </description>
-            <enclosure url="https://www.optimistdaily.com/wp-content/uploads/Local-Changemakers-Story-Covers-15.png" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>
