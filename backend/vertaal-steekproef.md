@@ -545,3 +545,19 @@ Namen, feiten en toon komen overeen met het Nederlands; de titelstijl is voor he
 **Oordeel:** niets aangetroffen.
 
 Geslacht, eigennamen (Gloria Kennard, The Bridge Ministries, GoFundMe, Kia), cijfers en productnaam komen overeen met het Nederlandse origineel, de titelstijl met hoofdletters per zelfstandig naamwoord is in het Duits correct, en de tekst loopt natuurlijk.
+
+### 2026-11-29, Spaans
+
+**Artikel:** Kleurrijk wegasfalt maakt verkeer veiliger
+**Oordeel:** niets aangetroffen, op de afgekapte zin na.
+
+- De vertaling volgt het Nederlands getrouw: geen toegevoegde feiten, geen
+  vergroting of verkleining van cijfers (32%/52% kloppen), titelstijl is
+  correcte Spaanse zinsstijl zonder hoofdletters per woord.
+- De samenvatting breekt af na "Uno de los estudios encontró además..." — dit
+  lijkt een afkapping in de aangeleverde tekst zelf, niet per se een
+  vertaalfout, maar het ontbrekende slot ("iets opvallends over het
+  rijgedrag van automobilisten") is wel gemist. Vermeldenswaard, geen van de
+  zes genoemde foutcategorieën van toepassing.
+
+Verder loopt de tekst natuurlijk en dekt de kop het verhaal.

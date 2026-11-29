@@ -1957,3 +1957,15 @@ De overige vier artikelen (gered-voedsel-initiatief in Portland, de genezen baby
 ### 2026-11-28, 10:44 Europe/Amsterdam
 
 Beoordeeld: 4 artikelen, gepubliceerd tussen 2026-11-27 12:18 en 2026-11-28 00:18. Niets aangetroffen: alle vier voldoen aan de maatstaf (warme, persoonlijke verhalen over gemeenschapszin, hulp en herstel, zonder product-, politiek- of verzameleditie-kenmerken).
+
+### 2026-11-29, 10:47 Europe/Amsterdam
+
+Beoordeeld: 3 artikelen, gepubliceerd tussen 2026-11-28 12:18 en 2026-11-29 00:18.
+Niet bright-waardig: 0. Twijfel: 1.
+
+#### Twijfelgeval: Internet steunt 6-jarige Edie na kritiek op schilderij
+- **Gepubliceerd:** 2026-11-29 00:18 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een moeder deelt op Twitter dat een kunstdocent het schilderij van haar 6-jarige dochter 'fout' noemde, waarna het kind overstuur raakte. Het internet reageert massaal met steun en eigen verhalen over kritiek.
+- **Waarom ik twijfel:** De kern is sympathiek — een gemeenschap die een kind steunt — maar het verhaal is opgebouwd rond een negatieve aanleiding (kritiek, een overstuur kind) en leunt op een los Twitter-moment zonder veel verdere ontwikkeling. Het voelt dicht tegen "te weinig inhoud" en tegen een negatieve framing aan (de kritiek en het verdriet staan voorop, de steun komt pas daarna), waardoor formulering en relevantie mogelijk te laag scoren voor een "ja". Tegelijk is er wel een echte, herkenbare persoonlijke situatie met een warme afloop. Ik zou dit niet hard afkeuren maar aan Erik voorleggen.
+
+De andere twee artikelen van vannacht — over kleurrijk wegasfalt dat kruispunten veiliger maakt, en over een hondentrainer die troost biedt aan een man die zijn hond verloor — voldoen duidelijk aan de maatstaf: maatschappelijk relevant respectievelijk persoonlijk en warm, positief geformuleerd, en geen van beide valt onder een afwijscategorie. Die laat ik zonder meer staan.
