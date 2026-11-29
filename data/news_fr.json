@@ -1,5 +1,61 @@
 [
   {
+    "id": "dg-20261128-dag",
+    "type": "digest",
+    "digest_date": "2026-11-28",
+    "title": "De la couleur dans la rue et la reconnaissance en musique",
+    "summary": "Cette journée tourne autour de deux sujets qui, à première vue, n'ont guère de rapport entre eux, mais qui montrent tous deux comment de petits ajustements peuvent susciter de grands sentiments. Un message concerne de la peinture sur l'asphalte, l'autre une chanson qui dure depuis près de cinquante ans. Ces deux histoires démontrent que quelque chose qui semble simple peut avoir beaucoup de sens. Ainsi, de nouvelles études sur les carrefours américains montrent que l'art routier coloré rend vraiment le trafic plus sûr [1]. Des passages pour piétons et des pistes cyclables frappants ont entraîné 32 pour cent moins d'accidents...",
+    "image_alt": "De la couleur dans la rue et la reconnaissance en musique",
+    "meta_description": "L'asphalte routier coloré rend le trafic plus sûr et Janis Ian a écrit une chanson qui a réconforté des générations. Lisez le résumé complet de cette journ",
+    "meta_keywords": "Lifestyle",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-11-29T00:19:11.281Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1795868290147kmi5ltr8n",
+        "title": "L'asphalte coloré rend la circulation plus sûre"
+      },
+      {
+        "id": "1795825089054pe86wukr5",
+        "title": "Janis Ian a écrit « At Seventeen », une chanson qui a réconforté des générations"
+      }
+    ],
+    "slug": "de-la-couleur-dans-la-rue-et-la-reconnaissance-en-musique"
+  },
+  {
+    "id": "1795911509143vgu8cywps",
+    "title": "Internet soutient Edie, 6 ans, après les critiques sur son tableau",
+    "summary": "Une mère a partagé sur Twitter le tableau de sa fille de 6 ans, Edie, après qu'une professeure d'art lui ait dit qu'elle l'avait « mal fait ». Gemma Leighton, la mère d'Edie, a écrit qu'on ne peut pas se tromper en art et que sa fille était bouleversée, car l'art est son activité préférée. Internet a réagi massivement avec...",
+    "image_alt": "Tableau d'une enfant de 6 ans partagé sur Twitter en réaction aux critiques d'une professeure d'art",
+    "meta_description": "Edie, 6 ans, reçoit du soutien en ligne après qu'une professeure d'art ait qualifié son tableau de « mal fait ». Artistes et mère réagissent.",
+    "meta_keywords": "art, enfants, confiance en soi, tableau, Twitter, encouragement, Kimya Dawson",
+    "link": "https://www.upworthy.com/teacher-said-6-year-old-art-wrong-professional-artists-disagreed-ex1/",
+    "source": "Upworthy.com",
+    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png",
+    "date": "2026-11-29T00:18:30.857Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "internet-soutient-edie-6-ans-apres-les-critiques-sur-son-tableau"
+  },
+  {
+    "id": "17959114842001cwsd59n0",
+    "title": "Une dresseure de chiens réconforte un homme qui promène une laisse vide",
+    "summary": "La dresseure de chiens Jerri Scherff a remarqué un homme dans son quartier qui promenait régulièrement une laisse de chien, mais sans chien. Après l'avoir vu passer plusieurs fois, elle s'est arrêtée et lui a posé la question. Il a confirmé qu'il avait perdu son chien, tout comme Scherff elle-même qui venait de perdre son chien Enzo à son neuvième...",
+    "image_alt": "Une laisse de chien sans chien, symbole de l'histoire de la perte et du réconfort",
+    "meta_description": "Une dresseure de chiens réconforte un homme inconnu qui promène quotidiennement une laisse vide après la perte de son chien.",
+    "meta_keywords": "dresseure de chiens, laisse de chien, chagrin, perte d'animal de compagnie, Instagram, réconfort, deuil",
+    "link": "https://www.upworthy.com/dog-trainer-noticed-a-man-walking-every-day-with-a-dog-leash-but-no-dog-she-asked-why-and-his-reply-brought-them-both-to-tears-ex1/",
+    "source": "Upworthy.com",
+    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png",
+    "date": "2026-11-29T00:18:06.847Z",
+    "category": "Lifestyle",
+    "score": 8,
+    "slug": "une-dresseure-de-chiens-reconforte-un-homme-qui-promene-une-laisse-vide"
+  },
+  {
     "id": "1795868290147kmi5ltr8n",
     "title": "L'asphalte coloré rend la circulation plus sûre",
     "summary": "De nouvelles études menées sur des carrefours américains montrent que l'art routier coloré, combiné à d'autres mesures de sécurité, permet aux automobilistes de circuler plus en sécurité. Ainsi, les passages pour piétons colorés et les pistes cyclables colorées ont entraîné une réduction de 32 % des accidents automobiles et de 52 % des accidents impliquant des piétons et des cyclistes....",
@@ -2545,50 +2601,5 @@
     "category": "Lifestyle",
     "score": 9,
     "slug": "un-couple-autiste-avec-tdah-nettoie-les-panneaux-routiers-sales-a-brighton"
-  },
-  {
-    "id": "17946783500847nw336pba",
-    "title": "Ada Le Poidevin cachait des soldats britanniques aux nazis à Guernesey",
-    "summary": "Les actes de bravoure de la commerçante britannique Ada Le Poidevin ont été révélés 40 ans après sa mort. Pendant la Seconde Guerre mondiale, elle a caché, avec son mari Walter, trois commandos britanniques — le caporal Dennis Dumper, le soldat Fred Drain et le soldat Andrew Ross — dans leur remise de jardin à Guernesey occupée par les nazis,...",
-    "image_alt": "Portrait d'Ada Le Poidevin, la commerçante de Guernesey qui cachait des soldats britanniques aux nazis",
-    "meta_description": "Découvrez comment Ada Le Poidevin cachait des soldats britanniques aux nazis à Guernesey, révélé 40 ans après sa mort.",
-    "meta_keywords": "Ada Le Poidevin, Guernesey, Seconde Guerre mondiale, occupation nazie, résistance, Liz Walton, héroïne de guerre",
-    "link": "https://www.goodnewsnetwork.org/heroic-bravery-of-woman-who-hid-troops-from-nazis-in-wwii/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Ada-Le-Poidevin-during-WW-and-niece-Liz-Walton-SWNS.jpeg",
-    "date": "2026-11-14T17:45:52.129Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "ada-le-poidevin-cachait-des-soldats-britanniques-aux-nazis-a-guernesey"
-  },
-  {
-    "id": "1794678322616t56aulc0t",
-    "title": "Les atolls Bikar et Bokak deviennent une nouvelle réserve marine",
-    "summary": "Aux Îles Marshall, les atolls coralliens Bikar et Bokak ont été désignés comme faisant partie de la première réserve marine nationale du pays. Les scientifiques considèrent ces deux atolls isolés, situés entre Hawaï et les Philippines, comme l'un des derniers écosystèmes pratiquement intacts au monde. Les chercheurs ont cartographié en détail les écosystèmes marins, terrestres et aériens en 2023, avec...",
-    "image_alt": "Photo aérienne des atolls coralliens intacts Bikar et Bokak aux Îles Marshall",
-    "meta_description": "Les atolls Bikar et Bokak aux Îles Marshall désignés comme nouvelle réserve marine, l'un des derniers écosystèmes intacts au monde.",
-    "meta_keywords": "Bikar, Bokak, Îles Marshall, réserve marine, atolls coralliens, écosystème, biodiversité marine",
-    "link": "https://www.goodnewsnetwork.org/two-of-last-wild-ecosystems-untouched-by-humans-declared-new-sanctuaries/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Shark-in-reef-habitat-at-Bikar-in-Marshall-island-in-Pacific-Ocean-by-Manu-San-Felix-via-SWNS.jpeg",
-    "date": "2026-11-14T17:45:25.902Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "les-atolls-bikar-et-bokak-deviennent-une-nouvelle-reserve-marine"
-  },
-  {
-    "id": "17945977229611snnbca6a",
-    "title": "Un tableau perdu de Georgia O'Keeffe retrouvé dans un placard",
-    "summary": "Une femme se présentant sous le nom de Betsy a découvert une peinture à l'huile dans un placard de son appartement de East Village, quatre ans après une remarque de sa tante décédée. Il s'agissait de « Near Abiquiu, New Mexico I », peint par Georgia O'Keeffe en 1930. L'œuvre avait été offerte à la tante en 1963 par le...",
-    "image_alt": "Tableau « Near Abiquiu, New Mexico I » de Georgia O'Keeffe, retrouvé dans un placard",
-    "meta_description": "Tableau perdu de Georgia O'Keeffe découvert dans un placard, vendu aux enchères chez Christie's pour environ 3 millions de dollars.",
-    "meta_keywords": "Georgia O'Keeffe, Christie's, vente aux enchères d'art, Near Abiquiu New Mexico, tableau redécouvert, Downtown Gallery",
-    "link": "https://www.goodnewsnetwork.org/theres-a-georgia-okeefe-in-the-closet-words-that-led-to-paintings-joyous-rediscovery/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/credit-Christies-released.jpg",
-    "date": "2026-11-13T19:22:04.390Z",
-    "category": "Lifestyle",
-    "score": 8,
-    "slug": "un-tableau-perdu-de-georgia-o-keeffe-retrouve-dans-un-placard"
   }
 ]

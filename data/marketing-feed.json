@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-11-28T12:18:24.937Z",
+ "gegenereerd": "2026-11-29T00:19:15.169Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -12,6 +12,14 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/moeder-bakt-allergievriendelijk-girl-scout-koekje-haalt-30-miljoen-op-1795738798564stcv9igjd.html"
+    },
+    {
+     "id": "1795911509143vgu8cywps",
+     "titel": "Internet steunt 6-jarige Edie na kritiek op schilderij",
+     "teaser": "Een moeder deelde op Twitter het schilderij van haar 6-jarige dochter Edie, nadat een kunstdocent haar had verteld dat ze het 'fout' had gedaan. Gemma Leighton, Edie's moeder, schreef dat je kunst niet fout kunt doen en dat haar dochter overstuur was, omdat kunst haar favoriete bezigheid is. Het internet reageerde massaal met steun. Mensen deelden eigen ervaringen met kritiek...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/internet-steunt-6-jarige-edie-na-kritiek-op-schilderij-1795911509143vgu8cywps.html"
     },
     {
      "id": "1795868290147kmi5ltr8n",
@@ -36,17 +44,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/texaanse-gemeenschap-schenkt-gloria-kennard-nieuwe-kia-na-37-jaar-thanksgiving-m-1795781889522im1v7e6is.html"
-    },
-    {
-     "id": "1795738822958g4m01okgt",
-     "titel": "Ezra Frech herstelt prachtig na losraken prothese tijdens emotionele DWTS-finale",
-     "teaser": "Tijdens de finale van Dancing With the Stars verloor Ezra Frech midden in zijn freestyle-routine met danspartner Daniella Karagach zijn prothesebeen. Het duo danste op Linkin Park's 'Numb' en Frech danste moeiteloos door op één been, waarbij hij zelfs Karagach optilde. Karagach raapte de prothese op en gaf hem terug, waarna Frech deze weer aandeed en ze de dans samen...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/ezra-frech-herstelt-prachtig-na-losraken-prothese-tijdens-emotionele-dwts-finale-1795738822958g4m01okgt.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261128-dag",
+     "titel": "Kleur op straat en herkenning in muziek",
+     "categorie": null,
+     "dag": "2026-11-28",
+     "url": "https://brightnews.online/articles/nl/kleur-op-straat-en-herkenning-in-muziek-dg-20261128-dag.html"
+    },
     {
      "id": "dg-20261127-dag",
      "titel": "Doorzetters en gulle gemeenschappen bepalen het nieuws",
@@ -74,6 +81,14 @@
      "url": "https://brightnews.online/articles/en/mother-bakes-allergy-friendly-girl-scout-cookie-raises-30-million-1795738798564stcv9igjd.html"
     },
     {
+     "id": "1795911509143vgu8cywps",
+     "titel": "Internet supports 6-year-old Edie after painting criticism",
+     "teaser": "A mother shared her 6-year-old daughter Edie's painting on Twitter after an art teacher told her she had done it 'wrong'. Gemma Leighton, Edie's mother, wrote that you cannot do art wrong and that her daughter was upset because art is her favourite activity. The internet responded with massive support. People shared their own experiences with criticism as children, and...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/internet-supports-6-year-old-edie-after-painting-criticism-1795911509143vgu8cywps.html"
+    },
+    {
      "id": "1795868290147kmi5ltr8n",
      "titel": "Colorful road asphalt makes traffic safer",
      "teaser": "New studies of American intersections show that colorful road art, combined with other safety measures, helps motorists drive more safely. Colorful crosswalks and bike lanes resulted in 32% fewer car accidents and 52% fewer accidents involving pedestrians and cyclists. One of the studies also found something striking about driver behavior.",
@@ -96,17 +111,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/texas-community-gifts-gloria-kennard-new-kia-after-37-years-of-thanksgiving-meal-1795781889522im1v7e6is.html"
-    },
-    {
-     "id": "1795738822958g4m01okgt",
-     "titel": "Ezra Frech recovers beautifully after prosthetic comes off during emotional DWTS finale",
-     "teaser": "During the Dancing With the Stars finale, Ezra Frech lost his prosthetic leg mid-routine while dancing with partner Daniella Karagach. The duo performed to Linkin Park's 'Numb,' and Frech seamlessly continued dancing on one leg, even lifting Karagach. Karagach retrieved the prosthetic and handed it back, allowing Frech to reattach it and finish the dance together. The performance earned a...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/ezra-frech-recovers-beautifully-after-prosthetic-comes-off-during-emotional-dwts-1795738822958g4m01okgt.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261128-dag",
+     "titel": "Color on the street and recognition in music",
+     "categorie": null,
+     "dag": "2026-11-28",
+     "url": "https://brightnews.online/articles/en/color-on-the-street-and-recognition-in-music-dg-20261128-dag.html"
+    },
     {
      "id": "dg-20261127-dag",
      "titel": "Perseverance and generous communities shape the news",
@@ -134,6 +148,14 @@
      "url": "https://brightnews.online/articles/de/mutter-backt-allergievertragliches-girl-scout-keks-sammelt-30-millionen-ein-1795738798564stcv9igjd.html"
     },
     {
+     "id": "1795911509143vgu8cywps",
+     "titel": "Internet unterstützt 6-jährige Edie nach Kritik an Gemälde",
+     "teaser": "Eine Mutter teilte auf Twitter das Gemälde ihrer 6-jährigen Tochter Edie, nachdem eine Kunstlehrerin ihr gesagt hatte, dass sie es „falsch\" gemacht habe. Gemma Leighton, Edies Mutter, schrieb, dass man Kunst nicht falsch machen kann, und dass ihre Tochter verärgert sei, da Kunst ihre liebste Beschäftigung ist. Das Internet reagierte massiv mit Unterstützung. Menschen teilten eigene Erfahrungen mit Kritik in...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/internet-unterstutzt-6-jahrige-edie-nach-kritik-an-gemalde-1795911509143vgu8cywps.html"
+    },
+    {
      "id": "1795868290147kmi5ltr8n",
      "titel": "Farbiges Straßenasphalt macht Verkehr sicherer",
      "teaser": "Neue Studien zu amerikanischen Kreuzungen zeigen, dass farbige Straßenkunst in Kombination mit anderen Sicherheitsmaßnahmen Autofahrer sicherer fahren lässt. So sorgten farbige Zebrastreifen und Fahrradspuren für 32% weniger Autounfälle und 52% weniger Unfälle mit Fußgängern und Radfahrern. Eine der Studien fand darüber hinaus etwas Auffälliges über das Fahrverhalten von Autofahrern.",
@@ -156,17 +178,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/texanische-gemeinde-schenkt-gloria-kennard-neuen-kia-nach-37-jahren-thanksgiving-1795781889522im1v7e6is.html"
-    },
-    {
-     "id": "1795738822958g4m01okgt",
-     "titel": "Ezra Frech meistert emotionales DWTS-Finale meisterhaft nach Prothesenverlust",
-     "teaser": "Im Finale von Dancing With the Stars verlor Ezra Frech während seiner Freestyle-Routine mit Tanzpartnerin Daniella Karagach mitten in der Performance sein Prothesenbein. Das Duo tanzte zu Linkin Parks »Numb« und Frech tanzte mühelos auf einem Bein weiter, wobei er Karagach sogar hochhob. Karagach hob die Prothese auf und gab sie ihm zurück, woraufhin Frech sie wieder anlegte und die...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/ezra-frech-meistert-emotionales-dwts-finale-meisterhaft-nach-prothesenverlust-1795738822958g4m01okgt.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261128-dag",
+     "titel": "Farbe auf der Straße und Wiederkennung in der Musik",
+     "categorie": null,
+     "dag": "2026-11-28",
+     "url": "https://brightnews.online/articles/de/farbe-auf-der-stra-e-und-wiederkennung-in-der-musik-dg-20261128-dag.html"
+    },
     {
      "id": "dg-20261127-dag",
      "titel": "Durchhaltevermögen und großzügige Gemeinschaften bestimmen die Nachrichten",
@@ -194,6 +215,14 @@
      "url": "https://brightnews.online/articles/fr/mere-fabrique-des-biscuits-girl-scout-sans-allergenes-leve-30-millions-1795738798564stcv9igjd.html"
     },
     {
+     "id": "1795911509143vgu8cywps",
+     "titel": "Internet soutient Edie, 6 ans, après les critiques sur son tableau",
+     "teaser": "Une mère a partagé sur Twitter le tableau de sa fille de 6 ans, Edie, après qu'une professeure d'art lui ait dit qu'elle l'avait « mal fait ». Gemma Leighton, la mère d'Edie, a écrit qu'on ne peut pas se tromper en art et que sa fille était bouleversée, car l'art est son activité préférée. Internet a réagi massivement avec...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/internet-soutient-edie-6-ans-apres-les-critiques-sur-son-tableau-1795911509143vgu8cywps.html"
+    },
+    {
      "id": "1795868290147kmi5ltr8n",
      "titel": "L'asphalte coloré rend la circulation plus sûre",
      "teaser": "De nouvelles études menées sur des carrefours américains montrent que l'art routier coloré, combiné à d'autres mesures de sécurité, permet aux automobilistes de circuler plus en sécurité. Ainsi, les passages pour piétons colorés et les pistes cyclables colorées ont entraîné une réduction de 32 % des accidents automobiles et de 52 % des accidents impliquant des piétons et des cyclistes....",
@@ -216,17 +245,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/une-communaute-du-texas-offre-une-nouvelle-kia-a-gloria-kennard-apres-37-ans-de-1795781889522im1v7e6is.html"
-    },
-    {
-     "id": "1795738822958g4m01okgt",
-     "titel": "Ezra Frech se rétablit magnifiquement après le détachement de sa prothèse lors de la finale émouvante de DWTS",
-     "teaser": "Lors de la finale de Dancing With the Stars, Ezra Frech a perdu sa prothèse au milieu de sa routine freestyle avec sa partenaire de danse Daniella Karagach. Le duo dansait sur « Numb » de Linkin Park et Frech a continué sans effort sur une seule jambe, soulevant même Karagach. Karagach a ramassé la prothèse et la lui a...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/ezra-frech-se-retablit-magnifiquement-apres-le-detachement-de-sa-prothese-lors-d-1795738822958g4m01okgt.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261128-dag",
+     "titel": "De la couleur dans la rue et la reconnaissance en musique",
+     "categorie": null,
+     "dag": "2026-11-28",
+     "url": "https://brightnews.online/articles/fr/de-la-couleur-dans-la-rue-et-la-reconnaissance-en-musique-dg-20261128-dag.html"
+    },
     {
      "id": "dg-20261127-dag",
      "titel": "Les persévérants et les communautés généreuses font l'actualité",
@@ -254,6 +282,14 @@
      "url": "https://brightnews.online/articles/es/madre-hornea-galleta-girl-scout-sin-alergenos-y-recauda-30-millones-1795738798564stcv9igjd.html"
     },
     {
+     "id": "1795911509143vgu8cywps",
+     "titel": "Internet apoya a Edie, de 6 años, tras crítica sobre su cuadro",
+     "teaser": "Una madre compartió en Twitter el cuadro de su hija de 6 años, Edie, después de que una profesora de arte le dijera que lo había hecho «mal». Gemma Leighton, madre de Edie, escribió que el arte no puede estar mal hecho y que su hija estaba disgustada, porque el arte es su actividad favorita. Internet respondió masivamente con apoyo....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/internet-apoya-a-edie-de-6-anos-tras-critica-sobre-su-cuadro-1795911509143vgu8cywps.html"
+    },
+    {
      "id": "1795868290147kmi5ltr8n",
      "titel": "El asfalto colorido hace el tráfico más seguro",
      "teaser": "Nuevos estudios sobre cruces estadounidenses demuestran que el arte vial colorido, combinado con otras medidas de seguridad, permite que los automovilistas conduzcan de manera más segura. Los pasos de peatones y carriles para bicicletas coloridos redujeron los accidentes automovilísticos en un 32% y los accidentes que involucraban a peatones y ciclistas en un 52%. Uno de los estudios encontró además...",
@@ -276,17 +312,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/comunidad-texana-regala-un-nuevo-kia-a-gloria-kennard-tras-37-anos-de-comidas-de-1795781889522im1v7e6is.html"
-    },
-    {
-     "id": "1795738822958g4m01okgt",
-     "titel": "Ezra Frech se recupera brillantemente tras desprenderse de la prótesis en la final emotiva de DWTS",
-     "teaser": "Durante la final de Dancing With the Stars, Ezra Frech perdió su prótesis de pierna en medio de su rutina de freestyle con su pareja de baile Daniella Karagach. El dúo bailó al ritmo de «Numb» de Linkin Park y Frech continuó bailando sin esfuerzo sobre una sola pierna, incluso levantando a Karagach. Karagach recogió la prótesis y se la...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/ezra-frech-se-recupera-brillantemente-tras-desprenderse-de-la-protesis-en-la-fin-1795738822958g4m01okgt.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261128-dag",
+     "titel": "Color en la calle y reconocimiento en la música",
+     "categorie": null,
+     "dag": "2026-11-28",
+     "url": "https://brightnews.online/articles/es/color-en-la-calle-y-reconocimiento-en-la-musica-dg-20261128-dag.html"
+    },
     {
      "id": "dg-20261127-dag",
      "titel": "Los perseverantes y comunidades generosas definen las noticias del día",
