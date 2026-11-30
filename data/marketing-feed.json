@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-11-29T12:18:31.342Z",
+ "gegenereerd": "2026-11-30T00:20:27.061Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1795997961338djysr9dk2",
+     "titel": "Nanorobots brengen medicijnen door bloed-hersenbarrière",
+     "teaser": "Wetenschappers van Caltech hebben nanoscopische 'BrainBots' ontwikkeld die medicijnen rechtstreeks naar de hersenen kunnen brengen. De robots, zo groot als 250 nanometer, worden via de bloedbaan ingebracht en geactiveerd met nabij-infrarood licht dat door de schedel schijnt. Dit licht smelt een poortje waardoor gas vrijkomt dat de BrainBots voortstuwt naar cellen van de blood-brain barrier (BBB). Dankzij DNA-moleculen genaamd aptameren...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/nl/nanorobots-brengen-medicijnen-door-bloed-hersenbarriere-1795997961338djysr9dk2.html"
+    },
     {
      "id": "17959547043037d89u3q4x",
      "titel": "Banana Man zorgt voor glimlachen in Linton",
@@ -30,41 +38,41 @@
      "url": "https://brightnews.online/articles/nl/kleurrijk-wegasfalt-maakt-verkeer-veiliger-1795868290147kmi5ltr8n.html"
     },
     {
-     "id": "1795825089054pe86wukr5",
-     "titel": "Janis Ian schreef met At Seventeen een lied dat generaties troostte",
-     "teaser": "Janis Ian schreef in 1975 het nummer 'At Seventeen', geïnspireerd door een artikel over een vrouw die op haar achttiende de waarheid leerde. Ian paste de leeftijd aan naar zeventien en schreef drie maanden lang aan het nummer, dat ging over het gevoel een lelijk eendje te zijn. Het lied werd nummer 1 op de Billboard Adult Contemporary chart en...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/janis-ian-schreef-met-at-seventeen-een-lied-dat-generaties-troostte-1795825089054pe86wukr5.html"
-    },
-    {
-     "id": "17959114842001cwsd59n0",
-     "titel": "Hondentrainer troost man die lege riem uitlaat",
-     "teaser": "Hondentrainer Jerri Scherff zag een man in haar buurt steeds met een hondenriem lopen, maar zonder hond. Na meerdere keren voorbijrijden stopte ze en vroeg hem ernaar. Hij bevestigde dat hij zijn hond had verloren, net als Scherff zelf kort daarvoor haar hond Enzo op zijn negende verjaardag. De twee omhelsden elkaar. De man vertelde dat mensen hem uitlachten om...",
+     "id": "1795997984607y6nhy84yy",
+     "titel": "Freddie Mercury-soundalike Marc Martel laat 10.000 fans samen Queen zingen",
+     "teaser": "Tijdens een concert in Santiago, Chili, in 2022 begon Marc Martel - bekend om zijn frappante gelijkenis met Freddie Mercury's stem - aan de piano-intro van Queens ballad 'Love of My Life'. Zodra hij begon te zingen, vielen 10.000 fans spontaan in en zongen het nummer samen met hem. Het moment werd gefilmd en ging viraal, met fans die vol...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/hondentrainer-troost-man-die-lege-riem-uitlaat-17959114842001cwsd59n0.html"
+     "url": "https://brightnews.online/articles/nl/freddie-mercury-soundalike-marc-martel-laat-10-000-fans-samen-queen-zingen-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261129-dag",
+     "titel": "Kleine gebaren die mensen dichter bij elkaar brengen",
+     "categorie": null,
+     "dag": "2026-11-29",
+     "url": "https://brightnews.online/articles/nl/kleine-gebaren-die-mensen-dichter-bij-elkaar-brengen-dg-20261129-dag.html"
+    },
     {
      "id": "dg-20261128-dag",
      "titel": "Kleur op straat en herkenning in muziek",
      "categorie": null,
      "dag": "2026-11-28",
      "url": "https://brightnews.online/articles/nl/kleur-op-straat-en-herkenning-in-muziek-dg-20261128-dag.html"
-    },
-    {
-     "id": "dg-20261127-dag",
-     "titel": "Doorzetters en gulle gemeenschappen bepalen het nieuws",
-     "categorie": null,
-     "dag": "2026-11-27",
-     "url": "https://brightnews.online/articles/nl/doorzetters-en-gulle-gemeenschappen-bepalen-het-nieuws-dg-20261127-dag.html"
     }
    ]
   },
   "en": {
    "top": [
+    {
+     "id": "1795997961338djysr9dk2",
+     "titel": "Nanorobots deliver medicine across blood-brain barrier",
+     "teaser": "Scientists at Caltech have developed nanoscopic 'BrainBots' capable of delivering medication directly to the brain. The robots, measuring just 250 nanometers, are introduced via the bloodstream and activated with near-infrared light that penetrates the skull. This light melts a gate, releasing gas that propels the BrainBots toward blood-brain barrier (BBB) cells. Using DNA molecules called aptamers, the bots recognize these...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/en/nanorobots-deliver-medicine-across-blood-brain-barrier-1795997961338djysr9dk2.html"
+    },
     {
      "id": "17959547043037d89u3q4x",
      "titel": "Banana Man brings smiles to Linton",
@@ -90,41 +98,41 @@
      "url": "https://brightnews.online/articles/en/colorful-road-asphalt-makes-traffic-safer-1795868290147kmi5ltr8n.html"
     },
     {
-     "id": "1795825089054pe86wukr5",
-     "titel": "Janis Ian wrote At Seventeen, a song that comforted generations",
-     "teaser": "Janis Ian wrote the song 'At Seventeen' in 1975, inspired by an article about a woman who learned the truth at eighteen. Ian adjusted the age to seventeen and spent three months writing the number, which dealt with the feeling of being an ugly duckling. The song reached number 1 on the Billboard Adult Contemporary chart and number 3 on...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/janis-ian-wrote-at-seventeen-a-song-that-comforted-generations-1795825089054pe86wukr5.html"
-    },
-    {
-     "id": "17959114842001cwsd59n0",
-     "titel": "Dog trainer comforts man walking empty leash",
-     "teaser": "Dog trainer Jerri Scherff noticed a man in her neighborhood repeatedly walking with a dog leash, but without a dog. After seeing him pass by several times, she stopped and asked him about it. He confirmed that he had lost his dog, just as Scherff herself had lost her dog Enzo shortly before on his ninth birthday. The two embraced...",
+     "id": "1795997984607y6nhy84yy",
+     "titel": "Freddie Mercury soundalike Marc Martel gets 10,000 fans singing Queen together",
+     "teaser": "During a concert in Santiago, Chile, in 2022, Marc Martel — known for his striking resemblance to Freddie Mercury's voice — began the piano intro of Queen's ballad 'Love of My Life'. As soon as he started singing, 10,000 fans spontaneously joined in and sang the song with him. The moment was filmed and went viral, with fans praising how...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/dog-trainer-comforts-man-walking-empty-leash-17959114842001cwsd59n0.html"
+     "url": "https://brightnews.online/articles/en/freddie-mercury-soundalike-marc-martel-gets-10-000-fans-singing-queen-together-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261129-dag",
+     "titel": "Small gestures that bring people closer together",
+     "categorie": null,
+     "dag": "2026-11-29",
+     "url": "https://brightnews.online/articles/en/small-gestures-that-bring-people-closer-together-dg-20261129-dag.html"
+    },
     {
      "id": "dg-20261128-dag",
      "titel": "Color on the street and recognition in music",
      "categorie": null,
      "dag": "2026-11-28",
      "url": "https://brightnews.online/articles/en/color-on-the-street-and-recognition-in-music-dg-20261128-dag.html"
-    },
-    {
-     "id": "dg-20261127-dag",
-     "titel": "Perseverance and generous communities shape the news",
-     "categorie": null,
-     "dag": "2026-11-27",
-     "url": "https://brightnews.online/articles/en/perseverance-and-generous-communities-shape-the-news-dg-20261127-dag.html"
     }
    ]
   },
   "de": {
    "top": [
+    {
+     "id": "1795997961338djysr9dk2",
+     "titel": "Nanoroboter bringen Medikamente durch die Blut-Hirn-Schranke",
+     "teaser": "Wissenschaftler des Caltech haben winzige „BrainBots\" entwickelt, die Medikamente direkt ins Gehirn transportieren können. Die Roboter, etwa 250 Nanometer groß, werden über die Blutbahn eingebracht und mit Nahinfrarotlicht aktiviert, das durch den Schädel dringt. Dieses Licht schmilzt ein Ventil auf, durch das Gas entweicht und die BrainBots zu Zellen der Blut-Hirn-Schranke (BBB) treibt. Mithilfe von DNA-Molekülen namens Aptamere erkennen die...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/de/nanoroboter-bringen-medikamente-durch-die-blut-hirn-schranke-1795997961338djysr9dk2.html"
+    },
     {
      "id": "17959547043037d89u3q4x",
      "titel": "Banana Man sorgt für Lächeln in Linton",
@@ -150,41 +158,41 @@
      "url": "https://brightnews.online/articles/de/farbiges-stra-enasphalt-macht-verkehr-sicherer-1795868290147kmi5ltr8n.html"
     },
     {
-     "id": "1795825089054pe86wukr5",
-     "titel": "Janis Ian schrieb mit At Seventeen einen Song, der Generationen tröstete",
-     "teaser": "Janis Ian schrieb 1975 den Song „At Seventeen\", inspiriert durch einen Artikel über eine Frau, die mit achtzehn Jahren die Wahrheit lernte. Ian passte das Alter auf siebzehn an und arbeitete drei Monate lang an dem Lied, das vom Gefühl handelte, ein hässliches Entlein zu sein. Der Song wurde Nummer 1 in der Billboard Adult Contemporary Chart und Nummer 3...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/janis-ian-schrieb-mit-at-seventeen-einen-song-der-generationen-trostete-1795825089054pe86wukr5.html"
-    },
-    {
-     "id": "17959114842001cwsd59n0",
-     "titel": "Hundetrainerin tröstet Mann, der an leerer Leine spaziert",
-     "teaser": "Hundetrainerin Jerri Scherff beobachtete einen Mann in ihrer Nachbarschaft, der regelmäßig mit einer Hundeleine spazierte, aber ohne Hund. Nach mehrmaligem Vorbeigehen hielt sie an und fragte ihn danach. Er bestätigte, dass er seinen Hund verloren hatte — genau wie Scherff selbst kurz zuvor ihren Hund Enzo an seinem neunten Geburtstag. Die beiden umarmten sich. Der Mann erzählte, dass Menschen ihn...",
+     "id": "1795997984607y6nhy84yy",
+     "titel": "Freddie-Mercury-Imitator Marc Martel lässt 10.000 Fans gemeinsam Queen singen",
+     "teaser": "Bei einem Konzert in Santiago, Chile, im Jahr 2022 begann Marc Martel – bekannt für seine verblüffende Ähnlichkeit mit Freddie Mercurys Stimme – mit der Klavier-Intro von Queens Ballade „Love of My Life\". Sobald er zu singen anfing, fielen 10.000 Fans spontan ein und sangen das Lied gemeinsam mit ihm. Der Moment wurde gefilmt und ging viral, wobei Fans begeistert...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/hundetrainerin-trostet-mann-der-an-leerer-leine-spaziert-17959114842001cwsd59n0.html"
+     "url": "https://brightnews.online/articles/de/freddie-mercury-imitator-marc-martel-lasst-10-000-fans-gemeinsam-queen-singen-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261129-dag",
+     "titel": "Kleine Gesten, die Menschen näher zusammenbringen",
+     "categorie": null,
+     "dag": "2026-11-29",
+     "url": "https://brightnews.online/articles/de/kleine-gesten-die-menschen-naher-zusammenbringen-dg-20261129-dag.html"
+    },
     {
      "id": "dg-20261128-dag",
      "titel": "Farbe auf der Straße und Wiederkennung in der Musik",
      "categorie": null,
      "dag": "2026-11-28",
      "url": "https://brightnews.online/articles/de/farbe-auf-der-stra-e-und-wiederkennung-in-der-musik-dg-20261128-dag.html"
-    },
-    {
-     "id": "dg-20261127-dag",
-     "titel": "Durchhaltevermögen und großzügige Gemeinschaften bestimmen die Nachrichten",
-     "categorie": null,
-     "dag": "2026-11-27",
-     "url": "https://brightnews.online/articles/de/durchhaltevermogen-und-gro-zugige-gemeinschaften-bestimmen-die-nachrichten-dg-20261127-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
+    {
+     "id": "1795997961338djysr9dk2",
+     "titel": "Des nanorobots acheminent des médicaments à travers la barrière hémato-encéphalique",
+     "teaser": "Des chercheurs de Caltech ont développé des « BrainBots » nanoscopiques capables d'acheminer des médicaments directement vers le cerveau. Ces robots, d'une taille de 250 nanomètres, sont introduits par voie sanguine et activés par une lumière infrarouge proche qui traverse le crâne. Cette lumière fait fondre une petite porte libérant un gaz qui propulse les BrainBots vers les cellules de...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/fr/des-nanorobots-acheminent-des-medicaments-a-travers-la-barriere-hemato-encephali-1795997961338djysr9dk2.html"
+    },
     {
      "id": "17959547043037d89u3q4x",
      "titel": "Banana Man fait sourire les habitants de Linton",
@@ -210,41 +218,41 @@
      "url": "https://brightnews.online/articles/fr/l-asphalte-colore-rend-la-circulation-plus-sure-1795868290147kmi5ltr8n.html"
     },
     {
-     "id": "1795825089054pe86wukr5",
-     "titel": "Janis Ian a écrit « At Seventeen », une chanson qui a réconforté des générations",
-     "teaser": "Janis Ian a écrit en 1975 le titre « At Seventeen », inspirée par un article sur une femme qui a découvert la vérité à dix-huit ans. Ian a adapté l'âge à dix-sept ans et a travaillé trois mois durant sur la chanson, qui parlait du sentiment d'être un vilain petit canard. La chanson a atteint la première place du...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/janis-ian-a-ecrit-at-seventeen-une-chanson-qui-a-reconforte-des-generations-1795825089054pe86wukr5.html"
-    },
-    {
-     "id": "17959114842001cwsd59n0",
-     "titel": "Une dresseure de chiens réconforte un homme qui promène une laisse vide",
-     "teaser": "La dresseure de chiens Jerri Scherff a remarqué un homme dans son quartier qui promenait régulièrement une laisse de chien, mais sans chien. Après l'avoir vu passer plusieurs fois, elle s'est arrêtée et lui a posé la question. Il a confirmé qu'il avait perdu son chien, tout comme Scherff elle-même qui venait de perdre son chien Enzo à son neuvième...",
+     "id": "1795997984607y6nhy84yy",
+     "titel": "Marc Martel, sosie de Freddie Mercury, fait chanter 10 000 fans avec Queen",
+     "teaser": "Lors d'un concert à Santiago, au Chili, en 2022, Marc Martel — connu pour sa ressemblance frappante avec la voix de Freddie Mercury — a commencé l'introduction au piano de la ballade de Queen « Love of My Life ». Dès qu'il a commencé à chanter, 10 000 fans se sont spontanément joints à lui et ont chanté le morceau...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/une-dresseure-de-chiens-reconforte-un-homme-qui-promene-une-laisse-vide-17959114842001cwsd59n0.html"
+     "url": "https://brightnews.online/articles/fr/marc-martel-sosie-de-freddie-mercury-fait-chanter-10-000-fans-avec-queen-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261129-dag",
+     "titel": "Les petits gestes qui rapprochent les gens",
+     "categorie": null,
+     "dag": "2026-11-29",
+     "url": "https://brightnews.online/articles/fr/les-petits-gestes-qui-rapprochent-les-gens-dg-20261129-dag.html"
+    },
     {
      "id": "dg-20261128-dag",
      "titel": "De la couleur dans la rue et la reconnaissance en musique",
      "categorie": null,
      "dag": "2026-11-28",
      "url": "https://brightnews.online/articles/fr/de-la-couleur-dans-la-rue-et-la-reconnaissance-en-musique-dg-20261128-dag.html"
-    },
-    {
-     "id": "dg-20261127-dag",
-     "titel": "Les persévérants et les communautés généreuses font l'actualité",
-     "categorie": null,
-     "dag": "2026-11-27",
-     "url": "https://brightnews.online/articles/fr/les-perseverants-et-les-communautes-genereuses-font-l-actualite-dg-20261127-dag.html"
     }
    ]
   },
   "es": {
    "top": [
+    {
+     "id": "1795997961338djysr9dk2",
+     "titel": "Nanorrobots transportan medicinas a través de la barrera hematoencefálica",
+     "teaser": "Científicos de Caltech han desarrollado „BrainBots\" nanoscópicos capaces de transportar medicinas directamente al cerebro. Los robots, de apenas 250 nanómetros de tamaño, se introducen a través del torrente sanguíneo y se activan con luz infrarroja cercana que atraviesa el cráneo. Esta luz derrite una compuerta por la que se libera gas que impulsa los BrainBots hacia células de la barrera...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/es/nanorrobots-transportan-medicinas-a-traves-de-la-barrera-hematoencefalica-1795997961338djysr9dk2.html"
+    },
     {
      "id": "17959547043037d89u3q4x",
      "titel": "Banana Man trae sonrisas a Linton",
@@ -270,36 +278,28 @@
      "url": "https://brightnews.online/articles/es/el-asfalto-colorido-hace-el-trafico-mas-seguro-1795868290147kmi5ltr8n.html"
     },
     {
-     "id": "1795825089054pe86wukr5",
-     "titel": "Janis Ian escribió «At Seventeen», una canción que consoló a generaciones",
-     "teaser": "Janis Ian escribió en 1975 el tema «At Seventeen», inspirado por un artículo sobre una mujer que aprendió la verdad a los dieciocho años. Ian ajustó la edad a diecisiete y trabajó durante tres meses en la canción, que trataba sobre el sentimiento de ser un patito feo. La canción llegó al número 1 en la lista Billboard Adult Contemporary...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/janis-ian-escribio-at-seventeen-una-cancion-que-consolo-a-generaciones-1795825089054pe86wukr5.html"
-    },
-    {
-     "id": "17959114842001cwsd59n0",
-     "titel": "Adiestrador de perros consuela a hombre que pasea con correa vacía",
-     "teaser": "La adiestadora Jerri Scherff vio a un hombre en su barrio paseando repetidamente con una correa de perro, pero sin perro. Después de verlo varias veces, se detuvo y le preguntó al respecto. Él confirmó que había perdido a su perro, al igual que Scherff había perdido a su propio perro Enzo poco antes, en su noveno cumpleaños. Los dos...",
+     "id": "1795997984607y6nhy84yy",
+     "titel": "Marc Martel, imitador de Freddie Mercury, hace cantar a 10.000 fans con Queen",
+     "teaser": "Durante un concierto en Santiago, Chile, en 2022, Marc Martel —conocido por su sorprendente similitud con la voz de Freddie Mercury— comenzó la introducción al piano del tema «Love of My Life» de Queen. Apenas empezó a cantar, 10.000 fans se unieron espontáneamente y cantaron la canción junto a él. El momento fue grabado y se hizo viral, con admiradores...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/adiestrador-de-perros-consuela-a-hombre-que-pasea-con-correa-vacia-17959114842001cwsd59n0.html"
+     "url": "https://brightnews.online/articles/es/marc-martel-imitador-de-freddie-mercury-hace-cantar-a-10-000-fans-con-queen-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261129-dag",
+     "titel": "Los pequeños gestos que acercan a las personas",
+     "categorie": null,
+     "dag": "2026-11-29",
+     "url": "https://brightnews.online/articles/es/los-pequenos-gestos-que-acercan-a-las-personas-dg-20261129-dag.html"
+    },
     {
      "id": "dg-20261128-dag",
      "titel": "Color en la calle y reconocimiento en la música",
      "categorie": null,
      "dag": "2026-11-28",
      "url": "https://brightnews.online/articles/es/color-en-la-calle-y-reconocimiento-en-la-musica-dg-20261128-dag.html"
-    },
-    {
-     "id": "dg-20261127-dag",
-     "titel": "Los perseverantes y comunidades generosas definen las noticias del día",
-     "categorie": null,
-     "dag": "2026-11-27",
-     "url": "https://brightnews.online/articles/es/los-perseverantes-y-comunidades-generosas-definen-las-noticias-del-dia-dg-20261127-dag.html"
     }
    ]
   }

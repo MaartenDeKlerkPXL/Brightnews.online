@@ -1,5 +1,110 @@
 [
   {
+    "id": "dg-20261129-dag",
+    "type": "digest",
+    "digest_date": "2026-11-29",
+    "title": "Les petits gestes qui rapprochent les gens",
+    "summary": "Cette journée tourne autour de personnes qui font quelque chose de petit avec un grand effet. Un costume de banane, un tableau et une laisse vide pour chien : autant de raisons de créer du lien entre des gens qui ne se connaissaient souvent même pas. À Linton, en Indiana, un lycéen est devenu un visage connu. Il fait du vélo dans la ville vêtu d'un costume de banane, lève son pouce jaune et distribue des cartes avec une banane souriante. Les habitants racontent à CBS News que Banana Man rassemble la communauté, simplement en étant présent et en saluant...",
+    "image_alt": "Les petits gestes qui rapprochent les gens",
+    "meta_description": "Un costume de banane, un tableau et une laisse vide : trois histoires de personnes qui se sont rapprochées aujourd'hui.",
+    "meta_keywords": "Lifestyle",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-11-30T00:20:23.104Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "17959547043037d89u3q4x",
+        "title": "Banana Man fait sourire les habitants de Linton"
+      },
+      {
+        "id": "1795911509143vgu8cywps",
+        "title": "Internet soutient Edie, 6 ans, après les critiques sur son tableau"
+      },
+      {
+        "id": "17959114842001cwsd59n0",
+        "title": "Une dresseure de chiens réconforte un homme qui promène une laisse vide"
+      }
+    ],
+    "slug": "les-petits-gestes-qui-rapprochent-les-gens"
+  },
+  {
+    "id": "1795997984607y6nhy84yy",
+    "title": "Marc Martel, sosie de Freddie Mercury, fait chanter 10 000 fans avec Queen",
+    "summary": "Lors d'un concert à Santiago, au Chili, en 2022, Marc Martel — connu pour sa ressemblance frappante avec la voix de Freddie Mercury — a commencé l'introduction au piano de la ballade de Queen « Love of My Life ». Dès qu'il a commencé à chanter, 10 000 fans se sont spontanément joints à lui et ont chanté le morceau...",
+    "image_alt": "Marc Martel chante avec des milliers de fans lors d'un concert Queen à Santiago, au Chili",
+    "meta_description": "Marc Martel a fait chanter spontanément 10 000 fans au Chili sur « Love of My Life » de Queen lors d'un moment de concert émouvant.",
+    "meta_keywords": "Marc Martel, Freddie Mercury, Queen, Love of My Life, Santiago Chili, Bohemian Rhapsody, concert, tribute",
+    "link": "https://www.upworthy.com/freddie-mercury-sound-alike-gets-10000-person-sing-along-ex1/",
+    "source": "Upworthy.com",
+    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2025/06/origin-234.jpg?w=1200&quality=82",
+    "date": "2026-11-30T00:19:46.715Z",
+    "category": "Lifestyle",
+    "score": 8,
+    "slug": "marc-martel-sosie-de-freddie-mercury-fait-chanter-10-000-fans-avec-queen"
+  },
+  {
+    "id": "1795997961338djysr9dk2",
+    "title": "Des nanorobots acheminent des médicaments à travers la barrière hémato-encéphalique",
+    "summary": "Des chercheurs de Caltech ont développé des « BrainBots » nanoscopiques capables d'acheminer des médicaments directement vers le cerveau. Ces robots, d'une taille de 250 nanomètres, sont introduits par voie sanguine et activés par une lumière infrarouge proche qui traverse le crâne. Cette lumière fait fondre une petite porte libérant un gaz qui propulse les BrainBots vers les cellules de...",
+    "image_alt": "Représentation microscopique de particules robotiques nanoscopiques se déplaçant dans les vaisseaux sanguins vers les cellules cérébrales",
+    "meta_description": "Des chercheurs de Caltech développent des nano-« robots » activés par la lumière pour acheminer des médicaments à travers la barrière cérébrale.",
+    "meta_keywords": "BrainBots, nanorobots, barrière hémato-encéphalique, Caltech, glioblastome, cancer du cerveau, nanotechnologie, administration de médicaments",
+    "link": "https://www.goodnewsnetwork.org/nanoscale-robots-deliver-lifesaving-treatments-to-brain/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/tiny-robot-for-brain-medicine-by-Wei-Gao-lab-Caltech-SWNS.jpeg",
+    "date": "2026-11-30T00:19:23.439Z",
+    "category": "Science",
+    "score": 9,
+    "slug": "des-nanorobots-acheminent-des-medicaments-a-travers-la-barriere-hemato-encephali"
+  },
+  {
+    "id": "1795997933103pvdgwtr1d",
+    "title": "Shedeur Sanders paie les courses des clients dans un magasin de Cleveland",
+    "summary": "Le mardi avant Thanksgiving, le quarterback de la NFL Shedeur Sanders a payé les courses des clients chez Dave's Market à Cleveland, en Ohio. Le quarterback remplaçant des Browns a repris une file de caisse et a dirigé les clients vers elle en annonçant que les courses étaient gratuites. Il a parcouru le magasin pour ajouter encore plus de personnes...",
+    "image_alt": "Shedeur Sanders à la caisse de Dave's Market à Cleveland en train de payer les courses des clients",
+    "meta_description": "Le quarterback de la NFL Shedeur Sanders a payé les courses de clients à Cleveland peu avant Thanksgiving.",
+    "meta_keywords": "Shedeur Sanders, Cleveland Browns, Dave's Market, Thanksgiving, acte de générosité, NFL",
+    "link": "https://www.goodnewsnetwork.org/shedeur-sanders-pays-for-everyones-groceries-waiting-in-line-at-cleveland-store/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Shadeur-Sanders-YouTube-channel.jpg",
+    "date": "2026-11-30T00:18:55.274Z",
+    "category": "Lifestyle",
+    "score": 8,
+    "slug": "shedeur-sanders-paie-les-courses-des-clients-dans-un-magasin-de-cleveland"
+  },
+  {
+    "id": "1795997910177z76az9xm3",
+    "title": "L'orme du Sycamore Gap abattue renaît en œuvre d'art en pain d'épices",
+    "summary": "David Foster, un électricien retraité de 71 ans originaire de Carlisle, a travaillé pendant plusieurs semaines à la création d'une version en pain d'épices du Mur d'Hadrien, complète avec l'emblématique orme du Sycamore Gap. L'œuvre d'art a été exposée lors d'un concours au Gingerbread House Festival en Cumbria. Le véritable arbre a été abattu en 2023 par des vandales, pour...",
+    "image_alt": "Diorama en pain d'épices du Mur d'Hadrien avec l'orme du Sycamore Gap",
+    "meta_description": "Électricien retraité rend hommage à l'orme abattue du Sycamore Gap avec une œuvre d'art comestible en pain d'épices.",
+    "meta_keywords": "Sycamore Gap, pain d'épices, Mur d'Hadrien, festival du pain d'épices, Cumbria, David Foster, replantation d'arbre",
+    "link": "https://www.goodnewsnetwork.org/iconic-tree-honored-in-gingerbread-version-of-hadrians-wall-where-sycamore-was-felled-by-vandals/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Gingerbread-model-of-Sycamore-Gap-tree-and-Hadrians-Wall-SWNS.jpeg",
+    "date": "2026-11-30T00:18:32.406Z",
+    "category": "Lifestyle",
+    "score": 8,
+    "slug": "l-orme-du-sycamore-gap-abattue-renait-en-uvre-d-art-en-pain-d-epices"
+  },
+  {
+    "id": "1795997885765o9hymmcpd",
+    "title": "Les vibrations des ailes d'avion peuvent réduire la consommation de carburant",
+    "summary": "Des chercheurs de l'University of Colorado Boulder ont réalisé une percée dans le développement de phononic subsurfaces (PSubs), des matériaux qui utilisent des vibrations microscopiques pour maîtriser la turbulence le long des ailes d'avion. Sous la direction du professeur Mahmoud I. Hussein, l'équipe a découvert deux nouveaux phénomènes : la super-résonance et l'interférence sans diffusion. Ces matériaux peuvent désormais fonctionner...",
+    "image_alt": "Gros plan d'une aile d'avion en vol",
+    "meta_description": "De nouveaux matériaux aux microvibrations peuvent maîtriser la turbulence aux ailes d'avion et réduire la consommation de carburant.",
+    "meta_keywords": "phononic subsurfaces, ailes d'avion, efficacité énergétique, turbulence, aviation, Mahmoud Hussein, University of Colorado Boulder",
+    "link": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2016/02/WestJet-cc-Lord-of-the-Wings.jpg",
+    "date": "2026-11-30T00:18:08.755Z",
+    "category": "Tech",
+    "score": 8,
+    "slug": "les-vibrations-des-ailes-d-avion-peuvent-reduire-la-consommation-de-carburant"
+  },
+  {
     "id": "17959547043037d89u3q4x",
     "title": "Banana Man fait sourire les habitants de Linton",
     "summary": "Dans la petite ville américaine de Linton, en Indiana, une figure remarquable a fait son apparition : Banana Man. Il y a quelques mois, un adolescent a commencé à parcourir la ville à vélo vêtu d'un costume de banane. Des vidéos de ses trajets ont circulé sur les réseaux sociaux et très vite, tout le monde à Linton le connaissait....",
@@ -2318,36 +2423,6 @@
     "slug": "des-tortues-marines-relachees-pour-la-premiere-fois-sur-la-cote-ouest-americaine"
   },
   {
-    "id": "dg-20261116-dag",
-    "type": "digest",
-    "digest_date": "2026-11-16",
-    "title": "Des voyages lointains, des poubelles intelligentes et un amour qui a tenu bon",
-    "summary": "Parfois, l'actualité parle de distance, de temps et de ce que nous apprenons en chemin. Aujourd'hui, il s'agit de trois voyages différents qui montrent tous quelque chose sur la persévérance. Prenez Voyager 1. Après 49 ans, deux mois et 11 jours, cet engin spatial atteint une distance d'un jour-lumière de la Terre, plus de 16 milliards de miles [1]. Il a autrefois survolé Jupiter et Saturne, découvert un anneau autour de Jupiter et traverse l'espace interstellaire depuis 2012. À bord se trouve toujours le Disque d'or, avec des salutations en 35 langues pour celui qui le trouvera un jour. La...",
-    "image_alt": "Des voyages lointains, des poubelles intelligentes et un amour qui a tenu bon",
-    "meta_description": "De Voyager 1 aux poubelles intelligentes de Tokyo et aux amis de vacances réunis : l'actualité positive d'aujourd'hui en un seul aperçu.",
-    "meta_keywords": "Science, Tech, Lifestyle",
-    "link": "",
-    "source": "BrightNews",
-    "image": null,
-    "date": "2026-11-17T07:00:38.644Z",
-    "category": null,
-    "refs": [
-      {
-        "id": "1794806456816y2t6lzgo5",
-        "title": "Voyager 1 atteint un jour-lumière de la Terre"
-      },
-      {
-        "id": "1794854007223k458nb764",
-        "title": "Tokyo combat le problème des déchets avec des poubelles intelligentes"
-      },
-      {
-        "id": "1794806404503vqvyaq4s3",
-        "title": "Des amis de vacances, David et Jodie, mariés après 32 ans"
-      }
-    ],
-    "slug": "des-voyages-lointains-des-poubelles-intelligentes-et-un-amour-qui-a-tenu-bon"
-  },
-  {
     "id": "1794898793703yx23s50fp",
     "title": "Le Typhoon Project transforme les déchets côtiers grecs en carte de pollution",
     "summary": "Depuis juillet 2019, le Typhoon Project nettoie les côtes grecques difficiles d'accès à partir d'un navire de 72 mètres. Un équipage de 20 personnes collecte quotidiennement 500 à 1.000 kilos de déchets avec cinq bateaux pneumatiques. Chaque objet trouvé est enregistré, ce qui a permis de créer la plus grande base de données sur la pollution marine en Méditerranée. Au...",
@@ -2496,80 +2571,5 @@
     "category": "Health",
     "score": 9,
     "slug": "le-bracelet-neupulse-reduit-presque-de-moitie-les-tics-de-tourette-dans-un-essai"
-  },
-  {
-    "id": "1794806456816y2t6lzgo5",
-    "title": "Voyager 1 atteint un jour-lumière de la Terre",
-    "summary": "Voyager 1 de la NASA, l'objet fabriqué par l'homme ayant voyagé le plus loin, atteint mercredi à 5h16 ET une nouvelle étape : une distance d'un jour-lumière de la Terre, plus de 16 milliards de miles, après 49 ans, deux mois et 11 jours de voyage. La NASA célèbre cela avec « Shine Bright for Voyager's Light-Day » et demande...",
-    "image_alt": "Illustration de la sonde spatiale Voyager 1 dans l'espace interstellaire",
-    "meta_description": "Voyager 1 atteint un jour-lumière de la Terre ; la NASA célèbre l'étape avec une action mondiale en code Morse.",
-    "meta_keywords": "Voyager 1, NASA, astronautique, jour-lumière, espace interstellaire, Disque d'or, Jupiter, Saturne",
-    "link": "https://www.npr.org/2026/11/15/nx-s1-6041716/a-long-long-ways-from-home-voyager-1-is-now-farther-than-anything-man-has-sent-into-space",
-    "source": "NPR.org",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5062x2847+0+376/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fb1%2F22%2Fdf2ccdf7425b9e9fd2adf7d753e0%2Fap25064678056736.jpg",
-    "date": "2026-11-16T05:20:58.722Z",
-    "category": "Science",
-    "score": 9,
-    "slug": "voyager-1-atteint-un-jour-lumiere-de-la-terre"
-  },
-  {
-    "id": "1794806430494dh8oi8f6e",
-    "title": "Première mondiale : une greffe de moelle osseuse guérit l'anémie aplasique",
-    "summary": "Franciscan Health, un système de santé catholique du Midwest américain, a mené à bien la première greffe de moelle osseuse signalée au monde pour une maladie non maligne. Les médecins ont utilisé de la moelle osseuse d'un donneur d'organes décédé pour traiter une femme de 40 ans atteinte d'anémie aplasique. Après dix ans de maladie et plusieurs traitements infructueux, elle...",
-    "image_alt": "Un médecin examine un prélèvement de moelle osseuse en laboratoire pour une transplantation de cellules souches",
-    "meta_description": "Première greffe mondiale de moelle osseuse d'un donneur décédé guérit avec succès une femme atteinte d'anémie aplasique.",
-    "meta_keywords": "greffe de moelle osseuse, anémie aplasique, donneur d'organes, Franciscan Health, Ossium, transplantation de cellules souches, chimérisme du donneur",
-    "link": "https://www.goodnewsnetwork.org/world-first-bone-marrow-transplant-successfully-treats-non-malignant-disease/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Patient-liver-tissue-specimen-in-lab-by-CBC-wLYNbwhcq3U-unsplash.jpeg",
-    "date": "2026-11-16T05:20:31.746Z",
-    "category": "Health",
-    "score": 9,
-    "slug": "premiere-mondiale-une-greffe-de-moelle-osseuse-guerit-l-anemie-aplasique"
-  },
-  {
-    "id": "1794806404503vqvyaq4s3",
-    "title": "Des amis de vacances, David et Jodie, mariés après 32 ans",
-    "summary": "En 1994, David de Newcastle et Jodie se sont rencontrés comme adolescents lors de vacances sur l'île grecque de Kos. Ils ont échangé leurs adresses et sont devenus amis par correspondance, s'écrivant des lettres pendant des années. Puis ils ont perdu le contact, jusqu'à ce que David découvre un message de Jodie sur le téléphone de sa mère vingt ans...",
-    "image_alt": "David et Jodie, devenus amis par correspondance comme adolescents à Kos, maintenant mariés",
-    "meta_description": "David et Jodie sont devenus amis par correspondance comme adolescents à Kos, ont perdu le contact et ont trouvé l'amour 32 ans plus tard.",
-    "meta_keywords": "amis par correspondance, histoire d'amour, Kos, David et Jodie, Newcastle, Cardiff, mariage, London Eye",
-    "link": "https://www.goodnewsnetwork.org/they-became-pen-pals-as-teens-now-32-years-later-theyre-happily-married/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/David-McArdle-married-pen-pal-Jodie-SWNS.jpeg",
-    "date": "2026-11-16T05:20:06.873Z",
-    "category": "Lifestyle",
-    "score": 8,
-    "slug": "des-amis-de-vacances-david-et-jodie-maries-apres-32-ans"
-  },
-  {
-    "id": "1794767752178r7rk1mqo1",
-    "title": "Le fondateur d'Airbnb Chesky offre $100 millions aux parcs de San Francisco",
-    "summary": "Le PDG d'Airbnb Brian Chesky a donné $100 millions aux parcs de San Francisco, le plus grand don d'un donateur individuel de l'histoire de la ville. L'annonce a été faite conjointement avec le maire Daniel Lurie la semaine dernière à Golden Gate Park. Chesky a fondé Airbnb il y a 18 ans à San Francisco, où l'entreprise est toujours basée....",
-    "image_alt": "Brian Chesky et le maire Daniel Lurie annoncent un don de $100 millions pour les parcs de San Francisco à Golden Gate Park",
-    "meta_description": "Le fondateur d'Airbnb Brian Chesky offre $100 millions aux parcs de San Francisco, le plus grand don jamais fait à la ville.",
-    "meta_keywords": "Brian Chesky, Airbnb, San Francisco, parcs, don, Golden Gate Park, Embarcadero Park, Daniel Lurie",
-    "link": "https://www.goodnewsnetwork.org/san-francisco-gets-100m-gift-for-public-parks-from-airbnb-ceo/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2015/05/San-Francisco-davidyuweb-CC.jpg",
-    "date": "2026-11-15T18:35:55.275Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "le-fondateur-d-airbnb-chesky-offre-100-millions-aux-parcs-de-san-francisco"
-  },
-  {
-    "id": "1794720147520eg4u3pab2",
-    "title": "SpaceX attrape Starship avec des bras mécaniques et entre dans l'histoire",
-    "summary": "SpaceX a capturé pour la première fois un vaisseau spatial Starship avec des bras mécaniques à la base de lancement au Texas, 22 heures après le décollage. Selon l'entreprise, cela démontre la réutilisabilité complète de Starship, destiné aux voyages vers la lune et Mars. Le propulseur du premier étage a explosé peu après le décollage vendredi, ce qui a empêché...",
-    "image_alt": "La fusée Starship de SpaceX décolle de Starbase au Texas lors d'un vol d'essai",
-    "meta_description": "SpaceX capture Starship pour la première fois avec des bras mécaniques, une étape historique vers la réutilisation pour les voyages lunaires et martiens.",
-    "meta_keywords": "SpaceX, Starship, Elon Musk, NASA, Artemis, astronautique, propulseur, Mars, lune, fusée",
-    "link": "https://www.npr.org/2026/11/14/g-s1-153786/spacex-successfully-catches-starship-and-makes-history",
-    "source": "NPR.org",
-    "image": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/8068x4538+0+0/resize/1400/quality/85/format/webp/?url=http%3A%2F%2Fnpr-brightspot.s3.amazonaws.com%2F1a%2F90%2Fff5836a94be4aff14474cce4144c%2Fstarship.jpg",
-    "date": "2026-11-15T05:22:29.511Z",
-    "category": "Tech",
-    "score": 9,
-    "slug": "spacex-attrape-starship-avec-des-bras-mecaniques-et-entre-dans-l-histoire"
   }
 ]
