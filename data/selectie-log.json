@@ -1,5 +1,77 @@
 [
  {
+  "datum": "2026-11-30T12:17:53.306Z",
+  "bron": "OptimistDaily.com",
+  "titel": "7 ways to keep your house warm this winter and pay less for it",
+  "uitsluiting": "listicle",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Zelfhulp-listicle zonder verhaal; praktische tips zonder echte kern."
+ },
+ {
+  "datum": "2026-11-30T12:17:53.307Z",
+  "bron": "OptimistDaily.com",
+  "titel": "Why climate lawsuits in Canada keep winning ground, one case at a time",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 2,
+  "relevantie": 3,
+  "totaal": 7,
+  "besluit": "nee",
+  "reden": "Maatschappelijk relevant klimaatonderwerp met positieve kern (rechtszaken winnen); hoopvol geformuleerd."
+ },
+ {
+  "datum": "2026-11-30T12:17:53.307Z",
+  "bron": "OptimistDaily.com",
+  "titel": "7 ways to keep your house warm this winter and pay less for it",
+  "uitsluiting": "listicle",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Identiek aan item 1; zelfhulp-listicle zonder verhaal."
+ },
+ {
+  "datum": "2026-11-30T12:17:53.307Z",
+  "bron": "NiceNews.com",
+  "titel": "From Beloved Classics to Contemporary Hits: Listen to Nice News’ Holiday Music Playlist",
+  "uitsluiting": "verzameleditie",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Aanbeveling van een afspeellijst; geen eigen verhaal, puur consumptieve content."
+ },
+ {
+  "datum": "2026-11-30T12:17:53.307Z",
+  "bron": "Positivr.fr",
+  "titel": "Ail d’automne : appliquez cette règle des 3 chiffres pour doubler votre récolte",
+  "uitsluiting": "listicle",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Zelfhulp-clickbait ('3-cijfers-regel') zonder werkelijk verhaal of context."
+ },
+ {
+  "datum": "2026-11-30T12:17:53.307Z",
+  "bron": "Positivr.fr",
+  "titel": "Plantez ces 3 fruitiers en novembre pour transformer vos récoltes d’été",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 3,
+  "relevantie": 2,
+  "totaal": 7,
+  "besluit": "nee",
+  "reden": "Praktisch tuinadvies met poëtische, positieve formulering; herkenbaar voor tuiniers, inspirerend over seizoenswerk."
+ },
+ {
   "datum": "2026-11-30T00:17:43.340Z",
   "bron": "GoodNewsNetwork.org",
   "titel": "Tiny Vibrations Harnessed Inside Airplane Wings Could ‘Dramatically’ Cut Fuel Consumption",
@@ -3526,77 +3598,5 @@
   "totaal": 0,
   "besluit": "nee",
   "reden": "Dit is een weekoverzicht van Anthropocene ('Five Fixes') met losse onderwerpen; BrightNews maakt eigen dagoverzichten, geen linklijstjes van ander media."
- },
- {
-  "datum": "2026-11-19T14:45:53.966Z",
-  "bron": "AnthropoceneMagazine.org",
-  "titel": "Five Fixes for Fresh Water Access",
-  "uitsluiting": "verzameleditie",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 0,
-  "totaal": 0,
-  "besluit": "nee",
-  "reden": "Dit is een weekoverzicht van Anthropocene ('Five Fixes') met losse onderwerpen; BrightNews maakt eigen dagoverzichten, geen linklijstjes van ander media."
- },
- {
-  "datum": "2026-11-19T14:45:53.966Z",
-  "bron": "AnthropoceneMagazine.org",
-  "titel": "Five Fixes for Low Carbon Buildings",
-  "uitsluiting": "te-weinig-inhoud",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 0,
-  "totaal": 0,
-  "besluit": "nee",
-  "reden": "Titel en tekst geven onvoldoende inhoud; de tekst breekt af en het onderwerp (elektriciteitsnetten) is niet duidelijk uitgewerkt."
- },
- {
-  "datum": "2026-11-19T14:46:02.382Z",
-  "bron": "AnthropoceneMagazine.org",
-  "titel": "Nanoplastics and climate change have an unexpected enemy: Fiber",
-  "uitsluiting": "geen",
-  "gevoel": 2,
-  "formulering": 2,
-  "relevantie": 3,
-  "totaal": 7,
-  "besluit": "nee",
-  "reden": "Onderzoek toont hoe een eenvoudige voedingskeuze (meer vezels) een concreet gezondheidsrisico vermindert; maatschappelijk relevant en hoopgevend."
- },
- {
-  "datum": "2026-11-19T14:46:02.382Z",
-  "bron": "AnthropoceneMagazine.org",
-  "titel": "This battery runs on vitamin B12",
-  "uitsluiting": "geen",
-  "gevoel": 2,
-  "formulering": 3,
-  "relevantie": 3,
-  "totaal": 8,
-  "besluit": "ja",
-  "reden": "Doorbraak in duurzame batterijtech met natuurlijke stof; positief geformuleerd en relevant voor energietransitie."
- },
- {
-  "datum": "2026-11-19T14:46:02.382Z",
-  "bron": "AnthropoceneMagazine.org",
-  "titel": "What if digitalization isn’t the climate fix we imagined?",
-  "uitsluiting": "geen",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 3,
-  "totaal": 3,
-  "besluit": "nee",
-  "reden": "Kern is waarschuwing dat digitalisering schadelijker is dan gedacht; negatieve framing en geen hoopvol perspectief."
- },
- {
-  "datum": "2026-11-19T14:46:02.382Z",
-  "bron": "AnthropoceneMagazine.org",
-  "titel": "Solar above, fish below: Double-decker farms could rival US power use",
-  "uitsluiting": "geen",
-  "gevoel": 3,
-  "formulering": 3,
-  "relevantie": 3,
-  "totaal": 9,
-  "besluit": "ja",
-  "reden": "Innovatieve oplossing die twee problemen tegelijk aanpakt (energie + voedsel); hoopgevend en maatschappelijk relevant."
  }
 ]
