@@ -1,5 +1,118 @@
 [
   {
+    "id": "dg-20261130-dag",
+    "type": "digest",
+    "digest_date": "2026-11-30",
+    "title": "Avances en el laboratorio y calidez en la calle",
+    "summary": "Este día muestra hasta qué punto la visión de futuro y la simple amabilidad pueden encontrarse. Por un lado, científicos que envían robots diminutos a través del torrente sanguíneo; por el otro, un quarterback que se hace cargo de una caja registradora para pagar las compras. En ambos casos se trata de acercar algo que antes parecía inalcanzable. En Caltech, investigadores lograron transportar medicamentos a través de la barrera hematoencefálica mediante nanorrobots [1]. Los llamados BrainBots miden apenas 250 nanómetros y se activan con luz infrarroja a través del cráneo. En ratones con tumores cerebrales, entregaron cinco veces más medicamento...",
+    "image_alt": "Avances en el laboratorio y calidez en la calle",
+    "meta_description": "Nanorrobots contra tumores cerebrales, alas de avión más eficientes y generosidad espontánea: las noticias positivas del día resumidas.",
+    "meta_keywords": "Science, Lifestyle, Tech",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-01T12:21:01.139Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1795997961338djysr9dk2",
+        "title": "Nanorrobots transportan medicinas a través de la barrera hematoencefálica"
+      },
+      {
+        "id": "1795997984607y6nhy84yy",
+        "title": "Marc Martel, imitador de Freddie Mercury, hace cantar a 10.000 fans con Queen"
+      },
+      {
+        "id": "1795997933103pvdgwtr1d",
+        "title": "Shedeur Sanders paga las compras de clientes en Cleveland"
+      },
+      {
+        "id": "1795997910177z76az9xm3",
+        "title": "El árbol derribado de Sycamore Gap revive como obra de arte de pan de jengibre"
+      },
+      {
+        "id": "1795997885765o9hymmcpd",
+        "title": "Las vibraciones en las alas de aviones pueden reducir significativamente el consumo de combustible"
+      }
+    ],
+    "slug": "avances-en-el-laboratorio-y-calidez-en-la-calle"
+  },
+  {
+    "id": "1796127597811f80hbncc4",
+    "title": "Los ciegos y músicos perciben mejor la altura del sonido por menos ruido interno",
+    "summary": "Una nueva investigación, publicada en el Journal of Neuroscience, demuestra que las personas que quedaron ciegas temprano en la vida y los músicos son mejores distinguiendo alturas de sonido. Los investigadores evaluaron a nueve participantes ciegos de nacimiento y dieciocho videntes con experiencia musical variada en dos tareas auditivas. Los participantes ciegos solo obtuvieron mejores resultados al comparar alturas de...",
+    "image_alt": "Ilustración de ondas sonoras y el cerebro humano procesando la altura del sonido",
+    "meta_description": "La investigación demuestra que los ciegos y músicos perciben mejor la altura del sonido por menos ruido interno en su procesamiento auditivo.",
+    "meta_keywords": "ceguera, audición, altura del sonido, músicos, ruido interno, cerebro, sistema auditivo, neurociencia",
+    "link": "https://nicenews.com/science/why-blind-people-and-musicians-hear-pitch-better/",
+    "source": "NiceNews.com",
+    "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/11/file-20261103-64-y2q89p.jpeg",
+    "date": "2026-12-01T12:19:59.217Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "los-ciegos-y-musicos-perciben-mejor-la-altura-del-sonido-por-menos-ruido-interno"
+  },
+  {
+    "id": "1796127571698d3b8wgweh",
+    "title": "Ensayo EDITH prueba IA en detección de cáncer de mama en Reino Unido",
+    "summary": "En el Reino Unido comienza el ensayo EDITH, el mayor estudio mundial sobre IA en detección de cáncer de mama. Casi 700.000 mujeres de entre 50 y 71 años serán invitadas a participar, comenzando en Cambridge University Hospitals. Normalmente, dos especialistas evalúan cada mamografía; el ensayo investiga si la IA puede reemplazar a uno de ellos sin perder cánceres ni...",
+    "image_alt": "Una mamografía se evalúa como parte del ensayo EDITH sobre IA en detección de cáncer de mama",
+    "meta_description": "Mayor ensayo de IA jamás realizado: 700.000 mujeres en Reino Unido prueban IA en detección de cáncer de mama mediante estudio EDITH.",
+    "meta_keywords": "IA, cáncer de mama, detección, mamografía, NHS, ensayo EDITH, Reino Unido, inteligencia artificial",
+    "link": "https://www.optimistdaily.com/2026/12/a-700000-woman-trial-will-test-ai-breast-cancer-screening-in-the-uk/",
+    "source": "OptimistDaily.com",
+    "image": "https://www.optimistdaily.com/wp-content/uploads/professional-female-doctor-examines-results-Depositphotos_678376058_S.jpg",
+    "date": "2026-12-01T12:19:33.230Z",
+    "category": "Health",
+    "score": 8,
+    "slug": "ensayo-edith-prueba-ia-en-deteccion-de-cancer-de-mama-en-reino-unido"
+  },
+  {
+    "id": "1796127546071yner6elgy",
+    "title": "La molécula de bullvaleno permite semiconductores flexibles",
+    "summary": "Científicos canadienses de la University of Toronto han identificado una molécula llamada bullvaleno que conduce bien la electricidad y es lo suficientemente flexible para doblarse como el tejido natural. La estudiante de doctorado Shine Huang añadió bullvaleno a un semiconductor plástico, lo que hizo que el material fuera mucho más flexible. El plástico pudo estirarse más del doble sin romperse,...",
+    "image_alt": "Ilustración de un material semiconductor plástico flexible con moléculas de bullvaleno",
+    "meta_description": "Investigadores canadienses descubren la molécula de bullvaleno que permite semiconductores flexibles y conductores para biotecnología.",
+    "meta_keywords": "bullvaleno, semiconductores, molécula cubo de Rubik, electrónica flexible, biotecnología, University of Toronto, Canadian Light Source, plástico conductor",
+    "link": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-graphical-abstract-of-Shine-Huangs-work-credit-Shine-Huang-via-Canadian-Light-Source.jpg",
+    "date": "2026-12-01T12:19:08.257Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "la-molecula-de-bullvaleno-permite-semiconductores-flexibles"
+  },
+  {
+    "id": "1796127522307jks37qhin",
+    "title": "Taxistas londinenses llevan a niños enfermos a ver las luces navideñas",
+    "summary": "En Londres, 28 taxis negros se transformaron temporalmente en trineos festivos. Los conductores llevaron a mediados de noviembre a jóvenes pacientes de Great Ormond Street Hospital (GOSH) y sus familias a recorrer las luces navideñas de la ciudad, incluyendo Regent Street y las inmediaciones del London Eye. La iniciativa partió del taxista Lee McQueen (44), quien vio lo difícil que...",
+    "image_alt": "Un taxi negro londinense decorado con luces navideñas y oropel circula junto a las iluminaciones navideñas de la ciudad.",
+    "meta_description": "28 taxistas londinenses llevaron a niños enfermos de GOSH a ver las luces navideñas de la ciudad en taxis negros decorados.",
+    "meta_keywords": "Londres, taxistas, luces navideñas, Great Ormond Street Hospital, niños enfermos, Lee McQueen, Navidad, voluntarios",
+    "link": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+    "date": "2026-12-01T12:18:44.579Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "taxistas-londinenses-llevan-a-ninos-enfermos-a-ver-las-luces-navidenas"
+  },
+  {
+    "id": "1796127492888pcrgr3xmv",
+    "title": "La perrita de asistencia McGee recibe su propio 'doctorado canino' en York St John University",
+    "summary": "La Dra. Jan Hanson recibió su doctorado en educación en York St John University, acompañada por su perrita de asistencia McGee, vestida con una toga azul marino a juego adornada con oro. La universidad creó especialmente un certificado de «Dogtor of Education» para la Lurcher negra, en reconocimiento de su apoyo práctico y emocional durante el proceso de doctorado de...",
+    "image_alt": "La Dra. Jan Hanson y su perrita de asistencia McGee en toga académica durante la ceremonia de entrega de diplomas",
+    "meta_description": "La perrita de asistencia McGee recibe su propio 'doctorado canino' por apoyar a su propietaria durante el doctorado en York St John University.",
+    "meta_keywords": "perrita de asistencia, doctorado canino, York St John University, neurodivergente, perro de asistencia, doctorado, autismo",
+    "link": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-5.38.12PM.png",
+    "date": "2026-12-01T12:18:16.050Z",
+    "category": "Lifestyle",
+    "score": 8,
+    "slug": "la-perrita-de-asistencia-mcgee-recibe-su-propio-doctorado-canino-en-york-st-john"
+  },
+  {
     "id": "1796084445127od9hdmtpx",
     "title": "México reconoce a los animales como seres sintientes en nueva ley",
     "summary": "El parlamento mexicano aprobó por unanimidad el 18 de noviembre la General Law on Animal Welfare, Care and Protection, la primera ley nacional de bienestar animal del país. La ley reconoce a los animales como seres sintientes y establece un estándar nacional de cuidado basado en cinco ámbitos: alimentación, entorno, salud, comportamiento y bienestar mental. Las sanciones por maltrato animal...",
@@ -2336,48 +2449,6 @@
     "slug": "guia-de-cuevas-descubre-mas-de-100-esqueletos-de-oso-de-las-cavernas-en-tirol-de"
   },
   {
-    "id": "dg-20261118-dag",
-    "type": "digest",
-    "digest_date": "2026-11-18",
-    "title": "La solidaridad avanza, desde el Bronx hasta Argelia",
-    "summary": "Este día muestra cómo las personas se hacen la vida un poco mejor entre sí y a su entorno. Desde una adolescente que diseña arte para sentidos sensibles hasta un multimillonario que regala miles de millones: siempre se trata de prestar atención a quienes lo necesitan. En Florida, April Surac fundó el proyecto NeuraSensa, con instalaciones que responden al visitante que se coloca frente a ellas [1]. Su experiencia con una hermana autista le dio la idea: hacer que la tela y los sensores trabajen juntos, para que la luz, el sonido y las superficies se muevan con quien viene...",
-    "image_alt": "La solidaridad avanza, desde el Bronx hasta Argelia",
-    "meta_description": "Resumen del día lleno de noticias positivas: arte solidario, autobuses limpios, menos personas sin hogar, una gran donación y tortugas que eclosionan.",
-    "meta_keywords": "Science, Lifestyle, Environment, Finance",
-    "link": "",
-    "source": "BrightNews",
-    "image": null,
-    "date": "2026-11-19T08:01:17.801Z",
-    "category": null,
-    "refs": [
-      {
-        "id": "17949876177052b92cynfk",
-        "title": "April Surac crea NeuraSensa, arte que se adapta al visitante"
-      },
-      {
-        "id": "17949875935030qs384l5l",
-        "title": "La falta de vivienda en Estados Unidos cae al ritmo más rápido en diez años"
-      },
-      {
-        "id": "1794987571124hzq9frrmq",
-        "title": "Autobuses escolares eléctricos mejoran la calidad del aire en el Bronx"
-      },
-      {
-        "id": "17949875439091ik1w0stp",
-        "title": "Buffett dona 5.500 millones de dólares en Thanksgiving"
-      },
-      {
-        "id": "1794987519997abv74xlc4",
-        "title": "Argelia recibe a habitantes de Lawrence tras la hospitalidad durante el Mundial"
-      },
-      {
-        "id": "17949874966011dhnxknbj",
-        "title": "Primeras tortugas marinas liberadas en la costa oeste estadounidense"
-      }
-    ],
-    "slug": "la-solidaridad-avanza-desde-el-bronx-hasta-argelia"
-  },
-  {
     "id": "1795075213212kmd4qhr7y",
     "title": "La ballena azul antártica crece un 1.000% tras el fin de la caza de ballenas",
     "summary": "El número de ballenas azules antárticas ha aumentado un 1.000% desde 1973, pasando de 418 a 4.018 animales, con un crecimiento anual promedio del 4,5%. La Comisión Ballenera Internacional prohibió la matanza de estas ballenas en 1964, pero la caza ilegal continuó hasta 1973. Estos animales, los más grandes que han existido jamás, se reproducen lentamente con aproximadamente una cría...",
@@ -2466,80 +2537,5 @@
     "category": "Lifestyle",
     "score": 10,
     "slug": "la-falta-de-vivienda-en-estados-unidos-cae-al-ritmo-mas-rapido-en-diez-anos"
-  },
-  {
-    "id": "1794987571124hzq9frrmq",
-    "title": "Autobuses escolares eléctricos mejoran la calidad del aire en el Bronx",
-    "summary": "En un barrio del sur del Bronx, donde el asma en niños ocurre más del doble que el promedio nacional, circula ahora la mayor flota de autobuses escolares eléctricos de Nueva York. La empresa de transporte escolar GVC instaló este verano 23 puntos de carga dobles para 45 autobuses eléctricos nuevos, que juntos evitan 1 millón de libras de emisiones...",
-    "image_alt": "Autobús escolar eléctrico de GVC estacionado en una estación de carga en el Bronx, Nueva York",
-    "meta_description": "La mayor flota de autobuses escolares eléctricos de Nueva York circula en el Bronx y mejora la calidad del aire en zona vulnerable al asma.",
-    "meta_keywords": "autobuses escolares eléctricos, Bronx, asma, GVC, Con Edison, calidad del aire, Nueva York, reducción de emisiones",
-    "link": "https://www.goodnewsnetwork.org/largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighborhood-riddled-with-asthma/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/GVCs-Michael-Townsend-scissors-still-in-hand-applauds-during-the-ribbon-cutting-ceremony-credit-Con-Edison-released.jpg",
-    "date": "2026-11-18T07:39:33.217Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "autobuses-escolares-electricos-mejoran-la-calidad-del-aire-en-el-bronx"
-  },
-  {
-    "id": "17949875439091ik1w0stp",
-    "title": "Buffett dona 5.500 millones de dólares en Thanksgiving",
-    "summary": "Warren Buffett ha realizado nuevamente una importante donación benéfica en Thanksgiving: convirtió 6.150 acciones Clase A en 9.225.000 acciones Clase B de Berkshire Hathaway, con un valor aproximado de 5.500 millones de dólares. Las acciones fueron destinadas a cuatro fundaciones dirigidas por la familia Buffett. Con esto, la donación es mucho mayor que los aproximadamente 1.300 millones de dólares del...",
-    "image_alt": "Warren Buffett durante un momento de reflexión en Thanksgiving",
-    "meta_description": "Warren Buffett dona 5.500 millones de dólares en Thanksgiving a cuatro fundaciones familiares y subraya el valor de la amabilidad.",
-    "meta_keywords": "Warren Buffett, Berkshire Hathaway, caridad, Thanksgiving, donación multimillonaria, filantropía",
-    "link": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
-    "date": "2026-11-18T07:39:05.881Z",
-    "category": "Finance",
-    "score": 9,
-    "slug": "buffett-dona-5-500-millones-de-dolares-en-thanksgiving"
-  },
-  {
-    "id": "1794987519997abv74xlc4",
-    "title": "Argelia recibe a habitantes de Lawrence tras la hospitalidad durante el Mundial",
-    "summary": "Cuando el equipo de fútbol argelino eligió Lawrence, Kansas como base durante el Mundial, fue recibido por cientos de miembros de la diáspora argelina, organizados por una estudiante de la University of Kansas. La cálida acogida de la población local se hizo viral. Ahora Argelia ha correspondido esa hospitalidad: por invitación del presidente argelino, el alcalde Brad Finkeldei, miembros de...",
-    "image_alt": "Habitantes de Lawrence, Kansas son recibidos en Argelia tras la hospitalidad anterior durante el Mundial",
-    "meta_description": "Argelia corresponde la hospitalidad de Lawrence, Kansas con un viaje inolvidable para sus habitantes y alcalde.",
-    "meta_keywords": "Argelia, Lawrence Kansas, Mundial de fútbol, diáspora, hospitalidad, Les Fennecs, Brad Finkeldei",
-    "link": "https://www.goodnewsnetwork.org/algeria-returns-kindness-shown-by-kansans-who-welcomed-its-world-cup-team-with-the-trip-of-a-lifetime/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screengrabs-retrieved-from-LAlgerie-fi-Kansas-City.jpg",
-    "date": "2026-11-18T07:38:41.996Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "argelia-recibe-a-habitantes-de-lawrence-tras-la-hospitalidad-durante-el-mundial"
-  },
-  {
-    "id": "17949874966011dhnxknbj",
-    "title": "Primeras tortugas marinas liberadas en la costa oeste estadounidense",
-    "summary": "Por primera vez en la historia, se han registrado nidos de tortugas marinas en la costa oeste de Estados Unidos. A finales de septiembre, una hembra de tortuga lora (olive ridley) salió del mar para poner huevos en la playa, un comportamiento que se repitió un día después en Huntington Beach. Debido a la proximidad de una tormenta, las autoridades...",
-    "image_alt": "Crías recién nacidas de tortuga marina son liberadas durante la noche en una playa de California",
-    "meta_description": "Por primera vez se han encontrado nidos de tortuga marina en la costa oeste estadounidense; las crías fueron liberadas con seguridad en el Pacífico.",
-    "meta_keywords": "tortuga marina, olive ridley, California, Aquarium of the Pacific, Huntington Beach, conservación, El Niño",
-    "link": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Turtle-hatchlings-rush-for-the-sea-on-Seal-Beach-credit-Robin-Riggs-Aquarium-of-the-Pacific-©.jpg",
-    "date": "2026-11-18T07:38:19.461Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "primeras-tortugas-marinas-liberadas-en-la-costa-oeste-estadounidense"
-  },
-  {
-    "id": "1794898793703yx23s50fp",
-    "title": "El Proyecto Typhoon convierte los residuos costeros griegos en un mapa de contaminación",
-    "summary": "Desde julio de 2019, el Proyecto Typhoon limpia costas griegas de difícil acceso desde un barco de 72 metros. Una tripulación de 20 personas recoge diariamente entre 500 y 1.000 kilos de residuos con cinco botes de goma. Cada objeto encontrado se registra, lo que ha originado la mayor base de datos sobre contaminación marina en el Mediterráneo. En total...",
-    "image_alt": "Voluntarios clasifican residuos recolectados en una playa griega durante el Proyecto Typhoon",
-    "meta_description": "El Proyecto Typhoon limpia costas griegas y cartografía la contaminación marina con la mayor base de datos de residuos del Mediterráneo.",
-    "meta_keywords": "Proyecto Typhoon, Grecia, limpieza costera, contaminación marina, residuos plásticos, Mediterráneo, proyecto Cyclone",
-    "link": "https://www.optimistdaily.com/2026/11/the-greek-coastline-cleanup-that-turned-trash-into-a-pollution-map/",
-    "source": "OptimistDaily.com",
-    "image": "https://www.optimistdaily.com/wp-content/uploads/beautiful-greek-coastline-and-seascape-Depositphotos_126144814_S.jpg",
-    "date": "2026-11-17T06:59:56.346Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "el-proyecto-typhoon-convierte-los-residuos-costeros-griegos-en-un-mapa-de-contam"
   }
 ]

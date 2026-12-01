@@ -1,5 +1,118 @@
 [
   {
+    "id": "dg-20261130-dag",
+    "type": "digest",
+    "digest_date": "2026-11-30",
+    "title": "Breakthroughs in the lab and warmth on the street",
+    "summary": "This day shows how forward-thinking and simple kindness can touch each other. On one hand, scientists sending tiny robots through the bloodstream, on the other a quarterback taking over a checkout line to pay for groceries. Both are about bringing something closer that once seemed unreachable. At Caltech, researchers succeeded in delivering medicine through nanorobots across the barrier between blood and brain [1]. The so-called BrainBots are just 250 nanometers in size and are activated by infrared light through the skull. In mice with a brain tumor, they delivered five times more medication than a regular IV, with fewer side...",
+    "image_alt": "Breakthroughs in the lab and warmth on the street",
+    "meta_description": "Nanorobots against brain tumors, more efficient aircraft wings and spontaneous generosity: the positive news of this day in a nutshell.",
+    "meta_keywords": "Science, Lifestyle, Tech",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-01T12:21:01.139Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1795997961338djysr9dk2",
+        "title": "Nanorobots deliver medicine across blood-brain barrier"
+      },
+      {
+        "id": "1795997984607y6nhy84yy",
+        "title": "Freddie Mercury soundalike Marc Martel gets 10,000 fans singing Queen together"
+      },
+      {
+        "id": "1795997933103pvdgwtr1d",
+        "title": "Shedeur Sanders pays for groceries of shoppers in Cleveland"
+      },
+      {
+        "id": "1795997910177z76az9xm3",
+        "title": "Felled Sycamore Gap tree lives on as gingerbread artwork"
+      },
+      {
+        "id": "1795997885765o9hymmcpd",
+        "title": "Vibrations in aircraft wings could significantly reduce fuel consumption"
+      }
+    ],
+    "slug": "breakthroughs-in-the-lab-and-warmth-on-the-street"
+  },
+  {
+    "id": "1796127597811f80hbncc4",
+    "title": "Blind people and musicians hear pitch better due to less internal noise",
+    "summary": "New research published in the Journal of Neuroscience shows that people who became blind early in life and musicians are better at distinguishing pitch. Researchers tested nine early-blind and eighteen sighted participants with varying musical experience on two hearing tasks. Blind participants performed better only when comparing pitches, not when detecting tones in background noise. A mathematical model revealed this...",
+    "image_alt": "Illustration of sound waves and the human brain processing pitch",
+    "meta_description": "Research shows that blind people and musicians hear pitch better due to less internal noise in their auditory processing.",
+    "meta_keywords": "blindness, hearing, pitch, musicians, internal noise, brain, auditory system, neuroscience",
+    "link": "https://nicenews.com/science/why-blind-people-and-musicians-hear-pitch-better/",
+    "source": "NiceNews.com",
+    "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/11/file-20261103-64-y2q89p.jpeg",
+    "date": "2026-12-01T12:19:59.217Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "blind-people-and-musicians-hear-pitch-better-due-to-less-internal-noise"
+  },
+  {
+    "id": "1796127571698d3b8wgweh",
+    "title": "EDITH trial tests AI in breast cancer screening in UK",
+    "summary": "The United Kingdom is launching the EDITH trial, the world's largest study into AI for breast cancer screening. Nearly 700,000 women aged 50 to 71 are being invited to participate, starting at Cambridge University Hospitals. Normally, two specialists assess each mammogram; the trial investigates whether AI can replace one of them without missing cancers or causing unnecessary recalls. Four AI...",
+    "image_alt": "A mammogram is assessed as part of the EDITH trial into AI for breast cancer screening",
+    "meta_description": "Largest AI trial ever: 700,000 women in UK test AI in breast cancer screening via EDITH study.",
+    "meta_keywords": "AI, breast cancer, screening, mammography, NHS, EDITH trial, United Kingdom, artificial intelligence",
+    "link": "https://www.optimistdaily.com/2026/12/a-700000-woman-trial-will-test-ai-breast-cancer-screening-in-the-uk/",
+    "source": "OptimistDaily.com",
+    "image": "https://www.optimistdaily.com/wp-content/uploads/professional-female-doctor-examines-results-Depositphotos_678376058_S.jpg",
+    "date": "2026-12-01T12:19:33.230Z",
+    "category": "Health",
+    "score": 8,
+    "slug": "edith-trial-tests-ai-in-breast-cancer-screening-in-uk"
+  },
+  {
+    "id": "1796127546071yner6elgy",
+    "title": "Bullvalene molecule enables flexible semiconductors",
+    "summary": "Canadian scientists at the University of Toronto have identified a molecule called bullvalene that conducts electricity well while remaining flexible enough to bend like natural tissue. PhD student Shine Huang added bullvalene to a plastic semiconductor, making the material significantly more flexible. The plastic could stretch more than twice as far without tearing while maintaining nearly the same electrical conductivity....",
+    "image_alt": "Illustration of a flexible plastic semiconductor material with bullvalene molecules",
+    "meta_description": "Canadian researchers discover bullvalene molecule that enables flexible, conductive semiconductors for biotechnology.",
+    "meta_keywords": "bullvalene, semiconductors, Rubik's cube molecule, flexible electronics, biotechnology, University of Toronto, Canadian Light Source, conductive plastic",
+    "link": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-graphical-abstract-of-Shine-Huangs-work-credit-Shine-Huang-via-Canadian-Light-Source.jpg",
+    "date": "2026-12-01T12:19:08.257Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "bullvalene-molecule-enables-flexible-semiconductors"
+  },
+  {
+    "id": "1796127522307jks37qhin",
+    "title": "London taxi drivers take sick children on Christmas lights tour",
+    "summary": "In London, 28 black cabs were temporarily transformed into festive sleighs. The drivers took young patients from Great Ormond Street Hospital (GOSH) and their families on a mid-November tour past the city's Christmas lights, including along Regent Street and past the London Eye. The initiative came from cabbie Lee McQueen (44), who saw how challenging the Christmas period can be...",
+    "image_alt": "A decorated black London taxi with Christmas lights and tinsel drives past the city's Christmas lights.",
+    "meta_description": "28 London taxi drivers took sick children from GOSH on a tour of the city's Christmas lights in decorated black cabs.",
+    "meta_keywords": "London, taxi drivers, Christmas lights, Great Ormond Street Hospital, sick children, Lee McQueen, Christmas, volunteers",
+    "link": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+    "date": "2026-12-01T12:18:44.579Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "london-taxi-drivers-take-sick-children-on-christmas-lights-tour"
+  },
+  {
+    "id": "1796127492888pcrgr3xmv",
+    "title": "Service dog McGee receives own 'dogtorate' from York St John University",
+    "summary": "Dr. Jan Hanson received her doctorate in education from York St John University, accompanied by service dog McGee, dressed in a matching navy blue gown with gold trim. The university specially created a 'Dogtor of Education' certificate for the black Lurcher, in recognition of his practical and emotional support throughout Hanson's doctoral journey. Hanson, who has autism, ADHD, dyslexia, dyspraxia...",
+    "image_alt": "Dr. Jan Hanson and service dog McGee in academic robes during the graduation ceremony",
+    "meta_description": "Service dog McGee receives own 'dogtorate' for supporting his owner during her doctoral studies at York St John University.",
+    "meta_keywords": "service dog, dogtorate, York St John University, neurodivergent, assistance dog, doctorate, autism",
+    "link": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-5.38.12PM.png",
+    "date": "2026-12-01T12:18:16.050Z",
+    "category": "Lifestyle",
+    "score": 8,
+    "slug": "service-dog-mcgee-receives-own-dogtorate-from-york-st-john-university"
+  },
+  {
     "id": "1796084445127od9hdmtpx",
     "title": "Mexico recognizes animals as sentient beings in new law",
     "summary": "The Mexican parliament unanimously passed the General Law on Animal Welfare, Care and Protection on November 18, marking the country's first nationwide animal welfare legislation. The law recognizes animals as sentient beings and establishes a national care standard based on five domains: nutrition, environment, health, behavior, and mental wellbeing. Penalties for animal abuse will increase to 234,620 pesos (over 13,000...",
@@ -2336,48 +2449,6 @@
     "slug": "mountain-guide-discovers-more-than-100-cave-bear-skeletons-in-south-tyrol"
   },
   {
-    "id": "dg-20261118-dag",
-    "type": "digest",
-    "digest_date": "2026-11-18",
-    "title": "Compassion gains ground, from the Bronx to Algeria",
-    "summary": "This day shows how people make their surroundings and each other just a little bit better. From a teenager designing art for sensitive senses to a billionaire giving away billions: it's always about paying attention to those who need it. In Florida, April Surac founded the NeuraSensa project, with installations that respond to the visitor standing before them [1]. Her experience with a sister on the autism spectrum inspired the idea: combining fabric and sensors so that light, sound and surfaces move along with whoever comes to see. Her work has already reached more than 15,000 people and provided extra...",
-    "image_alt": "Compassion gains ground, from the Bronx to Algeria",
-    "meta_description": "Day overview full of positive news: care art, clean school buses, less homelessness, a major donation and baby turtles hatching.",
-    "meta_keywords": "Science, Lifestyle, Environment, Finance",
-    "link": "",
-    "source": "BrightNews",
-    "image": null,
-    "date": "2026-11-19T08:01:17.801Z",
-    "category": null,
-    "refs": [
-      {
-        "id": "17949876177052b92cynfk",
-        "title": "April Surac builds NeuraSensa, art that adapts to the visitor"
-      },
-      {
-        "id": "17949875935030qs384l5l",
-        "title": "Homelessness in the United States falls most sharply in a decade"
-      },
-      {
-        "id": "1794987571124hzq9frrmq",
-        "title": "Electric school buses improve air quality in the Bronx"
-      },
-      {
-        "id": "17949875439091ik1w0stp",
-        "title": "Buffett donates $5.5 billion on Thanksgiving"
-      },
-      {
-        "id": "1794987519997abv74xlc4",
-        "title": "Algeria welcomes Lawrence residents after World Cup hospitality"
-      },
-      {
-        "id": "17949874966011dhnxknbj",
-        "title": "Sea turtle hatchlings released for first time on US West Coast"
-      }
-    ],
-    "slug": "compassion-gains-ground-from-the-bronx-to-algeria"
-  },
-  {
     "id": "1795075213212kmd4qhr7y",
     "title": "Antarctic blue whale population grows 1,000% after end of whaling",
     "summary": "The number of Antarctic blue whales has increased by 1,000% since 1973, rising from 418 to 4,018 animals, representing an average annual growth rate of 4.5%. The International Whaling Commission banned the killing of these whales in 1964, but illegal hunting continued until 1973. These animals, the largest creatures ever to exist, reproduce slowly at a rate of approximately one...",
@@ -2466,80 +2537,5 @@
     "category": "Lifestyle",
     "score": 10,
     "slug": "homelessness-in-the-united-states-falls-most-sharply-in-a-decade"
-  },
-  {
-    "id": "1794987571124hzq9frrmq",
-    "title": "Electric school buses improve air quality in the Bronx",
-    "summary": "In a South Bronx neighborhood where childhood asthma occurs more than twice as often as the national average, New York's largest fleet of electric school buses now operates. School bus company GVC installed 23 dual charging stations this summer for 45 new electric buses, which together prevent 1 million pounds of emissions annually. The buses transport approximately 800 children, with...",
-    "image_alt": "GVC electric school bus parked at charging station in the Bronx, New York",
-    "meta_description": "New York's largest electric school bus fleet operates in the Bronx, improving air quality in asthma-vulnerable neighborhood.",
-    "meta_keywords": "electric school buses, Bronx, asthma, GVC, Con Edison, air quality, New York, emissions reduction",
-    "link": "https://www.goodnewsnetwork.org/largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighborhood-riddled-with-asthma/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/GVCs-Michael-Townsend-scissors-still-in-hand-applauds-during-the-ribbon-cutting-ceremony-credit-Con-Edison-released.jpg",
-    "date": "2026-11-18T07:39:33.217Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "electric-school-buses-improve-air-quality-in-the-bronx"
-  },
-  {
-    "id": "17949875439091ik1w0stp",
-    "title": "Buffett donates $5.5 billion on Thanksgiving",
-    "summary": "Warren Buffett made another major charitable donation on Thanksgiving: he converted 6,150 Class A shares into 9,225,000 Class B shares of Berkshire Hathaway, worth approximately $5.5 billion in total. The shares went to four foundations led by the Buffett family. This gift is significantly larger than last year's approximately $1.3 billion donation, consistent with his goal of increasing annual donations...",
-    "image_alt": "Warren Buffett during a moment of reflection around Thanksgiving",
-    "meta_description": "Warren Buffett donates $5.5 billion on Thanksgiving to four family foundations and emphasizes the value of kindness.",
-    "meta_keywords": "Warren Buffett, Berkshire Hathaway, charity, Thanksgiving, billionaire donation, philanthropy",
-    "link": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
-    "date": "2026-11-18T07:39:05.881Z",
-    "category": "Finance",
-    "score": 9,
-    "slug": "buffett-donates-5-5-billion-on-thanksgiving"
-  },
-  {
-    "id": "1794987519997abv74xlc4",
-    "title": "Algeria welcomes Lawrence residents after World Cup hospitality",
-    "summary": "When the Algerian national football team chose Lawrence, Kansas as its base during the World Cup, it was greeted by hundreds of members of the Algerian diaspora, organized by a University of Kansas student. The warm reception by the local community went viral. Now Algeria has returned that hospitality: at the invitation of the Algerian president, mayor Brad Finkeldei, members...",
-    "image_alt": "Residents of Lawrence, Kansas are welcomed in Algeria following earlier hospitality during the World Cup",
-    "meta_description": "Algeria returns the hospitality of Lawrence, Kansas with an unforgettable trip for residents and mayor.",
-    "meta_keywords": "Algeria, Lawrence Kansas, World Cup football, diaspora, hospitality, Les Fennecs, Brad Finkeldei",
-    "link": "https://www.goodnewsnetwork.org/algeria-returns-kindness-shown-by-kansans-who-welcomed-its-world-cup-team-with-the-trip-of-a-lifetime/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screengrabs-retrieved-from-LAlgerie-fi-Kansas-City.jpg",
-    "date": "2026-11-18T07:38:41.996Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "algeria-welcomes-lawrence-residents-after-world-cup-hospitality"
-  },
-  {
-    "id": "17949874966011dhnxknbj",
-    "title": "Sea turtle hatchlings released for first time on US West Coast",
-    "summary": "For the first time ever, sea turtle nests have been observed on the US West Coast. In late September, a female olive ridley sea turtle emerged from the ocean to lay eggs on the beach, an event that was repeated a day later at Huntington Beach. Due to an approaching storm, state and federal authorities collected the eggs and transported...",
-    "image_alt": "Newborn sea turtles are released at night on a beach in California",
-    "meta_description": "For the first time ever, sea turtle nests have been found on the US West Coast; the hatchlings have been safely released into the Pacific.",
-    "meta_keywords": "sea turtle, olive ridley, California, Aquarium of the Pacific, Huntington Beach, nature conservation, El Niño",
-    "link": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Turtle-hatchlings-rush-for-the-sea-on-Seal-Beach-credit-Robin-Riggs-Aquarium-of-the-Pacific-©.jpg",
-    "date": "2026-11-18T07:38:19.461Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "sea-turtle-hatchlings-released-for-first-time-on-us-west-coast"
-  },
-  {
-    "id": "1794898793703yx23s50fp",
-    "title": "Typhoon Project turns Greek coastal waste into pollution map",
-    "summary": "Since July 2019, the Typhoon Project has been cleaning hard-to-reach Greek coastlines from a 72-meter vessel. A crew of 20 people collects 500 to 1,000 kilos of waste daily using five rubber boats. Every item found is recorded, creating the largest database on marine pollution in the Mediterranean Sea. In total, 1,140 tons of waste have been removed so far....",
-    "image_alt": "Volunteers sort collected waste on a Greek beach during the Typhoon Project",
-    "meta_description": "The Typhoon Project cleans Greek coasts and maps marine pollution using the Mediterranean's largest waste database.",
-    "meta_keywords": "Typhoon Project, Greece, coastal cleanup, marine pollution, plastic waste, Mediterranean Sea, Cyclone project",
-    "link": "https://www.optimistdaily.com/2026/11/the-greek-coastline-cleanup-that-turned-trash-into-a-pollution-map/",
-    "source": "OptimistDaily.com",
-    "image": "https://www.optimistdaily.com/wp-content/uploads/beautiful-greek-coastline-and-seascape-Depositphotos_126144814_S.jpg",
-    "date": "2026-11-17T06:59:56.346Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "typhoon-project-turns-greek-coastal-waste-into-pollution-map"
   }
 ]

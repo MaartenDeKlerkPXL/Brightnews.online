@@ -1,5 +1,118 @@
 [
   {
+    "id": "dg-20261130-dag",
+    "type": "digest",
+    "digest_date": "2026-11-30",
+    "title": "Durchbrüche im Labor und Wärme auf der Straße",
+    "summary": "Dieser Tag zeigt, wie nah Vorausdenken und einfache Menschlichkeit beieinander liegen können. Auf der einen Seite Wissenschaftler, die winzige Roboter durch die Blutbahn schicken, auf der anderen Seite ein Quarterback, der an einer Kasse einspringt, um Einkäufe zu bezahlen. In beiden Fällen geht es darum, etwas näher zu bringen, das vorher unerreichbar schien. Caltech-Forschern gelang es, Medikamente mithilfe von Nanorobotern durch die Blut-Hirn-Schranke zu transportieren [1]. Die sogenannten BrainBots sind gerade 250 Nanometer groß und werden mit Infrarotlicht durch den Schädel hindurch aktiviert. Bei Mäusen mit einem Hirntumor lieferten sie fünfmal mehr Medikation ab als eine normale Infusion, mit weniger...",
+    "image_alt": "Durchbrüche im Labor und Wärme auf der Straße",
+    "meta_description": "Nanoroboter gegen Hirntumoren, sparsamere Flugzeugflügel und spontane Großzügigkeit: die positiven Nachrichten des Tages im Überblick.",
+    "meta_keywords": "Science, Lifestyle, Tech",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-01T12:21:01.139Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1795997961338djysr9dk2",
+        "title": "Nanoroboter bringen Medikamente durch die Blut-Hirn-Schranke"
+      },
+      {
+        "id": "1795997984607y6nhy84yy",
+        "title": "Freddie-Mercury-Imitator Marc Martel lässt 10.000 Fans gemeinsam Queen singen"
+      },
+      {
+        "id": "1795997933103pvdgwtr1d",
+        "title": "Shedeur Sanders bezahlt Einkäufe für Kunden in Cleveland"
+      },
+      {
+        "id": "1795997910177z76az9xm3",
+        "title": "Gefällte Sycamore Gap-Eiche erlebt Wiedergeburt als Lebkuchen-Kunstwerk"
+      },
+      {
+        "id": "1795997885765o9hymmcpd",
+        "title": "Vibrationen in Flugzeugflügeln können Treibstoffverbrauch deutlich senken"
+      }
+    ],
+    "slug": "durchbruche-im-labor-und-warme-auf-der-stra-e"
+  },
+  {
+    "id": "1796127597811f80hbncc4",
+    "title": "Blinde und Musiker hören Tonhöhe besser durch weniger interne Rauschens",
+    "summary": "Eine neue Studie, veröffentlicht im Journal of Neuroscience, zeigt, dass Menschen, die früh in ihrem Leben erblindeten, und Musiker besser darin sind, Tonhöhen zu unterscheiden. Forscher testeten neun früh erblindete und achtzehn sehende Teilnehmer mit unterschiedlicher musikalischer Erfahrung bei zwei Hörtests. Blinde Teilnehmer schnitten nur beim Vergleich von Tonhöhen besser ab, nicht beim Erkennen von Tönen in Hintergrundgeräuschen. Ein mathematisches...",
+    "image_alt": "Illustration von Schallwellen und dem menschlichen Gehirn bei der Verarbeitung von Tonhöhe",
+    "meta_description": "Forschung zeigt, dass Blinde und Musiker Tonhöhe besser hören durch weniger interne Rauschens in ihrer Hörverarbeitung.",
+    "meta_keywords": "Blindheit, Gehör, Tonhöhe, Musiker, interne Rauschens, Gehirn, auditives System, Neurowissenschaft",
+    "link": "https://nicenews.com/science/why-blind-people-and-musicians-hear-pitch-better/",
+    "source": "NiceNews.com",
+    "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/11/file-20261103-64-y2q89p.jpeg",
+    "date": "2026-12-01T12:19:59.217Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "blinde-und-musiker-horen-tonhohe-besser-durch-weniger-interne-rauschens"
+  },
+  {
+    "id": "1796127571698d3b8wgweh",
+    "title": "EDITH-Trial testet KI bei Brustkrebs-Screening in UK",
+    "summary": "Im Vereinigten Königreich startet die EDITH-Trial, weltweit größte Studie zur KI bei Brustkrebs-Screening. Fast 700.000 Frauen zwischen 50 und 71 Jahren werden eingeladen teilzunehmen, beginnend bei Cambridge University Hospitals. Normalerweise beurteilen zwei Fachleute jede Mammografie; die Trial untersucht, ob KI einen von ihnen ersetzen kann, ohne Krebsfälle zu übersehen oder unnötige Rückrufe zu verursachen. Vier KI-Unternehmen sind beteiligt und die...",
+    "image_alt": "Eine Mammografie wird als Teil der EDITH-Trial zum KI-gestützten Brustkrebs-Screening beurteilt",
+    "meta_description": "Größte KI-Trial aller Zeiten: 700.000 Frauen in UK testen KI beim Brustkrebs-Screening via EDITH-Studie.",
+    "meta_keywords": "KI, Brustkrebs, Screening, Mammografie, NHS, EDITH Trial, Vereinigtes Königreich, künstliche Intelligenz",
+    "link": "https://www.optimistdaily.com/2026/12/a-700000-woman-trial-will-test-ai-breast-cancer-screening-in-the-uk/",
+    "source": "OptimistDaily.com",
+    "image": "https://www.optimistdaily.com/wp-content/uploads/professional-female-doctor-examines-results-Depositphotos_678376058_S.jpg",
+    "date": "2026-12-01T12:19:33.230Z",
+    "category": "Health",
+    "score": 8,
+    "slug": "edith-trial-testet-ki-bei-brustkrebs-screening-in-uk"
+  },
+  {
+    "id": "1796127546071yner6elgy",
+    "title": "Bullvalen-Molekül ermöglicht flexible Halbleiter",
+    "summary": "Kanadische Wissenschaftler der University of Toronto haben ein Molekül namens Bullvalen identifiziert, das Elektrizität gut leitet und gleichzeitig flexibel genug ist, um sich wie natürliches Gewebe zu biegen. Die PhD-Studentin Shine Huang fügte Bullvalen einem kunststoffhaltigen Halbleiter hinzu, wodurch das Material deutlich flexibler wurde. Der Kunststoff konnte sich mehr als zweimal so weit dehnen, ohne zu reißen, während er fast...",
+    "image_alt": "Illustration eines flexiblen kunststoffhaltigen Halbleitermaterials mit Bullvalen-Molekülen",
+    "meta_description": "Kanadische Forscher entdecken Bullvalen-Molekül, das flexible, leitfähige Halbleiter für Biotechnologie ermöglicht.",
+    "meta_keywords": "Bullvalen, Halbleiter, Rubik's-Cube-Molekül, flexible Elektronik, Biotechnologie, University of Toronto, Canadian Light Source, leitfähiges Kunststoff",
+    "link": "https://www.goodnewsnetwork.org/rubiks-cube-molecule-puts-the-stretch-into-next-gen-semiconductors/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/A-graphical-abstract-of-Shine-Huangs-work-credit-Shine-Huang-via-Canadian-Light-Source.jpg",
+    "date": "2026-12-01T12:19:08.257Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "bullvalen-molekul-ermoglicht-flexible-halbleiter"
+  },
+  {
+    "id": "1796127522307jks37qhin",
+    "title": "Londoner Taxifahrer fahren kranke Kinder an Weihnachtslichtern vorbei",
+    "summary": "In London verwandelten sich 28 schwarze Taxis vorübergehend in festliche Schlitten. Die Fahrer brachten Mitte November junge Patienten des Great Ormond Street Hospital (GOSH) und ihre Familien an der Weihnachtsbeleuchtung der Stadt vorbei, unter anderem über die Regent Street und entlang des London Eye. Die Initiative kam von Taxifahrer Lee McQueen (44), der sah, wie schwer die Weihnachtszeit für Familien...",
+    "image_alt": "Ein geschmücktes schwarzes Londoner Taxi mit Weihnachtslichtern und Lametta fährt an der Weihnachtsbeleuchtung der Stadt vorbei.",
+    "meta_description": "28 Londoner Taxifahrer brachten kranke Kinder des GOSH an der Weihnachtsbeleuchtung der Stadt in geschmückten schwarzen Cabs vorbei.",
+    "meta_keywords": "London, Taxifahrer, Weihnachtsbeleuchtung, Great Ormond Street Hospital, kranke Kinder, Lee McQueen, Weihnachten, Freiwillige",
+    "link": "https://www.goodnewsnetwork.org/london-cabbies-volunteer-to-take-sick-children-on-tour-of-the-citys-christmas-lights/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/London-christmas-display-black-cab-unsplash.jpg",
+    "date": "2026-12-01T12:18:44.579Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "londoner-taxifahrer-fahren-kranke-kinder-an-weihnachtslichtern-vorbei"
+  },
+  {
+    "id": "1796127492888pcrgr3xmv",
+    "title": "Assistenzhund McGee erhält eigenes „Dogtoraat\" an der York St John University",
+    "summary": "Dr. Jan Hanson erhielt ihr Doktorat in Pädagogik an der York St John University, an ihrer Seite Assistenzhund McGee, gekleidet in eine passende dunkelblauе Robe mit Gold. Die Universität schuf speziell ein „Dogtor of Education\"-Zertifikat für den schwarzen Lurcher, als Anerkennung für seine praktische und emotionale Unterstützung während Hansons Promotionsweg. Hanson, die Autismus, ADHS, Dyslexie, Dyspraxie und eine Hörbeeinträchtigung hat,...",
+    "image_alt": "Dr. Jan Hanson und Assistenzhund McGee in akademischer Robe bei der Diplomübergabe",
+    "meta_description": "Assistenzhund McGee erhält eigenes „Dogtoraat\" für Unterstützung der Inhaberin während des Promotionswegs an der York St John University.",
+    "meta_keywords": "Assistenzhund, Dogtoraat, York St John University, neurodivergent, Begleithund, Doktorat, Autismus",
+    "link": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screenshot-2026-11-30-at-5.38.12PM.png",
+    "date": "2026-12-01T12:18:16.050Z",
+    "category": "Lifestyle",
+    "score": 8,
+    "slug": "assistenzhund-mcgee-erhalt-eigenes-dogtoraat-an-der-york-st-john-university"
+  },
+  {
     "id": "1796084445127od9hdmtpx",
     "title": "Mexiko erkennt Tiere als empfindungsfähige Wesen in neuem Gesetz",
     "summary": "Das mexikanische Parlament hat am 18. November einstimmig das General Law on Animal Welfare, Care and Protection verabschiedet – das erste nationale Tierschutzgesetz des Landes. Das Gesetz erkennt Tiere als empfindungsfähige Wesen an und führt einen nationalen Pflegestandard auf Grundlage von fünf Bereichen ein: Ernährung, Umgebung, Gesundheit, Verhalten und psychisches Wohlbefinden. Die Strafen für Tierquälerei werden auf 234.620 Pesos (über...",
@@ -2336,48 +2449,6 @@
     "slug": "hohlenfuhrer-entdeckt-uber-100-hohlenbarenskelette-in-sudtirol"
   },
   {
-    "id": "dg-20261118-dag",
-    "type": "digest",
-    "digest_date": "2026-11-18",
-    "title": "Fürsorge gewinnt an Boden – von der Bronx bis Algerien",
-    "summary": "Dieser Tag zeigt, wie Menschen einander und ihre Umwelt ein wenig besser machen. Von einer Teenagerin, die Kunst für empfindliche Sinne entwirft, bis zu einem Milliardär, der Milliarden verschenkt: Es geht immer um Aufmerksamkeit für diejenigen, die sie brauchen. In Florida gründete April Surac das Projekt NeuraSensa mit Installationen, die auf den Besucher reagieren, der davor steht [1]. Ihre Erfahrung mit einer Schwester mit Autismus brachte sie auf die Idee: Stoff und Sensoren zusammenbringen, damit Licht, Ton und Oberflächen mit dem Besucher mitwandern. Ihre Arbeit erreichte bereits mehr als 15.000 Menschen und bescherte Kindern im Nemours Children's Hospital zusätzliches Spielzeug....",
-    "image_alt": "Fürsorge gewinnt an Boden – von der Bronx bis Algerien",
-    "meta_description": "Tagesübersicht voller positiver Nachrichten: Sorgekunst, saubere Schulbusse, weniger Obdachlosigkeit, eine große Spende und Schildkröten, die schlüpfen.",
-    "meta_keywords": "Science, Lifestyle, Environment, Finance",
-    "link": "",
-    "source": "BrightNews",
-    "image": null,
-    "date": "2026-11-19T08:01:17.801Z",
-    "category": null,
-    "refs": [
-      {
-        "id": "17949876177052b92cynfk",
-        "title": "April Surac entwickelt NeuraSensa, Kunst die sich dem Besucher anpasst"
-      },
-      {
-        "id": "17949875935030qs384l5l",
-        "title": "Obdachlosigkeit in den USA sinkt stärker als seit zehn Jahren"
-      },
-      {
-        "id": "1794987571124hzq9frrmq",
-        "title": "Elektrische Schulbusse verbessern Luftqualität in der Bronx"
-      },
-      {
-        "id": "17949875439091ik1w0stp",
-        "title": "Buffett schenkt 5,5 Milliarden Dollar zu Thanksgiving"
-      },
-      {
-        "id": "1794987519997abv74xlc4",
-        "title": "Algerien begrüßt Einwohner von Lawrence nach Gastfreundschaft während WM"
-      },
-      {
-        "id": "17949874966011dhnxknbj",
-        "title": "Meeresschildkröten zum ersten Mal an der amerikanischen Westküste ausgesetzt"
-      }
-    ],
-    "slug": "fursorge-gewinnt-an-boden-von-der-bronx-bis-algerien"
-  },
-  {
     "id": "1795075213212kmd4qhr7y",
     "title": "Antarktischer Blauwal wächst um 1.000% nach Ende des Walfangs",
     "summary": "Die Anzahl der antarktischen Blauwale ist seit 1973 um 1.000% gestiegen, von 418 auf 4.018 Tiere, ein durchschnittliches jährliches Wachstum von 4,5%. Die Internationale Walfangkommission verbot die Tötung dieser Wale bereits 1964, doch illegale Jagd setzte sich bis 1973 fort. Die Tiere, die größten, die je existiert haben, pflanzen sich langsam fort mit etwa einem Kalb pro drei Jahre. Postdoktorandin...",
@@ -2466,80 +2537,5 @@
     "category": "Lifestyle",
     "score": 10,
     "slug": "obdachlosigkeit-in-den-usa-sinkt-starker-als-seit-zehn-jahren"
-  },
-  {
-    "id": "1794987571124hzq9frrmq",
-    "title": "Elektrische Schulbusse verbessern Luftqualität in der Bronx",
-    "summary": "In einem Stadtteil der Südbronx, wo Asthma bei Kindern mehr als doppelt so häufig auftritt wie im landesweiten Durchschnitt, betreibt das Schulbusunternehmen GVC nun die größte Flotte elektrischer Schulbusse New Yorks. GVC installierte in diesem Sommer 23 doppelte Ladepunkte für 45 neue Elektrobusse, die zusammen jährlich 1 Million Pfund Emissionen vermeiden. Die Busse befördern etwa 800 Kinder, durchschnittlich 18 Schüler...",
-    "image_alt": "Elektrischer Schulbus von GVC an einer Ladestation in der Bronx, New York geparkt",
-    "meta_description": "Größte Elektroschulbusflotte New Yorks fährt in der Bronx und verbessert Luftqualität in asthmagefährdetem Stadtteil.",
-    "meta_keywords": "Elektroschulbusse, Bronx, Asthma, GVC, Con Edison, Luftqualität, New York, Emissionsreduktion",
-    "link": "https://www.goodnewsnetwork.org/largest-electric-bus-fleet-in-new-york-to-serve-bronx-neighborhood-riddled-with-asthma/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/GVCs-Michael-Townsend-scissors-still-in-hand-applauds-during-the-ribbon-cutting-ceremony-credit-Con-Edison-released.jpg",
-    "date": "2026-11-18T07:39:33.217Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "elektrische-schulbusse-verbessern-luftqualitat-in-der-bronx"
-  },
-  {
-    "id": "17949875439091ik1w0stp",
-    "title": "Buffett schenkt 5,5 Milliarden Dollar zu Thanksgiving",
-    "summary": "Warren Buffett hat zu Thanksgiving erneut eine große Spende getätigt: Er wandelte 6.150 Class A-Aktien in 9.225.000 Class B-Aktien von Berkshire Hathaway um, zusammen etwa 5,5 Milliarden Dollar wert. Die Aktien gingen an vier Stiftungen, die von der Familie Buffett geleitet werden. Damit ist die Spende deutlich größer als die etwa 1,3 Milliarden Dollar des Vorjahres und entspricht seinem Ziel,...",
-    "image_alt": "Warren Buffett in einem Moment der Besinnung rund um Thanksgiving",
-    "meta_description": "Warren Buffett spendet zu Thanksgiving 5,5 Milliarden Dollar an vier Familienstiftungen und betont den Wert von Freundlichkeit.",
-    "meta_keywords": "Warren Buffett, Berkshire Hathaway, Wohltätigkeit, Thanksgiving, Milliardärsspende, Philanthropie",
-    "link": "https://www.goodnewsnetwork.org/warren-buffett-gives-away-5-5-billion-thanksgiving-gift/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit.jpg",
-    "date": "2026-11-18T07:39:05.881Z",
-    "category": "Finance",
-    "score": 9,
-    "slug": "buffett-schenkt-5-5-milliarden-dollar-zu-thanksgiving"
-  },
-  {
-    "id": "1794987519997abv74xlc4",
-    "title": "Algerien begrüßt Einwohner von Lawrence nach Gastfreundschaft während WM",
-    "summary": "Als die algerische Fußballmannschaft Lawrence, Kansas als Stützpunkt während der WM wählte, wurde sie von Hunderten Mitgliedern der algerischen Diaspora empfangen, organisiert von einer Studentin der University of Kansas. Der warme Empfang durch die lokale Bevölkerung ging viral. Nun hat Algerien diese Gastfreundschaft erwidert: Auf Einladung des algerischen Präsidenten reisten Bürgermeister Brad Finkeldei, Mitglieder von 'L'Algerie fi Kansas City', Polizeibeamte...",
-    "image_alt": "Einwohner von Lawrence, Kansas werden in Algerien begrüßt nach früherer Gastfreundschaft während der WM",
-    "meta_description": "Algerien erwidert Gastfreundschaft von Lawrence, Kansas mit unvergesslicher Reise für Einwohner und Bürgermeister.",
-    "meta_keywords": "Algerien, Lawrence Kansas, WM Fußball, Diaspora, Gastfreundschaft, Les Fennecs, Brad Finkeldei",
-    "link": "https://www.goodnewsnetwork.org/algeria-returns-kindness-shown-by-kansans-who-welcomed-its-world-cup-team-with-the-trip-of-a-lifetime/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Screengrabs-retrieved-from-LAlgerie-fi-Kansas-City.jpg",
-    "date": "2026-11-18T07:38:41.996Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "algerien-begru-t-einwohner-von-lawrence-nach-gastfreundschaft-wahrend-wm"
-  },
-  {
-    "id": "17949874966011dhnxknbj",
-    "title": "Meeresschildkröten zum ersten Mal an der amerikanischen Westküste ausgesetzt",
-    "summary": "Zum ersten Mal überhaupt wurden an der amerikanischen Westküste Nester von Meeresschildkröten beobachtet. Ende September kroch ein Weibchen der Olivgrünen Bastardschildkröte (olive ridley) aus dem Meer, um am Strand Eier zu legen – etwas, das einen Tag später am Huntington Beach wiederholt wurde. Wegen eines herannahenden Sturms holten Behörden auf Bundes- und Staatsebene die Eier ab und brachten sie ins...",
-    "image_alt": "Neugeborene Meeresschildkröten werden nachts an einem Strand in Kalifornien ausgesetzt",
-    "meta_description": "Zum ersten Mal wurden Meeresschildkrötennester an der amerikanischen Westküste gefunden; die Jungtiere wurden sicher im Pazifik ausgesetzt.",
-    "meta_keywords": "Meeresschildkröte, olive ridley, Kalifornien, Aquarium of the Pacific, Huntington Beach, Naturschutz, El Niño",
-    "link": "https://www.goodnewsnetwork.org/west-coasts-first-ever-sea-turtle-hatchlings-released-into-the-pacific-look/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/11/Turtle-hatchlings-rush-for-the-sea-on-Seal-Beach-credit-Robin-Riggs-Aquarium-of-the-Pacific-©.jpg",
-    "date": "2026-11-18T07:38:19.461Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "meeresschildkroten-zum-ersten-mal-an-der-amerikanischen-westkuste-ausgesetzt"
-  },
-  {
-    "id": "1794898793703yx23s50fp",
-    "title": "Typhoon Project macht griechisches Küstenabfall zur Verschmutzungskarte",
-    "summary": "Seit Juli 2019 reinigt das Typhoon Project schwer erreichbare griechische Küstenlinien von einem 72-Meter-Schiff aus. Eine Besatzung von 20 Personen sammelt täglich 500 bis 1.000 Kilogramm Abfall mit fünf Schlauchbooten. Jeder gefundene Gegenstand wird notiert, wodurch die größte Datenbank über Meeresverschmutzung im Mittelmeer entstanden ist. Insgesamt wurden bereits 1.140 Tonnen Abfall beseitigt. Das Projekt der Public Benefit Foundation Athanassios C....",
-    "image_alt": "Freiwillige sortieren gesammelten Abfall an einem griechischen Strand während des Typhoon Project",
-    "meta_description": "Das Typhoon Project reinigt griechische Küsten und kartiert Meeresverschmutzung mit der größten Abfalldatenbank des Mittelmeers.",
-    "meta_keywords": "Typhoon Project, Griechenland, Küstenreinigung, Meeresverschmutzung, Kunststoffabfall, Mittelmeer, Cyclone-Projekt",
-    "link": "https://www.optimistdaily.com/2026/11/the-greek-coastline-cleanup-that-turned-trash-into-a-pollution-map/",
-    "source": "OptimistDaily.com",
-    "image": "https://www.optimistdaily.com/wp-content/uploads/beautiful-greek-coastline-and-seascape-Depositphotos_126144814_S.jpg",
-    "date": "2026-11-17T06:59:56.346Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "typhoon-project-macht-griechisches-kustenabfall-zur-verschmutzungskarte"
   }
 ]

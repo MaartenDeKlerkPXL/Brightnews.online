@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-01T00:21:35.951Z",
+ "gegenereerd": "2026-12-01T12:21:05.172Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1796127522307jks37qhin",
+     "titel": "Londense taxichauffeurs rijden zieke kinderen langs kerstlichtjes",
+     "teaser": "In Londen zetten 28 zwarte taxi's zich tijdelijk om in feestelijke sleeën. De chauffeurs reden medio november jonge patiënten van Great Ormond Street Hospital (GOSH) en hun families langs de kerstverlichting van de stad, onder meer over Regent Street en langs de London Eye. Het initiatief kwam van cabbie Lee McQueen (44), die zag hoe zwaar de kerstperiode kan zijn...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/londense-taxichauffeurs-rijden-zieke-kinderen-langs-kerstlichtjes-1796127522307jks37qhin.html"
+    },
     {
      "id": "1796084445127od9hdmtpx",
      "titel": "Mexico erkent dieren als wezens met gevoel in nieuwe wet",
@@ -36,17 +44,16 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/nl/nanorobots-brengen-medicijnen-door-bloed-hersenbarriere-1795997961338djysr9dk2.html"
-    },
-    {
-     "id": "17959547043037d89u3q4x",
-     "titel": "Banana Man zorgt voor glimlachen in Linton",
-     "teaser": "In het Amerikaanse plaatsje Linton, Indiana, is een opmerkelijke figuur opgedoken: Banana Man. Een paar maanden geleden begon een jongen van middelbareschoolleeftijd door de stad te fietsen in een bananenpak. Video's van zijn tochten gingen rond op sociale media en al snel kende iedereen in Linton hem. Banana Man steekt vaak zijn gele duim omhoog als groet en deelt zelfgemaakte...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/banana-man-zorgt-voor-glimlachen-in-linton-17959547043037d89u3q4x.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261130-dag",
+     "titel": "Doorbraken in het lab en warmte op straat",
+     "categorie": null,
+     "dag": "2026-11-30",
+     "url": "https://brightnews.online/articles/nl/doorbraken-in-het-lab-en-warmte-op-straat-dg-20261130-dag.html"
+    },
     {
      "id": "dg-20261129-dag",
      "titel": "Kleine gebaren die mensen dichter bij elkaar brengen",
@@ -58,6 +65,14 @@
   },
   "en": {
    "top": [
+    {
+     "id": "1796127522307jks37qhin",
+     "titel": "London taxi drivers take sick children on Christmas lights tour",
+     "teaser": "In London, 28 black cabs were temporarily transformed into festive sleighs. The drivers took young patients from Great Ormond Street Hospital (GOSH) and their families on a mid-November tour past the city's Christmas lights, including along Regent Street and past the London Eye. The initiative came from cabbie Lee McQueen (44), who saw how challenging the Christmas period can be...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/london-taxi-drivers-take-sick-children-on-christmas-lights-tour-1796127522307jks37qhin.html"
+    },
     {
      "id": "1796084445127od9hdmtpx",
      "titel": "Mexico recognizes animals as sentient beings in new law",
@@ -89,17 +104,16 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/en/nanorobots-deliver-medicine-across-blood-brain-barrier-1795997961338djysr9dk2.html"
-    },
-    {
-     "id": "17959547043037d89u3q4x",
-     "titel": "Banana Man brings smiles to Linton",
-     "teaser": "In the small American town of Linton, Indiana, a remarkable figure has appeared: Banana Man. A few months ago, a middle school-aged boy began cycling through town in a banana suit. Videos of his rides circulated on social media, and soon everyone in Linton knew him. Banana Man often gives a yellow thumbs up as a greeting and hands out...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/banana-man-brings-smiles-to-linton-17959547043037d89u3q4x.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261130-dag",
+     "titel": "Breakthroughs in the lab and warmth on the street",
+     "categorie": null,
+     "dag": "2026-11-30",
+     "url": "https://brightnews.online/articles/en/breakthroughs-in-the-lab-and-warmth-on-the-street-dg-20261130-dag.html"
+    },
     {
      "id": "dg-20261129-dag",
      "titel": "Small gestures that bring people closer together",
@@ -111,6 +125,14 @@
   },
   "de": {
    "top": [
+    {
+     "id": "1796127522307jks37qhin",
+     "titel": "Londoner Taxifahrer fahren kranke Kinder an Weihnachtslichtern vorbei",
+     "teaser": "In London verwandelten sich 28 schwarze Taxis vorübergehend in festliche Schlitten. Die Fahrer brachten Mitte November junge Patienten des Great Ormond Street Hospital (GOSH) und ihre Familien an der Weihnachtsbeleuchtung der Stadt vorbei, unter anderem über die Regent Street und entlang des London Eye. Die Initiative kam von Taxifahrer Lee McQueen (44), der sah, wie schwer die Weihnachtszeit für Familien...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/londoner-taxifahrer-fahren-kranke-kinder-an-weihnachtslichtern-vorbei-1796127522307jks37qhin.html"
+    },
     {
      "id": "1796084445127od9hdmtpx",
      "titel": "Mexiko erkennt Tiere als empfindungsfähige Wesen in neuem Gesetz",
@@ -142,17 +164,16 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/de/nanoroboter-bringen-medikamente-durch-die-blut-hirn-schranke-1795997961338djysr9dk2.html"
-    },
-    {
-     "id": "17959547043037d89u3q4x",
-     "titel": "Banana Man sorgt für Lächeln in Linton",
-     "teaser": "In der amerikanischen Kleinstadt Linton, Indiana, ist eine bemerkenswerte Figur aufgetaucht: Banana Man. Vor ein paar Monaten begann ein Junge im Schulalter, in einem Bananenkostüm durch die Stadt zu fahren. Videos seiner Fahrten verbreiteten sich in den sozialen Medien, und bald kannte ihn jeder in Linton. Banana Man hebt oft seinen gelben Daumen als Gruß und verteilt selbstgemachte Karten mit...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/banana-man-sorgt-fur-lacheln-in-linton-17959547043037d89u3q4x.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261130-dag",
+     "titel": "Durchbrüche im Labor und Wärme auf der Straße",
+     "categorie": null,
+     "dag": "2026-11-30",
+     "url": "https://brightnews.online/articles/de/durchbruche-im-labor-und-warme-auf-der-stra-e-dg-20261130-dag.html"
+    },
     {
      "id": "dg-20261129-dag",
      "titel": "Kleine Gesten, die Menschen näher zusammenbringen",
@@ -164,6 +185,14 @@
   },
   "fr": {
    "top": [
+    {
+     "id": "1796127522307jks37qhin",
+     "titel": "Des taxis londoniens conduisent des enfants malades le long des illuminations de Noël",
+     "teaser": "À Londres, 28 taxis noirs se sont temporairement transformés en traîneaux festifs. Mi-novembre, les chauffeurs ont conduit de jeunes patients du Great Ormond Street Hospital (GOSH) et leurs familles le long des illuminations de Noël de la ville, notamment sur Regent Street et le long du London Eye. L'initiative venait du chauffeur Lee McQueen (44 ans), qui avait constaté combien...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/des-taxis-londoniens-conduisent-des-enfants-malades-le-long-des-illuminations-de-1796127522307jks37qhin.html"
+    },
     {
      "id": "1796084445127od9hdmtpx",
      "titel": "Le Mexique reconnaît les animaux comme des êtres sensibles dans une nouvelle loi",
@@ -195,17 +224,16 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/fr/des-nanorobots-acheminent-des-medicaments-a-travers-la-barriere-hemato-encephali-1795997961338djysr9dk2.html"
-    },
-    {
-     "id": "17959547043037d89u3q4x",
-     "titel": "Banana Man fait sourire les habitants de Linton",
-     "teaser": "Dans la petite ville américaine de Linton, en Indiana, une figure remarquable a fait son apparition : Banana Man. Il y a quelques mois, un adolescent a commencé à parcourir la ville à vélo vêtu d'un costume de banane. Des vidéos de ses trajets ont circulé sur les réseaux sociaux et très vite, tout le monde à Linton le connaissait....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/banana-man-fait-sourire-les-habitants-de-linton-17959547043037d89u3q4x.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261130-dag",
+     "titel": "Percées en laboratoire et chaleur dans la rue",
+     "categorie": null,
+     "dag": "2026-11-30",
+     "url": "https://brightnews.online/articles/fr/percees-en-laboratoire-et-chaleur-dans-la-rue-dg-20261130-dag.html"
+    },
     {
      "id": "dg-20261129-dag",
      "titel": "Les petits gestes qui rapprochent les gens",
@@ -217,6 +245,14 @@
   },
   "es": {
    "top": [
+    {
+     "id": "1796127522307jks37qhin",
+     "titel": "Taxistas londinenses llevan a niños enfermos a ver las luces navideñas",
+     "teaser": "En Londres, 28 taxis negros se transformaron temporalmente en trineos festivos. Los conductores llevaron a mediados de noviembre a jóvenes pacientes de Great Ormond Street Hospital (GOSH) y sus familias a recorrer las luces navideñas de la ciudad, incluyendo Regent Street y las inmediaciones del London Eye. La iniciativa partió del taxista Lee McQueen (44), quien vio lo difícil que...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/taxistas-londinenses-llevan-a-ninos-enfermos-a-ver-las-luces-navidenas-1796127522307jks37qhin.html"
+    },
     {
      "id": "1796084445127od9hdmtpx",
      "titel": "México reconoce a los animales como seres sintientes en nueva ley",
@@ -248,17 +284,16 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/es/nanorrobots-transportan-medicinas-a-traves-de-la-barrera-hematoencefalica-1795997961338djysr9dk2.html"
-    },
-    {
-     "id": "17959547043037d89u3q4x",
-     "titel": "Banana Man trae sonrisas a Linton",
-     "teaser": "En el pequeño pueblo de Linton, Indiana, ha aparecido una figura notable: Banana Man. Hace unos meses, un chico de edad de secundaria comenzó a recorrer la ciudad en bicicleta vistiendo un traje de plátano. Los videos de sus recorridos se difundieron en las redes sociales y pronto todos en Linton lo conocían. Banana Man frecuentemente levanta su pulgar amarillo...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/banana-man-trae-sonrisas-a-linton-17959547043037d89u3q4x.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261130-dag",
+     "titel": "Avances en el laboratorio y calidez en la calle",
+     "categorie": null,
+     "dag": "2026-11-30",
+     "url": "https://brightnews.online/articles/es/avances-en-el-laboratorio-y-calidez-en-la-calle-dg-20261130-dag.html"
+    },
     {
      "id": "dg-20261129-dag",
      "titel": "Los pequeños gestos que acercan a las personas",
