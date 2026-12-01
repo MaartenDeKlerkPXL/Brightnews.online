@@ -561,3 +561,10 @@ Geslacht, eigennamen (Gloria Kennard, The Bridge Ministries, GoFundMe, Kia), cij
   zes genoemde foutcategorieën van toepassing.
 
 Verder loopt de tekst natuurlijk en dekt de kop het verhaal.
+
+### 2026-12-01, Duits
+
+**Artikel:** Banana Man zorgt voor glimlachen in Linton
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands nauwkeurig, eigennamen en plaatsnaam blijven staan, er zijn geen toegevoegde feiten, en de tekst loopt natuurlijk.

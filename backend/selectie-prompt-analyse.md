@@ -1969,3 +1969,31 @@ Niet bright-waardig: 0. Twijfel: 1.
 - **Waarom ik twijfel:** De kern is sympathiek — een gemeenschap die een kind steunt — maar het verhaal is opgebouwd rond een negatieve aanleiding (kritiek, een overstuur kind) en leunt op een los Twitter-moment zonder veel verdere ontwikkeling. Het voelt dicht tegen "te weinig inhoud" en tegen een negatieve framing aan (de kritiek en het verdriet staan voorop, de steun komt pas daarna), waardoor formulering en relevantie mogelijk te laag scoren voor een "ja". Tegelijk is er wel een echte, herkenbare persoonlijke situatie met een warme afloop. Ik zou dit niet hard afkeuren maar aan Erik voorleggen.
 
 De andere twee artikelen van vannacht — over kleurrijk wegasfalt dat kruispunten veiliger maakt, en over een hondentrainer die troost biedt aan een man die zijn hond verloor — voldoen duidelijk aan de maatstaf: maatschappelijk relevant respectievelijk persoonlijk en warm, positief geformuleerd, en geen van beide valt onder een afwijscategorie. Die laat ik zonder meer staan.
+
+### 2026-12-01, 19:32 Europe/Amsterdam
+
+Beoordeeld: 18 artikelen, gepubliceerd tussen 2026-11-29 12:18 en 2026-12-01 12:19.
+Niet bright-waardig: 2. Twijfel: 2.
+
+#### Vonneguts envelopverhaal blijft actueel
+- **Gepubliceerd:** 2026-12-01 00:18 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een interview uit 2005 waarin Kurt Vonnegut vertelt dat hij liever één envelop per keer koopt dan honderd online, omdat de gang naar de winkel hem sociale contact oplevert.
+- **Waarom dit niet goed genoeg is:** Dit is geen nieuws maar een losse, twintig jaar oude anekdote zonder actuele aanleiding of concreet gebeuren. Er wordt niemand geholpen en er valt niets te vieren — het is een levensles verpakt als artikel, vergelijkbaar met de zelfhulp-categorie uit de afwijslijst ("dit moet je weten over..."). Te weinig inhoud om als eigen verhaal te gelden.
+- **Link:** (niet opgenomen in brontekst)
+
+#### Blinden en muzikanten horen toonhoogte beter door minder interne ruis
+- **Gepubliceerd:** 2026-12-01 12:19 · Science · NiceNews.com
+- **Waarom dit niet goed genoeg is:** Het betreft solide wetenschappelijk onderzoek, maar het blijft steken in een vrij technische vergelijking van gehoortaken tussen twee kleine groepen (negen versus achttien deelnemers) zonder dat duidelijk wordt welke toepassing of welk mens hier concreet bij gebaat is. Daarmee ontbreekt zowel de warme kern (gevoel) als de brede maatschappelijke of persoonlijke herkenbaarheid (relevantie) die de criteria vereisen — dit is vaknieuws, geen BrightNews-verhaal.
+- **Link:** (niet opgenomen in brontekst)
+
+#### Twijfelgeval: Esther Perel liet overnachtende vriendinnetjes ontbijten aan tafel
+- **Gepubliceerd:** 2026-12-01 00:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Psychotherapeute Esther Perel vertelt in een podcast over haar huisregel dat logerende vriendinnetjes van haar zoons 's ochtends mee aan tafel moesten eten, als les in het erkennen van de waardigheid van een partner.
+- **Waarom ik twijfel:** Het is een warm, persoonlijk anekdote met een duidelijke les erin, wat het dicht bij zelfhulp-content brengt. Tegelijk is er een concreet, navertelbaar moment (geen losse tip-lijst) en een herkenbare opvoedsituatie. Ik zou hem laten staan, maar met twijfel over de zelfhulp-grens; oordeel van Erik gewenst.
+
+#### Twijfelgeval: Zangeres zingt 'Landslide' nog één keer in hospice
+- **Gepubliceerd:** 2026-12-01 00:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een jarenlange Stevie Nicks-vertolkster zingt een week voor haar dood nog eenmaal 'Landslide' in het hospice; haar schoondochter filmt het en het ontroert veel kijkers online.
+- **Waarom ik twijfel:** De kernregel zegt dat redding of overstijging van het nare de doorslag geeft, en hier is dat eerder een viering van een leven dan het sterven zelf dat centraal staat. Maar de dood is wel nadrukkelijk aanwezig in zowel titel als slot van de samenvatting, wat het dichter bij "verlies als kern" brengt dan bij de ijkvoorbeelden van redding/transformatie. Ik zou hem laten staan vanwege het ontroerende, overstijgende moment, maar met twijfel; oordeel van Erik gewenst.
+
+Verder was er geen patroon van herhaalde fouten te zien: de twee afgekeurde artikelen komen van verschillende bronnen en hebben elk een andere reden (gebrek aan actualiteit/inhoud versus te lage relevantie), geen signaal dat op een specifieke bron of categorie wijst.
