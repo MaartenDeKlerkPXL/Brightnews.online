@@ -1,10 +1,34 @@
 {
- "gegenereerd": "2026-11-30T12:17:58.467Z",
+ "gegenereerd": "2026-12-01T00:21:35.951Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1796084445127od9hdmtpx",
+     "titel": "Mexico erkent dieren als wezens met gevoel in nieuwe wet",
+     "teaser": "Het Mexicaanse parlement heeft op 18 november unaniem de General Law on Animal Welfare, Care and Protection aangenomen, de eerste landelijke dierenwelzijnswet van het land. De wet erkent dieren als wezens met gevoel en stelt een nationale zorgstandaard in op basis van vijf domeinen: voeding, omgeving, gezondheid, gedrag en mentaal welzijn. Straffen voor dierenmishandeling gaan omhoog tot 234.620 pesos (ruim...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/mexico-erkent-dieren-als-wezens-met-gevoel-in-nieuwe-wet-1796084445127od9hdmtpx.html"
+    },
+    {
+     "id": "1796084399068uc0duddg1",
+     "titel": "Moeder tatoeëert toetsenbord op arm voor zoon Hunter",
+     "teaser": "Jessica Fletcher liet een toetsenbord op haar onderarm tatoeëren zodat haar niet-sprekende autistische zoon Hunter altijd met haar kan communiceren. Tijdens een etentje viel Hunters elektronische communicatieapparaat uit, waardoor hij niet kon bestellen. Een zelfgeschreven alfabet op papier werkte niet, omdat Hunter gewend is aan een toetsenbordindeling. Hij tekende daarom zelf een toetsenbord om zijn bestelling door te geven. Dit...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/moeder-tatoeeert-toetsenbord-op-arm-voor-zoon-hunter-1796084399068uc0duddg1.html"
+    },
+    {
+     "id": "1796084295615du13c3zig",
+     "titel": "Vonneguts envelopverhaal blijft actueel",
+     "teaser": "In een interview uit 2005 met PBS vertelde schrijver Kurt Vonnegut over zijn gewoonte om één envelop tegelijk te kopen, in plaats van honderd online te bestellen zoals zijn vrouw voorstelde. Hij deed dit bewust, omdat het boodschappen doen hem de kans gaf mensen te ontmoeten, een brandweerwagen voorbij te zien komen en een praatje te maken over een hond....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/vonneguts-envelopverhaal-blijft-actueel-1796084295615du13c3zig.html"
+    },
     {
      "id": "1795997961338djysr9dk2",
      "titel": "Nanorobots brengen medicijnen door bloed-hersenbarrière",
@@ -20,30 +44,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/banana-man-zorgt-voor-glimlachen-in-linton-17959547043037d89u3q4x.html"
-    },
-    {
-     "id": "1795911509143vgu8cywps",
-     "titel": "Internet steunt 6-jarige Edie na kritiek op schilderij",
-     "teaser": "Een moeder deelde op Twitter het schilderij van haar 6-jarige dochter Edie, nadat een kunstdocent haar had verteld dat ze het 'fout' had gedaan. Gemma Leighton, Edie's moeder, schreef dat je kunst niet fout kunt doen en dat haar dochter overstuur was, omdat kunst haar favoriete bezigheid is. Het internet reageerde massaal met steun. Mensen deelden eigen ervaringen met kritiek...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/internet-steunt-6-jarige-edie-na-kritiek-op-schilderij-1795911509143vgu8cywps.html"
-    },
-    {
-     "id": "1795868290147kmi5ltr8n",
-     "titel": "Kleurrijk wegasfalt maakt verkeer veiliger",
-     "teaser": "Nieuwe studies naar Amerikaanse kruispunten tonen aan dat kleurrijke wegkunst, gecombineerd met andere veiligheidsmaatregelen, automobilisten veiliger laat rijden. Zo zorgden kleurrijke zebrapaden en fietsstroken voor 32% minder auto-ongelukken en 52% minder ongevallen waarbij voetgangers en fietsers betrokken waren. Een van de studies vond daarnaast iets opvallends over het rijgedrag van automobilisten.",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/kleurrijk-wegasfalt-maakt-verkeer-veiliger-1795868290147kmi5ltr8n.html"
-    },
-    {
-     "id": "1795997984607y6nhy84yy",
-     "titel": "Freddie Mercury-soundalike Marc Martel laat 10.000 fans samen Queen zingen",
-     "teaser": "Tijdens een concert in Santiago, Chili, in 2022 begon Marc Martel - bekend om zijn frappante gelijkenis met Freddie Mercury's stem - aan de piano-intro van Queens ballad 'Love of My Life'. Zodra hij begon te zingen, vielen 10.000 fans spontaan in en zongen het nummer samen met hem. Het moment werd gefilmd en ging viraal, met fans die vol...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/freddie-mercury-soundalike-marc-martel-laat-10-000-fans-samen-queen-zingen-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
@@ -53,18 +53,35 @@
      "categorie": null,
      "dag": "2026-11-29",
      "url": "https://brightnews.online/articles/nl/kleine-gebaren-die-mensen-dichter-bij-elkaar-brengen-dg-20261129-dag.html"
-    },
-    {
-     "id": "dg-20261128-dag",
-     "titel": "Kleur op straat en herkenning in muziek",
-     "categorie": null,
-     "dag": "2026-11-28",
-     "url": "https://brightnews.online/articles/nl/kleur-op-straat-en-herkenning-in-muziek-dg-20261128-dag.html"
     }
    ]
   },
   "en": {
    "top": [
+    {
+     "id": "1796084445127od9hdmtpx",
+     "titel": "Mexico recognizes animals as sentient beings in new law",
+     "teaser": "The Mexican parliament unanimously passed the General Law on Animal Welfare, Care and Protection on November 18, marking the country's first nationwide animal welfare legislation. The law recognizes animals as sentient beings and establishes a national care standard based on five domains: nutrition, environment, health, behavior, and mental wellbeing. Penalties for animal abuse will increase to 234,620 pesos (over 13,000...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/mexico-recognizes-animals-as-sentient-beings-in-new-law-1796084445127od9hdmtpx.html"
+    },
+    {
+     "id": "1796084399068uc0duddg1",
+     "titel": "Mother gets keyboard tattooed on arm for son Hunter",
+     "teaser": "Jessica Fletcher had a keyboard tattooed on her forearm so her non-speaking autistic son Hunter could always communicate with her. During a dinner outing, Hunter's electronic communication device stopped working, leaving him unable to order. A handwritten alphabet on paper didn't work because Hunter was accustomed to a keyboard layout. He drew a keyboard himself to place his order. This...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/mother-gets-keyboard-tattooed-on-arm-for-son-hunter-1796084399068uc0duddg1.html"
+    },
+    {
+     "id": "1796084295615du13c3zig",
+     "titel": "Vonnegut's envelope story remains relevant",
+     "teaser": "In a 2005 interview with PBS, writer Kurt Vonnegut spoke about his habit of buying one envelope at a time, rather than ordering a hundred online as his wife suggested. He did this deliberately, because shopping gave him the chance to meet people, see a fire truck pass by, and chat about a dog. Vonnegut, who had experienced both wealth...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/vonnegut-s-envelope-story-remains-relevant-1796084295615du13c3zig.html"
+    },
     {
      "id": "1795997961338djysr9dk2",
      "titel": "Nanorobots deliver medicine across blood-brain barrier",
@@ -80,30 +97,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/banana-man-brings-smiles-to-linton-17959547043037d89u3q4x.html"
-    },
-    {
-     "id": "1795911509143vgu8cywps",
-     "titel": "Internet supports 6-year-old Edie after painting criticism",
-     "teaser": "A mother shared her 6-year-old daughter Edie's painting on Twitter after an art teacher told her she had done it 'wrong'. Gemma Leighton, Edie's mother, wrote that you cannot do art wrong and that her daughter was upset because art is her favourite activity. The internet responded with massive support. People shared their own experiences with criticism as children, and...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/internet-supports-6-year-old-edie-after-painting-criticism-1795911509143vgu8cywps.html"
-    },
-    {
-     "id": "1795868290147kmi5ltr8n",
-     "titel": "Colorful road asphalt makes traffic safer",
-     "teaser": "New studies of American intersections show that colorful road art, combined with other safety measures, helps motorists drive more safely. Colorful crosswalks and bike lanes resulted in 32% fewer car accidents and 52% fewer accidents involving pedestrians and cyclists. One of the studies also found something striking about driver behavior.",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/colorful-road-asphalt-makes-traffic-safer-1795868290147kmi5ltr8n.html"
-    },
-    {
-     "id": "1795997984607y6nhy84yy",
-     "titel": "Freddie Mercury soundalike Marc Martel gets 10,000 fans singing Queen together",
-     "teaser": "During a concert in Santiago, Chile, in 2022, Marc Martel — known for his striking resemblance to Freddie Mercury's voice — began the piano intro of Queen's ballad 'Love of My Life'. As soon as he started singing, 10,000 fans spontaneously joined in and sang the song with him. The moment was filmed and went viral, with fans praising how...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/freddie-mercury-soundalike-marc-martel-gets-10-000-fans-singing-queen-together-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
@@ -113,18 +106,35 @@
      "categorie": null,
      "dag": "2026-11-29",
      "url": "https://brightnews.online/articles/en/small-gestures-that-bring-people-closer-together-dg-20261129-dag.html"
-    },
-    {
-     "id": "dg-20261128-dag",
-     "titel": "Color on the street and recognition in music",
-     "categorie": null,
-     "dag": "2026-11-28",
-     "url": "https://brightnews.online/articles/en/color-on-the-street-and-recognition-in-music-dg-20261128-dag.html"
     }
    ]
   },
   "de": {
    "top": [
+    {
+     "id": "1796084445127od9hdmtpx",
+     "titel": "Mexiko erkennt Tiere als empfindungsfähige Wesen in neuem Gesetz",
+     "teaser": "Das mexikanische Parlament hat am 18. November einstimmig das General Law on Animal Welfare, Care and Protection verabschiedet – das erste nationale Tierschutzgesetz des Landes. Das Gesetz erkennt Tiere als empfindungsfähige Wesen an und führt einen nationalen Pflegestandard auf Grundlage von fünf Bereichen ein: Ernährung, Umgebung, Gesundheit, Verhalten und psychisches Wohlbefinden. Die Strafen für Tierquälerei werden auf 234.620 Pesos (über...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/mexiko-erkennt-tiere-als-empfindungsfahige-wesen-in-neuem-gesetz-1796084445127od9hdmtpx.html"
+    },
+    {
+     "id": "1796084399068uc0duddg1",
+     "titel": "Mutter tätowiert Tastatur auf Arm für Sohn Hunter",
+     "teaser": "Jessica Fletcher ließ sich eine Tastatur auf ihren Unterarm tätowieren, damit ihr nicht sprechender autistischer Sohn Hunter immer mit ihr kommunizieren kann. Bei einem Restaurantbesuch fiel Hunters elektronisches Kommunikationsgerät aus, weshalb er nicht bestellen konnte. Ein selbst geschriebenes Alphabet auf Papier funktionierte nicht, da Hunter an ein Tastaturlayout gewöhnt ist. Er zeichnete daher selbst eine Tastatur, um seine Bestellung durchzugeben....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/mutter-tatowiert-tastatur-auf-arm-fur-sohn-hunter-1796084399068uc0duddg1.html"
+    },
+    {
+     "id": "1796084295615du13c3zig",
+     "titel": "Vonneguts Umschlaggeschichte bleibt aktuell",
+     "teaser": "In einem Interview von 2005 mit PBS erzählte Schriftsteller Kurt Vonnegut von seiner Gewohnheit, jeweils einen Umschlag auf einmal zu kaufen, statt hundert online zu bestellen, wie seine Frau vorgeschlagen hatte. Er tat dies bewusst, weil das Einkaufen ihm die Chance gab, Menschen zu treffen, ein Feuerwehrauto vorbeizufahren zu sehen und ein Schwätzchen über einen Hund zu halten. Vonnegut, der...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/vonneguts-umschlaggeschichte-bleibt-aktuell-1796084295615du13c3zig.html"
+    },
     {
      "id": "1795997961338djysr9dk2",
      "titel": "Nanoroboter bringen Medikamente durch die Blut-Hirn-Schranke",
@@ -140,30 +150,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/banana-man-sorgt-fur-lacheln-in-linton-17959547043037d89u3q4x.html"
-    },
-    {
-     "id": "1795911509143vgu8cywps",
-     "titel": "Internet unterstützt 6-jährige Edie nach Kritik an Gemälde",
-     "teaser": "Eine Mutter teilte auf Twitter das Gemälde ihrer 6-jährigen Tochter Edie, nachdem eine Kunstlehrerin ihr gesagt hatte, dass sie es „falsch\" gemacht habe. Gemma Leighton, Edies Mutter, schrieb, dass man Kunst nicht falsch machen kann, und dass ihre Tochter verärgert sei, da Kunst ihre liebste Beschäftigung ist. Das Internet reagierte massiv mit Unterstützung. Menschen teilten eigene Erfahrungen mit Kritik in...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/internet-unterstutzt-6-jahrige-edie-nach-kritik-an-gemalde-1795911509143vgu8cywps.html"
-    },
-    {
-     "id": "1795868290147kmi5ltr8n",
-     "titel": "Farbiges Straßenasphalt macht Verkehr sicherer",
-     "teaser": "Neue Studien zu amerikanischen Kreuzungen zeigen, dass farbige Straßenkunst in Kombination mit anderen Sicherheitsmaßnahmen Autofahrer sicherer fahren lässt. So sorgten farbige Zebrastreifen und Fahrradspuren für 32% weniger Autounfälle und 52% weniger Unfälle mit Fußgängern und Radfahrern. Eine der Studien fand darüber hinaus etwas Auffälliges über das Fahrverhalten von Autofahrern.",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/farbiges-stra-enasphalt-macht-verkehr-sicherer-1795868290147kmi5ltr8n.html"
-    },
-    {
-     "id": "1795997984607y6nhy84yy",
-     "titel": "Freddie-Mercury-Imitator Marc Martel lässt 10.000 Fans gemeinsam Queen singen",
-     "teaser": "Bei einem Konzert in Santiago, Chile, im Jahr 2022 begann Marc Martel – bekannt für seine verblüffende Ähnlichkeit mit Freddie Mercurys Stimme – mit der Klavier-Intro von Queens Ballade „Love of My Life\". Sobald er zu singen anfing, fielen 10.000 Fans spontan ein und sangen das Lied gemeinsam mit ihm. Der Moment wurde gefilmt und ging viral, wobei Fans begeistert...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/freddie-mercury-imitator-marc-martel-lasst-10-000-fans-gemeinsam-queen-singen-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
@@ -173,18 +159,35 @@
      "categorie": null,
      "dag": "2026-11-29",
      "url": "https://brightnews.online/articles/de/kleine-gesten-die-menschen-naher-zusammenbringen-dg-20261129-dag.html"
-    },
-    {
-     "id": "dg-20261128-dag",
-     "titel": "Farbe auf der Straße und Wiederkennung in der Musik",
-     "categorie": null,
-     "dag": "2026-11-28",
-     "url": "https://brightnews.online/articles/de/farbe-auf-der-stra-e-und-wiederkennung-in-der-musik-dg-20261128-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
+    {
+     "id": "1796084445127od9hdmtpx",
+     "titel": "Le Mexique reconnaît les animaux comme des êtres sensibles dans une nouvelle loi",
+     "teaser": "Le parlement mexicain a adopté à l'unanimité le 18 novembre la General Law on Animal Welfare, Care and Protection, première loi nationale sur le bien-être animal du pays. La loi reconnaît les animaux comme des êtres sensibles et établit une norme de soins nationale basée sur cinq domaines : l'alimentation, l'environnement, la santé, le comportement et le bien-être mental. Les...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/le-mexique-reconnait-les-animaux-comme-des-etres-sensibles-dans-une-nouvelle-loi-1796084445127od9hdmtpx.html"
+    },
+    {
+     "id": "1796084399068uc0duddg1",
+     "titel": "Une mère se fait tatouer un clavier sur le bras pour son fils Hunter",
+     "teaser": "Jessica Fletcher s'est fait tatouer un clavier sur l'avant-bras pour que son fils autiste non-verbal Hunter puisse toujours communiquer avec elle. Lors d'un dîner au restaurant, l'appareil de communication électronique de Hunter a cessé de fonctionner, l'empêchant de commander. Un alphabet écrit à la main sur papier n'a pas fonctionné, car Hunter est habitué à une disposition de clavier. Il...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/une-mere-se-fait-tatouer-un-clavier-sur-le-bras-pour-son-fils-hunter-1796084399068uc0duddg1.html"
+    },
+    {
+     "id": "1796084295615du13c3zig",
+     "titel": "L'histoire d'enveloppe de Vonnegut reste d'actualité",
+     "teaser": "Dans une interview de 2005 avec PBS, l'écrivain Kurt Vonnegut a parlé de son habitude d'acheter une seule enveloppe à la fois, au lieu de commander cent enveloppes en ligne comme sa femme le lui suggérait. Il le faisait délibérément, car faire les courses lui donnait la chance de rencontrer des gens, de voir passer un camion de pompiers et...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/l-histoire-d-enveloppe-de-vonnegut-reste-d-actualite-1796084295615du13c3zig.html"
+    },
     {
      "id": "1795997961338djysr9dk2",
      "titel": "Des nanorobots acheminent des médicaments à travers la barrière hémato-encéphalique",
@@ -200,30 +203,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/banana-man-fait-sourire-les-habitants-de-linton-17959547043037d89u3q4x.html"
-    },
-    {
-     "id": "1795911509143vgu8cywps",
-     "titel": "Internet soutient Edie, 6 ans, après les critiques sur son tableau",
-     "teaser": "Une mère a partagé sur Twitter le tableau de sa fille de 6 ans, Edie, après qu'une professeure d'art lui ait dit qu'elle l'avait « mal fait ». Gemma Leighton, la mère d'Edie, a écrit qu'on ne peut pas se tromper en art et que sa fille était bouleversée, car l'art est son activité préférée. Internet a réagi massivement avec...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/internet-soutient-edie-6-ans-apres-les-critiques-sur-son-tableau-1795911509143vgu8cywps.html"
-    },
-    {
-     "id": "1795868290147kmi5ltr8n",
-     "titel": "L'asphalte coloré rend la circulation plus sûre",
-     "teaser": "De nouvelles études menées sur des carrefours américains montrent que l'art routier coloré, combiné à d'autres mesures de sécurité, permet aux automobilistes de circuler plus en sécurité. Ainsi, les passages pour piétons colorés et les pistes cyclables colorées ont entraîné une réduction de 32 % des accidents automobiles et de 52 % des accidents impliquant des piétons et des cyclistes....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/l-asphalte-colore-rend-la-circulation-plus-sure-1795868290147kmi5ltr8n.html"
-    },
-    {
-     "id": "1795997984607y6nhy84yy",
-     "titel": "Marc Martel, sosie de Freddie Mercury, fait chanter 10 000 fans avec Queen",
-     "teaser": "Lors d'un concert à Santiago, au Chili, en 2022, Marc Martel — connu pour sa ressemblance frappante avec la voix de Freddie Mercury — a commencé l'introduction au piano de la ballade de Queen « Love of My Life ». Dès qu'il a commencé à chanter, 10 000 fans se sont spontanément joints à lui et ont chanté le morceau...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/marc-martel-sosie-de-freddie-mercury-fait-chanter-10-000-fans-avec-queen-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
@@ -233,18 +212,35 @@
      "categorie": null,
      "dag": "2026-11-29",
      "url": "https://brightnews.online/articles/fr/les-petits-gestes-qui-rapprochent-les-gens-dg-20261129-dag.html"
-    },
-    {
-     "id": "dg-20261128-dag",
-     "titel": "De la couleur dans la rue et la reconnaissance en musique",
-     "categorie": null,
-     "dag": "2026-11-28",
-     "url": "https://brightnews.online/articles/fr/de-la-couleur-dans-la-rue-et-la-reconnaissance-en-musique-dg-20261128-dag.html"
     }
    ]
   },
   "es": {
    "top": [
+    {
+     "id": "1796084445127od9hdmtpx",
+     "titel": "México reconoce a los animales como seres sintientes en nueva ley",
+     "teaser": "El parlamento mexicano aprobó por unanimidad el 18 de noviembre la General Law on Animal Welfare, Care and Protection, la primera ley nacional de bienestar animal del país. La ley reconoce a los animales como seres sintientes y establece un estándar nacional de cuidado basado en cinco ámbitos: alimentación, entorno, salud, comportamiento y bienestar mental. Las sanciones por maltrato animal...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/mexico-reconoce-a-los-animales-como-seres-sintientes-en-nueva-ley-1796084445127od9hdmtpx.html"
+    },
+    {
+     "id": "1796084399068uc0duddg1",
+     "titel": "Madre se tatúa un teclado en el brazo para su hijo Hunter",
+     "teaser": "Jessica Fletcher se tatuó un teclado en el antebrazo para que su hijo autista no verbal Hunter pudiera comunicarse con ella en todo momento. Durante una cena, el dispositivo de comunicación electrónico de Hunter se averió, impidiéndole hacer su pedido. Un alfabeto escrito a mano en papel no funcionó, ya que Hunter estaba acostumbrado a la disposición de un teclado....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/madre-se-tatua-un-teclado-en-el-brazo-para-su-hijo-hunter-1796084399068uc0duddg1.html"
+    },
+    {
+     "id": "1796084295615du13c3zig",
+     "titel": "El relato de la carta de Vonnegut sigue siendo actual",
+     "teaser": "En una entrevista de 2005 con PBS, el escritor Kurt Vonnegut habló sobre su costumbre de comprar un sobre a la vez, en lugar de pedir cien en línea como su esposa le sugería. Lo hacía deliberadamente, porque ir de compras le daba la oportunidad de conocer gente, ver pasar una ambulancia de bomberos y charlar sobre un perro. Vonnegut,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/el-relato-de-la-carta-de-vonnegut-sigue-siendo-actual-1796084295615du13c3zig.html"
+    },
     {
      "id": "1795997961338djysr9dk2",
      "titel": "Nanorrobots transportan medicinas a través de la barrera hematoencefálica",
@@ -260,30 +256,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/banana-man-trae-sonrisas-a-linton-17959547043037d89u3q4x.html"
-    },
-    {
-     "id": "1795911509143vgu8cywps",
-     "titel": "Internet apoya a Edie, de 6 años, tras crítica sobre su cuadro",
-     "teaser": "Una madre compartió en Twitter el cuadro de su hija de 6 años, Edie, después de que una profesora de arte le dijera que lo había hecho «mal». Gemma Leighton, madre de Edie, escribió que el arte no puede estar mal hecho y que su hija estaba disgustada, porque el arte es su actividad favorita. Internet respondió masivamente con apoyo....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/internet-apoya-a-edie-de-6-anos-tras-critica-sobre-su-cuadro-1795911509143vgu8cywps.html"
-    },
-    {
-     "id": "1795868290147kmi5ltr8n",
-     "titel": "El asfalto colorido hace el tráfico más seguro",
-     "teaser": "Nuevos estudios sobre cruces estadounidenses demuestran que el arte vial colorido, combinado con otras medidas de seguridad, permite que los automovilistas conduzcan de manera más segura. Los pasos de peatones y carriles para bicicletas coloridos redujeron los accidentes automovilísticos en un 32% y los accidentes que involucraban a peatones y ciclistas en un 52%. Uno de los estudios encontró además...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/el-asfalto-colorido-hace-el-trafico-mas-seguro-1795868290147kmi5ltr8n.html"
-    },
-    {
-     "id": "1795997984607y6nhy84yy",
-     "titel": "Marc Martel, imitador de Freddie Mercury, hace cantar a 10.000 fans con Queen",
-     "teaser": "Durante un concierto en Santiago, Chile, en 2022, Marc Martel —conocido por su sorprendente similitud con la voz de Freddie Mercury— comenzó la introducción al piano del tema «Love of My Life» de Queen. Apenas empezó a cantar, 10.000 fans se unieron espontáneamente y cantaron la canción junto a él. El momento fue grabado y se hizo viral, con admiradores...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/marc-martel-imitador-de-freddie-mercury-hace-cantar-a-10-000-fans-con-queen-1795997984607y6nhy84yy.html"
     }
    ],
    "dagoverzichten": [
@@ -293,13 +265,6 @@
      "categorie": null,
      "dag": "2026-11-29",
      "url": "https://brightnews.online/articles/es/los-pequenos-gestos-que-acercan-a-las-personas-dg-20261129-dag.html"
-    },
-    {
-     "id": "dg-20261128-dag",
-     "titel": "Color en la calle y reconocimiento en la música",
-     "categorie": null,
-     "dag": "2026-11-28",
-     "url": "https://brightnews.online/articles/es/color-en-la-calle-y-reconocimiento-en-la-musica-dg-20261128-dag.html"
     }
    ]
   }
