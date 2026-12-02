@@ -568,3 +568,10 @@ Verder loopt de tekst natuurlijk en dekt de kop het verhaal.
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands nauwkeurig, eigennamen en plaatsnaam blijven staan, er zijn geen toegevoegde feiten, en de tekst loopt natuurlijk.
+
+### 2026-12-03, Spaans
+
+**Artikel:** Donald (80) aprende a tocar guitarra y ahora canta para su familia
+**Oordeel:** niets aangetroffen.
+
+De titel gebruikt correct gewone zinsstijl, namen en gezinsrelatie (dochter Emma) komen overeen met het Nederlands, en er zijn geen toegevoegde feiten te zien in het vergelijkbare deel van de tekst. De zin loopt natuurlijk door.

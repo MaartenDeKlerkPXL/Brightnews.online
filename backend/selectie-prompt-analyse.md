@@ -1997,3 +1997,17 @@ Niet bright-waardig: 2. Twijfel: 2.
 - **Waarom ik twijfel:** De kernregel zegt dat redding of overstijging van het nare de doorslag geeft, en hier is dat eerder een viering van een leven dan het sterven zelf dat centraal staat. Maar de dood is wel nadrukkelijk aanwezig in zowel titel als slot van de samenvatting, wat het dichter bij "verlies als kern" brengt dan bij de ijkvoorbeelden van redding/transformatie. Ik zou hem laten staan vanwege het ontroerende, overstijgende moment, maar met twijfel; oordeel van Erik gewenst.
 
 Verder was er geen patroon van herhaalde fouten te zien: de twee afgekeurde artikelen komen van verschillende bronnen en hebben elk een andere reden (gebrek aan actualiteit/inhoud versus te lage relevantie), geen signaal dat op een specifieke bron of categorie wijst.
+
+### 2026-12-03, 00:48 Europe/Amsterdam
+
+Beoordeeld: 15 artikelen, gepubliceerd tussen 2026-12-02 00:18 en 2026-12-02 12:19.
+Niet bright-waardig: 0. Twijfel: 1.
+
+#### Twijfelgeval: Songs in the Key of Life viert vijftig jaar hoop en soul
+- **Gepubliceerd:** 2026-12-02 12:19 · Lifestyle · BBC.com/culture
+- **Waar het over gaat:** Een cultuurartikel over het vijftigjarig jubileum van Stevie Wonders dubbelalbum Songs in the Key of Life, met veel aandacht voor de politiek-maatschappelijke context van 1976 (Watergate, Vietnam, sociale onrechtvaardigheid) waartegen het album ontstond.
+- **Waarom ik twijfel:** Het stuk is warm geschreven en gaat over hoop en soul, maar het is in de kern een muziekhistorische terugblik/recensie, geen actueel goednieuwsverhaal met een concrete gebeurtenis, redding of doorbraak. De relevantie leunt sterk op nostalgie en de politieke context van destijds, wat het dichter bij cultuurjournalistiek dan bij BrightNews-materiaal brengt. Ik zou het er voorlopig bij laten staan, met oordeel van Erik gewenst of jubileum-cultuurstukken over dit soort retrospectie passen binnen de selectie.
+
+Alle overige veertien artikelen voldoen aan de maatstaf: persoonlijke, hoopvolle of maatschappelijk relevante verhalen zonder productpromotie, verzameleditie-kenmerken, listicle-opbouw of politieke lading, en waar misdaad of verlies de aanleiding is (de sleeptruck van de overleden opa, de hiv-prik, de financiële nood van Donna Gingrich) ligt de kern steeds bij herstel, hulp of gemeenschapszin, dus terecht doorgelaten volgens de kernregel.
+
+**Patroon:** De artikelen "Veteraan geeft kleinzoon de sleepwagen van zijn overleden opa cadeau" (GoodNewsNetwork.org) en "Verkoper geeft man sleeptruck van overleden opa terug" (Upworthy.com) beschrijven dezelfde gebeurtenis rond Cole Schmidt en Rob Allor, vrijwel gelijktijdig gepubliceerd door twee verschillende bronnen. Inhoudelijk deugen beide artikelen, maar het is het vermelden waard dat dezelfde menselijke verhalen via meerdere bronnen dubbel binnenkomen — geen afkeurreden, maar wel iets om in de gaten te houden voor mogelijke dubbele publicatie op de site zelf.
