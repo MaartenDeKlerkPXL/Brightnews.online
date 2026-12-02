@@ -1,10 +1,34 @@
 {
- "gegenereerd": "2026-12-02T00:21:48.889Z",
+ "gegenereerd": "2026-12-02T11:25:48.139Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "179621064809823mc4zlnd",
+     "titel": "Hiv-preventieprik voor 40 dollar bereikt Afrika",
+     "teaser": "Een hiv-preventieprik die in de Verenigde Staten ongeveer 28.000 dollar per jaar kost, is nu voor zo'n 40 dollar beschikbaar in Afrika. De eerste wereldwijde levering van het generieke middel lenacapavir kwam woensdag aan in Zambia, meldt het Global Fund. Uganda krijgt de eerste voorraad binnen enkele dagen en Zimbabwe begin volgend jaar. Het middel wordt twee keer per jaar...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/nl/hiv-preventieprik-voor-40-dollar-bereikt-afrika-179621064809823mc4zlnd.html"
+    },
+    {
+     "id": "17962107144519ot4enrum",
+     "titel": "Verloren opname van Johnny Cash brengt vader en zoon opnieuw samen",
+     "teaser": "In 1993 speelde John Carter Cash gitaar tijdens studiosessies met zijn vader Johnny Cash, destijds tussen twee platenlabels in. De tapes raakten zoek en werden pas rond 2020 teruggevonden, bijna dertig jaar later. John Carter besloot samen met geluidstechnicus David Ferguson de opnames nieuw leven in te blazen: ze behielden alleen Johnny's originele gitaar en zang, en bouwden de rest...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/verloren-opname-van-johnny-cash-brengt-vader-en-zoon-opnieuw-samen-17962107144519ot4enrum.html"
+    },
+    {
+     "id": "1796210591132ck3gop4pj",
+     "titel": "Target laat werknemers 1 miljoen dollar aan goede doelen schenken",
+     "teaser": "Met Giving Tuesday eert Target 100 medewerkers voor hun vrijwilligerswerk door hen samen 1 miljoen dollar aan giften te laten toewijzen aan zelfgekozen goede doelen. Elf van hen, die elk minstens 50 uur vrijwilligerswerk verrichtten, mochten een gift van 15.000 dollar toekennen. Zo koos Kerry Stroh uit Minnesota voor Every Meal, dat kinderen in voedselarmoede helpt, en Dennis Olney uit...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/target-laat-werknemers-1-miljoen-dollar-aan-goede-doelen-schenken-1796210591132ck3gop4pj.html"
+    },
     {
      "id": "1796170851576iea44tk3b",
      "titel": "Hologrammen bewaren taal van Na-Cho Nyäk Dun",
@@ -20,30 +44,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/youtubers-mrbeast-en-rober-halen-41-7-miljoen-dollar-op-voor-schoon-water-1796170826969iflvzrwzp.html"
-    },
-    {
-     "id": "1796170803059ig3c2oept",
-     "titel": "Eeuwenoude eik in Saint-Maur-des-Fossés wint rechtszaak van bouwproject",
-     "teaser": "Een 400 jaar oude eik in Saint-Maur-des-Fossés heeft een belangrijke overwinning behaald bij de bestuursrechter. De rechtbank van Melun heeft in oktober 2026 in kort geding de vergunning voor een omstreden bouwproject geschorst. De eik, gelegen aan de Avenue du Général-Leclerc, is 20 meter hoog en heeft een stam met een omtrek van ruim 5 meter. Het geplande woningbouwproject van...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/eeuwenoude-eik-in-saint-maur-des-fosses-wint-rechtszaak-van-bouwproject-1796170803059ig3c2oept.html"
-    },
-    {
-     "id": "17961707516680gj2hjtrk",
-     "titel": "Cracker Barrel-gastvrouw Donna Gingrich krijgt 387.000 dollar van onbekende",
-     "teaser": "Reina Mendez zag hoe de 79-jarige Cracker Barrel-gastvrouw Donna Gingrich met een stok liep en moeite had om rechtop te staan. Gingrich werkt sinds de opening in 2015 bij het restaurant in Mount Airy, North Carolina, als alleenstaande moeder van een geadopteerde zoon met een beperking. Ze kampt al twee jaar met beknelde zenuwen in haar nek en financiële problemen....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/cracker-barrel-gastvrouw-donna-gingrich-krijgt-387-000-dollar-van-onbekende-17961707516680gj2hjtrk.html"
-    },
-    {
-     "id": "1796170728009jn23bksup",
-     "titel": "Echtpaar Peterson verruilt pensioen voor wereldreis",
-     "teaser": "Shelly en Shayne Peterson stopten op hun 53e en 56e met werken en kochten enkele reistickets naar Bali. Het Gen X-echtpaar uit Arizona verkocht hun huis, auto's, meubels en hun fysiotherapiepraktijk om fulltime te gaan reizen. Shelly's beslissing werd beïnvloed door het overlijden van haar moeder aan kanker, kort voor haar pensioen, en een eigen gezondheidsschrik op haar 51e. Inmiddels...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/echtpaar-peterson-verruilt-pensioen-voor-wereldreis-1796170728009jn23bksup.html"
     }
    ],
    "dagoverzichten": [
@@ -66,6 +66,30 @@
   "en": {
    "top": [
     {
+     "id": "179621064809823mc4zlnd",
+     "titel": "HIV prevention shot reaches Africa for $40",
+     "teaser": "An HIV prevention shot that costs approximately $28,000 per year in the United States is now available for around $40 in Africa. The first global shipment of the generic drug lenacapavir arrived in Zambia on Wednesday, according to the Global Fund. Uganda will receive its first supply within days, and Zimbabwe early next year. The drug is administered twice a...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/en/hiv-prevention-shot-reaches-africa-for-40-179621064809823mc4zlnd.html"
+    },
+    {
+     "id": "17962107144519ot4enrum",
+     "titel": "Lost Johnny Cash recording reunites father and son",
+     "teaser": "In 1993, John Carter Cash played guitar during studio sessions with his father Johnny Cash, who was between record labels at the time. The tapes went missing and were only rediscovered around 2020, nearly thirty years later. John Carter decided to work with sound engineer David Ferguson to breathe new life into the recordings: they kept only Johnny's original guitar...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/lost-johnny-cash-recording-reunites-father-and-son-17962107144519ot4enrum.html"
+    },
+    {
+     "id": "1796210591132ck3gop4pj",
+     "titel": "Target lets employees donate 1 million dollars to charities",
+     "teaser": "For Giving Tuesday, Target honors 100 employees for their volunteer work by allowing them to collectively allocate 1 million dollars in donations to charities of their choice. Eleven of them, who each completed at least 50 hours of volunteer work, were able to award 15,000 dollars each. Kerry Stroh from Minnesota chose Every Meal, which helps children facing food insecurity,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/target-lets-employees-donate-1-million-dollars-to-charities-1796210591132ck3gop4pj.html"
+    },
+    {
      "id": "1796170851576iea44tk3b",
      "titel": "Holograms preserve language of Na-Cho Nyäk Dun",
      "teaser": "The First Nation of Na-Cho Nyäk Dun is partnering with Carleton University in Ottawa to preserve the stories and language of their elders using lifelike holograms. In the remote village of Mayo, Yukon, fewer than 500 people live, with only 12 still speaking Northern Tutchone — all of them elders. Professor Ali Arya demonstrated how 78-year-old Walter Peter shares his...",
@@ -80,30 +104,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/youtubers-mrbeast-and-rober-raise-41-7-million-for-clean-water-1796170826969iflvzrwzp.html"
-    },
-    {
-     "id": "1796170803059ig3c2oept",
-     "titel": "Centuries-old oak in Saint-Maur-des-Fossés wins legal battle against development project",
-     "teaser": "A 400-year-old oak tree in Saint-Maur-des-Fossés has achieved a significant victory before the administrative court. The Melun court suspended the permit for a controversial construction project in emergency proceedings in October 2026. The oak, located on Avenue du Général-Leclerc, stands 20 meters tall and has a trunk with a circumference of over 5 meters. According to environmental organizations, including Dejaneat...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/centuries-old-oak-in-saint-maur-des-fosses-wins-legal-battle-against-development-1796170803059ig3c2oept.html"
-    },
-    {
-     "id": "17961707516680gj2hjtrk",
-     "titel": "Cracker Barrel hostess Donna Gingrich receives $387,000 from stranger",
-     "teaser": "Reina Mendez watched as 79-year-old Cracker Barrel hostess Donna Gingrich walked with a cane and struggled to stand upright. Gingrich has worked at the restaurant in Mount Airy, North Carolina, since its opening in 2015, raising an adopted son with a disability as a single mother. She has been dealing with pinched nerves in her neck and financial hardship for...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/cracker-barrel-hostess-donna-gingrich-receives-387-000-from-stranger-17961707516680gj2hjtrk.html"
-    },
-    {
-     "id": "1796170728009jn23bksup",
-     "titel": "Couple Peterson trades retirement for world travel",
-     "teaser": "Shelly and Shayne Peterson stopped working at ages 53 and 56 and bought tickets to Bali. The Gen X couple from Arizona sold their house, cars, furniture and their physical therapy practice to travel full-time. Shelly's decision was influenced by her mother's death from cancer, shortly before her retirement, and a health scare of her own at age 51. They...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/couple-peterson-trades-retirement-for-world-travel-1796170728009jn23bksup.html"
     }
    ],
    "dagoverzichten": [
@@ -126,6 +126,30 @@
   "de": {
    "top": [
     {
+     "id": "179621064809823mc4zlnd",
+     "titel": "Hiv-Präventionsspritze für 40 Dollar erreicht Afrika",
+     "teaser": "Eine Hiv-Präventionsspritze, die in den Vereinigten Staaten etwa 28.000 Dollar pro Jahr kostet, ist nun für rund 40 Dollar in Afrika erhältlich. Die erste weltweite Lieferung des Generikums lenacapavir kam am Mittwoch in Sambia an, wie das Global Fund mitteilte. Uganda erhält die erste Charge in wenigen Tagen, Simbabwe Anfang nächsten Jahres. Das Mittel wird zweimal pro Jahr verabreicht und...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/de/hiv-praventionsspritze-fur-40-dollar-erreicht-afrika-179621064809823mc4zlnd.html"
+    },
+    {
+     "id": "17962107144519ot4enrum",
+     "titel": "Verschollene Johnny-Cash-Aufnahme bringt Vater und Sohn wieder zusammen",
+     "teaser": "1993 spielte John Carter Cash Gitarre während Studiosessions mit seinem Vater Johnny Cash, der sich damals zwischen zwei Plattenlabeln befand. Die Bänder gingen verloren und wurden erst um 2020 wiedergefunden, fast dreißig Jahre später. John Carter beschloss zusammen mit Toningenieur David Ferguson, die Aufnahmen neues Leben einzuhauchen: Sie behielten nur Johnnys originale Gitarre und Gesang bei und bauten den Rest...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/verschollene-johnny-cash-aufnahme-bringt-vater-und-sohn-wieder-zusammen-17962107144519ot4enrum.html"
+    },
+    {
+     "id": "1796210591132ck3gop4pj",
+     "titel": "Target lässt Mitarbeiter 1 Million Dollar an Wohltätigkeitsorganisationen spenden",
+     "teaser": "Zum Giving Tuesday ehrt Target 100 Mitarbeiter für ihr Freiwilligenarbeit, indem sie zusammen 1 Million Dollar an selbstgewählte Wohltätigkeitsorganisationen verteilen dürfen. Elf von ihnen, die jeweils mindestens 50 Stunden Freiwilligenarbeit geleistet haben, durften eine Spende von 15.000 Dollar zuweisen. So wählte Kerry Stroh aus Minnesota Every Meal, das Kindern in Lebensmittelarmut hilft, und Dennis Olney aus Arizona das Tierheim Chance...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/target-lasst-mitarbeiter-1-million-dollar-an-wohltatigkeitsorganisationen-spende-1796210591132ck3gop4pj.html"
+    },
+    {
      "id": "1796170851576iea44tk3b",
      "titel": "Hologramme bewahren Sprache der Na-Cho Nyäk Dun",
      "teaser": "Die First Nation der Na-Cho Nyäk Dun arbeitet mit der Carleton University in Ottawa zusammen, um die Geschichten und Sprache ihrer Ältesten mithilfe lebensechter Hologramme zu bewahren. Im abgelegenen Dorf Mayo, Yukon, leben weniger als 500 Menschen, von denen nur noch 12 die Sprache Northern Tutchone sprechen — alle Älteste. Professor Ali Arya demonstrierte, wie der 78-jährige Walter Peter über...",
@@ -140,30 +164,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/youtubers-mrbeast-und-rober-sammeln-41-7-millionen-dollar-fur-sauberes-wasser-1796170826969iflvzrwzp.html"
-    },
-    {
-     "id": "1796170803059ig3c2oept",
-     "titel": "Jahrhundertealte Eiche in Saint-Maur-des-Fossés gewinnt Rechtsstreit gegen Bauprojekt",
-     "teaser": "Eine 400 Jahre alte Eiche in Saint-Maur-des-Fossés hat einen wichtigen Sieg vor dem Verwaltungsgericht errungen. Das Gericht von Melun hat im Oktober 2026 in einem Eilverfahren die Genehmigung für ein umstrittenes Bauprojekt ausgesetzt. Die Eiche an der Avenue du Général-Leclerc ist 20 Meter hoch und hat einen Stamm mit einem Umfang von über 5 Metern. Das geplante Wohnbauprojekt mit zehn...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/jahrhundertealte-eiche-in-saint-maur-des-fosses-gewinnt-rechtsstreit-gegen-baupr-1796170803059ig3c2oept.html"
-    },
-    {
-     "id": "17961707516680gj2hjtrk",
-     "titel": "Cracker Barrel-Gastgeberin Donna Gingrich erhält 387.000 Dollar von Unbekannter",
-     "teaser": "Reina Mendez beobachtete, wie die 79-jährige Cracker Barrel-Gastgeberin Donna Gingrich mit einem Stock ging und Schwierigkeiten hatte, aufrecht zu stehen. Gingrich arbeitet seit der Eröffnung 2015 im Restaurant in Mount Airy, North Carolina, als alleinerziehende Mutter eines adoptierten Sohnes mit einer Behinderung. Sie kämpft seit zwei Jahren mit eingeklemmten Nerven im Nacken und finanziellen Problemen. Mendez startete zusammen mit Content...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/cracker-barrel-gastgeberin-donna-gingrich-erhalt-387-000-dollar-von-unbekannter-17961707516680gj2hjtrk.html"
-    },
-    {
-     "id": "1796170728009jn23bksup",
-     "titel": "Ehepaar Peterson tauscht Rente gegen Weltreise",
-     "teaser": "Shelly und Shayne Peterson beendeten mit 53 und 56 Jahren ihre Karriere und kauften Flugtickets nach Bali. Das Gen-X-Ehepaar aus Arizona verkaufte sein Haus, seine Autos, Möbel und seine Physiotherapiepraxis, um vollzeitig zu reisen. Shellys Entscheidung wurde durch den Tod ihrer Mutter an Krebs kurz vor ihrer Rente und einen eigenen Gesundheitsschrecken mit 51 Jahren beeinflusst. Inzwischen haben sie sechs...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/ehepaar-peterson-tauscht-rente-gegen-weltreise-1796170728009jn23bksup.html"
     }
    ],
    "dagoverzichten": [
@@ -186,6 +186,30 @@
   "fr": {
    "top": [
     {
+     "id": "179621064809823mc4zlnd",
+     "titel": "Un injectable de prévention du VIH à 40 dollars arrive en Afrique",
+     "teaser": "Un injectable de prévention du VIH qui coûte environ 28 000 dollars par an aux États-Unis est désormais disponible pour environ 40 dollars en Afrique. La première livraison mondiale du médicament générique lénacapavir est arrivée mercredi en Zambie, annonce le Global Fund. L'Ouganda recevra le premier stock dans quelques jours et le Zimbabwe début de l'année prochaine. Le médicament est...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/fr/un-injectable-de-prevention-du-vih-a-40-dollars-arrive-en-afrique-179621064809823mc4zlnd.html"
+    },
+    {
+     "id": "17962107144519ot4enrum",
+     "titel": "Un enregistrement perdu de Johnny Cash réunit le père et le fils",
+     "teaser": "En 1993, John Carter Cash jouait de la guitare lors de séances d'enregistrement avec son père Johnny Cash, alors entre deux maisons de disques. Les bandes magnétiques ont disparu et n'ont été retrouvées qu'vers 2020, près de trente ans plus tard. John Carter a décidé, en collaboration avec l'ingénieur du son David Ferguson, de donner une nouvelle vie à ces...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/un-enregistrement-perdu-de-johnny-cash-reunit-le-pere-et-le-fils-17962107144519ot4enrum.html"
+    },
+    {
+     "id": "1796210591132ck3gop4pj",
+     "titel": "Target permet à ses employés de donner 1 million de dollars à des œuvres de charité",
+     "teaser": "Pour Giving Tuesday, Target honore 100 collaborateurs pour leur bénévolat en leur permettant de distribuer ensemble 1 million de dollars à des œuvres de charité de leur choix. Onze d'entre eux, ayant chacun consacré au moins 50 heures au bénévolat, ont pu attribuer un don de 15 000 dollars. C'est ainsi que Kerry Stroh du Minnesota a choisi Every Meal,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/target-permet-a-ses-employes-de-donner-1-million-de-dollars-a-des-uvres-de-chari-1796210591132ck3gop4pj.html"
+    },
+    {
      "id": "1796170851576iea44tk3b",
      "titel": "Des hologrammes pour préserver la langue des Na-Cho Nyäk Dun",
      "teaser": "La Première Nation des Na-Cho Nyäk Dun collabore avec Carleton University à Ottawa pour préserver les histoires et la langue de leurs aînés grâce à des hologrammes d'une grande réalisme. Dans le village isolé de Mayo, au Yukon, vivent moins de 500 personnes, dont seulement 12 parlent encore le tutchone du Nord, tous des aînés. Le professeur Ali Arya a...",
@@ -200,30 +224,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/les-youtubers-mrbeast-et-rober-collectent-41-7-millions-de-dollars-pour-l-eau-po-1796170826969iflvzrwzp.html"
-    },
-    {
-     "id": "1796170803059ig3c2oept",
-     "titel": "Un chêne centenaire à Saint-Maur-des-Fossés remporte son procès contre un projet de construction",
-     "teaser": "Un chêne âgé de 400 ans à Saint-Maur-des-Fossés a remporté une victoire importante devant le tribunal administratif. Le tribunal de Melun a suspendu en octobre 2026, en référé, le permis d'un projet de construction controversé. Le chêne, situé avenue du Général-Leclerc, mesure 20 mètres de haut et possède un tronc d'une circonférence de plus de 5 mètres. Le projet immobilier...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/un-chene-centenaire-a-saint-maur-des-fosses-remporte-son-proces-contre-un-projet-1796170803059ig3c2oept.html"
-    },
-    {
-     "id": "17961707516680gj2hjtrk",
-     "titel": "Une hôtesse de Cracker Barrel reçoit 387 000 dollars d'une inconnue",
-     "teaser": "Reina Mendez a vu l'hôtesse de Cracker Barrel Donna Gingrich, 79 ans, marcher avec une canne et avoir du mal à se tenir droite. Gingrich travaille au restaurant de Mount Airy, en Caroline du Nord, depuis son ouverture en 2015, en tant que mère célibataire d'un fils adopté en situation de handicap. Elle souffre depuis deux ans d'une compression nerveuse...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/une-hotesse-de-cracker-barrel-recoit-387-000-dollars-d-une-inconnue-17961707516680gj2hjtrk.html"
-    },
-    {
-     "id": "1796170728009jn23bksup",
-     "titel": "Le couple Peterson échange sa retraite pour un tour du monde",
-     "teaser": "Shelly et Shayne Peterson ont cessé de travailler à 53 et 56 ans et ont acheté quelques billets d'avion pour Bali. Le couple Gen X originaire de l'Arizona a vendu sa maison, ses voitures, ses meubles et son cabinet de physiothérapie pour voyager à temps plein. La décision de Shelly a été influencée par le décès de sa mère d'un...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/le-couple-peterson-echange-sa-retraite-pour-un-tour-du-monde-1796170728009jn23bksup.html"
     }
    ],
    "dagoverzichten": [
@@ -246,6 +246,30 @@
   "es": {
    "top": [
     {
+     "id": "179621064809823mc4zlnd",
+     "titel": "Inyección preventiva del VIH por 40 dólares llega a África",
+     "teaser": "Una inyección preventiva del VIH que cuesta aproximadamente 28.000 dólares anuales en Estados Unidos ahora está disponible por unos 40 dólares en África. El primer envío mundial del medicamento genérico lenacapavir llegó el miércoles a Zambia, informó el Global Fund. Uganda recibirá el primer lote en los próximos días y Zimbabwe a principios del próximo año. El medicamento se administra...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/es/inyeccion-preventiva-del-vih-por-40-dolares-llega-a-africa-179621064809823mc4zlnd.html"
+    },
+    {
+     "id": "17962107144519ot4enrum",
+     "titel": "Una grabación perdida de Johnny Cash reúne de nuevo a padre e hijo",
+     "teaser": "En 1993, John Carter Cash tocaba la guitarra durante sesiones de estudio con su padre Johnny Cash, quien en ese momento estaba entre dos discográficas. Las cintas se perdieron y no fueron recuperadas hasta alrededor de 2020, casi treinta años después. John Carter decidió trabajar junto con el ingeniero de sonido David Ferguson para darle nueva vida a las grabaciones:...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/una-grabacion-perdida-de-johnny-cash-reune-de-nuevo-a-padre-e-hijo-17962107144519ot4enrum.html"
+    },
+    {
+     "id": "1796210591132ck3gop4pj",
+     "titel": "Target permite a empleados donar 1 millón de dólares a organizaciones benéficas",
+     "teaser": "Con Giving Tuesday, Target honra a 100 empleados por su trabajo voluntario permitiéndoles asignar conjuntamente 1 millón de dólares a organizaciones benéficas de su elección. Once de ellos, que realizaron al menos 50 horas de trabajo voluntario cada uno, pudieron asignar una donación de 15.000 dólares. Así, Kerry Stroh de Minnesota eligió Every Meal, que ayuda a niños en situación...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/target-permite-a-empleados-donar-1-millon-de-dolares-a-organizaciones-beneficas-1796210591132ck3gop4pj.html"
+    },
+    {
      "id": "1796170851576iea44tk3b",
      "titel": "Hologramas preservan la lengua de Na-Cho Nyäk Dun",
      "teaser": "La Primera Nación de Na-Cho Nyäk Dun colabora con Carleton University en Ottawa para preservar las historias y la lengua de sus ancianos mediante hologramas de aspecto realista. En el remoto pueblo de Mayo, Yukón, viven menos de 500 personas, de las cuales solo 12 hablan la lengua Northern Tutchone, todos ellos ancianos. El profesor Ali Arya demostró cómo el...",
@@ -260,30 +284,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/los-youtubers-mrbeast-y-rober-recaudan-41-7-millones-de-dolares-para-agua-limpia-1796170826969iflvzrwzp.html"
-    },
-    {
-     "id": "1796170803059ig3c2oept",
-     "titel": "Un roble centenario en Saint-Maur-des-Fossés gana un juicio contra un proyecto de construcción",
-     "teaser": "Un roble de 400 años en Saint-Maur-des-Fossés ha logrado una victoria importante ante la justicia administrativa. El tribunal de Melun ha suspendido en octubre de 2026, en procedimiento de urgencia, la licencia de un controvertido proyecto de construcción. El roble, situado en la Avenue du Général-Leclerc, mide 20 metros de altura y tiene un tronco con una circunferencia de más...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/un-roble-centenario-en-saint-maur-des-fosses-gana-un-juicio-contra-un-proyecto-d-1796170803059ig3c2oept.html"
-    },
-    {
-     "id": "17961707516680gj2hjtrk",
-     "titel": "Mesera de Cracker Barrel Donna Gingrich recibe 387.000 dólares de desconocida",
-     "teaser": "Reina Mendez vio a la mesera de Cracker Barrel Donna Gingrich, de 79 años, caminar con bastón y tener dificultades para mantenerse erguida. Gingrich trabaja en el restaurante de Mount Airy, Carolina del Norte, desde su apertura en 2015, como madre soltera de un hijo adoptado con discapacidad. Lleva dos años lidiando con nervios pinzados en el cuello y problemas...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/mesera-de-cracker-barrel-donna-gingrich-recibe-387-000-dolares-de-desconocida-17961707516680gj2hjtrk.html"
-    },
-    {
-     "id": "1796170728009jn23bksup",
-     "titel": "La pareja Peterson cambia la jubilación por un viaje mundial",
-     "teaser": "Shelly y Shayne Peterson dejaron de trabajar a los 53 y 56 años respectivamente y compraron algunos boletos de viaje a Bali. La pareja Gen X de Arizona vendió su casa, automóviles, muebles y su clínica de fisioterapia para viajar a tiempo completo. La decisión de Shelly fue influenciada por la muerte de su madre por cáncer, poco antes de...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/la-pareja-peterson-cambia-la-jubilacion-por-un-viaje-mundial-1796170728009jn23bksup.html"
     }
    ],
    "dagoverzichten": [
