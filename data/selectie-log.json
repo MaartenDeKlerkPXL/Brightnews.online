@@ -1,5 +1,53 @@
 [
  {
+  "datum": "2026-12-02T12:17:45.503Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Come Leave a Message After the Beep for Someone Who Needs Support–Or Listen if You Need One",
+  "uitsluiting": "geen",
+  "gevoel": 3,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 9,
+  "besluit": "ja",
+  "reden": "Een platform dat vreemden ondersteunt met boodschappen van troost en inspiratie is hartverwarmend, positief geformuleerd en maatschappelijk relevant voor gemeenschapszin."
+ },
+ {
+  "datum": "2026-12-02T12:17:45.503Z",
+  "bron": "Upworthy.com",
+  "titel": "A non-speaking autistic boy learned to spell. His first letter to his family brought them to tears.",
+  "uitsluiting": "geen",
+  "gevoel": 3,
+  "formulering": 3,
+  "relevantie": 4,
+  "totaal": 10,
+  "besluit": "ja",
+  "reden": "Een niet-sprekend autistisch kind dat voor het eerst zijn gevoelens kan uitdrukken is een echte doorbraak; hartverwarmend, positief verteld en zeer herkenbaar voor gezinnen met kinderen met beperking."
+ },
+ {
+  "datum": "2026-12-02T12:17:45.503Z",
+  "bron": "Sciencenews.org",
+  "titel": "Gaia has now spotted 26 hidden black holes by tracking stars",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Een wetenschappelijke doorbraak in het detecteren van verborgen zwarte gaten is maatschappelijk relevant en positief geformuleerd, hoewel het onderwerp minder persoonlijk aanvoelt dan menselijke verha"
+ },
+ {
+  "datum": "2026-12-02T12:17:45.503Z",
+  "bron": "BBC.com/culture",
+  "titel": "The 1976 album that hit back against US despair",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Een album dat in crisistijd hoop en empathie bracht en nog steeds resonantie heeft is cultureel relevant en positief geformuleerd, hoewel het onderwerp wat afstandelijk blijft."
+ },
+ {
   "datum": "2026-12-02T11:22:20.655Z",
   "bron": "GoodNewsNetwork.org",
   "titel": "Good News in History, December 2",
@@ -3550,53 +3598,5 @@
   "totaal": 0,
   "besluit": "nee",
   "reden": "Tekst breekt af en geeft onvoldoende inhoud om het verhaal te beoordelen; alleen een inleiding en NPR-disclaimer."
- },
- {
-  "datum": "2026-11-21T00:18:07.185Z",
-  "bron": "Ww2.kqed.org/mindshift",
-  "titel": "Does Locking Up a Student’s Cellphone Improve Test Scores? A New Study Suggests So",
-  "uitsluiting": "geen",
-  "gevoel": 2,
-  "formulering": 2,
-  "relevantie": 3,
-  "totaal": 7,
-  "besluit": "nee",
-  "reden": "Positief onderwijsnieuws (herstel van leerresultaten) met maatschappelijke relevantie; formulering is overwegend positief maar verpakt in context van eerder verlies."
- },
- {
-  "datum": "2026-11-21T00:18:07.185Z",
-  "bron": "Ww2.kqed.org/mindshift",
-  "titel": "Read, Think, Debate: How Schools Are Trying To Outsmart AI and Bring Back Learning",
-  "uitsluiting": "geen",
-  "gevoel": 3,
-  "formulering": 3,
-  "relevantie": 3,
-  "totaal": 9,
-  "besluit": "ja",
-  "reden": "Inspirerend onderwijsverhaal over kritisch denken en gemeenschappelijk leren; hartverwarmend, positief geformuleerd en maatschappelijk relevant voor onderwijs."
- },
- {
-  "datum": "2026-11-20T12:18:02.079Z",
-  "bron": "GoodNewsNetwork.org",
-  "titel": "Good News in History, November 20",
-  "uitsluiting": "geen",
-  "gevoel": 1,
-  "formulering": 2,
-  "relevantie": 1,
-  "totaal": 4,
-  "besluit": "nee",
-  "reden": "Historische herdenking zonder emotionele kern; vooral informatief en afstandelijk."
- },
- {
-  "datum": "2026-11-20T12:18:02.079Z",
-  "bron": "ReasonsToBeCheerful.world",
-  "titel": "Montreal Is Harnessing Soothing Ocean Sounds to Combat Traffic Noise",
-  "uitsluiting": "geen",
-  "gevoel": 2,
-  "formulering": 3,
-  "relevantie": 3,
-  "totaal": 8,
-  "besluit": "ja",
-  "reden": "Creatieve, positieve oplossing voor een alledaags probleem met maatschappelijke relevantie."
  }
 ]
