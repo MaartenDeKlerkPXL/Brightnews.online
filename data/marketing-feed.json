@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-02T12:19:20.227Z",
+ "gegenereerd": "2026-12-03T00:20:50.800Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1796257172262z2hjpt7vx",
+     "titel": "HPV-prik op jongere leeftijd beschermt meer kinderen tegen kanker",
+     "teaser": "Kinderen die eerder beginnen met de HPV-vaccinatie hebben vaker bescherming tegen vermijdbare vormen van kanker. De vaccinatie tegen het humaan papillomavirus (HPV) bestaat uit twee prikken en kan baarmoederhalskanker, anale kanker en andere kankersoorten voorkomen. Uit een studie onder meer dan 62.000 kinderen bleek dat 62 procent van de kinderen die op hun negende of tiende begonnen met de vaccinatiereeks,...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/nl/hpv-prik-op-jongere-leeftijd-beschermt-meer-kinderen-tegen-kanker-1796257172262z2hjpt7vx.html"
+    },
     {
      "id": "1796213901683i14k1yyw6",
      "titel": "Autistische Channing schrijft eerste brief aan zijn familie",
@@ -22,31 +30,30 @@
      "url": "https://brightnews.online/articles/nl/hiv-preventieprik-voor-40-dollar-bereikt-afrika-179621064809823mc4zlnd.html"
     },
     {
-     "id": "17962107144519ot4enrum",
-     "titel": "Verloren opname van Johnny Cash brengt vader en zoon opnieuw samen",
-     "teaser": "In 1993 speelde John Carter Cash gitaar tijdens studiosessies met zijn vader Johnny Cash, destijds tussen twee platenlabels in. De tapes raakten zoek en werden pas rond 2020 teruggevonden, bijna dertig jaar later. John Carter besloot samen met geluidstechnicus David Ferguson de opnames nieuw leven in te blazen: ze behielden alleen Johnny's originele gitaar en zang, en bouwden de rest...",
+     "id": "17962571503424fo6r0f6d",
+     "titel": "Boom van 40 vruchten bewaart zeldzame fruitrassen",
+     "teaser": "Jaren geleden raakte Syracuse-professor Sam Van Aken geïnteresseerd in enten, een techniek waarbij een twijg van de ene boom wordt verbonden met een andere, zodat ze samen als één plant groeien. Rond 2008 bedacht hij een kunstproject: een boom met takken van tientallen soorten steenfruit, die in de lente in verschillende kleuren bloeit en in de zomer uiteenlopende vruchten draagt,...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/verloren-opname-van-johnny-cash-brengt-vader-en-zoon-opnieuw-samen-17962107144519ot4enrum.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/boom-van-40-vruchten-bewaart-zeldzame-fruitrassen-17962571503424fo6r0f6d.html"
     },
     {
-     "id": "1796210591132ck3gop4pj",
-     "titel": "Target laat werknemers 1 miljoen dollar aan goede doelen schenken",
-     "teaser": "Met Giving Tuesday eert Target 100 medewerkers voor hun vrijwilligerswerk door hen samen 1 miljoen dollar aan giften te laten toewijzen aan zelfgekozen goede doelen. Elf van hen, die elk minstens 50 uur vrijwilligerswerk verrichtten, mochten een gift van 15.000 dollar toekennen. Zo koos Kerry Stroh uit Minnesota voor Every Meal, dat kinderen in voedselarmoede helpt, en Dennis Olney uit...",
+     "id": "1796257096107ddy117vcj",
+     "titel": "Warren Buffett schonk bijna heel zijn fortuin aan goede doelen",
+     "teaser": "Warren Buffett, bekend als de 'Oracle of Omaha', overleed op 1 december 2026 op 96-jarige leeftijd. Zijn netto vermogen bedroeg destijds ongeveer 160 miljard dollar. Buffett begon al op jonge leeftijd met ondernemen, kocht op zijn elfde zijn eerste aandelen en bouwde later Berkshire Hathaway uit tot een financieel kolos met zo'n 400.000 werknemers. Hij liet zich leiden door zijn...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/target-laat-werknemers-1-miljoen-dollar-aan-goede-doelen-schenken-1796210591132ck3gop4pj.html"
-    },
-    {
-     "id": "1796170851576iea44tk3b",
-     "titel": "Hologrammen bewaren taal van Na-Cho Nyäk Dun",
-     "teaser": "De First Nation van Na-Cho Nyäk Dun werkt samen met Carleton University in Ottawa om de verhalen en taal van hun oudsten te bewaren met behulp van levensechte hologrammen. In het afgelegen dorp Mayo, Yukon, wonen minder dan 500 mensen, van wie nog maar 12 de taal Northern Tutchone spreken, allemaal oudsten. Professor Ali Arya demonstreerde hoe de 78-jarige Walter...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/nl/hologrammen-bewaren-taal-van-na-cho-nyak-dun-1796170851576iea44tk3b.html"
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/nl/warren-buffett-schonk-bijna-heel-zijn-fortuin-aan-goede-doelen-1796257096107ddy117vcj.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261202-dag",
+     "titel": "Taal, water en gulle gebaren kleuren het nieuws",
+     "categorie": null,
+     "dag": "2026-12-02",
+     "url": "https://brightnews.online/articles/nl/taal-water-en-gulle-gebaren-kleuren-het-nieuws-dg-20261202-dag.html"
+    },
     {
      "id": "dg-20261201-dag",
      "titel": "Aandacht voor elkaar kleurt deze dag",
@@ -66,6 +73,14 @@
   "en": {
    "top": [
     {
+     "id": "1796257172262z2hjpt7vx",
+     "titel": "HPV vaccination at younger age protects more children against cancer",
+     "teaser": "Children who start HPV vaccination earlier are more likely to have protection against preventable forms of cancer. Vaccination against human papillomavirus (HPV) consists of two shots and can prevent cervical cancer, anal cancer and other cancer types. A study of more than 62,000 children found that 62 percent of children who began the vaccination series at age nine or ten...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/en/hpv-vaccination-at-younger-age-protects-more-children-against-cancer-1796257172262z2hjpt7vx.html"
+    },
+    {
      "id": "1796213901683i14k1yyw6",
      "titel": "Autistic Channing writes his first letter to his family",
      "teaser": "Ten-year-old Channing is autistic and non-speaking. Two years ago, he began Spelling To Communicate, a program that teaches people with motor challenges to point to letters and communicate that way. Four weeks ago, he became „open,\" meaning he can spell out his own thoughts. For Thanksgiving, Channing wrote a moving letter to his family, telling them he has always felt...",
@@ -82,31 +97,30 @@
      "url": "https://brightnews.online/articles/en/hiv-prevention-shot-reaches-africa-for-40-179621064809823mc4zlnd.html"
     },
     {
-     "id": "17962107144519ot4enrum",
-     "titel": "Lost Johnny Cash recording reunites father and son",
-     "teaser": "In 1993, John Carter Cash played guitar during studio sessions with his father Johnny Cash, who was between record labels at the time. The tapes went missing and were only rediscovered around 2020, nearly thirty years later. John Carter decided to work with sound engineer David Ferguson to breathe new life into the recordings: they kept only Johnny's original guitar...",
+     "id": "17962571503424fo6r0f6d",
+     "titel": "Tree of 40 Fruit preserves rare fruit varieties",
+     "teaser": "Years ago, Syracuse professor Sam Van Aken became interested in grafting, a technique in which a branch from one tree is joined with another so they grow together as a single plant. Around 2008, he conceived of an art project: a tree with branches from dozens of stone fruit varieties that blooms in different colors in spring and bears diverse...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/lost-johnny-cash-recording-reunites-father-and-son-17962107144519ot4enrum.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/tree-of-40-fruit-preserves-rare-fruit-varieties-17962571503424fo6r0f6d.html"
     },
     {
-     "id": "1796210591132ck3gop4pj",
-     "titel": "Target lets employees donate 1 million dollars to charities",
-     "teaser": "For Giving Tuesday, Target honors 100 employees for their volunteer work by allowing them to collectively allocate 1 million dollars in donations to charities of their choice. Eleven of them, who each completed at least 50 hours of volunteer work, were able to award 15,000 dollars each. Kerry Stroh from Minnesota chose Every Meal, which helps children facing food insecurity,...",
+     "id": "1796257096107ddy117vcj",
+     "titel": "Warren Buffett donated nearly his entire fortune to charity",
+     "teaser": "Warren Buffett, known as the 'Oracle of Omaha', passed away on December 1, 2026, at the age of 96. His net worth at the time was approximately 160 billion dollars. Buffett began his entrepreneurial career at a young age, purchasing his first shares at eleven and later building Berkshire Hathaway into a financial giant with around 400,000 employees. He was...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/target-lets-employees-donate-1-million-dollars-to-charities-1796210591132ck3gop4pj.html"
-    },
-    {
-     "id": "1796170851576iea44tk3b",
-     "titel": "Holograms preserve language of Na-Cho Nyäk Dun",
-     "teaser": "The First Nation of Na-Cho Nyäk Dun is partnering with Carleton University in Ottawa to preserve the stories and language of their elders using lifelike holograms. In the remote village of Mayo, Yukon, fewer than 500 people live, with only 12 still speaking Northern Tutchone — all of them elders. Professor Ali Arya demonstrated how 78-year-old Walter Peter shares his...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/en/holograms-preserve-language-of-na-cho-nyak-dun-1796170851576iea44tk3b.html"
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/en/warren-buffett-donated-nearly-his-entire-fortune-to-charity-1796257096107ddy117vcj.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261202-dag",
+     "titel": "Language, water and generous gestures color the news",
+     "categorie": null,
+     "dag": "2026-12-02",
+     "url": "https://brightnews.online/articles/en/language-water-and-generous-gestures-color-the-news-dg-20261202-dag.html"
+    },
     {
      "id": "dg-20261201-dag",
      "titel": "Attention for one another colors this day",
@@ -126,6 +140,14 @@
   "de": {
    "top": [
     {
+     "id": "1796257172262z2hjpt7vx",
+     "titel": "HPV-Impfung in jüngerem Alter schützt mehr Kinder vor Krebs",
+     "teaser": "Kinder, die früher mit der HPV-Impfung beginnen, haben häufiger Schutz vor vermeidbaren Krebsformen. Die Impfung gegen das Humane Papillomavirus (HPV) besteht aus zwei Spritzen und kann Gebärmutterhalskrebs, Analkrebs und andere Krebsarten verhindern. Aus einer Studie mit mehr als 62.000 Kindern ging hervor, dass 62 Prozent der Kinder, die mit neun oder zehn Jahren mit der Impfserie begannen, diese vor ihrem...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/de/hpv-impfung-in-jungerem-alter-schutzt-mehr-kinder-vor-krebs-1796257172262z2hjpt7vx.html"
+    },
+    {
      "id": "1796213901683i14k1yyw6",
      "titel": "Autistischer Channing schreibt ersten Brief an seine Familie",
      "teaser": "Der 10-jährige Channing ist autistisch und nicht-sprechend. Vor zwei Jahren begann er mit Spelling To Communicate, einem Programm, das Menschen mit motorischen Herausforderungen lehrt, Buchstaben anzudeuten und so zu kommunizieren. Vor vier Wochen wurde er „offen\", was bedeutet, dass er seine eigenen Gedanken buchstabieren kann. Zu Thanksgiving schrieb Channing einen ergreifenden Brief an seine Familie, in dem er mitteilte, dass...",
@@ -142,31 +164,30 @@
      "url": "https://brightnews.online/articles/de/hiv-praventionsspritze-fur-40-dollar-erreicht-afrika-179621064809823mc4zlnd.html"
     },
     {
-     "id": "17962107144519ot4enrum",
-     "titel": "Verschollene Johnny-Cash-Aufnahme bringt Vater und Sohn wieder zusammen",
-     "teaser": "1993 spielte John Carter Cash Gitarre während Studiosessions mit seinem Vater Johnny Cash, der sich damals zwischen zwei Plattenlabeln befand. Die Bänder gingen verloren und wurden erst um 2020 wiedergefunden, fast dreißig Jahre später. John Carter beschloss zusammen mit Toningenieur David Ferguson, die Aufnahmen neues Leben einzuhauchen: Sie behielten nur Johnnys originale Gitarre und Gesang bei und bauten den Rest...",
+     "id": "17962571503424fo6r0f6d",
+     "titel": "Baum mit 40 Früchten bewahrt seltene Obstsorten",
+     "teaser": "Vor Jahren interessierte sich der Syracuse-Professor Sam Van Aken für das Veredeln, eine Technik, bei der ein Zweig eines Baumes mit einem anderen verbunden wird, sodass sie zusammen als eine Pflanze wachsen. Um 2008 herum hatte er eine Kunstidee: einen Baum mit Ästen von Dutzenden Steinobstsorten, der im Frühling in verschiedenen Farben blüht und im Sommer unterschiedliche Früchte trägt, wie...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/verschollene-johnny-cash-aufnahme-bringt-vater-und-sohn-wieder-zusammen-17962107144519ot4enrum.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/baum-mit-40-fruchten-bewahrt-seltene-obstsorten-17962571503424fo6r0f6d.html"
     },
     {
-     "id": "1796210591132ck3gop4pj",
-     "titel": "Target lässt Mitarbeiter 1 Million Dollar an Wohltätigkeitsorganisationen spenden",
-     "teaser": "Zum Giving Tuesday ehrt Target 100 Mitarbeiter für ihr Freiwilligenarbeit, indem sie zusammen 1 Million Dollar an selbstgewählte Wohltätigkeitsorganisationen verteilen dürfen. Elf von ihnen, die jeweils mindestens 50 Stunden Freiwilligenarbeit geleistet haben, durften eine Spende von 15.000 Dollar zuweisen. So wählte Kerry Stroh aus Minnesota Every Meal, das Kindern in Lebensmittelarmut hilft, und Dennis Olney aus Arizona das Tierheim Chance...",
+     "id": "1796257096107ddy117vcj",
+     "titel": "Warren Buffett schenkte fast sein ganzes Vermögen an wohltätige Zwecke",
+     "teaser": "Warren Buffett, bekannt als das „Oracle of Omaha\", starb am 1. Dezember 2026 im Alter von 96 Jahren. Sein Nettovermögen betrug damals etwa 160 Milliarden Dollar. Buffett begann bereits in jungen Jahren mit Unternehmertätigkeit, kaufte mit elf Jahren seine ersten Aktien und baute später Berkshire Hathaway zu einem Finanzgiganten mit etwa 400.000 Mitarbeitern aus. Er ließ sich von seiner „inner...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/target-lasst-mitarbeiter-1-million-dollar-an-wohltatigkeitsorganisationen-spende-1796210591132ck3gop4pj.html"
-    },
-    {
-     "id": "1796170851576iea44tk3b",
-     "titel": "Hologramme bewahren Sprache der Na-Cho Nyäk Dun",
-     "teaser": "Die First Nation der Na-Cho Nyäk Dun arbeitet mit der Carleton University in Ottawa zusammen, um die Geschichten und Sprache ihrer Ältesten mithilfe lebensechter Hologramme zu bewahren. Im abgelegenen Dorf Mayo, Yukon, leben weniger als 500 Menschen, von denen nur noch 12 die Sprache Northern Tutchone sprechen — alle Älteste. Professor Ali Arya demonstrierte, wie der 78-jährige Walter Peter über...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/de/hologramme-bewahren-sprache-der-na-cho-nyak-dun-1796170851576iea44tk3b.html"
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/de/warren-buffett-schenkte-fast-sein-ganzes-vermogen-an-wohltatige-zwecke-1796257096107ddy117vcj.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261202-dag",
+     "titel": "Sprache, Wasser und großzügige Gesten prägen die Nachrichten",
+     "categorie": null,
+     "dag": "2026-12-02",
+     "url": "https://brightnews.online/articles/de/sprache-wasser-und-gro-zugige-gesten-pragen-die-nachrichten-dg-20261202-dag.html"
+    },
     {
      "id": "dg-20261201-dag",
      "titel": "Aufmerksamkeit füreinander prägt diesen Tag",
@@ -186,6 +207,14 @@
   "fr": {
    "top": [
     {
+     "id": "1796257172262z2hjpt7vx",
+     "titel": "Le vaccin contre le HPV à un plus jeune âge protège davantage d'enfants contre le cancer",
+     "teaser": "Les enfants qui commencent plus tôt la vaccination contre le HPV sont mieux protégés contre les formes de cancer évitables. La vaccination contre le papillomavirus humain (HPV) consiste en deux injections et peut prévenir le cancer du col de l'utérus, le cancer anal et d'autres types de cancer. Une étude portant sur plus de 62 000 enfants a montré que...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/fr/le-vaccin-contre-le-hpv-a-un-plus-jeune-age-protege-davantage-d-enfants-contre-l-1796257172262z2hjpt7vx.html"
+    },
+    {
      "id": "1796213901683i14k1yyw6",
      "titel": "Channing, autiste, écrit sa première lettre à sa famille",
      "teaser": "Channing a 10 ans, il est autiste et ne parle pas. Il y a deux ans, il a commencé le Spelling To Communicate, un programme qui enseigne aux personnes confrontées à des défis moteurs à désigner des lettres pour communiquer. Il y a quatre semaines, il est devenu « ouvert », ce qui signifie qu'il peut épeler ses propres pensées....",
@@ -202,31 +231,30 @@
      "url": "https://brightnews.online/articles/fr/un-injectable-de-prevention-du-vih-a-40-dollars-arrive-en-afrique-179621064809823mc4zlnd.html"
     },
     {
-     "id": "17962107144519ot4enrum",
-     "titel": "Un enregistrement perdu de Johnny Cash réunit le père et le fils",
-     "teaser": "En 1993, John Carter Cash jouait de la guitare lors de séances d'enregistrement avec son père Johnny Cash, alors entre deux maisons de disques. Les bandes magnétiques ont disparu et n'ont été retrouvées qu'vers 2020, près de trente ans plus tard. John Carter a décidé, en collaboration avec l'ingénieur du son David Ferguson, de donner une nouvelle vie à ces...",
+     "id": "17962571503424fo6r0f6d",
+     "titel": "Un arbre de 40 fruits préserve des variétés fruitières rares",
+     "teaser": "Il y a des années, Sam Van Aken, professeur à Syracuse, s'est intéressé à la greffe, une technique consistant à relier une branche d'un arbre à un autre pour qu'ils poussent ensemble comme une seule plante. Vers 2008, il a conçu un projet artistique : un arbre dont les branches proviendraient de dizaines d'espèces de fruits à noyau, qui fleurirait...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/un-enregistrement-perdu-de-johnny-cash-reunit-le-pere-et-le-fils-17962107144519ot4enrum.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/un-arbre-de-40-fruits-preserve-des-varietes-fruitieres-rares-17962571503424fo6r0f6d.html"
     },
     {
-     "id": "1796210591132ck3gop4pj",
-     "titel": "Target permet à ses employés de donner 1 million de dollars à des œuvres de charité",
-     "teaser": "Pour Giving Tuesday, Target honore 100 collaborateurs pour leur bénévolat en leur permettant de distribuer ensemble 1 million de dollars à des œuvres de charité de leur choix. Onze d'entre eux, ayant chacun consacré au moins 50 heures au bénévolat, ont pu attribuer un don de 15 000 dollars. C'est ainsi que Kerry Stroh du Minnesota a choisi Every Meal,...",
+     "id": "1796257096107ddy117vcj",
+     "titel": "Warren Buffett a donné presque toute sa fortune à des œuvres de charité",
+     "teaser": "Warren Buffett, connu sous le surnom d'« Oracle d'Omaha », est décédé le 1er décembre 2026 à l'âge de 96 ans. Sa fortune nette s'élevait alors à environ 160 milliards de dollars. Buffett a commencé à entreprendre dès son plus jeune âge, achetant ses premières actions à onze ans, avant de transformer Berkshire Hathaway en un géant financier employant quelque...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/target-permet-a-ses-employes-de-donner-1-million-de-dollars-a-des-uvres-de-chari-1796210591132ck3gop4pj.html"
-    },
-    {
-     "id": "1796170851576iea44tk3b",
-     "titel": "Des hologrammes pour préserver la langue des Na-Cho Nyäk Dun",
-     "teaser": "La Première Nation des Na-Cho Nyäk Dun collabore avec Carleton University à Ottawa pour préserver les histoires et la langue de leurs aînés grâce à des hologrammes d'une grande réalisme. Dans le village isolé de Mayo, au Yukon, vivent moins de 500 personnes, dont seulement 12 parlent encore le tutchone du Nord, tous des aînés. Le professeur Ali Arya a...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/fr/des-hologrammes-pour-preserver-la-langue-des-na-cho-nyak-dun-1796170851576iea44tk3b.html"
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/fr/warren-buffett-a-donne-presque-toute-sa-fortune-a-des-uvres-de-charite-1796257096107ddy117vcj.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261202-dag",
+     "titel": "La langue, l'eau et la générosité font l'actualité du jour",
+     "categorie": null,
+     "dag": "2026-12-02",
+     "url": "https://brightnews.online/articles/fr/la-langue-l-eau-et-la-generosite-font-l-actualite-du-jour-dg-20261202-dag.html"
+    },
     {
      "id": "dg-20261201-dag",
      "titel": "L'attention portée à autrui colore cette journée",
@@ -246,6 +274,14 @@
   "es": {
    "top": [
     {
+     "id": "1796257172262z2hjpt7vx",
+     "titel": "La vacuna del VPH a edades más tempranas protege a más niños contra el cáncer",
+     "teaser": "Los niños que comienzan antes la vacunación contra el VPH tienen mayor protección contra formas evitables de cáncer. La vacuna contra el virus del papiloma humano (VPH) consta de dos dosis y puede prevenir el cáncer de cuello uterino, cáncer anal y otros tipos de cáncer. Un estudio realizado con más de 62.000 niños mostró que el 62 por ciento...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/es/la-vacuna-del-vph-a-edades-mas-tempranas-protege-a-mas-ninos-contra-el-cancer-1796257172262z2hjpt7vx.html"
+    },
+    {
      "id": "1796213901683i14k1yyw6",
      "titel": "Channing autista escribe su primera carta a su familia",
      "teaser": "Channing tiene 10 años, es autista y no verbal. Hace dos años comenzó con Spelling To Communicate, un programa que enseña a personas con desafíos motores a señalar letras y comunicarse de esta manera. Hace cuatro semanas se volvió «abierto», lo que significa que puede deletrear sus propios pensamientos. En Thanksgiving, Channing escribió una carta conmovedora a su familia en...",
@@ -262,31 +298,30 @@
      "url": "https://brightnews.online/articles/es/inyeccion-preventiva-del-vih-por-40-dolares-llega-a-africa-179621064809823mc4zlnd.html"
     },
     {
-     "id": "17962107144519ot4enrum",
-     "titel": "Una grabación perdida de Johnny Cash reúne de nuevo a padre e hijo",
-     "teaser": "En 1993, John Carter Cash tocaba la guitarra durante sesiones de estudio con su padre Johnny Cash, quien en ese momento estaba entre dos discográficas. Las cintas se perdieron y no fueron recuperadas hasta alrededor de 2020, casi treinta años después. John Carter decidió trabajar junto con el ingeniero de sonido David Ferguson para darle nueva vida a las grabaciones:...",
+     "id": "17962571503424fo6r0f6d",
+     "titel": "Árbol de 40 frutas preserva variedades frutales raras",
+     "teaser": "Hace años, el profesor de Syracuse Sam Van Aken se interesó en el injerto, una técnica mediante la cual una rama de un árbol se conecta con otro, permitiendo que crezcan juntos como una sola planta. Alrededor de 2008, concibió un proyecto artístico: un árbol con ramas de decenas de especies de fruta de hueso, que florece en primavera en...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/una-grabacion-perdida-de-johnny-cash-reune-de-nuevo-a-padre-e-hijo-17962107144519ot4enrum.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/arbol-de-40-frutas-preserva-variedades-frutales-raras-17962571503424fo6r0f6d.html"
     },
     {
-     "id": "1796210591132ck3gop4pj",
-     "titel": "Target permite a empleados donar 1 millón de dólares a organizaciones benéficas",
-     "teaser": "Con Giving Tuesday, Target honra a 100 empleados por su trabajo voluntario permitiéndoles asignar conjuntamente 1 millón de dólares a organizaciones benéficas de su elección. Once de ellos, que realizaron al menos 50 horas de trabajo voluntario cada uno, pudieron asignar una donación de 15.000 dólares. Así, Kerry Stroh de Minnesota eligió Every Meal, que ayuda a niños en situación...",
+     "id": "1796257096107ddy117vcj",
+     "titel": "Warren Buffett donó casi toda su fortuna a organizaciones benéficas",
+     "teaser": "Warren Buffett, conocido como el «Oráculo de Omaha», falleció el 1 de diciembre de 2026 a los 96 años de edad. Su patrimonio neto ascendía entonces a aproximadamente 160 mil millones de dólares. Buffett comenzó a emprender desde joven, compró sus primeras acciones a los once años y posteriormente convirtió Berkshire Hathaway en un coloso financiero con alrededor de 400.000...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/target-permite-a-empleados-donar-1-millon-de-dolares-a-organizaciones-beneficas-1796210591132ck3gop4pj.html"
-    },
-    {
-     "id": "1796170851576iea44tk3b",
-     "titel": "Hologramas preservan la lengua de Na-Cho Nyäk Dun",
-     "teaser": "La Primera Nación de Na-Cho Nyäk Dun colabora con Carleton University en Ottawa para preservar las historias y la lengua de sus ancianos mediante hologramas de aspecto realista. En el remoto pueblo de Mayo, Yukón, viven menos de 500 personas, de las cuales solo 12 hablan la lengua Northern Tutchone, todos ellos ancianos. El profesor Ali Arya demostró cómo el...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/es/hologramas-preservan-la-lengua-de-na-cho-nyak-dun-1796170851576iea44tk3b.html"
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/es/warren-buffett-dono-casi-toda-su-fortuna-a-organizaciones-beneficas-1796257096107ddy117vcj.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261202-dag",
+     "titel": "Lenguaje, agua y gestos generosos colorean las noticias",
+     "categorie": null,
+     "dag": "2026-12-02",
+     "url": "https://brightnews.online/articles/es/lenguaje-agua-y-gestos-generosos-colorean-las-noticias-dg-20261202-dag.html"
+    },
     {
      "id": "dg-20261201-dag",
      "titel": "La atención mutua colorea este día",
