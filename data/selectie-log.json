@@ -1,5 +1,77 @@
 [
  {
+  "datum": "2026-12-04T12:17:42.404Z",
+  "bron": "ReasonsToBeCheerful.world",
+  "titel": "The Spark: Dreaming Up Communal New Year’s Resolutions",
+  "uitsluiting": "geen",
+  "gevoel": 3,
+  "formulering": 3,
+  "relevantie": 2,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Hartverwarmend verhaal over mensen die samen positieve verandering creëren; volledig positief geformuleerd en maatschappelijk relevant, hoewel de persoonlijke herkenning beperkt blijft door de abstrac"
+ },
+ {
+  "datum": "2026-12-04T12:17:42.404Z",
+  "bron": "Positivr.fr",
+  "titel": "Peaux de banane au jardin cet automne : pourquoi ce geste secret change tout pour vos massifs",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Praktisch tuinadvies met positieve uitkomst; volledig positief geformuleerd en relevant voor tuiniers die hun plantages willen beschermen."
+ },
+ {
+  "datum": "2026-12-04T12:17:42.404Z",
+  "bron": "Goodnews-magazin.de",
+  "titel": "Good News Adventskalender   Türchen #4 – Johanna",
+  "uitsluiting": "verzameleditie",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Dit is een adventskalender-verzameleditie met meerdere losse persoonlijke highlights per dag; BrightNews maakt eigen dagoverzichten, niet andermans bundels."
+ },
+ {
+  "datum": "2026-12-04T12:17:42.404Z",
+  "bron": "Openaccessgovernment.org",
+  "titel": "New hybrid microscope combines light and electrons to film living bacteria without harming them",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Wetenschappelijke doorbraak die levens kan verbeteren door gentler onderzoeksmethoden; volledig positief geformuleerd en maatschappelijk relevant voor gezondheid en wetenschap."
+ },
+ {
+  "datum": "2026-12-04T12:17:42.404Z",
+  "bron": "Theecologist.org",
+  "titel": "'A new way of thinking about rivers'",
+  "uitsluiting": "te-weinig-inhoud",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Titel en fragmentarische tekst geven onvoldoende inhoud om het verhaal en de betekenis ervan vast te stellen."
+ },
+ {
+  "datum": "2026-12-04T12:17:42.404Z",
+  "bron": "BBC.com/culture",
+  "titel": "Nine most terrifying figures from winter folklore",
+  "uitsluiting": "listicle",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Dit is een listicle ('Nine most terrifying figures') dat angst en horror als kern heeft, niet positieve inhoud."
+ },
+ {
   "datum": "2026-12-04T00:17:53.075Z",
   "bron": "GoodNewsNetwork.org",
   "titel": "Hard to Recycle PVC Plastic Turned into Valuable Engine Lubricants",
@@ -3526,77 +3598,5 @@
   "totaal": 4,
   "besluit": "nee",
   "reden": "Technisch artikel over regelgeving; framing is neutraal tot negatief ('kritiques', 'polluants'), geen duidelijk positieve kern."
- },
- {
-  "datum": "2026-11-23T12:17:44.963Z",
-  "bron": "Sciencenews.org",
-  "titel": "Motion under the ocean explains the depth of the world’s deepest spot",
-  "uitsluiting": "geen",
-  "gevoel": 1,
-  "formulering": 2,
-  "relevantie": 2,
-  "totaal": 5,
-  "besluit": "nee",
-  "reden": "Wetenschappelijke uitleg zonder persoonlijke relevantie of maatschappelijke impact; vooral informatief en technisch."
- },
- {
-  "datum": "2026-11-23T12:17:44.963Z",
-  "bron": "Openaccessgovernment.org",
-  "titel": "Could a hidden Earth-sized ‘Planet X2’ be hiding beyond Neptune?",
-  "uitsluiting": "geen",
-  "gevoel": 1,
-  "formulering": 2,
-  "relevantie": 1,
-  "totaal": 4,
-  "besluit": "nee",
-  "reden": "Speculatief astronomisch onderzoek; geen persoonlijke relevantie of concrete maatschappelijke betekenis."
- },
- {
-  "datum": "2026-11-23T12:17:44.963Z",
-  "bron": "Theecologist.org",
-  "titel": "Brazil’s colonial hangover",
-  "uitsluiting": "te-weinig-inhoud",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 0,
-  "totaal": 0,
-  "besluit": "nee",
-  "reden": "Alleen titel en metadata zonder daadwerkelijke tekst; onmogelijk te beoordelen."
- },
- {
-  "datum": "2026-11-23T00:17:48.754Z",
-  "bron": "NiceNews.com",
-  "titel": "2026 Weather Photographer of the Year Winners Showcase Awe-Inspiring Power of Nature",
-  "uitsluiting": "geen",
-  "gevoel": 3,
-  "formulering": 3,
-  "relevantie": 2,
-  "totaal": 8,
-  "besluit": "ja",
-  "reden": "Hartverwarmend verhaal over natuurschoon en artistieke prestatie, volledig positief geformuleerd, matig relevant voor breed publiek."
- },
- {
-  "datum": "2026-11-23T00:17:48.754Z",
-  "bron": "Upworthy.com",
-  "titel": "Communication expert shares 3-2-1 trick to stop rambling when put on the spot",
-  "uitsluiting": "listicle",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 0,
-  "totaal": 0,
-  "besluit": "nee",
-  "reden": "Zelfhulpadvies in listicle-vorm ('3-2-1 trick') zonder echt verhaal of persoonlijke transformatie."
- },
- {
-  "datum": "2026-11-23T00:17:48.754Z",
-  "bron": "Upworthy.com",
-  "titel": "If you see a person and two dogs in this photo, look again. It’s an optical illusion.",
-  "uitsluiting": "geen",
-  "gevoel": 2,
-  "formulering": 3,
-  "relevantie": 1,
-  "totaal": 6,
-  "besluit": "nee",
-  "reden": "Leuk en positief geformuleerd, maar optische illusies zijn niche-entertainment zonder maatschappelijke of persoonlijke relevantie."
  }
 ]
