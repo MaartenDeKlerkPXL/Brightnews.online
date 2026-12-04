@@ -1,10 +1,34 @@
 {
- "gegenereerd": "2026-12-03T12:20:54.821Z",
+ "gegenereerd": "2026-12-04T00:25:39.370Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "17963438791438sxushxam",
+     "titel": "Oud malariamedicijn chloroquine blijkt mogelijk weer werkzaam",
+     "teaser": "Malariaparasieten die resistent waren tegen chloroquine lijken opnieuw gevoelig te worden voor dit oude medicijn. In Ghana werd chloroquine ongeveer 20 jaar niet meer voorgeschreven, omdat de parasiet Plasmodium falciparum mutaties had ontwikkeld om de behandeling te omzeilen. Genetische analyse van meer dan 1.000 parasietmonsters, verzameld in Ghana tussen 2018 en 2023, toont echter dat ongeveer 98 procent van de...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/nl/oud-malariamedicijn-chloroquine-blijkt-mogelijk-weer-werkzaam-17963438791438sxushxam.html"
+    },
+    {
+     "id": "1796343856575oifxddbhj",
+     "titel": "Kansanen laten stroomlijn ombuigen en redden zwartpootbunzingen",
+     "teaser": "Een geplande stroomlijn van 180 mijl in Kansas zou dwars door het enige ferrethersteller-gebied van de staat lopen: de Butte Creek Ranches. Na protest van meer dan 700 mensen en de organisatie Defenders of Wildlife besloten de Kansas Corporate Commission en Sunflower Electric de route om te leiden. De oorspronkelijke route zou prairiehondenkolonies hebben beschadigd, waarvan zwartpootbunzingen afhankelijk zijn voor...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/kansanen-laten-stroomlijn-ombuigen-en-redden-zwartpootbunzingen-1796343856575oifxddbhj.html"
+    },
+    {
+     "id": "179634383253425o60w5w8",
+     "titel": "FDA keurt eerste behandeling tegen spiergordeldystrofie goed",
+     "teaser": "Op 23 november keurde de Amerikaanse FDA Welgemda (voorheen BBP-418) goed, de eerste behandeling ooit voor elke vorm van limb-girdle muscular dystrophy (LGMD). Lacey Woods leeft al dertig jaar met LGMD type 2I/R9, een zeldzame spierziekte die zwakte veroorzaakt rond heupen, dijen, schouders en bovenarmen. Jarenlang was er geen behandeling, geen onderzoek en geen hoop. De therapie werd ontwikkeld door...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/nl/fda-keurt-eerste-behandeling-tegen-spiergordeldystrofie-goed-179634383253425o60w5w8.html"
+    },
     {
      "id": "1796257172262z2hjpt7vx",
      "titel": "HPV-prik op jongere leeftijd beschermt meer kinderen tegen kanker",
@@ -20,58 +44,51 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/autistische-channing-schrijft-eerste-brief-aan-zijn-familie-1796213901683i14k1yyw6.html"
-    },
-    {
-     "id": "179621064809823mc4zlnd",
-     "titel": "Hiv-preventieprik voor 40 dollar bereikt Afrika",
-     "teaser": "Een hiv-preventieprik die in de Verenigde Staten ongeveer 28.000 dollar per jaar kost, is nu voor zo'n 40 dollar beschikbaar in Afrika. De eerste wereldwijde levering van het generieke middel lenacapavir kwam woensdag aan in Zambia, meldt het Global Fund. Uganda krijgt de eerste voorraad binnen enkele dagen en Zimbabwe begin volgend jaar. Het middel wordt twee keer per jaar...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/hiv-preventieprik-voor-40-dollar-bereikt-afrika-179621064809823mc4zlnd.html"
-    },
-    {
-     "id": "17963004481295mj5u4fsu",
-     "titel": "Touwbruggen helpen luiaards door Costa Ricaanse boomtoppen",
-     "teaser": "In Costa Rica hangen zo'n 410 touwbruggen tussen bomen om luiaards te helpen de onderbroken boomtoppen over te steken. Camera's registreerden al meer dan 22.000 oversteken door dieren. De bruggen, bedacht door zoöloog Rebecca Cliffe van de Sloth Conservation Foundation, bestaan uit één enkel touw tussen twee bomen en voorkomen dat luiaards de grond op moeten, waar ze kwetsbaar zijn...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/touwbruggen-helpen-luiaards-door-costa-ricaanse-boomtoppen-17963004481295mj5u4fsu.html"
-    },
-    {
-     "id": "179630040910659zf8qq8d",
-     "titel": "50.000 moerascipressen herstellen overstroomde Guadalupe River",
-     "teaser": "Na twee verwoestende overstromingen in juli 2025 is langs de Guadalupe River in Texas een grootschalig herbebossingsproject gestart. De San Antonio Botanical Garden organiseerde vrijwilligers die 850.000 zaden van lokale bomen verzamelden, vooral van de moerascipres. Ongeveer een derde kiemde, en de zaailingen werden verspreid over een twaalftal kwekerijen in Texas. Sinds november worden de eerste bomen geplant, met als...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/50-000-moerascipressen-herstellen-overstroomde-guadalupe-river-179630040910659zf8qq8d.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261203-dag",
+     "titel": "Natuur herstelt, kinderen worden beschermd en een fortuin gaat naar goede doelen",
+     "categorie": null,
+     "dag": "2026-12-03",
+     "url": "https://brightnews.online/articles/nl/natuur-herstelt-kinderen-worden-beschermd-en-een-fortuin-gaat-naar-goede-doelen-dg-20261203-dag.html"
+    },
     {
      "id": "dg-20261202-dag",
      "titel": "Taal, water en gulle gebaren kleuren het nieuws",
      "categorie": null,
      "dag": "2026-12-02",
      "url": "https://brightnews.online/articles/nl/taal-water-en-gulle-gebaren-kleuren-het-nieuws-dg-20261202-dag.html"
-    },
-    {
-     "id": "dg-20261201-dag",
-     "titel": "Aandacht voor elkaar kleurt deze dag",
-     "categorie": null,
-     "dag": "2026-12-01",
-     "url": "https://brightnews.online/articles/nl/aandacht-voor-elkaar-kleurt-deze-dag-dg-20261201-dag.html"
-    },
-    {
-     "id": "dg-20261130-dag",
-     "titel": "Doorbraken in het lab en warmte op straat",
-     "categorie": null,
-     "dag": "2026-11-30",
-     "url": "https://brightnews.online/articles/nl/doorbraken-in-het-lab-en-warmte-op-straat-dg-20261130-dag.html"
     }
    ]
   },
   "en": {
    "top": [
+    {
+     "id": "17963438791438sxushxam",
+     "titel": "Old malaria drug chloroquine shows signs of renewed effectiveness",
+     "teaser": "Malaria parasites that were resistant to chloroquine appear to be becoming susceptible to this old drug again. In Ghana, chloroquine had not been prescribed for approximately 20 years because the parasite Plasmodium falciparum had developed mutations to evade treatment. However, genetic analysis of more than 1,000 parasite samples collected in Ghana between 2018 and 2023 shows that approximately 98 percent...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/en/old-malaria-drug-chloroquine-shows-signs-of-renewed-effectiveness-17963438791438sxushxam.html"
+    },
+    {
+     "id": "1796343856575oifxddbhj",
+     "titel": "Kansans reroute power line to save black-footed ferrets",
+     "teaser": "A planned 180-mile power line in Kansas would have cut directly through the state's only ferret recovery area: Butte Creek Ranches. After protests from more than 700 people and the organization Defenders of Wildlife, the Kansas Corporate Commission and Sunflower Electric decided to reroute the line. The original route would have damaged prairie dog colonies that black-footed ferrets depend on...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/kansans-reroute-power-line-to-save-black-footed-ferrets-1796343856575oifxddbhj.html"
+    },
+    {
+     "id": "179634383253425o60w5w8",
+     "titel": "FDA approves first treatment for limb-girdle muscular dystrophy",
+     "teaser": "On November 23, the U.S. FDA approved Welgemda (formerly BBP-418), the first-ever treatment for any form of limb-girdle muscular dystrophy (LGMD). Lacey Woods has lived with LGMD type 2I/R9 for thirty years, a rare muscle disease that causes weakness around the hips, thighs, shoulders and upper arms. For years, there was no treatment, no research and no hope. The therapy...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/en/fda-approves-first-treatment-for-limb-girdle-muscular-dystrophy-179634383253425o60w5w8.html"
+    },
     {
      "id": "1796257172262z2hjpt7vx",
      "titel": "HPV vaccination at younger age protects more children against cancer",
@@ -87,58 +104,51 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/autistic-channing-writes-his-first-letter-to-his-family-1796213901683i14k1yyw6.html"
-    },
-    {
-     "id": "179621064809823mc4zlnd",
-     "titel": "HIV prevention shot reaches Africa for $40",
-     "teaser": "An HIV prevention shot that costs approximately $28,000 per year in the United States is now available for around $40 in Africa. The first global shipment of the generic drug lenacapavir arrived in Zambia on Wednesday, according to the Global Fund. Uganda will receive its first supply within days, and Zimbabwe early next year. The drug is administered twice a...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/hiv-prevention-shot-reaches-africa-for-40-179621064809823mc4zlnd.html"
-    },
-    {
-     "id": "17963004481295mj5u4fsu",
-     "titel": "Rope bridges help sloths across Costa Rican treetops",
-     "teaser": "In Costa Rica, some 410 rope bridges span between trees to help sloths cross fragmented canopies. Cameras have recorded more than 22,000 crossings by animals. The bridges, devised by zoologist Rebecca Cliffe of the Sloth Conservation Foundation, consist of a single rope strung between two trees and prevent sloths from having to descend to the ground, where they are vulnerable...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/rope-bridges-help-sloths-across-costa-rican-treetops-17963004481295mj5u4fsu.html"
-    },
-    {
-     "id": "179630040910659zf8qq8d",
-     "titel": "50,000 bald cypresses restore flooded Guadalupe River",
-     "teaser": "Following two devastating floods in July 2025, a large-scale reforestation project has begun along the Guadalupe River in Texas. The San Antonio Botanical Garden organized volunteers who collected 850,000 seeds from local trees, primarily bald cypress. Approximately one-third germinated, and the seedlings were distributed across a dozen nurseries in Texas. Since November, the first trees have been planted, with the...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/50-000-bald-cypresses-restore-flooded-guadalupe-river-179630040910659zf8qq8d.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261203-dag",
+     "titel": "Nature recovers, children are protected and a fortune goes to good causes",
+     "categorie": null,
+     "dag": "2026-12-03",
+     "url": "https://brightnews.online/articles/en/nature-recovers-children-are-protected-and-a-fortune-goes-to-good-causes-dg-20261203-dag.html"
+    },
     {
      "id": "dg-20261202-dag",
      "titel": "Language, water and generous gestures color the news",
      "categorie": null,
      "dag": "2026-12-02",
      "url": "https://brightnews.online/articles/en/language-water-and-generous-gestures-color-the-news-dg-20261202-dag.html"
-    },
-    {
-     "id": "dg-20261201-dag",
-     "titel": "Attention for one another colors this day",
-     "categorie": null,
-     "dag": "2026-12-01",
-     "url": "https://brightnews.online/articles/en/attention-for-one-another-colors-this-day-dg-20261201-dag.html"
-    },
-    {
-     "id": "dg-20261130-dag",
-     "titel": "Breakthroughs in the lab and warmth on the street",
-     "categorie": null,
-     "dag": "2026-11-30",
-     "url": "https://brightnews.online/articles/en/breakthroughs-in-the-lab-and-warmth-on-the-street-dg-20261130-dag.html"
     }
    ]
   },
   "de": {
    "top": [
+    {
+     "id": "17963438791438sxushxam",
+     "titel": "Altes Malariamittel Chloroquin scheint wieder wirksam zu sein",
+     "teaser": "Malariaerreger, die gegen Chloroquin resistent waren, scheinen nun wieder empfindlich gegenüber diesem alten Medikament zu werden. In Ghana wurde Chloroquin etwa 20 Jahre lang nicht mehr verschrieben, weil der Parasit Plasmodium falciparum Mutationen entwickelt hatte, um die Behandlung zu umgehen. Eine genetische Analyse von mehr als 1.000 Parasitenmuster, die zwischen 2018 und 2023 in Ghana gesammelt wurden, zeigt jedoch, dass...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/de/altes-malariamittel-chloroquin-scheint-wieder-wirksam-zu-sein-17963438791438sxushxam.html"
+    },
+    {
+     "id": "1796343856575oifxddbhj",
+     "titel": "Kansaner lenken Stromleitung um und retten Schwarzfußiltisse",
+     "teaser": "Eine geplante Stromleitung von 180 Meilen in Kansas sollte direkt durch das einzige Iltis-Zuchtgebiet des Staates führen: die Butte Creek Ranches. Nach Protesten von mehr als 700 Menschen und der Organisation Defenders of Wildlife beschlossen die Kansas Corporate Commission und Sunflower Electric, die Route umzuleiten. Die ursprüngliche Route hätte Präriehundkolonien beschädigt, von denen Schwarzfußiltisse für Nahrung und Unterkunft abhängig sind....",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/kansaner-lenken-stromleitung-um-und-retten-schwarzfu-iltisse-1796343856575oifxddbhj.html"
+    },
+    {
+     "id": "179634383253425o60w5w8",
+     "titel": "FDA genehmigt erste Behandlung gegen Gliedergürtelmuskelsdystrophie",
+     "teaser": "Am 23. November genehmigte die US-amerikanische FDA Welgemda (ehemals BBP-418), die erste Behandlung überhaupt für jede Form der Limb-Girdle Muscular Dystrophy (LGMD). Lacey Woods lebt bereits seit dreißig Jahren mit LGMD Typ 2I/R9, einer seltenen Muskelerkrankung, die Schwäche rund um Hüften, Oberschenkel, Schultern und Oberarme verursacht. Jahrelang gab es keine Behandlung, keine Forschung und keine Hoffnung. Die Therapie wurde von...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/de/fda-genehmigt-erste-behandlung-gegen-gliedergurtelmuskelsdystrophie-179634383253425o60w5w8.html"
+    },
     {
      "id": "1796257172262z2hjpt7vx",
      "titel": "HPV-Impfung in jüngerem Alter schützt mehr Kinder vor Krebs",
@@ -154,58 +164,51 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/autistischer-channing-schreibt-ersten-brief-an-seine-familie-1796213901683i14k1yyw6.html"
-    },
-    {
-     "id": "179621064809823mc4zlnd",
-     "titel": "Hiv-Präventionsspritze für 40 Dollar erreicht Afrika",
-     "teaser": "Eine Hiv-Präventionsspritze, die in den Vereinigten Staaten etwa 28.000 Dollar pro Jahr kostet, ist nun für rund 40 Dollar in Afrika erhältlich. Die erste weltweite Lieferung des Generikums lenacapavir kam am Mittwoch in Sambia an, wie das Global Fund mitteilte. Uganda erhält die erste Charge in wenigen Tagen, Simbabwe Anfang nächsten Jahres. Das Mittel wird zweimal pro Jahr verabreicht und...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/hiv-praventionsspritze-fur-40-dollar-erreicht-afrika-179621064809823mc4zlnd.html"
-    },
-    {
-     "id": "17963004481295mj5u4fsu",
-     "titel": "Seile helfen Faultieren über Baumkronen in Costa Rica",
-     "teaser": "In Costa Rica hängen etwa 410 Seile zwischen Bäumen, um Faultieren zu helfen, unterbrochene Baumkronen zu überqueren. Kameras haben bereits mehr als 22.000 Überquerungen durch Tiere registriert. Die Brücken, erdacht von Zoologin Rebecca Cliffe der Sloth Conservation Foundation, bestehen aus einem einzelnen Seil zwischen zwei Bäumen und verhindern, dass Faultiere den Boden erreichen, wo sie anfällig für Straßen, Stromleitungen und...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/seile-helfen-faultieren-uber-baumkronen-in-costa-rica-17963004481295mj5u4fsu.html"
-    },
-    {
-     "id": "179630040910659zf8qq8d",
-     "titel": "50.000 Sumpfzypressen stellen überfluteten Guadalupe River wieder her",
-     "teaser": "Nach zwei verheerenden Überschwemmungen im Juli 2025 hat entlang des Guadalupe River in Texas ein großangelegtes Aufforstungsprojekt begonnen. Der San Antonio Botanical Garden organisierte Freiwillige, die 850.000 Samen von einheimischen Bäumen sammelten, vor allem von der Sumpfzypresse. Etwa ein Drittel keimte, und die Setzlinge wurden auf ein Dutzend Baumschulen in Texas verteilt. Seit November werden die ersten Bäume gepflanzt, mit...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/50-000-sumpfzypressen-stellen-uberfluteten-guadalupe-river-wieder-her-179630040910659zf8qq8d.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261203-dag",
+     "titel": "Natur erholt sich, Kinder werden geschützt und ein Vermögen geht an gemeinnützige Zwecke",
+     "categorie": null,
+     "dag": "2026-12-03",
+     "url": "https://brightnews.online/articles/de/natur-erholt-sich-kinder-werden-geschutzt-und-ein-vermogen-geht-an-gemeinnutzige-dg-20261203-dag.html"
+    },
     {
      "id": "dg-20261202-dag",
      "titel": "Sprache, Wasser und großzügige Gesten prägen die Nachrichten",
      "categorie": null,
      "dag": "2026-12-02",
      "url": "https://brightnews.online/articles/de/sprache-wasser-und-gro-zugige-gesten-pragen-die-nachrichten-dg-20261202-dag.html"
-    },
-    {
-     "id": "dg-20261201-dag",
-     "titel": "Aufmerksamkeit füreinander prägt diesen Tag",
-     "categorie": null,
-     "dag": "2026-12-01",
-     "url": "https://brightnews.online/articles/de/aufmerksamkeit-fureinander-pragt-diesen-tag-dg-20261201-dag.html"
-    },
-    {
-     "id": "dg-20261130-dag",
-     "titel": "Durchbrüche im Labor und Wärme auf der Straße",
-     "categorie": null,
-     "dag": "2026-11-30",
-     "url": "https://brightnews.online/articles/de/durchbruche-im-labor-und-warme-auf-der-stra-e-dg-20261130-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
+    {
+     "id": "17963438791438sxushxam",
+     "titel": "Un ancien antipaludéen, la chloroquine, s'avère à nouveau efficace",
+     "teaser": "Les parasites du paludisme autrefois résistants à la chloroquine semblent redevenir sensibles à ce vieux médicament. Au Ghana, la chloroquine n'a pas été prescrite pendant environ 20 ans, car le parasite Plasmodium falciparum avait développé des mutations pour contourner le traitement. Une analyse génétique de plus de 1 000 échantillons de parasites, collectés au Ghana entre 2018 et 2023, montre...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/fr/un-ancien-antipaludeen-la-chloroquine-s-avere-a-nouveau-efficace-17963438791438sxushxam.html"
+    },
+    {
+     "id": "1796343856575oifxddbhj",
+     "titel": "Les habitants du Kansas font dévier une ligne de transport et sauvent les putois à pieds noirs",
+     "teaser": "Une ligne de transport prévue de 180 milles au Kansas aurait traversé la seule zone de reproduction de putois de l'État : les Butte Creek Ranches. Après les protestations de plus de 700 personnes et de l'organisation Defenders of Wildlife, la Kansas Corporate Commission et Sunflower Electric ont décidé de modifier l'itinéraire. L'itinéraire initial aurait endommagé les colonies de chiens...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/les-habitants-du-kansas-font-devier-une-ligne-de-transport-et-sauvent-les-putois-1796343856575oifxddbhj.html"
+    },
+    {
+     "id": "179634383253425o60w5w8",
+     "titel": "La FDA approuve le premier traitement contre la dystrophie musculaire des ceintures",
+     "teaser": "Le 23 novembre, la FDA américaine a approuvé Welgemda (anciennement BBP-418), le premier traitement jamais développé pour toute forme de dystrophie musculaire des ceintures (LGMD). Lacey Woods vit depuis trente ans avec la LGMD de type 2I/R9, une maladie musculaire rare qui provoque une faiblesse autour des hanches, des cuisses, des épaules et des bras. Pendant des années, il n'y...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/fr/la-fda-approuve-le-premier-traitement-contre-la-dystrophie-musculaire-des-ceintu-179634383253425o60w5w8.html"
+    },
     {
      "id": "1796257172262z2hjpt7vx",
      "titel": "Le vaccin contre le HPV à un plus jeune âge protège davantage d'enfants contre le cancer",
@@ -221,58 +224,51 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/channing-autiste-ecrit-sa-premiere-lettre-a-sa-famille-1796213901683i14k1yyw6.html"
-    },
-    {
-     "id": "179621064809823mc4zlnd",
-     "titel": "Un injectable de prévention du VIH à 40 dollars arrive en Afrique",
-     "teaser": "Un injectable de prévention du VIH qui coûte environ 28 000 dollars par an aux États-Unis est désormais disponible pour environ 40 dollars en Afrique. La première livraison mondiale du médicament générique lénacapavir est arrivée mercredi en Zambie, annonce le Global Fund. L'Ouganda recevra le premier stock dans quelques jours et le Zimbabwe début de l'année prochaine. Le médicament est...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/un-injectable-de-prevention-du-vih-a-40-dollars-arrive-en-afrique-179621064809823mc4zlnd.html"
-    },
-    {
-     "id": "17963004481295mj5u4fsu",
-     "titel": "Des cordes entre les arbres aident les paresseux à traverser les cimes du Costa Rica",
-     "teaser": "Au Costa Rica, environ 410 cordes sont tendues entre les arbres pour aider les paresseux à franchir les cimes forestières fragmentées. Des caméras ont enregistré plus de 22 000 traversées d'animaux. Ces ponts, conçus par la zoologiste Rebecca Cliffe de la Sloth Conservation Foundation, consistent en une simple corde entre deux arbres et évitent aux paresseux de descendre au sol,...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/des-cordes-entre-les-arbres-aident-les-paresseux-a-traverser-les-cimes-du-costa-17963004481295mj5u4fsu.html"
-    },
-    {
-     "id": "179630040910659zf8qq8d",
-     "titel": "50.000 cyprès des marais restaurent la Guadalupe River inondée",
-     "teaser": "Après deux inondations dévastatrices en juillet 2025, un vaste projet de reboisement a été lancé le long de la Guadalupe River au Texas. Le San Antonio Botanical Garden a mobilisé des bénévoles qui ont collecté 850.000 graines d'arbres locaux, notamment de cyprès des marais. Environ un tiers a germé, et les jeunes plants ont été distribués dans une douzaine de...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/50-000-cypres-des-marais-restaurent-la-guadalupe-river-inondee-179630040910659zf8qq8d.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261203-dag",
+     "titel": "La nature se rétablit, les enfants sont protégés et une fortune va à de bonnes causes",
+     "categorie": null,
+     "dag": "2026-12-03",
+     "url": "https://brightnews.online/articles/fr/la-nature-se-retablit-les-enfants-sont-proteges-et-une-fortune-va-a-de-bonnes-ca-dg-20261203-dag.html"
+    },
     {
      "id": "dg-20261202-dag",
      "titel": "La langue, l'eau et la générosité font l'actualité du jour",
      "categorie": null,
      "dag": "2026-12-02",
      "url": "https://brightnews.online/articles/fr/la-langue-l-eau-et-la-generosite-font-l-actualite-du-jour-dg-20261202-dag.html"
-    },
-    {
-     "id": "dg-20261201-dag",
-     "titel": "L'attention portée à autrui colore cette journée",
-     "categorie": null,
-     "dag": "2026-12-01",
-     "url": "https://brightnews.online/articles/fr/l-attention-portee-a-autrui-colore-cette-journee-dg-20261201-dag.html"
-    },
-    {
-     "id": "dg-20261130-dag",
-     "titel": "Percées en laboratoire et chaleur dans la rue",
-     "categorie": null,
-     "dag": "2026-11-30",
-     "url": "https://brightnews.online/articles/fr/percees-en-laboratoire-et-chaleur-dans-la-rue-dg-20261130-dag.html"
     }
    ]
   },
   "es": {
    "top": [
+    {
+     "id": "17963438791438sxushxam",
+     "titel": "El antiguo medicamento contra la malaria cloroquina vuelve a ser efectivo",
+     "teaser": "Los parásitos de la malaria que eran resistentes a la cloroquina parecen volverse sensibles nuevamente a este medicamento antiguo. En Ghana, la cloroquina dejó de prescribirse hace aproximadamente 20 años, porque el parásito Plasmodium falciparum había desarrollado mutaciones para eludir el tratamiento. Sin embargo, el análisis genético de más de 1.000 muestras de parásitos, recolectadas en Ghana entre 2018 y...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/es/el-antiguo-medicamento-contra-la-malaria-cloroquina-vuelve-a-ser-efectivo-17963438791438sxushxam.html"
+    },
+    {
+     "id": "1796343856575oifxddbhj",
+     "titel": "Kansanos logran desviar una línea de transmisión y salvan hurones de patas negras",
+     "teaser": "Una línea de transmisión planeada de 180 millas en Kansas habría atravesado la única zona de reproducción de hurones de patas negras del estado: Butte Creek Ranches. Tras las protestas de más de 700 personas y la organización Defenders of Wildlife, la Kansas Corporate Commission y Sunflower Electric decidieron cambiar la ruta. La ruta original habría dañado colonias de perros...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/kansanos-logran-desviar-una-linea-de-transmision-y-salvan-hurones-de-patas-negra-1796343856575oifxddbhj.html"
+    },
+    {
+     "id": "179634383253425o60w5w8",
+     "titel": "La FDA aprueba el primer tratamiento contra la distrofia muscular de cinturas",
+     "teaser": "El 23 de noviembre, la FDA estadounidense aprobó Welgemda (anteriormente BBP-418), el primer tratamiento jamás desarrollado para cualquier forma de distrofia muscular de cinturas (LGMD). Lacey Woods vive con LGMD tipo 2I/R9 desde hace treinta años, una enfermedad muscular rara que causa debilidad alrededor de las caderas, muslos, hombros y brazos superiores. Durante años no había tratamiento, ni investigación, ni...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/es/la-fda-aprueba-el-primer-tratamiento-contra-la-distrofia-muscular-de-cinturas-179634383253425o60w5w8.html"
+    },
     {
      "id": "1796257172262z2hjpt7vx",
      "titel": "La vacuna del VPH a edades más tempranas protege a más niños contra el cáncer",
@@ -288,53 +284,22 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/channing-autista-escribe-su-primera-carta-a-su-familia-1796213901683i14k1yyw6.html"
-    },
-    {
-     "id": "179621064809823mc4zlnd",
-     "titel": "Inyección preventiva del VIH por 40 dólares llega a África",
-     "teaser": "Una inyección preventiva del VIH que cuesta aproximadamente 28.000 dólares anuales en Estados Unidos ahora está disponible por unos 40 dólares en África. El primer envío mundial del medicamento genérico lenacapavir llegó el miércoles a Zambia, informó el Global Fund. Uganda recibirá el primer lote en los próximos días y Zimbabwe a principios del próximo año. El medicamento se administra...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/inyeccion-preventiva-del-vih-por-40-dolares-llega-a-africa-179621064809823mc4zlnd.html"
-    },
-    {
-     "id": "17963004481295mj5u4fsu",
-     "titel": "Puentes de cuerda ayudan a los perezosos a cruzar las copas de los árboles de Costa Rica",
-     "teaser": "En Costa Rica hay unos 410 puentes de cuerda colgados entre árboles para ayudar a los perezosos a atravesar las copas interrumpidas. Las cámaras han registrado más de 22.000 cruces de animales. Los puentes, ideados por la zoóloga Rebecca Cliffe de la Sloth Conservation Foundation, consisten en una sola cuerda entre dos árboles y evitan que los perezosos bajen al...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/puentes-de-cuerda-ayudan-a-los-perezosos-a-cruzar-las-copas-de-los-arboles-de-co-17963004481295mj5u4fsu.html"
-    },
-    {
-     "id": "179630040910659zf8qq8d",
-     "titel": "50.000 cipreses de pantano restauran el río Guadalupe inundado",
-     "teaser": "Tras dos devastadoras inundaciones en julio de 2025, ha comenzado un ambicioso proyecto de reforestación a lo largo del río Guadalupe en Texas. El San Antonio Botanical Garden organizó a voluntarios que recolectaron 850.000 semillas de árboles locales, principalmente de ciprés de pantano. Aproximadamente una tercera parte germinó, y las plántulas se distribuyeron entre una docena de viveros en Texas....",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/50-000-cipreses-de-pantano-restauran-el-rio-guadalupe-inundado-179630040910659zf8qq8d.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261203-dag",
+     "titel": "La naturaleza se recupera, los niños están protegidos y una fortuna se destina a obras benéficas",
+     "categorie": null,
+     "dag": "2026-12-03",
+     "url": "https://brightnews.online/articles/es/la-naturaleza-se-recupera-los-ninos-estan-protegidos-y-una-fortuna-se-destina-a-dg-20261203-dag.html"
+    },
     {
      "id": "dg-20261202-dag",
      "titel": "Lenguaje, agua y gestos generosos colorean las noticias",
      "categorie": null,
      "dag": "2026-12-02",
      "url": "https://brightnews.online/articles/es/lenguaje-agua-y-gestos-generosos-colorean-las-noticias-dg-20261202-dag.html"
-    },
-    {
-     "id": "dg-20261201-dag",
-     "titel": "La atención mutua colorea este día",
-     "categorie": null,
-     "dag": "2026-12-01",
-     "url": "https://brightnews.online/articles/es/la-atencion-mutua-colorea-este-dia-dg-20261201-dag.html"
-    },
-    {
-     "id": "dg-20261130-dag",
-     "titel": "Avances en el laboratorio y calidez en la calle",
-     "categorie": null,
-     "dag": "2026-11-30",
-     "url": "https://brightnews.online/articles/es/avances-en-el-laboratorio-y-calidez-en-la-calle-dg-20261130-dag.html"
     }
    ]
   }
