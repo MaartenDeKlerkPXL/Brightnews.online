@@ -575,3 +575,10 @@ De vertaling volgt het Nederlands nauwkeurig, eigennamen en plaatsnaam blijven s
 **Oordeel:** niets aangetroffen.
 
 De titel gebruikt correct gewone zinsstijl, namen en gezinsrelatie (dochter Emma) komen overeen met het Nederlands, en er zijn geen toegevoegde feiten te zien in het vergelijkbare deel van de tekst. De zin loopt natuurlijk door.
+
+### 2026-12-04, Engels
+
+**Artikel:** Warren Buffett donated nearly his entire fortune to charity
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands nauwkeurig: namen (Warren Buffett, Oracle of Omaha, Berkshire Hathaway) blijven onvertaald, cijfers en leeftijd kloppen, en er zijn geen feiten toegevoegd die niet in het origineel staan. De kop dekt het verhaal en de tekst loopt natuurlijk.

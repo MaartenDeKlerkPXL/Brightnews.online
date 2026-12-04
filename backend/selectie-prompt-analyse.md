@@ -2011,3 +2011,24 @@ Niet bright-waardig: 0. Twijfel: 1.
 Alle overige veertien artikelen voldoen aan de maatstaf: persoonlijke, hoopvolle of maatschappelijk relevante verhalen zonder productpromotie, verzameleditie-kenmerken, listicle-opbouw of politieke lading, en waar misdaad of verlies de aanleiding is (de sleeptruck van de overleden opa, de hiv-prik, de financiële nood van Donna Gingrich) ligt de kern steeds bij herstel, hulp of gemeenschapszin, dus terecht doorgelaten volgens de kernregel.
 
 **Patroon:** De artikelen "Veteraan geeft kleinzoon de sleepwagen van zijn overleden opa cadeau" (GoodNewsNetwork.org) en "Verkoper geeft man sleeptruck van overleden opa terug" (Upworthy.com) beschrijven dezelfde gebeurtenis rond Cole Schmidt en Rob Allor, vrijwel gelijktijdig gepubliceerd door twee verschillende bronnen. Inhoudelijk deugen beide artikelen, maar het is het vermelden waard dat dezelfde menselijke verhalen via meerdere bronnen dubbel binnenkomen — geen afkeurreden, maar wel iets om in de gaten te houden voor mogelijke dubbele publicatie op de site zelf.
+
+### 2026-12-04, 03:49 Europe/Amsterdam
+
+Beoordeeld: 23 artikelen, gepubliceerd tussen 2026-12-03 00:18 en 2026-12-04 00:24.
+Niet bright-waardig: 0. Twijfel: 2.
+
+#### Twijfelgeval: Gen X blijkt anders oud te worden, zegt 59-jarige Rick Osborn
+- **Gepubliceerd:** 2026-12-03 00:18 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een artiest en levenscoach legt in een video uit waarom Generatie X volgens hem anders verouderd, met drie zelfbedachte redenen rond aanpassingsvermogen, innerlijke rust en levenshouding.
+- **Waarom ik twijfel:** Het is geen genummerde listicle, maar inhoudelijk leunt het sterk naar zelfhulp- en opiniecontent van één persoon zonder concreet nieuwsfeit of verhaal met een begin en eind. De "goed gevoel"-score voelt eerder vlak en analytisch dan warm. Ik zou hem laten staan omdat er geen harde uitsluitingsgrond is, maar oordeel van Erik is gewenst of dit niet te dicht tegen zelfhulp aanleunt.
+- **Link:** (zie artikel-id 1796257121201t5nvyntax)
+
+#### Twijfelgeval: Grootste elektrische veerboten varen 40 knopen en laden op in 30 minuten
+- **Gepubliceerd:** 2026-12-04 00:20 · Environment · GoodNewsNetwork.org
+- **Waar het over gaat:** Drie catamaran-veerboten tussen Denemarken-regio's worden de grootste elektrische veerboten ter wereld, met details over batterijcapaciteit, snelheid en laadtijd.
+- **Waarom ik twijfel:** De tekst leest sterk als productspecificaties (vermogen, knopen, laadtijd, leverancier), wat dicht tegen voertuig-/techproductnieuws aan schuurt. Tegelijk is de kern een milieurelevante doorbraak in groen openbaar vervoer, wat volgens de uitzondering in de afwijslijst juist wél mag. Ik laat hem staan vanwege de maatschappelijke relevantie, maar de toon is zo specificatie-gericht dat ik twijfel of dit niet net over de grens van productnieuws valt.
+- **Link:** (zie artikel-id 1796343609760u2iaards2)
+
+Verder waren alle 23 artikelen in lijn met de selectieprompt: geen verzameledities, geen pure productpromotie, geen politiek gekleurde stukken en geen misdaad- of rampverhalen waarvan de kern niet over redding of herstel ging. Opvallend is dat de meeste environment-artikelen (herstelprojecten, luiaardbruggen, moerasherstel, Tsjaadmeer) stevig binnen de kernregel vallen: steeds is herstel of bescherming de kern, ook waar de aanleiding (overstroming, krimp, dreigende infrastructuur) negatief was.
+
+**Patroon:** geen probleempatroon deze nacht — in tegenstelling tot eerdere rondes waarin verzameledities en productnieuws de boventoon voerden, bevatte deze selectie geen enkel duidelijk afgekeurd item. Wel vallen twee grensgevallen op uit twee verschillende categorieën (lifestyle-opinie en voertuig-specificaties), die het waard zijn om in de gaten te houden als vaker terugkerend type.
