@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-05T00:20:44.051Z",
+ "gegenereerd": "2026-12-05T12:17:49.836Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -60,13 +60,6 @@
      "categorie": null,
      "dag": "2026-12-03",
      "url": "https://brightnews.online/articles/nl/natuur-herstelt-kinderen-worden-beschermd-en-een-fortuin-gaat-naar-goede-doelen-dg-20261203-dag.html"
-    },
-    {
-     "id": "dg-20261202-dag",
-     "titel": "Taal, water en gulle gebaren kleuren het nieuws",
-     "categorie": null,
-     "dag": "2026-12-02",
-     "url": "https://brightnews.online/articles/nl/taal-water-en-gulle-gebaren-kleuren-het-nieuws-dg-20261202-dag.html"
     }
    ]
   },
@@ -127,13 +120,6 @@
      "categorie": null,
      "dag": "2026-12-03",
      "url": "https://brightnews.online/articles/en/nature-recovers-children-are-protected-and-a-fortune-goes-to-good-causes-dg-20261203-dag.html"
-    },
-    {
-     "id": "dg-20261202-dag",
-     "titel": "Language, water and generous gestures color the news",
-     "categorie": null,
-     "dag": "2026-12-02",
-     "url": "https://brightnews.online/articles/en/language-water-and-generous-gestures-color-the-news-dg-20261202-dag.html"
     }
    ]
   },
@@ -194,13 +180,6 @@
      "categorie": null,
      "dag": "2026-12-03",
      "url": "https://brightnews.online/articles/de/natur-erholt-sich-kinder-werden-geschutzt-und-ein-vermogen-geht-an-gemeinnutzige-dg-20261203-dag.html"
-    },
-    {
-     "id": "dg-20261202-dag",
-     "titel": "Sprache, Wasser und großzügige Gesten prägen die Nachrichten",
-     "categorie": null,
-     "dag": "2026-12-02",
-     "url": "https://brightnews.online/articles/de/sprache-wasser-und-gro-zugige-gesten-pragen-die-nachrichten-dg-20261202-dag.html"
     }
    ]
   },
@@ -261,13 +240,6 @@
      "categorie": null,
      "dag": "2026-12-03",
      "url": "https://brightnews.online/articles/fr/la-nature-se-retablit-les-enfants-sont-proteges-et-une-fortune-va-a-de-bonnes-ca-dg-20261203-dag.html"
-    },
-    {
-     "id": "dg-20261202-dag",
-     "titel": "La langue, l'eau et la générosité font l'actualité du jour",
-     "categorie": null,
-     "dag": "2026-12-02",
-     "url": "https://brightnews.online/articles/fr/la-langue-l-eau-et-la-generosite-font-l-actualite-du-jour-dg-20261202-dag.html"
     }
    ]
   },
@@ -328,13 +300,6 @@
      "categorie": null,
      "dag": "2026-12-03",
      "url": "https://brightnews.online/articles/es/la-naturaleza-se-recupera-los-ninos-estan-protegidos-y-una-fortuna-se-destina-a-dg-20261203-dag.html"
-    },
-    {
-     "id": "dg-20261202-dag",
-     "titel": "Lenguaje, agua y gestos generosos colorean las noticias",
-     "categorie": null,
-     "dag": "2026-12-02",
-     "url": "https://brightnews.online/articles/es/lenguaje-agua-y-gestos-generosos-colorean-las-noticias-dg-20261202-dag.html"
     }
    ]
   }
