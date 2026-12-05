@@ -2032,3 +2032,16 @@ Niet bright-waardig: 0. Twijfel: 2.
 Verder waren alle 23 artikelen in lijn met de selectieprompt: geen verzameledities, geen pure productpromotie, geen politiek gekleurde stukken en geen misdaad- of rampverhalen waarvan de kern niet over redding of herstel ging. Opvallend is dat de meeste environment-artikelen (herstelprojecten, luiaardbruggen, moerasherstel, Tsjaadmeer) stevig binnen de kernregel vallen: steeds is herstel of bescherming de kern, ook waar de aanleiding (overstroming, krimp, dreigende infrastructuur) negatief was.
 
 **Patroon:** geen probleempatroon deze nacht — in tegenstelling tot eerdere rondes waarin verzameledities en productnieuws de boventoon voerden, bevatte deze selectie geen enkel duidelijk afgekeurd item. Wel vallen twee grensgevallen op uit twee verschillende categorieën (lifestyle-opinie en voertuig-specificaties), die het waard zijn om in de gaten te houden als vaker terugkerend type.
+
+### 2026-12-05, 11:07 Europe/Amsterdam
+
+Beoordeeld: 7 artikelen, gepubliceerd tussen 2026-12-04 12:18 en 2026-12-05 00:19.
+Niet bright-waardig: 1. Twijfel: 0.
+
+#### Bananenschillen beschermen tuinmassieven deze herfst
+- **Gepubliceerd:** 2026-12-04 12:18 · Lifestyle · Positivr.fr
+- **Waar het over gaat:** Een tuintip: bananenschillen begraven in de border zou de planten beschermen tegen de eerste vorst en de bodem verrijken.
+- **Waarom dit niet goed genoeg is:** Dit is in de kern een "zo bereid je je tuin voor"-trucje, zonder verhaal, zonder mensen, zonder maatschappelijke lading. Dat valt onder de listicle/zelfhulp-uitsluiting uit de selectieprompt: praktisch advies verpakt als nieuws, maar er wordt niemand mee geholpen in de zin die BrightNews zoekt. Er is geen aanleiding, geen bron met autoriteit en geen gebeurtenis — alleen een huishoudtip.
+- **Link:** (niet opgenomen in brontekst)
+
+De overige zes artikelen voldoen aan de maatstaf: de Blair-voornemens en de zonne-energie voor synagogen zijn concrete, verifieerbare gemeenschapsverhalen; de microscoop is een echte wetenschappelijke doorbraak; de rappende eerstegroeper en de Sinterklaasbrief zijn persoonlijke, warme verhalen; en het Syndroom K-verhaal gaat over oorlogsbezetting, maar de kern is redding van mensenlevens, waardoor de kernregel uit de selectieprompt het buiten de afwijslijst "misdaad-of-ramp" houdt.

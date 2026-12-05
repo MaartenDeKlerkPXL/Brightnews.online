@@ -582,3 +582,10 @@ De titel gebruikt correct gewone zinsstijl, namen en gezinsrelatie (dochter Emma
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands nauwkeurig: namen (Warren Buffett, Oracle of Omaha, Berkshire Hathaway) blijven onvertaald, cijfers en leeftijd kloppen, en er zijn geen feiten toegevoegd die niet in het origineel staan. De kop dekt het verhaal en de tekst loopt natuurlijk.
+
+### 2026-12-05, Duits
+
+**Artikel:** Bewohner von Blair entwickeln gemeinsame gute Vorsätze
+**Oordeel:** niets aangetroffen.
+
+De eigennamen (Jake Loftis, Blair, Nebraska, Strong Towns) zijn onvertaald gebleven, cijfers en bedragen kloppen met het origineel, en er is geen informatie toegevoegd die niet in de Nederlandse tekst staat. De tekst loopt natuurlijk en de kop dekt het verhaal.
