@@ -1,34 +1,10 @@
 {
- "gegenereerd": "2026-12-06T00:18:20.785Z",
+ "gegenereerd": "2026-12-06T12:18:28.824Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
-    {
-     "id": "17963438791438sxushxam",
-     "titel": "Oud malariamedicijn chloroquine blijkt mogelijk weer werkzaam",
-     "teaser": "Malariaparasieten die resistent waren tegen chloroquine lijken opnieuw gevoelig te worden voor dit oude medicijn. In Ghana werd chloroquine ongeveer 20 jaar niet meer voorgeschreven, omdat de parasiet Plasmodium falciparum mutaties had ontwikkeld om de behandeling te omzeilen. Genetische analyse van meer dan 1.000 parasietmonsters, verzameld in Ghana tussen 2018 en 2023, toont echter dat ongeveer 98 procent van de...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/oud-malariamedicijn-chloroquine-blijkt-mogelijk-weer-werkzaam-17963438791438sxushxam.html"
-    },
-    {
-     "id": "1796343856575oifxddbhj",
-     "titel": "Kansanen laten stroomlijn ombuigen en redden zwartpootbunzingen",
-     "teaser": "Een geplande stroomlijn van 180 mijl in Kansas zou dwars door het enige ferrethersteller-gebied van de staat lopen: de Butte Creek Ranches. Na protest van meer dan 700 mensen en de organisatie Defenders of Wildlife besloten de Kansas Corporate Commission en Sunflower Electric de route om te leiden. De oorspronkelijke route zou prairiehondenkolonies hebben beschadigd, waarvan zwartpootbunzingen afhankelijk zijn voor...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/kansanen-laten-stroomlijn-ombuigen-en-redden-zwartpootbunzingen-1796343856575oifxddbhj.html"
-    },
-    {
-     "id": "179634383253425o60w5w8",
-     "titel": "FDA keurt eerste behandeling tegen spiergordeldystrofie goed",
-     "teaser": "Op 23 november keurde de Amerikaanse FDA Welgemda (voorheen BBP-418) goed, de eerste behandeling ooit voor elke vorm van limb-girdle muscular dystrophy (LGMD). Lacey Woods leeft al dertig jaar met LGMD type 2I/R9, een zeldzame spierziekte die zwakte veroorzaakt rond heupen, dijen, schouders en bovenarmen. Jarenlang was er geen behandeling, geen onderzoek en geen hoop. De therapie werd ontwikkeld door...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/fda-keurt-eerste-behandeling-tegen-spiergordeldystrofie-goed-179634383253425o60w5w8.html"
-    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Joodse non-profit helpt synagogen aan zonne-energie voor Chanoeka",
@@ -44,6 +20,30 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/verzonnen-syndroom-k-redde-joodse-levens-in-rome-1796429958671bwajxfbf0.html"
+    },
+    {
+     "id": "1796429931961m95f6qloz",
+     "titel": "Ouderbrief over Sinterklaas-mysterie raakt duizenden",
+     "teaser": "Op de Two Doting Dads Podcast las schrijfster Laura Byrne een brief voor die een ouder aan zijn kind schreef over de vraag of de Kerstman echt bestaat. De brief, voorgesteld door co-host Matty Johnson, legt uit dat de Kerstman niet één persoon is, maar een magie die mensen samen levend houden in hun hart. De ouder legt uit dat...",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/ouderbrief-over-sinterklaas-mysterie-raakt-duizenden-1796429931961m95f6qloz.html"
+    },
+    {
+     "id": "1796429906980rjxdw8p9l",
+     "titel": "Eerste klasser rapt Dear Mama van 2Pac op schooltalentenshow",
+     "teaser": "Eerstegroeper Julian koos het nummer 'Dear Mama' van 2Pac voor zijn schooltalentenshow. In een 2Pac-shirt rapte hij het volledige eerste couplet met veel zelfvertrouwen, terwijl zijn moeder Raquel hem aanmoedigde. Het publiek ging uit zijn dak en zong mee. Julian houdt al van 2Pac sinds hij vijf jaar oud was en oefende de tekst tijdens autoritjes. Volgens zijn moeder zei...",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/eerste-klasser-rapt-dear-mama-van-2pac-op-schooltalentenshow-1796429906980rjxdw8p9l.html"
+    },
+    {
+     "id": "17963867255231lnzqo7iu",
+     "titel": "Nieuwe hybride microscoop filmt levende bacteriën zonder schade",
+     "teaser": "Onderzoekers van de Universiteit van Wenen en de Universiteit Leiden hebben een nieuwe techniek ontwikkeld genaamd Optical Near-field Electron Microscopy. Deze hybride microscoop combineert licht en elektronen om levende bacteriën te filmen zonder ze te beschadigen. De techniek bereikt een resolutie van 31 nanometer in vloeistoffen, door monsters te onderzoeken met zacht licht terwijl de beelden worden uitgelezen met elektronen....",
+     "score": 8,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/nl/nieuwe-hybride-microscoop-filmt-levende-bacterien-zonder-schade-17963867255231lnzqo7iu.html"
     }
    ],
    "dagoverzichten": [
@@ -53,42 +53,11 @@
      "categorie": null,
      "dag": "2026-12-04",
      "url": "https://brightnews.online/articles/nl/oude-medicijnen-nieuwe-levens-en-een-stroomlijn-die-opzij-ging-dg-20261204-dag.html"
-    },
-    {
-     "id": "dg-20261203-dag",
-     "titel": "Natuur herstelt, kinderen worden beschermd en een fortuin gaat naar goede doelen",
-     "categorie": null,
-     "dag": "2026-12-03",
-     "url": "https://brightnews.online/articles/nl/natuur-herstelt-kinderen-worden-beschermd-en-een-fortuin-gaat-naar-goede-doelen-dg-20261203-dag.html"
     }
    ]
   },
   "en": {
    "top": [
-    {
-     "id": "17963438791438sxushxam",
-     "titel": "Old malaria drug chloroquine shows signs of renewed effectiveness",
-     "teaser": "Malaria parasites that were resistant to chloroquine appear to be becoming susceptible to this old drug again. In Ghana, chloroquine had not been prescribed for approximately 20 years because the parasite Plasmodium falciparum had developed mutations to evade treatment. However, genetic analysis of more than 1,000 parasite samples collected in Ghana between 2018 and 2023 shows that approximately 98 percent...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/old-malaria-drug-chloroquine-shows-signs-of-renewed-effectiveness-17963438791438sxushxam.html"
-    },
-    {
-     "id": "1796343856575oifxddbhj",
-     "titel": "Kansans reroute power line to save black-footed ferrets",
-     "teaser": "A planned 180-mile power line in Kansas would have cut directly through the state's only ferret recovery area: Butte Creek Ranches. After protests from more than 700 people and the organization Defenders of Wildlife, the Kansas Corporate Commission and Sunflower Electric decided to reroute the line. The original route would have damaged prairie dog colonies that black-footed ferrets depend on...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/kansans-reroute-power-line-to-save-black-footed-ferrets-1796343856575oifxddbhj.html"
-    },
-    {
-     "id": "179634383253425o60w5w8",
-     "titel": "FDA approves first treatment for limb-girdle muscular dystrophy",
-     "teaser": "On November 23, the U.S. FDA approved Welgemda (formerly BBP-418), the first-ever treatment for any form of limb-girdle muscular dystrophy (LGMD). Lacey Woods has lived with LGMD type 2I/R9 for thirty years, a rare muscle disease that causes weakness around the hips, thighs, shoulders and upper arms. For years, there was no treatment, no research and no hope. The therapy...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/fda-approves-first-treatment-for-limb-girdle-muscular-dystrophy-179634383253425o60w5w8.html"
-    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Jewish non-profit helps synagogues switch to solar energy for Hanukkah",
@@ -104,6 +73,30 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/invented-syndrome-k-saved-jewish-lives-in-rome-1796429958671bwajxfbf0.html"
+    },
+    {
+     "id": "1796429931961m95f6qloz",
+     "titel": "Parental letter about Santa mystery reaches thousands",
+     "teaser": "On the Two Doting Dads Podcast, writer Laura Byrne read aloud a letter that a parent wrote to their child about whether Santa Claus really exists. The letter, introduced by co-host Matty Johnson, explains that Santa is not one person, but magic that people keep alive together in their hearts. The parent describes how mothers, fathers and grandparents have been...",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/parental-letter-about-santa-mystery-reaches-thousands-1796429931961m95f6qloz.html"
+    },
+    {
+     "id": "1796429906980rjxdw8p9l",
+     "titel": "First grader raps 2Pac's Dear Mama at school talent show",
+     "teaser": "First grader Julian chose 2Pac's song „Dear Mama\" for his school talent show. Wearing a 2Pac shirt, he rapped the entire first verse with great confidence while his mother Raquel cheered him on. The audience went wild and sang along. Julian has loved 2Pac since he was five years old and practiced the lyrics during car rides. According to his...",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/first-grader-raps-2pac-s-dear-mama-at-school-talent-show-1796429906980rjxdw8p9l.html"
+    },
+    {
+     "id": "17963867255231lnzqo7iu",
+     "titel": "New hybrid microscope films living bacteria without damage",
+     "teaser": "Researchers from the Universität Wien and Universiteit Leiden have developed a new technique called Optical Near-field Electron Microscopy. This hybrid microscope combines light and electrons to film living bacteria without damaging them. The technique achieves a resolution of 31 nanometers in liquids by examining samples with soft light while images are read out with electrons. This makes it possible to...",
+     "score": 8,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/en/new-hybrid-microscope-films-living-bacteria-without-damage-17963867255231lnzqo7iu.html"
     }
    ],
    "dagoverzichten": [
@@ -113,42 +106,11 @@
      "categorie": null,
      "dag": "2026-12-04",
      "url": "https://brightnews.online/articles/en/old-medicines-new-lives-and-a-power-line-that-changed-course-dg-20261204-dag.html"
-    },
-    {
-     "id": "dg-20261203-dag",
-     "titel": "Nature recovers, children are protected and a fortune goes to good causes",
-     "categorie": null,
-     "dag": "2026-12-03",
-     "url": "https://brightnews.online/articles/en/nature-recovers-children-are-protected-and-a-fortune-goes-to-good-causes-dg-20261203-dag.html"
     }
    ]
   },
   "de": {
    "top": [
-    {
-     "id": "17963438791438sxushxam",
-     "titel": "Altes Malariamittel Chloroquin scheint wieder wirksam zu sein",
-     "teaser": "Malariaerreger, die gegen Chloroquin resistent waren, scheinen nun wieder empfindlich gegenüber diesem alten Medikament zu werden. In Ghana wurde Chloroquin etwa 20 Jahre lang nicht mehr verschrieben, weil der Parasit Plasmodium falciparum Mutationen entwickelt hatte, um die Behandlung zu umgehen. Eine genetische Analyse von mehr als 1.000 Parasitenmuster, die zwischen 2018 und 2023 in Ghana gesammelt wurden, zeigt jedoch, dass...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/altes-malariamittel-chloroquin-scheint-wieder-wirksam-zu-sein-17963438791438sxushxam.html"
-    },
-    {
-     "id": "1796343856575oifxddbhj",
-     "titel": "Kansaner lenken Stromleitung um und retten Schwarzfußiltisse",
-     "teaser": "Eine geplante Stromleitung von 180 Meilen in Kansas sollte direkt durch das einzige Iltis-Zuchtgebiet des Staates führen: die Butte Creek Ranches. Nach Protesten von mehr als 700 Menschen und der Organisation Defenders of Wildlife beschlossen die Kansas Corporate Commission und Sunflower Electric, die Route umzuleiten. Die ursprüngliche Route hätte Präriehundkolonien beschädigt, von denen Schwarzfußiltisse für Nahrung und Unterkunft abhängig sind....",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/kansaner-lenken-stromleitung-um-und-retten-schwarzfu-iltisse-1796343856575oifxddbhj.html"
-    },
-    {
-     "id": "179634383253425o60w5w8",
-     "titel": "FDA genehmigt erste Behandlung gegen Gliedergürtelmuskelsdystrophie",
-     "teaser": "Am 23. November genehmigte die US-amerikanische FDA Welgemda (ehemals BBP-418), die erste Behandlung überhaupt für jede Form der Limb-Girdle Muscular Dystrophy (LGMD). Lacey Woods lebt bereits seit dreißig Jahren mit LGMD Typ 2I/R9, einer seltenen Muskelerkrankung, die Schwäche rund um Hüften, Oberschenkel, Schultern und Oberarme verursacht. Jahrelang gab es keine Behandlung, keine Forschung und keine Hoffnung. Die Therapie wurde von...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/fda-genehmigt-erste-behandlung-gegen-gliedergurtelmuskelsdystrophie-179634383253425o60w5w8.html"
-    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Jüdische Non-Profit hilft Synagogen zu Solarenergie für Chanukka",
@@ -164,6 +126,30 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/das-erfundene-syndrom-k-rettete-juden-in-rom-1796429958671bwajxfbf0.html"
+    },
+    {
+     "id": "1796429931961m95f6qloz",
+     "titel": "Elternbrief zum Weihnachtsmann-Geheimnis berührt Tausende",
+     "teaser": "In dem Podcast Two Doting Dads Podcast las Autorin Laura Byrne einen Brief vor, den ein Elternteil seinem Kind über die Frage schrieb, ob der Weihnachtsmann wirklich existiert. Der Brief, vorgestellt von Co-Host Matty Johnson, erklärt, dass der Weihnachtsmann keine einzelne Person ist, sondern eine Magie, die Menschen gemeinsam in ihren Herzen lebendig halten. Das Elternteil erklärt, dass Eltern und...",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/elternbrief-zum-weihnachtsmann-geheimnis-beruhrt-tausende-1796429931961m95f6qloz.html"
+    },
+    {
+     "id": "1796429906980rjxdw8p9l",
+     "titel": "Erstklässler rapt Dear Mama von 2Pac auf Schultalentshow",
+     "teaser": "Der Erstklässler Julian wählte das Lied „Dear Mama\" von 2Pac für seine Schultalentshow. In einem 2Pac-Shirt rappte er die gesamte erste Strophe mit großem Selbstvertrauen, während seine Mutter Raquel ihn anfeuerte. Das Publikum war begeistert und sang mit. Julian liebt 2Pac bereits seit er fünf Jahre alt ist und übte den Text während Autofahrten. Nach Aussage seiner Mutter sagte er,...",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/erstklassler-rapt-dear-mama-von-2pac-auf-schultalentshow-1796429906980rjxdw8p9l.html"
+    },
+    {
+     "id": "17963867255231lnzqo7iu",
+     "titel": "Neues Hybrid-Mikroskop filmt lebende Bakterien ohne Schaden",
+     "teaser": "Forscher der Universität Wien und der Universität Leiden haben eine neue Technik entwickelt, die Optical Near-field Electron Microscopy genannt wird. Dieses Hybrid-Mikroskop kombiniert Licht und Elektronen, um lebende Bakterien zu filmen, ohne sie zu beschädigen. Die Technik erreicht eine Auflösung von 31 Nanometern in Flüssigkeiten, indem Proben mit sanftem Licht untersucht werden, während die Bilder mit Elektronen ausgelesen werden. Dies...",
+     "score": 8,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/de/neues-hybrid-mikroskop-filmt-lebende-bakterien-ohne-schaden-17963867255231lnzqo7iu.html"
     }
    ],
    "dagoverzichten": [
@@ -173,42 +159,11 @@
      "categorie": null,
      "dag": "2026-12-04",
      "url": "https://brightnews.online/articles/de/alte-medikamente-neue-leben-und-eine-stromleitung-die-umgeleitet-wurde-dg-20261204-dag.html"
-    },
-    {
-     "id": "dg-20261203-dag",
-     "titel": "Natur erholt sich, Kinder werden geschützt und ein Vermögen geht an gemeinnützige Zwecke",
-     "categorie": null,
-     "dag": "2026-12-03",
-     "url": "https://brightnews.online/articles/de/natur-erholt-sich-kinder-werden-geschutzt-und-ein-vermogen-geht-an-gemeinnutzige-dg-20261203-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
-    {
-     "id": "17963438791438sxushxam",
-     "titel": "Un ancien antipaludéen, la chloroquine, s'avère à nouveau efficace",
-     "teaser": "Les parasites du paludisme autrefois résistants à la chloroquine semblent redevenir sensibles à ce vieux médicament. Au Ghana, la chloroquine n'a pas été prescrite pendant environ 20 ans, car le parasite Plasmodium falciparum avait développé des mutations pour contourner le traitement. Une analyse génétique de plus de 1 000 échantillons de parasites, collectés au Ghana entre 2018 et 2023, montre...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/un-ancien-antipaludeen-la-chloroquine-s-avere-a-nouveau-efficace-17963438791438sxushxam.html"
-    },
-    {
-     "id": "1796343856575oifxddbhj",
-     "titel": "Les habitants du Kansas font dévier une ligne de transport et sauvent les putois à pieds noirs",
-     "teaser": "Une ligne de transport prévue de 180 milles au Kansas aurait traversé la seule zone de reproduction de putois de l'État : les Butte Creek Ranches. Après les protestations de plus de 700 personnes et de l'organisation Defenders of Wildlife, la Kansas Corporate Commission et Sunflower Electric ont décidé de modifier l'itinéraire. L'itinéraire initial aurait endommagé les colonies de chiens...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/les-habitants-du-kansas-font-devier-une-ligne-de-transport-et-sauvent-les-putois-1796343856575oifxddbhj.html"
-    },
-    {
-     "id": "179634383253425o60w5w8",
-     "titel": "La FDA approuve le premier traitement contre la dystrophie musculaire des ceintures",
-     "teaser": "Le 23 novembre, la FDA américaine a approuvé Welgemda (anciennement BBP-418), le premier traitement jamais développé pour toute forme de dystrophie musculaire des ceintures (LGMD). Lacey Woods vit depuis trente ans avec la LGMD de type 2I/R9, une maladie musculaire rare qui provoque une faiblesse autour des hanches, des cuisses, des épaules et des bras. Pendant des années, il n'y...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/la-fda-approuve-le-premier-traitement-contre-la-dystrophie-musculaire-des-ceintu-179634383253425o60w5w8.html"
-    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Une organisation juive aide les synagogues à adopter l'énergie solaire pour Hanoukka",
@@ -224,6 +179,30 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/un-faux-syndrome-k-qui-a-sauve-des-vies-juives-a-rome-1796429958671bwajxfbf0.html"
+    },
+    {
+     "id": "1796429931961m95f6qloz",
+     "titel": "Lettre parentale sur le mystère du Père Noël émeut des milliers de personnes",
+     "teaser": "Sur le podcast Two Doting Dads, l'écrivaine Laura Byrne a lu une lettre qu'un parent avait écrite à son enfant sur la question de savoir si le Père Noël existe vraiment. La lettre, présentée par le co-animateur Matty Johnson, explique que le Père Noël n'est pas une seule personne, mais une magie que les gens entretiennent ensemble dans leur cœur....",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/lettre-parentale-sur-le-mystere-du-pere-noel-emeut-des-milliers-de-personnes-1796429931961m95f6qloz.html"
+    },
+    {
+     "id": "1796429906980rjxdw8p9l",
+     "titel": "Un élève de première rappe Dear Mama de 2Pac au concours de talents de l'école",
+     "teaser": "Julian, élève de première, a choisi le morceau « Dear Mama » de 2Pac pour le concours de talents de son école. Vêtu d'un t-shirt 2Pac, il a rappé le premier couplet complet avec beaucoup d'assurance, tandis que sa mère Raquel l'encourageait. Le public a explosé de joie et a chanté avec lui. Julian adore 2Pac depuis l'âge de cinq...",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/un-eleve-de-premiere-rappe-dear-mama-de-2pac-au-concours-de-talents-de-l-ecole-1796429906980rjxdw8p9l.html"
+    },
+    {
+     "id": "17963867255231lnzqo7iu",
+     "titel": "Nouveau microscope hybride filme les bactéries vivantes sans les endommager",
+     "teaser": "Des chercheurs de l'Universität Wien et de l'Universiteit Leiden ont développé une nouvelle technique appelée Optical Near-field Electron Microscopy. Ce microscope hybride combine la lumière et les électrons pour filmer les bactéries vivantes sans les endommager. La technique atteint une résolution de 31 nanomètres dans les liquides, en examinant les échantillons avec une lumière douce tandis que les images sont...",
+     "score": 8,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/fr/nouveau-microscope-hybride-filme-les-bacteries-vivantes-sans-les-endommager-17963867255231lnzqo7iu.html"
     }
    ],
    "dagoverzichten": [
@@ -233,42 +212,11 @@
      "categorie": null,
      "dag": "2026-12-04",
      "url": "https://brightnews.online/articles/fr/des-anciens-medicaments-des-vies-nouvelles-et-un-pipeline-qui-a-change-de-route-dg-20261204-dag.html"
-    },
-    {
-     "id": "dg-20261203-dag",
-     "titel": "La nature se rétablit, les enfants sont protégés et une fortune va à de bonnes causes",
-     "categorie": null,
-     "dag": "2026-12-03",
-     "url": "https://brightnews.online/articles/fr/la-nature-se-retablit-les-enfants-sont-proteges-et-une-fortune-va-a-de-bonnes-ca-dg-20261203-dag.html"
     }
    ]
   },
   "es": {
    "top": [
-    {
-     "id": "17963438791438sxushxam",
-     "titel": "El antiguo medicamento contra la malaria cloroquina vuelve a ser efectivo",
-     "teaser": "Los parásitos de la malaria que eran resistentes a la cloroquina parecen volverse sensibles nuevamente a este medicamento antiguo. En Ghana, la cloroquina dejó de prescribirse hace aproximadamente 20 años, porque el parásito Plasmodium falciparum había desarrollado mutaciones para eludir el tratamiento. Sin embargo, el análisis genético de más de 1.000 muestras de parásitos, recolectadas en Ghana entre 2018 y...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/el-antiguo-medicamento-contra-la-malaria-cloroquina-vuelve-a-ser-efectivo-17963438791438sxushxam.html"
-    },
-    {
-     "id": "1796343856575oifxddbhj",
-     "titel": "Kansanos logran desviar una línea de transmisión y salvan hurones de patas negras",
-     "teaser": "Una línea de transmisión planeada de 180 millas en Kansas habría atravesado la única zona de reproducción de hurones de patas negras del estado: Butte Creek Ranches. Tras las protestas de más de 700 personas y la organización Defenders of Wildlife, la Kansas Corporate Commission y Sunflower Electric decidieron cambiar la ruta. La ruta original habría dañado colonias de perros...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/kansanos-logran-desviar-una-linea-de-transmision-y-salvan-hurones-de-patas-negra-1796343856575oifxddbhj.html"
-    },
-    {
-     "id": "179634383253425o60w5w8",
-     "titel": "La FDA aprueba el primer tratamiento contra la distrofia muscular de cinturas",
-     "teaser": "El 23 de noviembre, la FDA estadounidense aprobó Welgemda (anteriormente BBP-418), el primer tratamiento jamás desarrollado para cualquier forma de distrofia muscular de cinturas (LGMD). Lacey Woods vive con LGMD tipo 2I/R9 desde hace treinta años, una enfermedad muscular rara que causa debilidad alrededor de las caderas, muslos, hombros y brazos superiores. Durante años no había tratamiento, ni investigación, ni...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/la-fda-aprueba-el-primer-tratamiento-contra-la-distrofia-muscular-de-cinturas-179634383253425o60w5w8.html"
-    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Organización judía sin fines de lucro ayuda a sinagogas con energía solar para Janucá",
@@ -284,6 +232,30 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/el-falso-sindrome-k-que-salvo-vidas-judias-en-roma-1796429958671bwajxfbf0.html"
+    },
+    {
+     "id": "1796429931961m95f6qloz",
+     "titel": "Carta de padres sobre el misterio de Papá Noel llega a miles",
+     "teaser": "En el podcast Two Doting Dads, la escritora Laura Byrne leyó una carta que un padre escribió a su hijo sobre la pregunta de si Papá Noel realmente existe. La carta, presentada por el coanfitrión Matty Johnson, explica que Papá Noel no es una sola persona, sino una magia que la gente mantiene viva en su corazón. El padre explica...",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/carta-de-padres-sobre-el-misterio-de-papa-noel-llega-a-miles-1796429931961m95f6qloz.html"
+    },
+    {
+     "id": "1796429906980rjxdw8p9l",
+     "titel": "Alumno de primero rapea Dear Mama de 2Pac en el talento escolar",
+     "teaser": "Julian, estudiante de primero, eligió la canción «Dear Mama» de 2Pac para su acto en el talento escolar. Vistiendo una camiseta de 2Pac, rapeó la primera estrofa completa con mucha seguridad, mientras su madre Raquel lo animaba desde el público. La audiencia enloquecía y cantaba junto con él. Julian es fan de 2Pac desde los cinco años y practicaba la...",
+     "score": 8,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/alumno-de-primero-rapea-dear-mama-de-2pac-en-el-talento-escolar-1796429906980rjxdw8p9l.html"
+    },
+    {
+     "id": "17963867255231lnzqo7iu",
+     "titel": "Nuevo microscopio híbrido filma bacterias vivas sin causar daño",
+     "teaser": "Investigadores de la Universität Wien y la Universiteit Leiden han desarrollado una nueva técnica denominada Optical Near-field Electron Microscopy. Este microscopio híbrido combina luz y electrones para filmar bacterias vivas sin dañarlas. La técnica logra una resolución de 31 nanómetros en líquidos, examinando muestras con luz suave mientras las imágenes se leen con electrones. Esto permite observar células vivas en...",
+     "score": 8,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/es/nuevo-microscopio-hibrido-filma-bacterias-vivas-sin-causar-dano-17963867255231lnzqo7iu.html"
     }
    ],
    "dagoverzichten": [
@@ -293,13 +265,6 @@
      "categorie": null,
      "dag": "2026-12-04",
      "url": "https://brightnews.online/articles/es/medicinas-antiguas-vidas-nuevas-y-un-gasoducto-que-cambio-de-rumbo-dg-20261204-dag.html"
-    },
-    {
-     "id": "dg-20261203-dag",
-     "titel": "La naturaleza se recupera, los niños están protegidos y una fortuna se destina a obras benéficas",
-     "categorie": null,
-     "dag": "2026-12-03",
-     "url": "https://brightnews.online/articles/es/la-naturaleza-se-recupera-los-ninos-estan-protegidos-y-una-fortuna-se-destina-a-dg-20261203-dag.html"
     }
    ]
   }
