@@ -1174,6 +1174,74 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
 
 ## Techniek en onderhoud
 
+- [ ] **89. Beveiligingsronde vóór de lancering, met de "Pre-Launch Security
+  Toolkit".** *(Maarten en Erik. Alleen bekeken op 2026-12-06, nog niets
+  uitgevoerd.)* Een PDF van 67 pagina's met 27 checks, elk met een
+  Claude-prompt en een zelftest van twee minuten, voor apps die met AI
+  gebouwd zijn. Hieronder per check wat voor BrightNews geldt. Wij zijn een
+  statische site op GitHub Pages, met Supabase, Stripe, Resend en de
+  pipeline in GitHub Actions.
+
+  **Al in orde (nagekeken op 2026-12-06):**
+  - 23 *Blootgestelde bestanden:* `/.env`, `/.git/config` en
+    `/backend/.env` geven op de live site allemaal 404.
+  - 24 *Git-geschiedenis:* alleen `.env.example` is ooit gecommit, en
+    `sk-ant-` komt op geen enkele branch voor.
+  - 21/22 *Packages:* opgeruimd en bijgewerkt in punt 71.
+  - 03 *Database:* RLS geregeld (`supabase/hardening-2026-09-03.sql`) en
+    de advisor-meldingen weggewerkt (punt 72).
+  - 05/17 *Wachtwoorden en resetlinks:* doet Supabase Auth.
+  - 10/20 *Parameterized queries en debugmodus:* niet van toepassing, want
+    we gebruiken supabase-js en hebben geen eigen server.
+  - B1 *AI-functies:* de AI draait alleen in Actions, er is geen open
+    AI-endpoint dat iemand kan leegtrekken.
+
+  **Wel van toepassing, in volgorde van belang:**
+  1. **B4 Accounts op slot (CRITICAL).** Tweestapsverificatie op GitHub,
+     Supabase, Stripe, Anthropic, Resend, Strato (domein + mail) en Google.
+     De storing van vandaag (ongeldige Anthropic-sleutel, PR #76) laat zien
+     hoe afhankelijk alles van die accounts is. *Maarten en Erik, elk voor
+     de eigen accounts.*
+  2. **19 Prijzen en betalingen (CRITICAL).** Controleren dat premium
+     alleen via de `stripe-webhook` wordt vrijgegeven (handtekening
+     gecontroleerd) en niet via de succespagina, en dat de prijs nooit uit
+     de browser komt. Hoort bij punt 31. *Erik.*
+  3. **12 Rate limiting op de nieuwsbrief-aanmelding (HIGH).** Zonder limiet
+     kan een bot willekeurige adressen aanmelden, en dan stuurt Resend
+     bevestigingsmails naar mensen die niets vroegen. Dat kost
+     domeinreputatie. Meenemen in PR #74. *Erik.*
+  4. **07 XSS (HIGH).** De artikelen komen uit externe feeds via AI. Nagaan
+     of `backend/generate-articles.js` alle tekst escapet, en de
+     `innerHTML`-plekken in `js/v5/gedeeld.js`, `js/v5/schil.js` en
+     `js/v5/dagoverzicht.js` nalopen. Extra belangrijk omdat Supabase de
+     sessie in localStorage bewaart: een XSS-lek kan die sessie stelen.
+     *Maarten (front-end) en Erik (generator).*
+  5. **09 Adminroutes (CRITICAL als het misgaat).** De cockpit
+     (`marketing.html`) en de teampoort (`/?team=1`) zijn client-side.
+     Prima zolang er alleen openbare repo-data achter zit. Nagaan dat de
+     cockpit niets uit Supabase leest of schrijft wat niet via RLS
+     afgeschermd is.
+  6. **B5 Uitgavenlimieten (HIGH).** Een maximum bij Anthropic (zie punt
+     26), de spend cap bij Supabase aan, en een alarm bij Resend.
+  7. **B7 E-maildomein (MEDIUM).** DMARC staat al op `p=reject`, maar
+     zonder `rua=`-adres, dus we zien nooit wie er namens ons probeert te
+     mailen. Een rapportadres toevoegen. Belangrijk vóór de outreach van
+     punt 87.
+  8. **14 Security headers (MEDIUM).** GitHub Pages kan geen headers
+     zetten. De meta-CSP dekt veel, maar HSTS en `frame-ancestors`
+     (clickjacking) werken niet via een meta-tag. Dat kan alleen met een
+     proxy zoals Cloudflare ervoor. Bewust afwegen, niet per se doen.
+  9. **04 HTTPS.** Nagaan of "Enforce HTTPS" in de GitHub Pages-instellingen
+     aanstaat.
+
+  **Werkwijze:** eerst prompt 00 uit de PDF (een kaart van de app) laten
+  draaien, dan de punten hierboven, op een branch en met een PR aan de
+  ander. Eindigen met check 26 (volledige review) en 27 (de beschermingen
+  testen). De PDF zegt het zelf: AI-reviews missen dingen. Met betalingen
+  erbij is een menselijke blik op 2 en 3 geen luxe.
+
+  **Klaar als:** 1 t/m 7 afgevinkt of bewust afgewezen zijn, met datum.
+
 - [x] **11. Referral-systeem is nooit afgemaakt.** ✅ 2026-09-26 nagekeken in
   Supabase: `add_premium_reward` bestaat inderdaad níet (het public-schema
   kent alleen `cleanup_profile_after_user_delete`, `delete_user_immediately`,
@@ -2996,6 +3064,91 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   (dode CSS) zijn gedaan; zie het afgeronde blok onderaan.
 
 ## Buiten de code — alleen Maarten kan dit
+
+- [ ] **87. Zelf outreach doen in plaats van Explee: klein en met de hand,
+  niet met een scraper.** *(Maarten, besproken 2026-12-06.)*
+
+  **Wat Explee ons leerde.** De tool mailde zelf, onder verzonnen namen
+  ("Dave", "Christie"), en beloofde dingen die BrightNews niet doet: een
+  wekelijks stuk, een eigen pagina, betaalde aandacht. Het kostte negen
+  rechtzettingsmails en leverde nul abonnees op. Het probleem was niet
+  het mailen zelf, maar dat er zonder controle verstuurd werd.
+
+  **Een eigen scraper met bulkmail: nee.** Drie redenen.
+  1. *Wetgeving.* Ongevraagde mail aan personen mag in België en Nederland
+     niet zonder toestemming. Algemene bedrijfsadressen (info@, pers@) mogen
+     wel, met een afmeldoptie. Persoonsgegevens scrapen vraagt een
+     belangenafweging en dat je mensen informeert (AVG art. 14). De reels
+     die volume beloven (10.000 mails per dag) gaan over de VS.
+  2. *Het domein.* `brightnews.online` verstuurt ook de nieuwsbrief (Resend)
+     en de inlogmails. Bulk cold mail vanaf dat domein zet die reputatie op
+     het spel. De reels raden "lookalike"-domeinen aan, maar voor een merk
+     dat op vertrouwen draait is dat precies verkeerd.
+  3. *De site is nog geparkeerd.* Wie nu klikt, ziet `binnenkort.html`.
+     Outreach heeft pas zin rond de lancering.
+
+  **Wat wél werkt: 20 à 30 echte mails per week, met een eerlijke reden.**
+  - *Beste bron: wie al in een BrightNews-artikel staat.* De pipeline weet
+    welke organisaties in onze artikelen voorkomen. "We schreven over jullie"
+    is eerlijk, kost de ontvanger niets en ze delen het graag. Zo'n lijst is
+    uit `articles/manifest.json` en de artikelen te halen, zonder te scrapen.
+  - Daarnaast punt 62 (bedrijven, gratis toegang) en punt 63 (pers, PXL).
+  - *Draft-first, zoals de hele backend.* Claude zoekt het adres op en
+    schrijft een concept, Maarten keurt en verstuurt. Op antwoorden schrijft
+    Claude ook een concept, maar verstuurt niets zelf.
+  - *Vanaf `info@brightnews.online`.* Die mailbox staat bij Strato (MX
+    `smtp.rzone.de`), dus versturen vanaf dat adres kan al. Afzender is een
+    echt mens (Maarten), geen persona.
+  - *Bijhouden.* Een simpele lijst (wie, wanneer, antwoord) zodat niemand
+    twee keer gemaild wordt en afmeldingen gerespecteerd worden.
+
+  **Klaar als:** er rond de lancering een lijst van ±50 organisaties uit
+  eigen artikelen ligt, en de eerste 20 conceptmails door Maarten verstuurd
+  zijn.
+
+- [ ] **88. Reels, Hooky en Fiverr: wat we overnemen en wat niet.**
+  *(Maarten, bekeken 2026-12-06.)* Vijf Instagram-reels, usehooky.com en
+  Fiverr bekeken. Alle vijf de reels zijn zelf reclame voor een product,
+  met de truc "comment X en ik stuur het je". Die truc verklaart het
+  aantal reacties: 1.300 keer "Email" onder één reel.
+
+  | Wat | Wat het is | Voor BrightNews |
+  | --- | --- | --- |
+  | cooked_dev | Open-source tool voor cold mail ("312 sent") | Zie 87: niet in bulk. Uit de reacties: gebruik nooit je hoofddomein |
+  | dimitarangg | 10.000 mails per dag via lookalike-domeinen | Nee, zie 87 |
+  | vincent.growss | Reclame voor Hooky | Zie hieronder |
+  | getripping | 3D-figuurtjes in een sketch, "Claude got me 2,000 users" | Het format is leuk, de belofte niet te controleren |
+  | reelfactory.dev | Claude Code-plugin: problemen → scripts → reels met voice-over, als code gerenderd, 10 per dag | **Ja, dit idee.** Zie hieronder |
+
+  **Het overnemen waard: zelf korte video's maken uit het dagoverzicht.**
+  ReelFactory doet wat wij al grotendeels hebben. De postfabriek schrijft
+  elke dag teksten, het dagoverzicht kiest de beste verhalen, en de
+  HyperFrames-plugin (staat al bij Maarten) rendert video uit HTML. Eén
+  verticale video van 20 à 30 seconden per dag, "3 goede berichten van
+  vandaag", kost dan alleen Claude-tijd. Het marketingplan noemde
+  TikTok/Shorts al als "later optioneel". Dit maakt het goedkoop genoeg om
+  het na de lancering te testen. Wel draft-first: video's komen als concept
+  in de cockpit, een mens plaatst.
+
+  **Hooky ($29, $49 of $149 per maand): nu niet.** Het maakt "AI UGC" en
+  slideshows voor TikTok, gericht op apps die op betalende gebruikers
+  sturen (koppeling met Stripe/RevenueCat). Drie bezwaren. "AI UGC" zijn
+  nep-personen die een product aanprijzen, en dat schuurt met een
+  nieuwsmerk dat op vertrouwen draait. We hebben nog geen TikTok-account.
+  En het eigen video-idee hierboven doet hetzelfde zonder abonnement.
+  Eventueel na de lancering één maand Starter testen, als vergelijking.
+
+  **Fiverr "website promotion": nee.** Goedkope promotiegigs leveren
+  bijna altijd bots of spam-backlinks. Bots vervuilen GA4 en leveren geen
+  abonnees op. Spamlinks vallen onder Google's link-spambeleid, terwijl
+  ons echte probleem al is dat Google 2.341 pagina's "momenteel niet
+  indexeert" (punt 23). Fiverr kan wel zinvol zijn voor één concreet
+  vakklusje, zoals een native speaker die de Duitse of Franse teksten
+  naleest, of een monteur voor een lanceervideo.
+
+  **Klaar als:** na de lancering één week lang dagelijks een dagoverzicht-
+  video als concept gemaakt is, met de UTM-meting uit het marketingplan
+  erbij.
 
 
 - [x] **23. Search Console teruggekeken (2026-09-21).** Maarten stuurde de

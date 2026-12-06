@@ -61,6 +61,18 @@ Eén verhaal, vijf markten — de pipeline levert alle content al vijftalig:
   toch al vijftalig).
 - **Later optioneel**: TikTok/Shorts (digest als voorleesvideo), Pinterest,
   Reddit-communities (r/UpliftingNews-achtig, alleen waar zelfpromotie mag).
+  *Update 2026-12-06:* de video's kunnen we zelf maken. Elke dag één
+  verticale video van 20 à 30 seconden uit het dagoverzicht, gerenderd met
+  HyperFrames, als concept in de cockpit. Na de lancering een week testen.
+  Zie punt 88 in `TODO.md`.
+- **Outreach** (rond de lancering, punt 87 in `TODO.md`): 20 à 30
+  persoonlijke mails per week vanaf `info@brightnews.online`, vooral naar
+  organisaties die al in een BrightNews-artikel staan. Claude schrijft
+  concepten, Maarten verstuurt. Geen bulkmail, geen persona's, geen
+  beloftes die we niet waarmaken (de les van Explee, december 2026).
+- **Bewust niet** (2026-12-06): Hooky en andere "AI UGC" (nep-personen
+  passen niet bij een nieuwsmerk), en Fiverr-promotiegigs (bots en
+  spam-backlinks). Zie punt 88.
 - Werklast Maarten: **±20 min/dag** — drafts beoordelen en plaatsen.
 
 ## De marketing-agent (bouw richting lancering)
