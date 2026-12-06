@@ -1,5 +1,26 @@
 [
   {
+    "datum": "2026-12-06T16:28:36.210Z",
+    "dag": "2026-12-05",
+    "categorie": null,
+    "ids": [
+      "1796429982443akczioyph",
+      "1796429958671bwajxfbf0",
+      "1796429931961m95f6qloz",
+      "1796429906980rjxdw8p9l"
+    ],
+    "prompthash": "79a025e22e8b",
+    "model": "moeder+vertaal (anthropic)",
+    "tokens": 13335,
+    "woorden": {
+      "nl": 422,
+      "en": 441,
+      "de": 404,
+      "fr": 503,
+      "es": 469
+    }
+  },
+  {
     "datum": "2026-12-05T00:20:39.983Z",
     "dag": "2026-12-04",
     "categorie": null,
@@ -1278,26 +1299,6 @@
       "de": 352,
       "fr": 456,
       "es": 415
-    }
-  },
-  {
-    "datum": "2026-09-23T04:29:19.501Z",
-    "dag": "2026-09-22",
-    "categorie": "Environment",
-    "ids": [
-      "1790137706448cjjzj9eh0",
-      "1790137681223mewceid9h",
-      "1790137654165e7izh7pd0"
-    ],
-    "prompthash": "fd561df11314",
-    "model": "moeder+vertaal (anthropic)",
-    "tokens": 11468,
-    "woorden": {
-      "nl": 362,
-      "en": 365,
-      "de": 356,
-      "fr": 412,
-      "es": 394
     }
   }
 ]

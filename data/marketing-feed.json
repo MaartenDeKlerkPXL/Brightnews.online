@@ -1,10 +1,26 @@
 {
- "gegenereerd": "2026-12-06T12:18:28.824Z",
+ "gegenereerd": "2026-12-06T16:28:40.314Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1796574444470utrb7ht9x",
+     "titel": "Leraar Parker Shogren headlinet Warped Tour en staat maandag weer voor de klas",
+     "teaser": "Parker Shogren, leraar maatschappijleer op een middelbare school, speelt gitaar en zingt bij de punkband DONEFOR. Na jaren van optreden in kleine zalen won de band een Local Legends Showcase en mocht het optreden op de Orlando-editie van Warped Tour. Het concert werd een succes: het publiek eiste een toegift. Slechts 48 uur later stond Shogren alweer voor de klas...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/leraar-parker-shogren-headlinet-warped-tour-en-staat-maandag-weer-voor-de-klas-1796574444470utrb7ht9x.html"
+    },
+    {
+     "id": "1796574371342ij6nmccvx",
+     "titel": "Gate agent koopt vliegticket voor passagier met stervende moeder",
+     "teaser": "Een jonge passagier schreeuwde tegen een gate agent dat zijn vertraagde vlucht moest vertrekken. De vlucht was vertraagd door het weer en de agent legde de situatie geduldig uit. Toen vertelde de passagier dat zijn moeder in een hospice lag en nog maar enkele uren te leven had. De agent zocht op zijn eigen telefoon naar vluchten bij een andere...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/gate-agent-koopt-vliegticket-voor-passagier-met-stervende-moeder-1796574371342ij6nmccvx.html"
+    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Joodse non-profit helpt synagogen aan zonne-energie voor Chanoeka",
@@ -22,31 +38,22 @@
      "url": "https://brightnews.online/articles/nl/verzonnen-syndroom-k-redde-joodse-levens-in-rome-1796429958671bwajxfbf0.html"
     },
     {
-     "id": "1796429931961m95f6qloz",
-     "titel": "Ouderbrief over Sinterklaas-mysterie raakt duizenden",
-     "teaser": "Op de Two Doting Dads Podcast las schrijfster Laura Byrne een brief voor die een ouder aan zijn kind schreef over de vraag of de Kerstman echt bestaat. De brief, voorgesteld door co-host Matty Johnson, legt uit dat de Kerstman niet één persoon is, maar een magie die mensen samen levend houden in hun hart. De ouder legt uit dat...",
+     "id": "1796574420529uk33xssbr",
+     "titel": "Flashmob verrast boekwinkel met Coldplays Fix You",
+     "teaser": "In de boekwinkel El Ateneo Grand Splendid in Buenos Aires, door National Geographic uitgeroepen tot mooiste boekwinkel ter wereld, verraste muzikant Joe Jenkins uit Engeland winkelend publiek met een flashmob op Coldplays 'Fix You'. Zangers en musici van verschillende leeftijden, verstopt op de balkons van de voormalige theaterzaal, vielen één voor één in. Een achtjarige jongen, Pedro Ezequiel, zong een...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/ouderbrief-over-sinterklaas-mysterie-raakt-duizenden-1796429931961m95f6qloz.html"
-    },
-    {
-     "id": "1796429906980rjxdw8p9l",
-     "titel": "Eerste klasser rapt Dear Mama van 2Pac op schooltalentenshow",
-     "teaser": "Eerstegroeper Julian koos het nummer 'Dear Mama' van 2Pac voor zijn schooltalentenshow. In een 2Pac-shirt rapte hij het volledige eerste couplet met veel zelfvertrouwen, terwijl zijn moeder Raquel hem aanmoedigde. Het publiek ging uit zijn dak en zong mee. Julian houdt al van 2Pac sinds hij vijf jaar oud was en oefende de tekst tijdens autoritjes. Volgens zijn moeder zei...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/eerste-klasser-rapt-dear-mama-van-2pac-op-schooltalentenshow-1796429906980rjxdw8p9l.html"
-    },
-    {
-     "id": "17963867255231lnzqo7iu",
-     "titel": "Nieuwe hybride microscoop filmt levende bacteriën zonder schade",
-     "teaser": "Onderzoekers van de Universiteit van Wenen en de Universiteit Leiden hebben een nieuwe techniek ontwikkeld genaamd Optical Near-field Electron Microscopy. Deze hybride microscoop combineert licht en elektronen om levende bacteriën te filmen zonder ze te beschadigen. De techniek bereikt een resolutie van 31 nanometer in vloeistoffen, door monsters te onderzoeken met zacht licht terwijl de beelden worden uitgelezen met elektronen....",
-     "score": 8,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/nl/nieuwe-hybride-microscoop-filmt-levende-bacterien-zonder-schade-17963867255231lnzqo7iu.html"
+     "url": "https://brightnews.online/articles/nl/flashmob-verrast-boekwinkel-met-coldplays-fix-you-1796574420529uk33xssbr.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261205-dag",
+     "titel": "Zonnepanelen, een verzonnen ziekte en een jongen die durfde te rappen",
+     "categorie": null,
+     "dag": "2026-12-05",
+     "url": "https://brightnews.online/articles/nl/zonnepanelen-een-verzonnen-ziekte-en-een-jongen-die-durfde-te-rappen-dg-20261205-dag.html"
+    },
     {
      "id": "dg-20261204-dag",
      "titel": "Oude medicijnen, nieuwe levens en een stroomlijn die opzij ging",
@@ -58,6 +65,22 @@
   },
   "en": {
    "top": [
+    {
+     "id": "1796574444470utrb7ht9x",
+     "titel": "Teacher Parker Shogren headlines Warped Tour and returns to class on Monday",
+     "teaser": "Parker Shogren, a social studies teacher at a high school, plays guitar and sings for the punk band DONEFOR. After years of performing in small venues, the band won a Local Legends Showcase and got to perform at the Orlando edition of Warped Tour. The concert was a success: the audience demanded an encore. Just 48 hours later, Shogren was...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/teacher-parker-shogren-headlines-warped-tour-and-returns-to-class-on-monday-1796574444470utrb7ht9x.html"
+    },
+    {
+     "id": "1796574371342ij6nmccvx",
+     "titel": "Gate agent buys plane ticket for passenger with dying mother",
+     "teaser": "A young passenger shouted at a gate agent that his delayed flight needed to depart. The flight had been delayed by weather, and the agent patiently explained the situation. Then the passenger told him his mother was in hospice with only hours to live. The agent searched for flights on another airline using his own phone, found one for $450,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/gate-agent-buys-plane-ticket-for-passenger-with-dying-mother-1796574371342ij6nmccvx.html"
+    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Jewish non-profit helps synagogues switch to solar energy for Hanukkah",
@@ -75,31 +98,22 @@
      "url": "https://brightnews.online/articles/en/invented-syndrome-k-saved-jewish-lives-in-rome-1796429958671bwajxfbf0.html"
     },
     {
-     "id": "1796429931961m95f6qloz",
-     "titel": "Parental letter about Santa mystery reaches thousands",
-     "teaser": "On the Two Doting Dads Podcast, writer Laura Byrne read aloud a letter that a parent wrote to their child about whether Santa Claus really exists. The letter, introduced by co-host Matty Johnson, explains that Santa is not one person, but magic that people keep alive together in their hearts. The parent describes how mothers, fathers and grandparents have been...",
+     "id": "1796574420529uk33xssbr",
+     "titel": "Flashmob surprises bookstore with Coldplay's Fix You",
+     "teaser": "At the El Ateneo Grand Splendid bookstore in Buenos Aires, named the world's most beautiful bookstore by National Geographic, musician Joe Jenkins from England surprised shoppers with a flashmob performance of Coldplay's „Fix You\". Singers and musicians of various ages, hidden on the balconies of the former theater hall, joined in one by one. An eight-year-old boy, Pedro Ezequiel, sang...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/parental-letter-about-santa-mystery-reaches-thousands-1796429931961m95f6qloz.html"
-    },
-    {
-     "id": "1796429906980rjxdw8p9l",
-     "titel": "First grader raps 2Pac's Dear Mama at school talent show",
-     "teaser": "First grader Julian chose 2Pac's song „Dear Mama\" for his school talent show. Wearing a 2Pac shirt, he rapped the entire first verse with great confidence while his mother Raquel cheered him on. The audience went wild and sang along. Julian has loved 2Pac since he was five years old and practiced the lyrics during car rides. According to his...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/first-grader-raps-2pac-s-dear-mama-at-school-talent-show-1796429906980rjxdw8p9l.html"
-    },
-    {
-     "id": "17963867255231lnzqo7iu",
-     "titel": "New hybrid microscope films living bacteria without damage",
-     "teaser": "Researchers from the Universität Wien and Universiteit Leiden have developed a new technique called Optical Near-field Electron Microscopy. This hybrid microscope combines light and electrons to film living bacteria without damaging them. The technique achieves a resolution of 31 nanometers in liquids by examining samples with soft light while images are read out with electrons. This makes it possible to...",
-     "score": 8,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/en/new-hybrid-microscope-films-living-bacteria-without-damage-17963867255231lnzqo7iu.html"
+     "url": "https://brightnews.online/articles/en/flashmob-surprises-bookstore-with-coldplay-s-fix-you-1796574420529uk33xssbr.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261205-dag",
+     "titel": "Solar panels, a made-up disease and a boy who dared to rap",
+     "categorie": null,
+     "dag": "2026-12-05",
+     "url": "https://brightnews.online/articles/en/solar-panels-a-made-up-disease-and-a-boy-who-dared-to-rap-dg-20261205-dag.html"
+    },
     {
      "id": "dg-20261204-dag",
      "titel": "Old medicines, new lives and a power line that changed course",
@@ -111,6 +125,22 @@
   },
   "de": {
    "top": [
+    {
+     "id": "1796574444470utrb7ht9x",
+     "titel": "Lehrer Parker Shogren headlinet Warped Tour und steht Montag wieder im Klassenzimmer",
+     "teaser": "Parker Shogren, Sozialkundelehrer an einer Sekundarschule, spielt Gitarre und singt bei der Punkband DONEFOR. Nach Jahren von Auftritten in kleinen Sälen gewann die Band einen Local Legends Showcase und durfte beim Orlando-Festival der Warped Tour auftreten. Das Konzert war ein Erfolg: Das Publikum forderte eine Zugabe. Nur 48 Stunden später stand Shogren bereits wieder vor der Klasse, um Klassenarbeiten zu...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/lehrer-parker-shogren-headlinet-warped-tour-und-steht-montag-wieder-im-klassenzi-1796574444470utrb7ht9x.html"
+    },
+    {
+     "id": "1796574371342ij6nmccvx",
+     "titel": "Schalteragent kauft Flugticket für Passagier mit sterbender Mutter",
+     "teaser": "Ein junger Passagier schrie einen Schalteragenten an, dass sein verspäteter Flug abheben müsse. Der Flug war wegen des Wetters verspätet, und der Agent erklärte die Situation geduldig. Dann erzählte der Passagier, dass seine Mutter in einem Hospiz lag und nur noch wenige Stunden zu leben hatte. Der Agent suchte auf seinem eigenen Telefon nach Flügen bei einer anderen Fluggesellschaft, fand...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/schalteragent-kauft-flugticket-fur-passagier-mit-sterbender-mutter-1796574371342ij6nmccvx.html"
+    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Jüdische Non-Profit hilft Synagogen zu Solarenergie für Chanukka",
@@ -128,31 +158,22 @@
      "url": "https://brightnews.online/articles/de/das-erfundene-syndrom-k-rettete-juden-in-rom-1796429958671bwajxfbf0.html"
     },
     {
-     "id": "1796429931961m95f6qloz",
-     "titel": "Elternbrief zum Weihnachtsmann-Geheimnis berührt Tausende",
-     "teaser": "In dem Podcast Two Doting Dads Podcast las Autorin Laura Byrne einen Brief vor, den ein Elternteil seinem Kind über die Frage schrieb, ob der Weihnachtsmann wirklich existiert. Der Brief, vorgestellt von Co-Host Matty Johnson, erklärt, dass der Weihnachtsmann keine einzelne Person ist, sondern eine Magie, die Menschen gemeinsam in ihren Herzen lebendig halten. Das Elternteil erklärt, dass Eltern und...",
+     "id": "1796574420529uk33xssbr",
+     "titel": "Flashmob überrascht Buchhandlung mit Coldplays Fix You",
+     "teaser": "In der Buchhandlung El Ateneo Grand Splendid in Buenos Aires, von National Geographic zur schönsten Buchhandlung der Welt gekürt, überraschte der englische Musiker Joe Jenkins das Publikum mit einem Flashmob zu Coldplays „Fix You\". Sänger und Musiker verschiedenen Alters, versteckt auf den Balkonen des ehemaligen Theatersaals, fielen nacheinander ein. Ein achtjähriger Junge, Pedro Ezequiel, sang eine Solo auf Spanisch. Jenkins...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/elternbrief-zum-weihnachtsmann-geheimnis-beruhrt-tausende-1796429931961m95f6qloz.html"
-    },
-    {
-     "id": "1796429906980rjxdw8p9l",
-     "titel": "Erstklässler rapt Dear Mama von 2Pac auf Schultalentshow",
-     "teaser": "Der Erstklässler Julian wählte das Lied „Dear Mama\" von 2Pac für seine Schultalentshow. In einem 2Pac-Shirt rappte er die gesamte erste Strophe mit großem Selbstvertrauen, während seine Mutter Raquel ihn anfeuerte. Das Publikum war begeistert und sang mit. Julian liebt 2Pac bereits seit er fünf Jahre alt ist und übte den Text während Autofahrten. Nach Aussage seiner Mutter sagte er,...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/erstklassler-rapt-dear-mama-von-2pac-auf-schultalentshow-1796429906980rjxdw8p9l.html"
-    },
-    {
-     "id": "17963867255231lnzqo7iu",
-     "titel": "Neues Hybrid-Mikroskop filmt lebende Bakterien ohne Schaden",
-     "teaser": "Forscher der Universität Wien und der Universität Leiden haben eine neue Technik entwickelt, die Optical Near-field Electron Microscopy genannt wird. Dieses Hybrid-Mikroskop kombiniert Licht und Elektronen, um lebende Bakterien zu filmen, ohne sie zu beschädigen. Die Technik erreicht eine Auflösung von 31 Nanometern in Flüssigkeiten, indem Proben mit sanftem Licht untersucht werden, während die Bilder mit Elektronen ausgelesen werden. Dies...",
-     "score": 8,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/de/neues-hybrid-mikroskop-filmt-lebende-bakterien-ohne-schaden-17963867255231lnzqo7iu.html"
+     "url": "https://brightnews.online/articles/de/flashmob-uberrascht-buchhandlung-mit-coldplays-fix-you-1796574420529uk33xssbr.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261205-dag",
+     "titel": "Sonnenpanele, eine erfundene Krankheit und ein Junge, der es wagte zu rappen",
+     "categorie": null,
+     "dag": "2026-12-05",
+     "url": "https://brightnews.online/articles/de/sonnenpanele-eine-erfundene-krankheit-und-ein-junge-der-es-wagte-zu-rappen-dg-20261205-dag.html"
+    },
     {
      "id": "dg-20261204-dag",
      "titel": "Alte Medikamente, neue Leben und eine Stromleitung, die umgeleitet wurde",
@@ -164,6 +185,22 @@
   },
   "fr": {
    "top": [
+    {
+     "id": "1796574444470utrb7ht9x",
+     "titel": "L'enseignant Parker Shogren en vedette à Warped Tour et de retour en classe lundi",
+     "teaser": "Parker Shogren, professeur d'études sociales dans un lycée, joue de la guitare et chante dans le groupe punk DONEFOR. Après des années de concerts dans de petites salles, le groupe a remporté un Local Legends Showcase et a pu se produire à l'édition d'Orlando de Warped Tour. Le concert a été un succès : le public a réclamé un rappel....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/l-enseignant-parker-shogren-en-vedette-a-warped-tour-et-de-retour-en-classe-lund-1796574444470utrb7ht9x.html"
+    },
+    {
+     "id": "1796574371342ij6nmccvx",
+     "titel": "Agent d'escale achète un billet d'avion pour un passager dont la mère se meurt",
+     "teaser": "Un jeune passager criait après un agent d'escale pour que son vol retardé décollât. Le vol était retardé en raison de la météo et l'agent expliqua patiemment la situation. Le passager lui révéla alors que sa mère était en soins palliatifs et ne lui restait que quelques heures à vivre. L'agent chercha sur son propre téléphone des vols auprès d'une...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/agent-d-escale-achete-un-billet-d-avion-pour-un-passager-dont-la-mere-se-meurt-1796574371342ij6nmccvx.html"
+    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Une organisation juive aide les synagogues à adopter l'énergie solaire pour Hanoukka",
@@ -181,31 +218,22 @@
      "url": "https://brightnews.online/articles/fr/un-faux-syndrome-k-qui-a-sauve-des-vies-juives-a-rome-1796429958671bwajxfbf0.html"
     },
     {
-     "id": "1796429931961m95f6qloz",
-     "titel": "Lettre parentale sur le mystère du Père Noël émeut des milliers de personnes",
-     "teaser": "Sur le podcast Two Doting Dads, l'écrivaine Laura Byrne a lu une lettre qu'un parent avait écrite à son enfant sur la question de savoir si le Père Noël existe vraiment. La lettre, présentée par le co-animateur Matty Johnson, explique que le Père Noël n'est pas une seule personne, mais une magie que les gens entretiennent ensemble dans leur cœur....",
+     "id": "1796574420529uk33xssbr",
+     "titel": "Un flashmob surprend la librairie avec Fix You de Coldplay",
+     "teaser": "À la librairie El Ateneo Grand Splendid de Buenos Aires, élue plus belle librairie du monde par National Geographic, le musicien Joe Jenkins d'Angleterre a surpris les clients avec un flashmob sur « Fix You » de Coldplay. Des chanteurs et musiciens de différents âges, cachés sur les balcons de l'ancienne salle de théâtre, se sont joints progressivement à la...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/lettre-parentale-sur-le-mystere-du-pere-noel-emeut-des-milliers-de-personnes-1796429931961m95f6qloz.html"
-    },
-    {
-     "id": "1796429906980rjxdw8p9l",
-     "titel": "Un élève de première rappe Dear Mama de 2Pac au concours de talents de l'école",
-     "teaser": "Julian, élève de première, a choisi le morceau « Dear Mama » de 2Pac pour le concours de talents de son école. Vêtu d'un t-shirt 2Pac, il a rappé le premier couplet complet avec beaucoup d'assurance, tandis que sa mère Raquel l'encourageait. Le public a explosé de joie et a chanté avec lui. Julian adore 2Pac depuis l'âge de cinq...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/un-eleve-de-premiere-rappe-dear-mama-de-2pac-au-concours-de-talents-de-l-ecole-1796429906980rjxdw8p9l.html"
-    },
-    {
-     "id": "17963867255231lnzqo7iu",
-     "titel": "Nouveau microscope hybride filme les bactéries vivantes sans les endommager",
-     "teaser": "Des chercheurs de l'Universität Wien et de l'Universiteit Leiden ont développé une nouvelle technique appelée Optical Near-field Electron Microscopy. Ce microscope hybride combine la lumière et les électrons pour filmer les bactéries vivantes sans les endommager. La technique atteint une résolution de 31 nanomètres dans les liquides, en examinant les échantillons avec une lumière douce tandis que les images sont...",
-     "score": 8,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/fr/nouveau-microscope-hybride-filme-les-bacteries-vivantes-sans-les-endommager-17963867255231lnzqo7iu.html"
+     "url": "https://brightnews.online/articles/fr/un-flashmob-surprend-la-librairie-avec-fix-you-de-coldplay-1796574420529uk33xssbr.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261205-dag",
+     "titel": "Des panneaux solaires, une maladie inventée et un garçon qui a osé rapper",
+     "categorie": null,
+     "dag": "2026-12-05",
+     "url": "https://brightnews.online/articles/fr/des-panneaux-solaires-une-maladie-inventee-et-un-garcon-qui-a-ose-rapper-dg-20261205-dag.html"
+    },
     {
      "id": "dg-20261204-dag",
      "titel": "Des anciens médicaments, des vies nouvelles et un pipeline qui a changé de route",
@@ -217,6 +245,22 @@
   },
   "es": {
    "top": [
+    {
+     "id": "1796574444470utrb7ht9x",
+     "titel": "El profesor Parker Shogren encabeza Warped Tour y vuelve a clase el lunes",
+     "teaser": "Parker Shogren, profesor de ciencias sociales en una escuela secundaria, toca la guitarra y canta en la banda punk DONEFOR. Tras años tocando en pequeñas salas, la banda ganó un Local Legends Showcase y pudo actuar en la edición de Orlando de Warped Tour. El concierto fue un éxito: el público exigió un bis. Solo 48 horas después, Shogren ya...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/el-profesor-parker-shogren-encabeza-warped-tour-y-vuelve-a-clase-el-lunes-1796574444470utrb7ht9x.html"
+    },
+    {
+     "id": "1796574371342ij6nmccvx",
+     "titel": "Agente de puerta compra pasaje aéreo para pasajero con madre moribunda",
+     "teaser": "Un joven pasajero gritó a una agente de puerta que su vuelo retrasado debía despegar. El vuelo estaba retrasado por el clima y la agente explicó la situación con paciencia. Entonces el pasajero le contó que su madre estaba en un hospicio y le quedaban solo algunas horas de vida. La agente buscó vuelos en otra aerolínea desde su propio...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/agente-de-puerta-compra-pasaje-aereo-para-pasajero-con-madre-moribunda-1796574371342ij6nmccvx.html"
+    },
     {
      "id": "1796429982443akczioyph",
      "titel": "Organización judía sin fines de lucro ayuda a sinagogas con energía solar para Janucá",
@@ -234,31 +278,22 @@
      "url": "https://brightnews.online/articles/es/el-falso-sindrome-k-que-salvo-vidas-judias-en-roma-1796429958671bwajxfbf0.html"
     },
     {
-     "id": "1796429931961m95f6qloz",
-     "titel": "Carta de padres sobre el misterio de Papá Noel llega a miles",
-     "teaser": "En el podcast Two Doting Dads, la escritora Laura Byrne leyó una carta que un padre escribió a su hijo sobre la pregunta de si Papá Noel realmente existe. La carta, presentada por el coanfitrión Matty Johnson, explica que Papá Noel no es una sola persona, sino una magia que la gente mantiene viva en su corazón. El padre explica...",
+     "id": "1796574420529uk33xssbr",
+     "titel": "Flashmob sorprende librería con Fix You de Coldplay",
+     "teaser": "En la librería El Ateneo Grand Splendid de Buenos Aires, elegida por National Geographic como la más hermosa del mundo, el músico Joe Jenkins de Inglaterra sorprendió a los clientes con un flashmob de «Fix You» de Coldplay. Cantantes y músicos de diferentes edades, escondidos en los balcones de la antigua sala de teatro, se unieron uno tras otro. Un...",
      "score": 8,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/carta-de-padres-sobre-el-misterio-de-papa-noel-llega-a-miles-1796429931961m95f6qloz.html"
-    },
-    {
-     "id": "1796429906980rjxdw8p9l",
-     "titel": "Alumno de primero rapea Dear Mama de 2Pac en el talento escolar",
-     "teaser": "Julian, estudiante de primero, eligió la canción «Dear Mama» de 2Pac para su acto en el talento escolar. Vistiendo una camiseta de 2Pac, rapeó la primera estrofa completa con mucha seguridad, mientras su madre Raquel lo animaba desde el público. La audiencia enloquecía y cantaba junto con él. Julian es fan de 2Pac desde los cinco años y practicaba la...",
-     "score": 8,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/alumno-de-primero-rapea-dear-mama-de-2pac-en-el-talento-escolar-1796429906980rjxdw8p9l.html"
-    },
-    {
-     "id": "17963867255231lnzqo7iu",
-     "titel": "Nuevo microscopio híbrido filma bacterias vivas sin causar daño",
-     "teaser": "Investigadores de la Universität Wien y la Universiteit Leiden han desarrollado una nueva técnica denominada Optical Near-field Electron Microscopy. Este microscopio híbrido combina luz y electrones para filmar bacterias vivas sin dañarlas. La técnica logra una resolución de 31 nanómetros en líquidos, examinando muestras con luz suave mientras las imágenes se leen con electrones. Esto permite observar células vivas en...",
-     "score": 8,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/es/nuevo-microscopio-hibrido-filma-bacterias-vivas-sin-causar-dano-17963867255231lnzqo7iu.html"
+     "url": "https://brightnews.online/articles/es/flashmob-sorprende-libreria-con-fix-you-de-coldplay-1796574420529uk33xssbr.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261205-dag",
+     "titel": "Paneles solares, una enfermedad inventada y un chico que se atrevió a rapear",
+     "categorie": null,
+     "dag": "2026-12-05",
+     "url": "https://brightnews.online/articles/es/paneles-solares-una-enfermedad-inventada-y-un-chico-que-se-atrevio-a-rapear-dg-20261205-dag.html"
+    },
     {
      "id": "dg-20261204-dag",
      "titel": "Medicinas antiguas, vidas nuevas y un gasoducto que cambió de rumbo",
