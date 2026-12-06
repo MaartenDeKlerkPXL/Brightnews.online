@@ -2045,3 +2045,7 @@ Niet bright-waardig: 1. Twijfel: 0.
 - **Link:** (niet opgenomen in brontekst)
 
 De overige zes artikelen voldoen aan de maatstaf: de Blair-voornemens en de zonne-energie voor synagogen zijn concrete, verifieerbare gemeenschapsverhalen; de microscoop is een echte wetenschappelijke doorbraak; de rappende eerstegroeper en de Sinterklaasbrief zijn persoonlijke, warme verhalen; en het Syndroom K-verhaal gaat over oorlogsbezetting, maar de kern is redding van mensenlevens, waardoor de kernregel uit de selectieprompt het buiten de afwijslijst "misdaad-of-ramp" houdt.
+
+### 2026-12-06, 10:50 Europe/Amsterdam
+
+Niets nieuws sinds de vorige beoordeling — geen artikelen om te wegen.
