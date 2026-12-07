@@ -65,7 +65,7 @@ Eén verhaal, vijf markten — de pipeline levert alle content al vijftalig:
   verticale video van 20 à 30 seconden uit het dagoverzicht, gerenderd met
   HyperFrames, als concept in de cockpit. Na de lancering een week testen.
   Zie punt 88 in `TODO.md`.
-- **Outreach** (rond de lancering, punt 87 in `TODO.md`): 20 à 30
+- **Outreach** (kan nu, punt 87 in `TODO.md`): 20 à 30
   persoonlijke mails per week vanaf `info@brightnews.online`, vooral naar
   organisaties die al in een BrightNews-artikel staan. Claude schrijft
   concepten, Maarten verstuurt. Geen bulkmail, geen persona's, geen

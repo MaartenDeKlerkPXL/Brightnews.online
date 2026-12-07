@@ -3079,7 +3079,7 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   rechtzettingsmails en leverde nul abonnees op. Het probleem was niet
   het mailen zelf, maar dat er zonder controle verstuurd werd.
 
-  **Een eigen scraper met bulkmail: nee.** Drie redenen.
+  **Een eigen scraper met bulkmail: nee.** Twee redenen.
   1. *Wetgeving.* Ongevraagde mail aan personen mag in België en Nederland
      niet zonder toestemming. Algemene bedrijfsadressen (info@, pers@) mogen
      wel, met een afmeldoptie. Persoonsgegevens scrapen vraagt een
@@ -3089,8 +3089,9 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
      en de inlogmails. Bulk cold mail vanaf dat domein zet die reputatie op
      het spel. De reels raden "lookalike"-domeinen aan, maar voor een merk
      dat op vertrouwen draait is dat precies verkeerd.
-  3. *De site is nog geparkeerd.* Wie nu klikt, ziet `binnenkort.html`.
-     Outreach heeft pas zin rond de lancering.
+  *(Gecorrigeerd 2026-12-07: hier stond dat de site nog geparkeerd was. Dat
+  klopt niet, de parkeerpagina is bij de lancering weggehaald. Outreach kan
+  dus nu al.)*
 
   **Wat wél werkt: 20 à 30 echte mails per week, met een eerlijke reden.**
   - *Beste bron: wie al in een BrightNews-artikel staat.* De pipeline weet
@@ -3107,7 +3108,7 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   - *Bijhouden.* Een simpele lijst (wie, wanneer, antwoord) zodat niemand
     twee keer gemaild wordt en afmeldingen gerespecteerd worden.
 
-  **Klaar als:** er rond de lancering een lijst van ±50 organisaties uit
+  **Klaar als:** er een lijst van ±50 organisaties uit
   eigen artikelen ligt, en de eerste 20 conceptmails door Maarten verstuurd
   zijn.
 
