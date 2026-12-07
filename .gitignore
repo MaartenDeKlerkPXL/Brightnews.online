@@ -14,3 +14,6 @@ deno.lock
 
 # Backup van de Supabase-mailsjablonen (backend/maak-mailsjablonen.js --zet)
 supabase/templates/vorige.json
+
+# Outreach-contactlijst: blijft lokaal, de repo is openbaar (TODO 87)
+outreach/
