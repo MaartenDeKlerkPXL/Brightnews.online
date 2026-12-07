@@ -2049,3 +2049,55 @@ De overige zes artikelen voldoen aan de maatstaf: de Blair-voornemens en de zonn
 ### 2026-12-06, 10:50 Europe/Amsterdam
 
 Niets nieuws sinds de vorige beoordeling — geen artikelen om te wegen.
+
+### 2026-12-07, 11:56 Europe/Amsterdam
+
+Dit was de wekelijkse volledige controle (maandag): de volledige feed van 136 artikelen is beoordeeld, gepubliceerd tussen 2026-11-23 12:18 en 2026-12-07 00:23.
+
+Beoordeeld: 136 artikelen. Niet bright-waardig: 4. Twijfel: 5.
+
+#### Automatische pardons wissen strafblad om abortus in Engeland en Wales
+- **Gepubliceerd:** 2026-11-23 12:18 · Health · OptimistDaily.com
+- **Waar het over gaat:** Vrouwen die ooit zijn vervolgd voor het beëindigen van hun eigen zwangerschap krijgen in Engeland en Wales automatisch hun strafblad op dat punt gewist, als gevolg van nieuwe wetgeving.
+- **Waarom dit niet goed genoeg is:** Dit is een politiek gekleurd onderwerp: het is alleen "goed nieuws" als je de onderliggende abortuswetgeving een vooruitgang vindt, en dat is precies het soort onderwerp waarvoor de poort "politiek" bedoeld is. De kern gaat bovendien over het rechttrekken van iets wat eerder fout liep in het rechtssysteem, niet over een neutrale maatschappelijke doorbraak.
+- **Link:** (zie data/news_nl.json, id 1795436317885ud9kpaqgq)
+
+#### Spinnen in huis weren is deze herfst geen goed idee
+- **Gepubliceerd:** 2026-11-24 12:21 · Lifestyle · Positivr.fr
+- **Waar het over gaat:** Een uitleg waarom spinnen in huis nuttig zijn omdat ze ongedierte opeten, en waarom je ze beter kunt laten zitten.
+- **Waarom dit niet goed genoeg is:** Er is geen verhaal, geen persoon, geen gebeurtenis — puur huishoudadvies. Dat valt onder dezelfde categorie als listicles en zelfhulptips: bruikbaar misschien, maar geen BrightNews-materiaal omdat de kern een tip is en geen verhaal.
+- **Link:** (id 1795522869433tvrxfmhku)
+
+#### Radiator uitzetten in lege kamer jaagt stookkosten juist omhoog
+- **Gepubliceerd:** 2026-11-24 12:21 · Environment · Positivr.fr
+- **Waar het over gaat:** Een uitleg van ADEME waarom het uitzetten van de radiator in een ongebruikte kamer energieverspilling juist vergroot.
+- **Waarom dit niet goed genoeg is:** Opnieuw zuiver consumptief advies zonder verhaal of personen — vergelijkbaar met een "zo bespaar je"-tip, en dat hoort in de afwijslijst thuis.
+- **Link:** (id 1795522898005ps518y65y)
+
+#### Bananenschillen beschermen tuinmassieven deze herfst
+- **Gepubliceerd:** 2026-12-04 12:18 · Lifestyle · Positivr.fr
+- **Waar het over gaat:** Een tuintip: bananenschillen begraven zou massieven beschermen tegen de eerste vorst.
+- **Waarom dit niet goed genoeg is:** Hetzelfde patroon als de twee hierboven: een losse huishoud-/tuintip zonder verhaal, zonder personen, puur praktisch advies. Dat is zelfhulp-content, geen nieuws waar iemand blij van wordt.
+- **Link:** (id 17963867068061ihg67d1v)
+
+#### Twijfelgeval: AU en EU lanceren routekaart voor landbouw
+- **Gepubliceerd:** 2026-11-27 00:20 · Environment · Openaccessgovernment.org
+- **Waar het over gaat:** De Afrikaanse Unie en de EU presenteren een tienjarenplan voor samenwerking op onderzoek, voedselzekerheid en duurzame landbouw.
+- **Waarom ik twijfel:** Dit is bureaucratisch beleidsnieuws over een aankondiging van samenwerking, zonder concreet resultaat of menselijk verhaal. Relevantie is er wel (voedselzekerheid), maar het "goed gevoel" is minimaal — het voelt meer als een persbericht dan als nieuws waar een lezer warm van wordt. Ik zou het laten vervallen, maar het zit dicht tegen de grens.
+
+#### Twijfelgeval: Fred Astaire danste met een hoedenrek alsof het een partner was
+- **Gepubliceerd:** 2026-11-24 12:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een anekdote over een beroemde dansscène uit 1951 waarin Fred Astaire een hoedenrek als danspartner gebruikte.
+- **Waarom ik twijfel:** Leuk en goed geschreven, maar het is vooral filmtrivia zonder maatschappelijke relevantie of een persoonlijk herkenbaar element. Dit is representatief voor een hele reeks vergelijkbare nostalgie-anekdotes deze week (zie Patroon hieronder); op zichzelf zou ik hem laten staan omdat hij onschuldig is, maar strikt langs de meetlat scoort relevantie laag.
+
+#### Twijfelgeval: Gen X blijkt anders oud te worden, zegt 59-jarige Rick Osborn
+- **Gepubliceerd:** 2026-12-03 00:18 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een levenscoach legt in een video uit waarom Generatie X volgens hem anders ouder wordt dan vorige generaties.
+- **Waarom ik twijfel:** Dit leunt sterk naar zelfhulp/generalisatie-content ("zo is jouw generatie") zonder een concreet verhaal of gebeurtenis. Niet hard een listicle, maar wel in die geest. Ik leg hem voor in plaats van af te keuren, want er zit geen kwaadaardige framing in.
+
+#### Twijfelgeval: Warren Buffett schonk bijna heel zijn fortuin aan goede doelen / Buffett laat tientallen miljarden na aan goede doelen
+- **Gepubliceerd:** 2026-12-03 00:18 (NiceNews.com) en 2026-12-04 00:20 (GoodNewsNetwork.org)
+- **Waar het over gaat:** Beide artikelen melden het overlijden van Warren Buffett en zijn levenslange belofte om vrijwel zijn hele vermogen aan goede doelen na te laten.
+- **Waarom ik twijfel:** De kernregel zegt dat transformatie/vrijgevigheid als kern telt, ook als de aanleiding naar is — en filantropie is hier duidelijk de kern, niet de dood zelf. Maar beide stukken openen wel nadrukkelijk met het overlijden, wat de toon dichter bij "in memoriam" dan bij "goed nieuws" brengt. Ik zou ze laten staan, met de kanttekening dat de framing dichter bij het randje zit dan de ijkvoorbeelden in de selectieprompt.
+
+**Patroon:** drie van de vier beoordeelde Positivr.fr-artikelen deze week (spinnen weren, radiator uitzetten, bananenschillen) zijn pure huishoud-/tuintips zonder verhaal of personen — in feite listicle-achtige zelfhulpcontent die niet had moeten doorkomen. Alleen het vierde Positivr.fr-artikel (de eeuwenoude eik die een rechtszaak wint) heeft een echt verhaal. Dit wijst naar een terugkerend probleem bij deze bron specifiek, het is het waard om te bekijken of Positivr.fr structureel dit soort tip-content aanlevert.

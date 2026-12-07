@@ -589,3 +589,10 @@ De vertaling volgt het Nederlands nauwkeurig: namen (Warren Buffett, Oracle of O
 **Oordeel:** niets aangetroffen.
 
 De eigennamen (Jake Loftis, Blair, Nebraska, Strong Towns) zijn onvertaald gebleven, cijfers en bedragen kloppen met het origineel, en er is geen informatie toegevoegd die niet in de Nederlandse tekst staat. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-07, Engels
+
+**Artikel:** New thumb implant relieves arthritis without bone removal
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands nauwkeurig: eigennamen (CMC Touch 1, KeriMedical) blijven onvertaald, er zijn geen feiten toegevoegd, de titelstijl is gewone zinsstijl zoals in het Nederlands, en de tekst loopt natuurlijk.
