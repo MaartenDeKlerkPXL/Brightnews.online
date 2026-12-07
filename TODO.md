@@ -599,6 +599,8 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   de live site worden nog nagelopen door een security-agent; zijn bevindingen
   gaan in één PR met review. De skill zelf (stap 1) wacht op Maartens pdf en
   foto en kan na de lancering.
+  *Update 2026-12-06:* de pdf is gevonden ("Pre-Launch Security Toolkit",
+  27 checks). Wat eruit voor ons geldt staat in **punt 89**.
   **Oorspronkelijke tekst: is de site goed beschermd? Skill maken
   en een volledige controle met alle agents.**
   *(Maarten, 2026-10-30. Gaat vóór al het andere werk op deze lijst.)*
@@ -1176,7 +1178,10 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
 
 - [ ] **89. Beveiligingsronde vóór de lancering, met de "Pre-Launch Security
   Toolkit".** *(Maarten en Erik. Alleen bekeken op 2026-12-06, nog niets
-  uitgevoerd.)* Een PDF van 67 pagina's met 27 checks, elk met een
+  uitgevoerd.)* **Dit is de pdf waar stap 1 van punt 67 op wachtte**; dit
+  punt is de uitwerking ervan. Niet in de repo zetten: die is openbaar en
+  de pdf is van iemand anders. Lokaal bewaren en meegeven aan de sessie die
+  de skill bouwt. Een PDF van 67 pagina's met 27 checks, elk met een
   Claude-prompt en een zelftest van twee minuten, voor apps die met AI
   gebouwd zijn. Hieronder per check wat voor BrightNews geldt. Wij zijn een
   statische site op GitHub Pages, met Supabase, Stripe, Resend en de
@@ -1221,7 +1226,7 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
      Prima zolang er alleen openbare repo-data achter zit. Nagaan dat de
      cockpit niets uit Supabase leest of schrijft wat niet via RLS
      afgeschermd is.
-  6. **B5 Uitgavenlimieten (HIGH).** Een maximum bij Anthropic (zie punt
+  6. **B5 Uitgavenlimieten (HIGH, staat al als punt 69.2).** Een maximum bij Anthropic (zie punt
      26), de spend cap bij Supabase aan, en een alarm bij Resend.
   7. **B7 E-maildomein (MEDIUM).** DMARC staat al op `p=reject`, maar
      zonder `rua=`-adres, dus we zien nooit wie er namens ons probeert te
