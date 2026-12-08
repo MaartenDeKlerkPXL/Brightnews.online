@@ -2101,3 +2101,42 @@ Beoordeeld: 136 artikelen. Niet bright-waardig: 4. Twijfel: 5.
 - **Waarom ik twijfel:** De kernregel zegt dat transformatie/vrijgevigheid als kern telt, ook als de aanleiding naar is — en filantropie is hier duidelijk de kern, niet de dood zelf. Maar beide stukken openen wel nadrukkelijk met het overlijden, wat de toon dichter bij "in memoriam" dan bij "goed nieuws" brengt. Ik zou ze laten staan, met de kanttekening dat de framing dichter bij het randje zit dan de ijkvoorbeelden in de selectieprompt.
 
 **Patroon:** drie van de vier beoordeelde Positivr.fr-artikelen deze week (spinnen weren, radiator uitzetten, bananenschillen) zijn pure huishoud-/tuintips zonder verhaal of personen — in feite listicle-achtige zelfhulpcontent die niet had moeten doorkomen. Alleen het vierde Positivr.fr-artikel (de eeuwenoude eik die een rechtszaak wint) heeft een echt verhaal. Dit wijst naar een terugkerend probleem bij deze bron specifiek, het is het waard om te bekijken of Positivr.fr structureel dit soort tip-content aanlevert.
+
+### 2026-12-08, 13:46 Europe/Amsterdam
+
+Beoordeeld: 24 artikelen, gepubliceerd tussen 2026-12-07 12:18 en 2026-12-08 12:19.
+Niet bright-waardig: 2. Twijfel: 4.
+
+#### Zes concrete manieren om iemand in crisis te helpen
+- **Gepubliceerd:** 2026-12-07 12:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een adviesartikel dat uitlegt dat je mensen in crisis beter actief kunt helpen dan vragen wat ze nodig hebben, met een opsomming van concrete voorbeelden zoals maaltijden brengen.
+- **Waarom dit niet goed genoeg is:** Dit is in de kern een lijstje met tips ("zo help je iemand"), precies het listicle/zelfhulp-patroon uit de afwijslijst. Er zit geen verhaal, geen concrete persoon of gebeurtenis achter — het is generiek advies, hoe nuttig ook.
+- **Link:** /articles/nl/zes-concrete-manieren-om-iemand-in-crisis-te-helpen-1796646052442jfnukd3iy.html
+
+#### Japanse rechtbank erkent huwelijk van vrouwenstel voor het eerst
+- **Gepubliceerd:** 2026-12-08 12:18 · Lifestyle · OptimistDaily.com
+- **Waar het over gaat:** Een Japanse familierechtbank heeft de gemeente Amagasaki opgedragen het in Frankrijk gesloten huwelijk van twee vrouwen te registreren, de eerste keer dat een in het buitenland gesloten homohuwelijk in Japan als wettig geldt.
+- **Waarom dit niet goed genoeg is:** Dit valt onder "politiek gekleurde onderwerpen" uit de afwijslijst: het is alleen onverdeeld goed nieuws als je een bepaalde opvatting hebt over het homohuwelijk, en de kern van het verhaal is een juridisch/maatschappelijk geschilpunt, geen redding of herstel. Precies het type item waarvoor de selectieprompt het voorbeeld van de teruggedraaide surveillance-financiering als ijkpunt geeft.
+- **Link:** /articles/nl/japanse-rechtbank-erkent-huwelijk-van-vrouwenstel-voor-het-eerst-1796732307855asy0g2yb4.html
+
+#### Twijfelgeval: Angelina Jordans unieke 'Bohemian Rhapsody' verrast zelfs Queen
+- **Gepubliceerd:** 2026-12-07 12:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Terugblik op een auditie van de toen 13-jarige Angelina Jordan bij 'America's Got Talent: The Champions' in 2020, waarbij haar versie van Bohemian Rhapsody een reactie van Queen zelf kreeg.
+- **Waarom ik twijfel:** Het is oprecht een leuk moment, maar het is oude, vrij naadloze talentshow-content zonder actuele aanleiding of bredere maatschappelijke lading — vooral celebrity-knuffelmateriaal. Ik zou hem laten staan vanwege het echte goede gevoel, maar de relevantiescore is mager; oordeel van Erik gewenst.
+
+#### Twijfelgeval: Beatles helpen Ringo Starr door lastige slotnoot
+- **Gepubliceerd:** 2026-12-08 00:21 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Anekdote over de opname van "With a Little Help from My Friends" in 1967, waarbij Lennon, McCartney en Harrison Ringo Starr steunden bij een moeilijke slotnoot.
+- **Waarom ik twijfel:** Warme, leuke trivia, maar het is pure nostalgie zonder enige actuele aanleiding of maatschappelijke relevantie — dicht tegen "te weinig inhoud" aan. Ik neig naar afkeuren, maar het voelt niet als overduidelijk fout; oordeel van Erik gewenst.
+
+#### Twijfelgeval: Ray Parker Jr. schreef Ghostbusters-hit dankzij tv-reclame
+- **Gepubliceerd:** 2026-12-08 00:22 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Het verhaal hoe Ray Parker Jr. inspiratie voor de Ghostbusters-titelsong opdeed via een tv-reclame, nadat hij er anderhalve dag mee worstelde.
+- **Waarom ik twijfel:** Zelfde type nostalgische trivia als het Beatles-stuk hierboven: leuk weetje, geen actueel nieuws, weinig maatschappelijke lading. Ik laat hem met twijfel staan in plaats van hard af te keuren.
+
+#### Twijfelgeval: Michael Caines levensfilosofie in drie woorden
+- **Gepubliceerd:** 2026-12-08 12:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Sir Michael Caine vertelt over zijn levensmotto "Use the difficulty", ontstaan tijdens een toneelrepetitie waarin een stoel de deur blokkeerde.
+- **Waarom ik twijfel:** Dit leunt tegen motiverend zelfhulp-advies aan ("gebruik tegenslag"), verpakt in een celebrity-anekdote. Geen lijstje, dus niet hard een listicle, maar wel in die geest. Ik zou hem laten staan vanwege het echte verhaal erachter; oordeel van Erik gewenst.
+
+**Patroon:** Alle vier de twijfelgevallen komen van dezelfde bron, Upworthy.com, en delen hetzelfde euvel: het zijn nostalgische weetjes of celebrity-anekdotes zonder actuele aanleiding of bredere maatschappelijke relevantie. Dat zijn vier van de vijf Upworthy-artikelen in deze selectie — het is de moeite waard om te kijken of deze bron structureel dit soort "leuk weetje"-content aanlevert die net niet aan de BrightNews-maatstaf voldoet.

@@ -596,3 +596,10 @@ De eigennamen (Jake Loftis, Blair, Nebraska, Strong Towns) zijn onvertaald geble
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands nauwkeurig: eigennamen (CMC Touch 1, KeriMedical) blijven onvertaald, er zijn geen feiten toegevoegd, de titelstijl is gewone zinsstijl zoals in het Nederlands, en de tekst loopt natuurlijk.
+
+### 2026-12-08, Duits
+
+**Artikel:** Amazon-Zusteller Jackson rührt Familie Dunn mit Weihnachtslied
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlandse origineel nauwkeurig: eigennamen (Jackson, Dunn, Canton, Georgia, GoFundMe, Facebook, "Have Yourself a Merry Little Christmas") blijven onvertaald, er zijn geen feiten toegevoegd, en het bedrag van 4.000 dollar klopt. De kop dekt het verhaal en de tekst loopt natuurlijk in correct Duits.
