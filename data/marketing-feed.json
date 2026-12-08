@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-08T12:19:43.650Z",
+ "gegenereerd": "2026-12-08T23:52:49.416Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -22,31 +22,38 @@
      "url": "https://brightnews.online/articles/nl/father-joe-s-villages-start-bouw-van-124-betaalbare-woningen-in-san-diego-1796602708075t76t2xa4m.html"
     },
     {
-     "id": "1796732333257l4l7x9t18",
-     "titel": "Perfecte kopie houdt grottekeningen van Lascaux in leven",
-     "teaser": "In 1940 ontdekte een hond genaamd Robot samen met zijn 18-jarige eigenaar per toeval de grotten van Lascaux in Frankrijk, met duizenden tekeningen van dieren en mensen die meer dan 17.000 jaar oud bleken. Na de ontdekking trokken de grotten massaal bezoekers, maar de hitte, vochtigheid en bacteriën die zij meebrachten tastten de kunstwerken aan. In 1963 werden de grotten...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/nl/perfecte-kopie-houdt-grottekeningen-van-lascaux-in-leven-1796732333257l4l7x9t18.html"
-    },
-    {
-     "id": "1796732307855asy0g2yb4",
-     "titel": "Japanse rechtbank erkent huwelijk van vrouwenstel voor het eerst",
-     "teaser": "Een Japanse familierechtbank heeft de stad Amagasaki opgedragen het huwelijk van twee vrouwen te registreren die in Frankrijk trouwden. Het is de eerste bekende uitspraak in Japan waarin een in het buitenland gesloten homohuwelijk thuis als wettig wordt erkend. Rechter Yasuhiro Kurachi oordeelde dat het huwelijk van Rei Watanabe en Coralie Prosper, gesloten in 2018, geldig is onder artikel 24...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/japanse-rechtbank-erkent-huwelijk-van-vrouwenstel-voor-het-eerst-1796732307855asy0g2yb4.html"
-    },
-    {
-     "id": "179668939141113q0gtdz6",
-     "titel": "Bultrugpopulatie bij Rio groeit dankzij AI en digitale fotografie",
-     "teaser": "Onderzoekers hebben vastgesteld dat het aantal bultrugwalvissen langs de Braziliaanse kust in 24 jaar is gestegen van ongeveer 3.400 naar zo'n 30.000 dieren. Ze ontdekten ook een belangrijke migratieroute langs de stad Rio de Janeiro. Dankzij digitale en dronefotografie, algoritmische fotoanalyse en crowdsourced online platforms kon de vertraging van twee tot drie jaar bij het verwerken van monitoringgegevens worden weggewerkt....",
+     "id": "17967739017970raags20y",
+     "titel": "Tijgers herstellen, maar wereldwijde dierenpopulaties kelderen volgens WWF",
+     "teaser": "Het Living Planet Report 2026 van het World Wildlife Fund (WWF) meldt opvallende natuurherstel: wilde tijgerpopulaties zijn sinds 2010 met meer dan 70% gegroeid, groene zeeschildpadden zijn niet langer bedreigd en blauwvintonijn herstelt van overbevissing. Toch dalen wereldwijd gemonitorde dierpopulaties sinds 1970 gemiddeld met 73%. Volgens WWF komt dit doordat het redden van losse soorten de onderliggende systemen van voedsel,...",
      "score": 9,
      "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/bultrugpopulatie-bij-rio-groeit-dankzij-ai-en-digitale-fotografie-179668939141113q0gtdz6.html"
+     "url": "https://brightnews.online/articles/nl/tijgers-herstellen-maar-wereldwijde-dierenpopulaties-kelderen-volgens-wwf-17967739017970raags20y.html"
+    },
+    {
+     "id": "17967738424370xba3a7nl",
+     "titel": "Golden retriever Weasel loopt weer dankzij Pilates",
+     "teaser": "Jillian Loustaunau merkte in mei dat er iets mis was met haar 16-jarige golden retriever Weasel: hij was onvast ter been en liep niet recht. Een vaste diagnose bleek lastig, tot een klant van haar Pilatesstudio in Kailua, Hawaï, die chirurgisch dierenarts is, een neurologisch probleem vermoedde en acupunctuur en fysiotherapie aanraadde. De fysiotherapie-oefeningen leken sterk op de Pilates-bewegingen die...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/golden-retriever-weasel-loopt-weer-dankzij-pilates-17967738424370xba3a7nl.html"
+    },
+    {
+     "id": "1796773779080w5fe6h00p",
+     "titel": "MIT-professor Winston gaf 40 jaar dezelfde lezing over spreken in het openbaar",
+     "teaser": "Patrick Winston was bijna 50 jaar verbonden aan het Massachusetts Institute of Technology, waar hij zich richtte op kunstmatige intelligentie en menselijk verhaalbegrip. Hij kwam in 1970 in dienst en gaf tot zijn overlijden in 2019 les. Meer dan 40 jaar lang hield hij jaarlijks dezelfde lezing, 'How to Speak', voor overvolle collegezalen. De lezing ging over de kunst van...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/mit-professor-winston-gaf-40-jaar-dezelfde-lezing-over-spreken-in-het-openbaar-1796773779080w5fe6h00p.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261208-dag",
+     "titel": "Zorg voor elkaar en voor de natuur kleurt deze dag",
+     "categorie": null,
+     "dag": "2026-12-08",
+     "url": "https://brightnews.online/articles/nl/zorg-voor-elkaar-en-voor-de-natuur-kleurt-deze-dag-dg-20261208-dag.html"
+    },
     {
      "id": "dg-20261207-dag",
      "titel": "Nieuwe bruggen, nieuwe huizen en oude honden die eindelijk rust vinden",
@@ -60,13 +67,6 @@
      "categorie": null,
      "dag": "2026-12-06",
      "url": "https://brightnews.online/articles/nl/muziek-en-medemenselijkheid-kleuren-deze-dag-dg-20261206-dag.html"
-    },
-    {
-     "id": "dg-20261205-dag",
-     "titel": "Zonnepanelen, een verzonnen ziekte en een jongen die durfde te rappen",
-     "categorie": null,
-     "dag": "2026-12-05",
-     "url": "https://brightnews.online/articles/nl/zonnepanelen-een-verzonnen-ziekte-en-een-jongen-die-durfde-te-rappen-dg-20261205-dag.html"
     }
    ]
   },
@@ -89,31 +89,38 @@
      "url": "https://brightnews.online/articles/en/father-joe-s-villages-begins-construction-of-124-affordable-homes-in-san-diego-1796602708075t76t2xa4m.html"
     },
     {
-     "id": "1796732333257l4l7x9t18",
-     "titel": "Perfect copy keeps Lascaux cave paintings alive",
-     "teaser": "In 1940, a dog named Robot and his 18-year-old owner accidentally discovered the Lascaux caves in France, containing thousands of drawings of animals and humans dating back more than 17,000 years. Following the discovery, the caves attracted massive numbers of visitors, but the heat, humidity, and bacteria they brought damaged the artworks. In 1963, the caves were closed to the...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/en/perfect-copy-keeps-lascaux-cave-paintings-alive-1796732333257l4l7x9t18.html"
-    },
-    {
-     "id": "1796732307855asy0g2yb4",
-     "titel": "Japanese court recognizes same-sex marriage for the first time",
-     "teaser": "A Japanese family court has ordered the city of Amagasaki to register the marriage of two women who were married in France. It is the first known ruling in Japan in which a same-sex marriage concluded abroad is recognized as legally valid at home. Judge Yasuhiro Kurachi ruled that the marriage of Rei Watanabe and Coralie Prosper, concluded in 2018,...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/japanese-court-recognizes-same-sex-marriage-for-the-first-time-1796732307855asy0g2yb4.html"
-    },
-    {
-     "id": "179668939141113q0gtdz6",
-     "titel": "Humpback whale population near Rio grows thanks to AI and digital photography",
-     "teaser": "Researchers have found that the number of humpback whales along the Brazilian coast has increased from approximately 3,400 to around 30,000 animals over 24 years. They also discovered an important migration route near the city of Rio de Janeiro. Thanks to digital and drone photography, algorithmic photo analysis and crowdsourced online platforms, the two to three-year delay in processing monitoring...",
+     "id": "17967739017970raags20y",
+     "titel": "Tigers recover, but global animal populations plummet according to WWF",
+     "teaser": "The World Wildlife Fund's (WWF) Living Planet Report 2026 reports striking nature recovery: wild tiger populations have grown by more than 70% since 2010, green sea turtles are no longer threatened, and bluefin tuna is recovering from overfishing. Yet globally monitored animal populations have declined by an average of 73% since 1970. According to WWF, this is because saving individual...",
      "score": 9,
      "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/humpback-whale-population-near-rio-grows-thanks-to-ai-and-digital-photography-179668939141113q0gtdz6.html"
+     "url": "https://brightnews.online/articles/en/tigers-recover-but-global-animal-populations-plummet-according-to-wwf-17967739017970raags20y.html"
+    },
+    {
+     "id": "17967738424370xba3a7nl",
+     "titel": "Golden retriever Weasel walks again thanks to Pilates",
+     "teaser": "In May, Jillian Loustaunau noticed something was wrong with her 16-year-old golden retriever Weasel: he was unsteady on his feet and didn't walk straight. A definitive diagnosis proved difficult until a client of her Pilates studio in Kailua, Hawaii, who is a surgical veterinarian, suspected a neurological problem and recommended acupuncture and physical therapy. The physical therapy exercises closely resembled...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/golden-retriever-weasel-walks-again-thanks-to-pilates-17967738424370xba3a7nl.html"
+    },
+    {
+     "id": "1796773779080w5fe6h00p",
+     "titel": "MIT professor Winston gave the same lecture on public speaking for 40 years",
+     "teaser": "Patrick Winston was affiliated with the Massachusetts Institute of Technology for nearly 50 years, where he focused on artificial intelligence and human narrative comprehension. He joined in 1970 and taught until his death in 2019. For more than 40 years, he delivered the same lecture annually, 'How to Speak', to packed lecture halls. The lecture covered the art of public...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/mit-professor-winston-gave-the-same-lecture-on-public-speaking-for-40-years-1796773779080w5fe6h00p.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261208-dag",
+     "titel": "Care for each other and for nature colors this day",
+     "categorie": null,
+     "dag": "2026-12-08",
+     "url": "https://brightnews.online/articles/en/care-for-each-other-and-for-nature-colors-this-day-dg-20261208-dag.html"
+    },
     {
      "id": "dg-20261207-dag",
      "titel": "New bridges, new homes and old dogs finally finding rest",
@@ -127,13 +134,6 @@
      "categorie": null,
      "dag": "2026-12-06",
      "url": "https://brightnews.online/articles/en/music-and-humanity-color-this-day-dg-20261206-dag.html"
-    },
-    {
-     "id": "dg-20261205-dag",
-     "titel": "Solar panels, a made-up disease and a boy who dared to rap",
-     "categorie": null,
-     "dag": "2026-12-05",
-     "url": "https://brightnews.online/articles/en/solar-panels-a-made-up-disease-and-a-boy-who-dared-to-rap-dg-20261205-dag.html"
     }
    ]
   },
@@ -156,31 +156,38 @@
      "url": "https://brightnews.online/articles/de/father-joe-s-villages-beginnt-bau-von-124-bezahlbaren-wohnungen-in-san-diego-1796602708075t76t2xa4m.html"
     },
     {
-     "id": "1796732333257l4l7x9t18",
-     "titel": "Perfekte Kopie erhält Höhlenmalereien von Lascaux am Leben",
-     "teaser": "1940 entdeckte ein Hund namens Robot zusammen mit seinem 18-jährigen Besitzer zufällig die Grotten von Lascaux in Frankreich, die Tausende von Tier- und Menschendarstellungen enthielten, die sich als über 17.000 Jahre alt erwiesen. Nach der Entdeckung zogen die Grotten massenhaft Besucher an, doch die Hitze, Feuchtigkeit und Bakterien, die diese mitbrachten, beschädigten die Kunstwerke. 1963 wurden die Grotten für die...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/de/perfekte-kopie-erhalt-hohlenmalereien-von-lascaux-am-leben-1796732333257l4l7x9t18.html"
-    },
-    {
-     "id": "1796732307855asy0g2yb4",
-     "titel": "Japanisches Gericht erkennt Eheschließung von Frauenpaar erstmals an",
-     "teaser": "Ein japanisches Familiengerichtshof hat die Stadt Amagasaki angewiesen, die Eheschließung zweier Frauen zu registrieren, die in Frankreich geheiratet haben. Es ist die erste bekannte Gerichtsentscheidung in Japan, in der eine im Ausland geschlossene gleichgeschlechtliche Ehe im Inland als rechtsgültig anerkannt wird. Richter Yasuhiro Kurachi befand, dass die 2018 geschlossene Ehe von Rei Watanabe und Coralie Prosper gemäß Artikel 24 der...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/japanisches-gericht-erkennt-eheschlie-ung-von-frauenpaar-erstmals-an-1796732307855asy0g2yb4.html"
-    },
-    {
-     "id": "179668939141113q0gtdz6",
-     "titel": "Buckelwalpopulation bei Rio wächst dank KI und digitaler Fotografie",
-     "teaser": "Forscher haben festgestellt, dass die Anzahl der Buckelwale entlang der brasilianischen Küste in 24 Jahren von etwa 3.400 auf rund 30.000 Tiere gestiegen ist. Sie entdeckten auch eine wichtige Migrationsroute entlang der Stadt Rio de Janeiro. Dank digitaler Fotografie und Drohnenaufnahmen, algorithmischer Fotoanalyse und crowdsourced Online-Plattformen konnte die Verzögerung von zwei bis drei Jahren bei der Verarbeitung von Überwachungsdaten beseitigt...",
+     "id": "17967739017970raags20y",
+     "titel": "Tiger erholen sich, doch weltweite Tierpopulationen stürzen ab – WWF-Bericht",
+     "teaser": "Der Living Planet Report 2026 der World Wildlife Fund (WWF) meldet bemerkenswerte Naturerholung: Wilde Tigerpopulationen sind seit 2010 um mehr als 70% gewachsen, Grüne Meeresschildkröten sind nicht länger bedroht und Blauflossen-Thunfisch erholt sich von Überfischung. Doch weltweit überwachte Tierpopulationen sind seit 1970 durchschnittlich um 73% gesunken. Nach Angaben der WWF liegt dies daran, dass die Rettung einzelner Arten die zugrunde...",
      "score": 9,
      "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/buckelwalpopulation-bei-rio-wachst-dank-ki-und-digitaler-fotografie-179668939141113q0gtdz6.html"
+     "url": "https://brightnews.online/articles/de/tiger-erholen-sich-doch-weltweite-tierpopulationen-sturzen-ab-wwf-bericht-17967739017970raags20y.html"
+    },
+    {
+     "id": "17967738424370xba3a7nl",
+     "titel": "Golden Retriever Weasel läuft wieder dank Pilates",
+     "teaser": "Jillian Loustaunau bemerkte im Mai, dass etwas mit ihrem 16-jährigen Golden Retriever Weasel nicht stimmte: er war unsicher auf den Beinen und lief nicht gerade. Eine sichere Diagnose erwies sich als schwierig, bis eine Kundin aus ihrem Pilates-Studio in Kailua, Hawaï, die Tierchirurgin ist, ein neurologisches Problem vermutete und Akupunktur sowie Physiotherapie empfahl. Die Physiotherapie-Übungen ähnelten stark den Pilates-Bewegungen, die...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/golden-retriever-weasel-lauft-wieder-dank-pilates-17967738424370xba3a7nl.html"
+    },
+    {
+     "id": "1796773779080w5fe6h00p",
+     "titel": "MIT-Professor Winston hielt 40 Jahre lang dieselbe Vorlesung über öffentliches Sprechen",
+     "teaser": "Patrick Winston war fast 50 Jahre lang mit dem Massachusetts Institute of Technology verbunden, wo er sich auf künstliche Intelligenz und menschliches Verständnis von Erzählungen konzentrierte. Er trat 1970 in den Dienst ein und unterrichtete bis zu seinem Tod 2019. Mehr als 40 Jahre lang hielt er jährlich dieselbe Vorlesung „How to Speak\" vor vollbesetzten Hörsälen. Die Vorlesung behandelte die...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/mit-professor-winston-hielt-40-jahre-lang-dieselbe-vorlesung-uber-offentliches-s-1796773779080w5fe6h00p.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261208-dag",
+     "titel": "Fürsorge füreinander und für die Natur prägt diesen Tag",
+     "categorie": null,
+     "dag": "2026-12-08",
+     "url": "https://brightnews.online/articles/de/fursorge-fureinander-und-fur-die-natur-pragt-diesen-tag-dg-20261208-dag.html"
+    },
     {
      "id": "dg-20261207-dag",
      "titel": "Neue Brücken, neue Häuser und alte Hunde, die endlich Ruhe finden",
@@ -194,13 +201,6 @@
      "categorie": null,
      "dag": "2026-12-06",
      "url": "https://brightnews.online/articles/de/musik-und-menschlichkeit-pragen-diesen-tag-dg-20261206-dag.html"
-    },
-    {
-     "id": "dg-20261205-dag",
-     "titel": "Sonnenpanele, eine erfundene Krankheit und ein Junge, der es wagte zu rappen",
-     "categorie": null,
-     "dag": "2026-12-05",
-     "url": "https://brightnews.online/articles/de/sonnenpanele-eine-erfundene-krankheit-und-ein-junge-der-es-wagte-zu-rappen-dg-20261205-dag.html"
     }
    ]
   },
@@ -223,31 +223,38 @@
      "url": "https://brightnews.online/articles/fr/father-joe-s-villages-lance-la-construction-de-124-logements-abordables-a-san-di-1796602708075t76t2xa4m.html"
     },
     {
-     "id": "1796732333257l4l7x9t18",
-     "titel": "Une copie parfaite préserve les peintures rupestres de Lascaux",
-     "teaser": "En 1940, un chien nommé Robot et son maître âgé de 18 ans découvrent par hasard les grottes de Lascaux en France, qui renferment des milliers de dessins d'animaux et d'humains datant de plus de 17 000 ans. Après cette découverte, les grottes attirent des foules de visiteurs, mais la chaleur, l'humidité et les bactéries qu'ils apportent endommagent les œuvres...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/fr/une-copie-parfaite-preserve-les-peintures-rupestres-de-lascaux-1796732333257l4l7x9t18.html"
-    },
-    {
-     "id": "1796732307855asy0g2yb4",
-     "titel": "Un tribunal japonais reconnaît le mariage d'un couple de femmes pour la première fois",
-     "teaser": "Un tribunal de droit familial japonais a ordonné à la ville d'Amagasaki d'enregistrer le mariage de deux femmes qui se sont mariées en France. Il s'agit de la première décision connue au Japon dans laquelle un mariage homosexuel contracté à l'étranger est reconnu comme légal sur le territoire national. Le juge Yasuhiro Kurachi a jugé que le mariage de Rei...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/un-tribunal-japonais-reconnait-le-mariage-d-un-couple-de-femmes-pour-la-premiere-1796732307855asy0g2yb4.html"
-    },
-    {
-     "id": "179668939141113q0gtdz6",
-     "titel": "La population de baleines à bosse près de Rio augmente grâce à l'IA et la photographie numérique",
-     "teaser": "Des chercheurs ont établi que le nombre de baleines à bosse le long de la côte brésilienne a augmenté en 24 ans, passant d'environ 3.400 à quelque 30.000 animaux. Ils ont également découvert une importante route migratoire près de la ville de Rio de Janeiro. Grâce à la photographie numérique et par drone, à l'analyse algorithmique des photos et aux...",
+     "id": "17967739017970raags20y",
+     "titel": "Les tigres se rétablissent, mais les populations animales mondiales s'effondrent selon le WWF",
+     "teaser": "Le Living Planet Report 2026 du World Wildlife Fund (WWF) signale un redressement naturel remarquable : les populations de tigres sauvages ont augmenté de plus de 70% depuis 2010, les tortues marines vertes ne sont plus menacées et le thon rouge se rétablit de la surpêche. Pourtant, les populations animales surveillées mondialement ont diminué en moyenne de 73% depuis 1970....",
      "score": 9,
      "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/la-population-de-baleines-a-bosse-pres-de-rio-augmente-grace-a-l-ia-et-la-photog-179668939141113q0gtdz6.html"
+     "url": "https://brightnews.online/articles/fr/les-tigres-se-retablissent-mais-les-populations-animales-mondiales-s-effondrent-17967739017970raags20y.html"
+    },
+    {
+     "id": "17967738424370xba3a7nl",
+     "titel": "Le golden retriever Weasel remarche grâce au Pilates",
+     "teaser": "En mai, Jillian Loustaunau a remarqué que quelque chose n'allait pas avec son golden retriever Weasel, âgé de 16 ans : il était instable sur ses pattes et ne marchait pas droit. Un diagnostic précis s'avéra difficile à établir, jusqu'à ce qu'une cliente de son studio Pilates à Kailua, Hawaï, qui est chirurgienne vétérinaire, soupçonne un problème neurologique et recommande...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/le-golden-retriever-weasel-remarche-grace-au-pilates-17967738424370xba3a7nl.html"
+    },
+    {
+     "id": "1796773779080w5fe6h00p",
+     "titel": "La professeure du MIT Winston a donné le même cours pendant 40 ans sur la prise de parole en public",
+     "teaser": "Patrick Winston a été associé au Massachusetts Institute of Technology pendant près de 50 ans, où il s'est concentré sur l'intelligence artificielle et la compréhension narrative humaine. Il a commencé à travailler en 1970 et a enseigné jusqu'à son décès en 2019. Pendant plus de 40 ans, il a donné chaque année le même cours, « How to Speak »,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/la-professeure-du-mit-winston-a-donne-le-meme-cours-pendant-40-ans-sur-la-prise-1796773779080w5fe6h00p.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261208-dag",
+     "titel": "S'entraider et prendre soin de la nature colore cette journée",
+     "categorie": null,
+     "dag": "2026-12-08",
+     "url": "https://brightnews.online/articles/fr/s-entraider-et-prendre-soin-de-la-nature-colore-cette-journee-dg-20261208-dag.html"
+    },
     {
      "id": "dg-20261207-dag",
      "titel": "Nouveaux ponts, nouvelles maisons et vieux chiens qui trouvent enfin le repos",
@@ -261,13 +268,6 @@
      "categorie": null,
      "dag": "2026-12-06",
      "url": "https://brightnews.online/articles/fr/la-musique-et-l-humanite-colorent-cette-journee-dg-20261206-dag.html"
-    },
-    {
-     "id": "dg-20261205-dag",
-     "titel": "Des panneaux solaires, une maladie inventée et un garçon qui a osé rapper",
-     "categorie": null,
-     "dag": "2026-12-05",
-     "url": "https://brightnews.online/articles/fr/des-panneaux-solaires-une-maladie-inventee-et-un-garcon-qui-a-ose-rapper-dg-20261205-dag.html"
     }
    ]
   },
@@ -290,31 +290,38 @@
      "url": "https://brightnews.online/articles/es/father-joe-s-villages-inicia-construccion-de-124-viviendas-asequibles-en-san-die-1796602708075t76t2xa4m.html"
     },
     {
-     "id": "1796732333257l4l7x9t18",
-     "titel": "Una copia perfecta mantiene vivas las pinturas rupestres de Lascaux",
-     "teaser": "En 1940, un perro llamado Robot y su dueño de 18 años descubrieron por casualidad las grutas de Lascaux en Francia, que contenían miles de dibujos de animales y personas con más de 17.000 años de antigüedad. Tras el descubrimiento, las grutas atrajeron a multitudes de visitantes, pero el calor, la humedad y las bacterias que traían consigo dañaron las...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/es/una-copia-perfecta-mantiene-vivas-las-pinturas-rupestres-de-lascaux-1796732333257l4l7x9t18.html"
-    },
-    {
-     "id": "1796732307855asy0g2yb4",
-     "titel": "Tribunal japonés reconoce el matrimonio de una pareja de mujeres por primera vez",
-     "teaser": "Un tribunal de familia japonés ha ordenado a la ciudad de Amagasaki que registre el matrimonio de dos mujeres que se casaron en Francia. Es la primera sentencia conocida en Japón en la que se reconoce como válido en el país un matrimonio entre personas del mismo sexo celebrado en el extranjero. El juez Yasuhiro Kurachi dictaminó que el matrimonio...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/tribunal-japones-reconoce-el-matrimonio-de-una-pareja-de-mujeres-por-primera-vez-1796732307855asy0g2yb4.html"
-    },
-    {
-     "id": "179668939141113q0gtdz6",
-     "titel": "La población de ballenas jorobadas en Río crece gracias a la IA y la fotografía digital",
-     "teaser": "Investigadores han determinado que el número de ballenas jorobadas frente a la costa brasileña ha aumentado de aproximadamente 3.400 a unos 30.000 animales en 24 años. También descubrieron una importante ruta migratoria frente a la ciudad de Río de Janeiro. Gracias a la fotografía digital y de drones, el análisis fotográfico algorítmico y plataformas en línea colaborativas, se eliminó el...",
+     "id": "17967739017970raags20y",
+     "titel": "Los tigres se recuperan, pero las poblaciones animales mundiales se desploman según WWF",
+     "teaser": "El Living Planet Report 2026 de la World Wildlife Fund (WWF) reporta una recuperación natural notable: las poblaciones de tigres salvajes han crecido más del 70% desde 2010, las tortugas marinas verdes ya no están en peligro de extinción y el atún rojo se recupera de la sobrepesca. Sin embargo, las poblaciones animales monitoreadas a nivel mundial han disminuido en...",
      "score": 9,
      "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/la-poblacion-de-ballenas-jorobadas-en-rio-crece-gracias-a-la-ia-y-la-fotografia-179668939141113q0gtdz6.html"
+     "url": "https://brightnews.online/articles/es/los-tigres-se-recuperan-pero-las-poblaciones-animales-mundiales-se-desploman-seg-17967739017970raags20y.html"
+    },
+    {
+     "id": "17967738424370xba3a7nl",
+     "titel": "Golden retriever Weasel vuelve a caminar gracias a Pilates",
+     "teaser": "Jillian Loustaunau notó en mayo que algo andaba mal con su golden retriever Weasel, de 16 años: estaba inestable y no caminaba recto. Un diagnóstico definitivo resultó difícil, hasta que una cliente de su estudio de Pilates en Kailua, Hawái, que es cirujana veterinaria, sospechó un problema neurológico y recomendó acupuntura y fisioterapia. Los ejercicios de fisioterapia se parecían mucho...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/golden-retriever-weasel-vuelve-a-caminar-gracias-a-pilates-17967738424370xba3a7nl.html"
+    },
+    {
+     "id": "1796773779080w5fe6h00p",
+     "titel": "La profesora del MIT Winston impartió la misma conferencia sobre oratoria durante 40 años",
+     "teaser": "Patrick Winston estuvo vinculado al Massachusetts Institute of Technology durante casi 50 años, donde se enfocó en inteligencia artificial y comprensión narrativa humana. Se incorporó en 1970 y enseñó hasta su fallecimiento en 2019. Durante más de 40 años impartió anualmente la misma conferencia, «How to Speak», ante aulas abarrotadas. La conferencia trataba sobre el arte de hablar en público,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/la-profesora-del-mit-winston-impartio-la-misma-conferencia-sobre-oratoria-durant-1796773779080w5fe6h00p.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261208-dag",
+     "titel": "Cuidarse mutuamente y cuidar la naturaleza colorean este día",
+     "categorie": null,
+     "dag": "2026-12-08",
+     "url": "https://brightnews.online/articles/es/cuidarse-mutuamente-y-cuidar-la-naturaleza-colorean-este-dia-dg-20261208-dag.html"
+    },
     {
      "id": "dg-20261207-dag",
      "titel": "Nuevos puentes, nuevas casas y perros viejos que finalmente encuentran paz",
@@ -328,13 +335,6 @@
      "categorie": null,
      "dag": "2026-12-06",
      "url": "https://brightnews.online/articles/es/la-musica-y-la-humanidad-colorean-este-dia-dg-20261206-dag.html"
-    },
-    {
-     "id": "dg-20261205-dag",
-     "titel": "Paneles solares, una enfermedad inventada y un chico que se atrevió a rapear",
-     "categorie": null,
-     "dag": "2026-12-05",
-     "url": "https://brightnews.online/articles/es/paneles-solares-una-enfermedad-inventada-y-un-chico-que-se-atrevio-a-rapear-dg-20261205-dag.html"
     }
    ]
   }
