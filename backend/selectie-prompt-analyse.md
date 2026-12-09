@@ -2140,3 +2140,40 @@ Niet bright-waardig: 2. Twijfel: 4.
 - **Waarom ik twijfel:** Dit leunt tegen motiverend zelfhulp-advies aan ("gebruik tegenslag"), verpakt in een celebrity-anekdote. Geen lijstje, dus niet hard een listicle, maar wel in die geest. Ik zou hem laten staan vanwege het echte verhaal erachter; oordeel van Erik gewenst.
 
 **Patroon:** Alle vier de twijfelgevallen komen van dezelfde bron, Upworthy.com, en delen hetzelfde euvel: het zijn nostalgische weetjes of celebrity-anekdotes zonder actuele aanleiding of bredere maatschappelijke relevantie. Dat zijn vier van de vijf Upworthy-artikelen in deze selectie — het is de moeite waard om te kijken of deze bron structureel dit soort "leuk weetje"-content aanlevert die net niet aan de BrightNews-maatstaf voldoet.
+
+### 2026-12-09, 15:11 Europe/Amsterdam
+
+Beoordeeld: 16 artikelen, gepubliceerd tussen 2026-12-08 23:48 en 2026-12-09 12:19.
+Niet bright-waardig: 2. Twijfel: 3.
+
+#### Jennifer Barreto wint als eerste moeder Miss Universe
+- **Gepubliceerd:** 2026-12-09 12:02 · Lifestyle · OptimistDaily.com
+- **Waar het over gaat:** De 27-jarige Jennifer Barreto uit Puerto Rico wint Miss Universe als eerste getrouwde moeder sinds de regel die dit verbood in 2023 werd geschrapt.
+- **Waarom dit niet goed genoeg is:** Dit is in de kern schoonheidswedstrijd- en celebritynieuws. De afwijslijst noemt "roddel- en celebritynieuws" expliciet als categorie die altijd wordt afgewezen, ongeacht hoe positief de toon is. Dat de winnares een moeder is, maakt het sympathiek, maar verandert niets aan de aard van het bericht: een prijsuitreiking in de entertainmentindustrie.
+- **Link:** (zie artikel-id 1796817771234pj8462mae)
+
+#### Amélanchier trotseert vorst tot -30°C en droogte moeiteloos
+- **Gepubliceerd:** 2026-12-09 12:04 · Lifestyle · Positivr.fr
+- **Waar het over gaat:** Een beschrijving van de amélanchier, een winterharde en droogtebestendige struik die weinig onderhoud nodig heeft.
+- **Waarom dit niet goed genoeg is:** Er zit geen verhaal in, geen mensen, geen gebeurtenis — alleen plantinformatie in de trant van tuinadvies. Dat valt onder "puur consumptieve content zonder verhaal" respectievelijk het listicle-/zelfhulp-type ("dit moet je weten over…") uit de afwijslijst, ook al staat het niet letterlijk in tipvorm.
+- **Link:** (zie artikel-id 1796817897874hp9mrlh9i)
+
+#### Twijfelgeval: Tijgers herstellen, maar wereldwijde dierenpopulaties kelderen volgens WWF
+- **Gepubliceerd:** 2026-12-08 23:51 · Environment · PBS.org
+- **Waar het over gaat:** Het WWF meldt sterk herstel van specifieke soorten als tijgers en zeeschildpadden, maar het artikel vertelt vooral dat dierpopulaties wereldwijd sinds 1970 gemiddeld met 73% zijn gedaald.
+- **Waarom ik twijfel:** De titel en de eerste helft zijn hoopgevend (herstel als kern), maar de kern van het stuk verschuift naar een alarmerend totaalbeeld van soorten-ineenstorting — dat is eerder probleem-framing dan positieve formulering. Ik zou geneigd zijn af te keuren op formulering, maar het echte herstel van tijgers is onmiskenbaar BrightNews-materiaal. Oordeel van Erik gewenst.
+- **Link:** (zie artikel-id 17967739017970raags20y)
+
+#### Twijfelgeval: Dieptee-slakken blijken kieskeurige decorateurs
+- **Gepubliceerd:** 2026-12-09 00:18 · Science · Sciencenews.org
+- **Waar het over gaat:** Onderzoekers ontdekken dat een diepzeeslak zorgvuldig voorwerpen als schelpjes en koraal uitkiest om zijn schelp mee te versieren.
+- **Waarom ik twijfel:** Leuk en onschuldig wetenschapsnieuws, maar erg niche (een specifieke slakkensoort op de zeebodem) zonder duidelijke maatschappelijke relevantie of persoonlijke herkenbaarheid. Vergelijkbaar met het kaketoe-artikel dat ik wel heb laten staan, dus ik wil het niet hard afkeuren — voorlopig advies: laten staan, met twijfel.
+- **Link:** (zie artikel-id 1796775482804yvkv0bfih)
+
+#### Twijfelgeval: Vergeten Lennon-song onthult waarom hij voor zijn zoon koos
+- **Gepubliceerd:** 2026-12-09 12:03 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** John Lennon trok zich in 1975 terug uit de muziek om zich op zijn gezin te richten; zijn nummer "Watching the Wheels" verwoordt die keuze.
+- **Waarom ik twijfel:** Dit leunt tegen celebrity-/muzieknieuws aan, net als het afgekeurde Miss Universe-artikel, maar het is een historisch, reflectief verhaal over een vader die voor zijn gezin koos, niet actuele roddel. Gevoel is mild (nostalgisch, niet per se vrolijkmakend) en relevantie is beperkt tot muziekliefhebbers. Voorlopig advies: twijfelachtig laten staan, maar het scheelt weinig met afkeuren.
+- **Link:** (zie artikel-id 17968177947579jc4ct24b)
+
+**Patroon:** Drie van de vijf opvallende artikelen (afgekeurd of twijfel) zitten in de categorie Lifestyle en leunen tegen celebrity- of entertainmentnieuws aan: de Miss Universe-verkiezing (afgekeurd), de Lennon-song (twijfel) en — net niet in deze lijst — het Zach Galifianakis-interview, dat wél standhield omdat de kern over een emotioneel, inclusief moment ging in plaats van over de bekendheid zelf. Het is de moeite waard om scherp te blijven op het verschil tussen "er staat een beroemdheid in" en "het verhaal gaat over de beroemdheid".

@@ -603,3 +603,10 @@ De vertaling volgt het Nederlands nauwkeurig: eigennamen (CMC Touch 1, KeriMedic
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlandse origineel nauwkeurig: eigennamen (Jackson, Dunn, Canton, Georgia, GoFundMe, Facebook, "Have Yourself a Merry Little Christmas") blijven onvertaald, er zijn geen feiten toegevoegd, en het bedrag van 4.000 dollar klopt. De kop dekt het verhaal en de tekst loopt natuurlijk in correct Duits.
+
+### 2026-12-09, Frans
+
+**Artikel:** Cryoablatie biedt alternatief voor operatie bij vroege borstkanker
+**Oordeel:** niets aangetroffen.
+
+Titel en tekst gebruiken correcte Franse zinsstijl, de eigennaam "Crystal-Six" blijft onvertaald, er zijn geen toegevoegde feiten en de tekst loopt natuurlijk.
