@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-fr.xml" rel="self" type="application/rss+xml"/>
         <description>Chaque jour une sélection fraîche de bonnes nouvelles du monde entier. Bonne lecture !</description>
         <language>fr-fr</language>
-        <lastBuildDate>Tue, 08 Dec 2026 23:52:45 GMT</lastBuildDate>
+        <lastBuildDate>Wed, 09 Dec 2026 00:18:06 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Votre dose quotidienne de positivité</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Les limaces abyssales s&apos;avèrent des décorateurs exigeants</title>
+            <link>https://brightnews.online/articles/fr/les-limaces-abyssales-s-averent-des-decorateurs-exigeants-1796775482804yvkv0bfih.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/fr/les-limaces-abyssales-s-averent-des-decorateurs-exigeants-1796775482804yvkv0bfih.html</guid>
+            <pubDate>Wed, 09 Dec 2026 00:18:06 GMT</pubDate>
+            <description>L&apos;ornementation de son propre corps par les animaux n&apos;est pas nouvelle : certaines chenilles se camouflent ou effraient les prédateurs en fixant des fragments de plantes ou des restes d&apos;insectes sur leur corps. Des chercheurs rapportent maintenant dans Biology Letters que la limace abyssale semble également collecter avec soin. Ces grands mollusques ornent leur coquille avec des objets naturels te</description>
+            <enclosure url="https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120826_EG_snails_main.jpg?w=800" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>S&apos;entraider et prendre soin de la nature colore cette journée</title>
             <link>https://brightnews.online/articles/fr/s-entraider-et-prendre-soin-de-la-nature-colore-cette-journee-dg-20261208-dag.html</link>
@@ -240,14 +248,6 @@
             <pubDate>Mon, 07 Dec 2026 12:20:28 GMT</pubDate>
             <description>La jeune Angelina Jordan, 13 ans, a créé la surprise lors de son audition pour « America&apos;s Got Talent: The Champions » en 2020. Avec seulement une guitare, un piano et sa voix rappelant celle d&apos;Amy Winehouse, elle a transformé « Bohemian Rhapsody » de Queen en une ballade retenue et mélancolique. Heidi Klum a appuyé sur le Buzzer d&apos;Or...</description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2025/08/origin_24f5b0.jpg?w=1200&amp;quality=82" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Un adolescent récolte 110 000 $ pour une expérience de réalité virtuelle sur Pearl Harbor</title>
-            <link>https://brightnews.online/articles/fr/un-adolescent-recolte-110-000-pour-une-experience-de-realite-virtuelle-sur-pearl-1796646001968pli1tfdhh.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/fr/un-adolescent-recolte-110-000-pour-une-experience-de-realite-virtuelle-sur-pearl-1796646001968pli1tfdhh.html</guid>
-            <pubDate>Mon, 07 Dec 2026 12:20:03 GMT</pubDate>
-            <description>Harrison Johnson, originaire de Caroline du Nord, s&apos;est engagé dès l&apos;âge de dix ans à récolter 100 000 $ en mémoire de l&apos;attaque contre Pearl Harbor en 1941. Aujourd&apos;hui âgé de 13 ans, il a dépassé les 110 000 $. Avec ces fonds, il a contribué au développement d&apos;une expérience de réalité virtuelle interactive, lancée en janvier au Pearl Harbor...</description>
-            <enclosure url="https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/Top-1024x768-2-1.jpg" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>
