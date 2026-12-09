@@ -1,5 +1,77 @@
 [
  {
+  "datum": "2026-12-09T12:17:48.871Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Good News in History, December 9",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 3,
+  "relevantie": 2,
+  "totaal": 7,
+  "besluit": "nee",
+  "reden": "Nostalgisch positief verhaal over een cultureel icoon dat lezers kunnen herkennen en waarderen."
+ },
+ {
+  "datum": "2026-12-09T12:17:48.871Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
+  "uitsluiting": "geen",
+  "gevoel": 3,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 9,
+  "besluit": "ja",
+  "reden": "Hartverwarmend verhaal van gemeenschapszin en ecologisch herstel na ramp; kern is redding en hoop."
+ },
+ {
+  "datum": "2026-12-09T12:17:48.871Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Celebrity Designer for Bravo Stars, Taylor Swift, Beyoncé Steps in After Viral Couple Loses Engagement Ring",
+  "uitsluiting": "geen",
+  "gevoel": 3,
+  "formulering": 3,
+  "relevantie": 2,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Persoonlijk herkenbaar verhaal van verlies dat door generositeit en hulp een gelukkig einde krijgt."
+ },
+ {
+  "datum": "2026-12-09T12:17:48.871Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "After Child Called 911 Saying She Was Hungry, Police Officers Pool Money for Groceries",
+  "uitsluiting": "geen",
+  "gevoel": 3,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 9,
+  "besluit": "ja",
+  "reden": "Hartverwarmend verhaal van gemeenschapszin en hulp; kern is solidariteit en zorg voor kwetsbare kinderen."
+ },
+ {
+  "datum": "2026-12-09T12:17:48.871Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Farmers and Wildlife Alike Flourishing with Drought-Busting Weather Trends in North Africa",
+  "uitsluiting": "geen",
+  "gevoel": 3,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 9,
+  "besluit": "ja",
+  "reden": "Hoopvol verhaal van ecologisch en hydrologisch herstel met maatschappelijke en natuurbeschermingsrelevantie."
+ },
+ {
+  "datum": "2026-12-09T12:17:48.871Z",
+  "bron": "Upworthy.com",
+  "titel": "A watchmaker left Lincoln a hidden message. A museum finally opened the watch to read it",
+  "uitsluiting": "te-weinig-inhoud",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Tekst breekt af mid-zin; onvoldoende inhoud om het verhaal en de betekenis van het bericht te beoordelen."
+ },
+ {
   "datum": "2026-12-09T12:02:30.621Z",
   "bron": "OptimistDaily.com",
   "titel": "Jennifer Barreto is the first mother to win Miss Universe",
@@ -3526,77 +3598,5 @@
   "totaal": 7,
   "besluit": "nee",
   "reden": "Verhaal van iemand die zich tegen uitbuiting verzet; maatschappelijk relevant en herkenbaar, overwegend positief geformuleerd."
- },
- {
-  "datum": "2026-11-29T12:17:43.570Z",
-  "bron": "Positivr.fr",
-  "titel": "Potager en novembre : cette poudre blanche fait des miracles et tout le monde en met !",
-  "uitsluiting": "te-weinig-inhoud",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 0,
-  "totaal": 0,
-  "besluit": "nee",
-  "reden": "Titel en tekst geven onvoldoende inhoud; onduidelijk wat de 'witte poeder' is en wat precies het verhaal is."
- },
- {
-  "datum": "2026-11-29T12:17:43.570Z",
-  "bron": "Positivr.fr",
-  "titel": "Pousser le chauffage à fond ne sert à rien : découvrez ce qui bloque réellement la chaleur",
-  "uitsluiting": "te-weinig-inhoud",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 0,
-  "totaal": 0,
-  "besluit": "nee",
-  "reden": "Tekst breekt af en geeft onvoldoende inhoud om het verhaal of de oplossing te beoordelen."
- },
- {
-  "datum": "2026-11-29T00:17:43.631Z",
-  "bron": "Upworthy.com",
-  "titel": "A dog trainer noticed a man walking every day with a dog leash but no dog. She asked why, and his reply brought them both to tears.",
-  "uitsluiting": "geen",
-  "gevoel": 3,
-  "formulering": 3,
-  "relevantie": 2,
-  "totaal": 8,
-  "besluit": "ja",
-  "reden": "Twee mensen die elkaar troosten in gedeeld verdriet over verloren huisdieren — een hartverwarmend moment van menselijke verbinding dat veel lezers zullen herkennen."
- },
- {
-  "datum": "2026-11-29T00:17:43.631Z",
-  "bron": "Upworthy.com",
-  "titel": "26 words that have gone nearly ‘extinct’ in the English language",
-  "uitsluiting": "listicle",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 0,
-  "totaal": 0,
-  "besluit": "nee",
-  "reden": "Dit is een verzameling van 26 woorden met trivia-achtige opmerkingen; geen echt verhaal, puur zelfhulp-clickbait."
- },
- {
-  "datum": "2026-11-29T00:17:43.631Z",
-  "bron": "Upworthy.com",
-  "titel": "A 6-year-old’s art teacher said she did her painting ‘wrong.’ Professional artists disagreed.",
-  "uitsluiting": "geen",
-  "gevoel": 3,
-  "formulering": 3,
-  "relevantie": 3,
-  "totaal": 9,
-  "besluit": "ja",
-  "reden": "Een moeder verdedigt haar dochter tegen een leraar die creativiteit onderdrukt; kern is validatie van kinderlijke expressie en maatschappelijk relevant voor onderwijs."
- },
- {
-  "datum": "2026-11-29T00:17:43.631Z",
-  "bron": "Upworthy.com",
-  "titel": "A mom showed her Gen Z kids ‘Ferris Bueller’ and was surprised who they think the real hero is",
-  "uitsluiting": "geen",
-  "gevoel": 2,
-  "formulering": 2,
-  "relevantie": 2,
-  "totaal": 6,
-  "besluit": "nee",
-  "reden": "Generatiekloof-moment waarin Gen Z een klassieke film anders interpreteert; mild positief en herkenbaar voor ouders, maar niet diepgaand genoeg voor sterke scores."
  }
 ]
