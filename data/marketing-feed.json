@@ -1,17 +1,41 @@
 {
- "gegenereerd": "2026-12-09T12:19:40.455Z",
+ "gegenereerd": "2026-12-10T00:21:41.135Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
     {
-     "id": "17966891190123t2y7b2z4",
-     "titel": "Buren betalen 20.000 dollar voor nieuwe weg naar schoolbus",
-     "teaser": "Op Sutton Drive in Travis County, Texas, was de weg zo vol kuilen en scheuren dat Danielle Tyler, die een elektrische rolstoel gebruikt, niet veilig naar de schoolbushalte van haar kinderen kon. Hoewel de county de weg al had aangewezen voor reparatie, duurde dit te lang volgens buurvrouw Adrienne Lusk. Buren Lee Burns en zijn vrouw besloten daarom zelf ongeveer...",
-     "score": 10,
+     "id": "1796862028028ca7q3h8c8",
+     "titel": "Nancy Grace Roman-telescoop onthult verbluffende ruimtebeelden",
+     "teaser": "NASA heeft zeven adembenemende beelden vrijgegeven van de Nancy Grace Roman Space Telescope, gelanceerd op 30 augustus 2026. De beelden tonen onder meer de Carina Nebula Complex met een miljard pixels, een deel van de Melkwegkern met 300 miljoen sterren, de Orionnevel, het Abell 3128-sterrenstelselcluster op 800 miljoen lichtjaar afstand, en de geestachtige Fornax A op 65 miljoen lichtjaar. De...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/nl/nancy-grace-roman-telescoop-onthult-verbluffende-ruimtebeelden-1796862028028ca7q3h8c8.html"
+    },
+    {
+     "id": "1796862003559fbla5t8l7",
+     "titel": "Koper stuurt per ongeluk verkochte zeldzame munten terug naar familie Spiewakowski",
+     "teaser": "De familie Spiewakowski uit Mansfield, Massachusetts, verkocht tijdens een huisuitruiming een doosje kostuumsieraden voor slechts 6 dollar. Wat ze niet wisten: er zaten zeldzame munten van hun vader tussen, met een waarde van ruim 200 dollar. De koper, bekend als Mike, ontdekte de munten en spoorde via de makelaar het adres van Steve Spiewakowski op. Hij legde de munten terug...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/buren-betalen-20-000-dollar-voor-nieuwe-weg-naar-schoolbus-17966891190123t2y7b2z4.html"
+     "url": "https://brightnews.online/articles/nl/koper-stuurt-per-ongeluk-verkochte-zeldzame-munten-terug-naar-familie-spiewakows-1796862003559fbla5t8l7.html"
+    },
+    {
+     "id": "17968619285897kbro2oa6",
+     "titel": "Zwemcoach Jacob Siegel geeft les in grenzen stellen aan peuter",
+     "teaser": "Een video van zweminstructeur Jacob Siegel van Superhero Swim Academy gaat rond omdat hij op liefdevolle wijze een grens stelde bij een peuter. Na een zwemles omhelsde de kleine Mila hem, wat hij enthousiast beantwoordde met 'Thank you, Mila. I love Mila hugs!'. Toen ze hem echter wilde kussen, weerde hij dit vriendelijk af met 'No, no kissy. No kissy...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/zwemcoach-jacob-siegel-geeft-les-in-grenzen-stellen-aan-peuter-17968619285897kbro2oa6.html"
+    },
+    {
+     "id": "1796861901614o8hjn7g23",
+     "titel": "Lerares Yolanda Turner wint dansduel met leerling na examens",
+     "teaser": "Op Sumner High School & Academy in Riverview, Florida daagde een achtstegroeper lerares Yolanda Turner uit tot een dansduel tijdens een pauze na examens. Assistent-directeur Natalie McClain deelde de video in december 2022 op Twitter, waar hij viral ging met meer dan 5 miljoen views. Turner nam de uitdaging aan en imponeerde de leerlingen met haar moves. Later werd ze...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/lerares-yolanda-turner-wint-dansduel-met-leerling-na-examens-1796861901614o8hjn7g23.html"
     },
     {
      "id": "1796818772595yzcuas7ek",
@@ -20,33 +44,16 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/nl/sahel-herleeft-regen-brengt-boeren-en-wilde-dieren-tot-bloei-1796818772595yzcuas7ek.html"
-    },
-    {
-     "id": "1796818697185bprz9v2og",
-     "titel": "Bijna 200.000 eikels ingezameld voor herstel Appalachische bossen",
-     "teaser": "In de zuidelijke Appalachen zijn 193.664 eikels verzameld om eikenbossen te herstellen die door orkaan Helene in 2024 werden verwoest. Tijdens de inzamelactie in oktober doorzochten medewerkers van de US Forest Service, conservatieorganisaties en vrijwilligers, waaronder de Appalachian Trail Conservancy en EcoForesters, bossen, parken en privéterreinen. Het landgoed Biltmore leverde met mechanische oogstmachines alleen al 27.744 eikels op. De zaden...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/bijna-200-000-eikels-ingezameld-voor-herstel-appalachische-bossen-1796818697185bprz9v2og.html"
-    },
-    {
-     "id": "1796817852590mk1h71z8y",
-     "titel": "Masako Wakamiya ontwikkelt game voor senioren",
-     "teaser": "Masako Wakamiya, een Japanse vrouw die na haar pensionering bij een bank op haar zestigste pas een computer leerde gebruiken, vond geen mobiele games die haar aanspraken. Bestaande games waren volgens haar gericht op jongeren, met snelle reflexen en actiethema's. Nadat softwareontwikkelaars weigerden games voor ouderen te maken, besloot Wakamiya op haar 81e zelf te leren programmeren. Ze bestudeerde zes...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/nl/masako-wakamiya-ontwikkelt-game-voor-senioren-1796817852590mk1h71z8y.html"
-    },
-    {
-     "id": "1796817819917nyynbckaa",
-     "titel": "Zach Galifianakis raakt geëmotioneerd door vraag van niet-sprekende fan",
-     "teaser": "Acteur Zach Galifianakis barstte in tranen uit tijdens een interview met Damon Kirsebom, een grotendeels niet-sprekende jongeman met autisme die deel uitmaakt van het interviewteam 'The Assembly'. Kirsebom, die communiceert via een letterbord, vroeg Galifianakis of hij zich ooit verkeerd begrepen voelde door zijn rol als de chaotische Alan in The Hangover. De vraag raakte Galifianakis diep; hij vroeg om...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/zach-galifianakis-raakt-geemotioneerd-door-vraag-van-niet-sprekende-fan-1796817819917nyynbckaa.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261209-dag",
+     "titel": "Herlevende rivieren, een zelfgeleerde ontwikkelaar en een kroon voor een moeder",
+     "categorie": null,
+     "dag": "2026-12-09",
+     "url": "https://brightnews.online/articles/nl/herlevende-rivieren-een-zelfgeleerde-ontwikkelaar-en-een-kroon-voor-een-moeder-dg-20261209-dag.html"
+    },
     {
      "id": "dg-20261208-dag",
      "titel": "Zorg voor elkaar en voor de natuur kleurt deze dag",
@@ -66,12 +73,36 @@
   "en": {
    "top": [
     {
-     "id": "17966891190123t2y7b2z4",
-     "titel": "Neighbors pay $20,000 for new road to school bus stop",
-     "teaser": "On Sutton Drive in Travis County, Texas, the road was so full of potholes and cracks that Danielle Tyler, who uses an electric wheelchair, could not safely reach her children's school bus stop. Although the county had already designated the road for repairs, the process was taking too long according to neighbor Adrienne Lusk. Neighbors Lee Burns and his wife...",
-     "score": 10,
+     "id": "1796862028028ca7q3h8c8",
+     "titel": "Nancy Grace Roman telescope reveals stunning space images",
+     "teaser": "NASA has released seven breathtaking images from the Nancy Grace Roman Space Telescope, launched on August 30, 2026. The images showcase the Carina Nebula Complex with a billion pixels, a section of the Milky Way core containing 300 million stars, the Orion Nebula, the Abell 3128 galaxy cluster at 800 million light-years away, and the ghostly Fornax A at 65...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/en/nancy-grace-roman-telescope-reveals-stunning-space-images-1796862028028ca7q3h8c8.html"
+    },
+    {
+     "id": "1796862003559fbla5t8l7",
+     "titel": "Buyer accidentally returns rare coins sold by Spiewakowski family",
+     "teaser": "The Spiewakowski family from Mansfield, Massachusetts, sold a box of costume jewelry for just 6 dollars during an estate sale. What they didn't know: it contained rare coins belonging to their father, worth over 200 dollars. The buyer, known as Mike, discovered the coins and tracked down Steve Spiewakowski's address through the real estate agent. He returned the coins by...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/neighbors-pay-20-000-for-new-road-to-school-bus-stop-17966891190123t2y7b2z4.html"
+     "url": "https://brightnews.online/articles/en/buyer-accidentally-returns-rare-coins-sold-by-spiewakowski-family-1796862003559fbla5t8l7.html"
+    },
+    {
+     "id": "17968619285897kbro2oa6",
+     "titel": "Swim coach Jacob Siegel teaches toddler about setting boundaries",
+     "teaser": "A video of swim instructor Jacob Siegel from Superhero Swim Academy is making the rounds because he lovingly set a boundary with a toddler. After a swim lesson, little Mila hugged him, which he enthusiastically reciprocated with „Thank you, Mila. I love Mila hugs!\". However, when she wanted to kiss him, he gently declined with „No, no kissy. No kissy...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/swim-coach-jacob-siegel-teaches-toddler-about-setting-boundaries-17968619285897kbro2oa6.html"
+    },
+    {
+     "id": "1796861901614o8hjn7g23",
+     "titel": "Teacher Yolanda Turner wins dance battle with student after exams",
+     "teaser": "At Sumner High School & Academy in Riverview, Florida, an eighth-grader challenged teacher Yolanda Turner to a dance battle during a break after exams. Assistant Principal Natalie McClain shared the video on Twitter in December 2022, where it went viral with more than 5 million views. Turner accepted the challenge and impressed her students with her moves. She was later...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/teacher-yolanda-turner-wins-dance-battle-with-student-after-exams-1796861901614o8hjn7g23.html"
     },
     {
      "id": "1796818772595yzcuas7ek",
@@ -80,33 +111,16 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/en/sahel-revives-rain-brings-farmers-and-wildlife-to-flourish-1796818772595yzcuas7ek.html"
-    },
-    {
-     "id": "1796818697185bprz9v2og",
-     "titel": "Nearly 200,000 acorns collected to restore Appalachian forests",
-     "teaser": "In the southern Appalachians, 193,664 acorns have been collected to restore oak forests devastated by Hurricane Helene in 2024. During the collection effort in October, staff from the US Forest Service, conservation organizations and volunteers, including the Appalachian Trail Conservancy and EcoForesters, searched forests, parks and private land. Biltmore Estate alone supplied 27,744 acorns using mechanical harvesting equipment. The seeds...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/nearly-200-000-acorns-collected-to-restore-appalachian-forests-1796818697185bprz9v2og.html"
-    },
-    {
-     "id": "1796817852590mk1h71z8y",
-     "titel": "Masako Wakamiya develops game for seniors",
-     "teaser": "Masako Wakamiya, a Japanese woman who learned to use a computer at sixty after retiring from a bank, found no mobile games that appealed to her. Existing games were aimed at young people, she felt, with fast reflexes and action themes. After software developers refused to create games for older adults, Wakamiya decided to teach herself programming at eighty-one. She...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/en/masako-wakamiya-develops-game-for-seniors-1796817852590mk1h71z8y.html"
-    },
-    {
-     "id": "1796817819917nyynbckaa",
-     "titel": "Zach Galifianakis moved to tears by nonverbal fan's question",
-     "teaser": "Actor Zach Galifianakis broke down in tears during an interview with Damon Kirsebom, a largely nonverbal young man with autism who is part of the interview team The Assembly. Kirsebom, who communicates via a letter board, asked Galifianakis whether he ever felt misunderstood because of his role as the chaotic Alan in The Hangover. The question deeply moved Galifianakis; he...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/zach-galifianakis-moved-to-tears-by-nonverbal-fan-s-question-1796817819917nyynbckaa.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261209-dag",
+     "titel": "Reviving rivers, a self-taught developer and a crown for a mother",
+     "categorie": null,
+     "dag": "2026-12-09",
+     "url": "https://brightnews.online/articles/en/reviving-rivers-a-self-taught-developer-and-a-crown-for-a-mother-dg-20261209-dag.html"
+    },
     {
      "id": "dg-20261208-dag",
      "titel": "Care for each other and for nature colors this day",
@@ -126,12 +140,36 @@
   "de": {
    "top": [
     {
-     "id": "17966891190123t2y7b2z4",
-     "titel": "Nachbarn zahlen 20.000 Dollar für neue Straße zur Schulbushaltestelle",
-     "teaser": "Auf der Sutton Drive in Travis County, Texas, war die Straße so voller Schlaglöcher und Risse, dass Danielle Tyler, die einen elektrischen Rollstuhl nutzt, nicht sicher zur Schulbushaltestelle ihrer Kinder gelangen konnte. Obwohl der County die Straße bereits zur Reparatur vorgesehen hatte, dauerte dies der Nachbarin Adrienne Lusk zu lange. Die Nachbarn Lee Burns und seine Frau beschlossen daher, selbst...",
-     "score": 10,
+     "id": "1796862028028ca7q3h8c8",
+     "titel": "Nancy Grace Roman-Teleskop enthüllt atemberaubende Weltraumbilder",
+     "teaser": "Die NASA hat sieben faszinierende Bilder des Nancy Grace Roman Space Telescope veröffentlicht, das am 30. August 2026 gestartet wurde. Die Bilder zeigen unter anderem den Carina Nebula Complex mit einer Milliarde Pixeln, einen Teil des Galaktischen Zentrums mit 300 Millionen Sternen, den Orionnebel, den Galaxienhaufen Abell 3128 in 800 Millionen Lichtjahren Entfernung und das gespenstische Fornax A in 65...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/de/nancy-grace-roman-teleskop-enthullt-atemberaubende-weltraumbilder-1796862028028ca7q3h8c8.html"
+    },
+    {
+     "id": "1796862003559fbla5t8l7",
+     "titel": "Käufer schickt versehentlich verkaufte seltene Münzen an Familie Spiewakowski zurück",
+     "teaser": "Die Familie Spiewakowski aus Mansfield, Massachusetts, verkaufte bei einer Haushaltsauflösung eine Schachtel Modeschmuck für nur 6 Dollar. Was sie nicht wussten: Darin befanden sich seltene Münzen ihres Vaters im Wert von über 200 Dollar. Der Käufer, bekannt als Mike, entdeckte die Münzen und spürte über den Makler die Adresse von Steve Spiewakowski auf. Er legte die Münzen zusammen mit einem...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/nachbarn-zahlen-20-000-dollar-fur-neue-stra-e-zur-schulbushaltestelle-17966891190123t2y7b2z4.html"
+     "url": "https://brightnews.online/articles/de/kaufer-schickt-versehentlich-verkaufte-seltene-munzen-an-familie-spiewakowski-zu-1796862003559fbla5t8l7.html"
+    },
+    {
+     "id": "17968619285897kbro2oa6",
+     "titel": "Schwimmtrainer Jacob Siegel lehrt Kleinkind Grenzensetzen",
+     "teaser": "Ein Video des Schwimminstruktors Jacob Siegel von der Superhero Swim Academy macht die Runde, weil er auf liebevolle Weise eine Grenze bei einem Kleinkind setzte. Nach einer Schwimmstunde umarmte die kleine Mila ihn, worauf er begeistert mit „Thank you, Mila. I love Mila hugs!\" antwortete. Als sie ihn jedoch küssen wollte, wehrte er dies freundlich ab mit „No, no kissy....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/schwimmtrainer-jacob-siegel-lehrt-kleinkind-grenzensetzen-17968619285897kbro2oa6.html"
+    },
+    {
+     "id": "1796861901614o8hjn7g23",
+     "titel": "Lehrerin Yolanda Turner gewinnt Tanzduell gegen Schülerin nach Prüfungen",
+     "teaser": "An der Sumner High School & Academy in Riverview, Florida forderte eine Achtklässlerin die Lehrerin Yolanda Turner während einer Pause nach den Prüfungen zu einem Tanzduell heraus. Assistenzschuldirektor Natalie McClain teilte das Video im Dezember 2022 auf Twitter, wo es viral ging und über 5 Millionen Aufrufe erreichte. Turner nahm die Herausforderung an und beeindruckte die Schüler mit ihren Tanzfähigkeiten....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/lehrerin-yolanda-turner-gewinnt-tanzduell-gegen-schulerin-nach-prufungen-1796861901614o8hjn7g23.html"
     },
     {
      "id": "1796818772595yzcuas7ek",
@@ -140,33 +178,16 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/de/sahel-erlebt-auferstehung-regen-lasst-bauern-und-wildtiere-erbluhen-1796818772595yzcuas7ek.html"
-    },
-    {
-     "id": "1796818697185bprz9v2og",
-     "titel": "Fast 200.000 Eicheln für die Wiederherstellung der Appalachen-Wälder gesammelt",
-     "teaser": "In den südlichen Appalachen wurden 193.664 Eicheln gesammelt, um Eichenwälder wiederherzustellen, die 2024 durch den Hurrikan Helene zerstört wurden. Während der Sammelaktion im Oktober durchsuchten Mitarbeiter des US Forest Service, Naturschutzorganisationen und Freiwillige, darunter die Appalachian Trail Conservancy und EcoForesters, Wälder, Parks und Privatgrundstücke. Das Anwesen Biltmore lieferte allein mit mechanischen Erntemaschinen 27.744 Eicheln. Die Samen gehen an Baumschulen in...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/fast-200-000-eicheln-fur-die-wiederherstellung-der-appalachen-walder-gesammelt-1796818697185bprz9v2og.html"
-    },
-    {
-     "id": "1796817852590mk1h71z8y",
-     "titel": "Masako Wakamiya entwickelt Spiel für Senioren",
-     "teaser": "Masako Wakamiya, eine Japanerin, die nach ihrer Pensionierung bei einer Bank mit sechzig Jahren zum ersten Mal einen Computer bediente, fand keine mobilen Spiele, die ihr zusagten. Bestehende Spiele waren ihrer Meinung nach auf Jugendliche ausgerichtet, mit schnellen Reflexen und Actionthemen. Nachdem Softwareentwickler sich weigerten, Spiele für Ältere zu entwickeln, beschloss Wakamiya im Alter von 81 Jahren, selbst programmieren zu...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/de/masako-wakamiya-entwickelt-spiel-fur-senioren-1796817852590mk1h71z8y.html"
-    },
-    {
-     "id": "1796817819917nyynbckaa",
-     "titel": "Zach Galifianakis wird von Frage eines nicht-sprechenden Fans gerührt",
-     "teaser": "Schauspieler Zach Galifianakis brach während eines Interviews mit Damon Kirsebom in Tränen aus, einem weitgehend nicht-sprechenden jungen Mann mit Autismus, der Teil des Interviewteams „The Assembly\" ist. Kirsebom, der sich über ein Buchstabierbrett verständigt, fragte Galifianakis, ob er sich jemals durch seine Rolle als chaotischer Alan in The Hangover missverstanden gefühlt habe. Die Frage berührte Galifianakis zutiefst; er bat um...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/zach-galifianakis-wird-von-frage-eines-nicht-sprechenden-fans-geruhrt-1796817819917nyynbckaa.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261209-dag",
+     "titel": "Wiederbelebte Flüsse, ein Autodidakt-Entwickler und eine Krone für eine Mutter",
+     "categorie": null,
+     "dag": "2026-12-09",
+     "url": "https://brightnews.online/articles/de/wiederbelebte-flusse-ein-autodidakt-entwickler-und-eine-krone-fur-eine-mutter-dg-20261209-dag.html"
+    },
     {
      "id": "dg-20261208-dag",
      "titel": "Fürsorge füreinander und für die Natur prägt diesen Tag",
@@ -186,12 +207,36 @@
   "fr": {
    "top": [
     {
-     "id": "17966891190123t2y7b2z4",
-     "titel": "Des voisins paient 20 000 dollars pour une nouvelle route vers l'arrêt de bus scolaire",
-     "teaser": "Sur Sutton Drive à Travis County, au Texas, la route était tellement criblée de nids-de-poule et de fissures que Danielle Tyler, qui utilise un fauteuil roulant électrique, ne pouvait pas se rendre en toute sécurité à l'arrêt du bus scolaire de ses enfants. Bien que le comté ait déjà prévu de réparer la route, cela prenait trop de temps selon...",
-     "score": 10,
+     "id": "1796862028028ca7q3h8c8",
+     "titel": "Le télescope Nancy Grace Roman révèle des images spatiales spectaculaires",
+     "teaser": "La NASA a publié sept images époustouflantes du Nancy Grace Roman Space Telescope, lancé le 30 août 2026. Les images montrent notamment le Carina Nebula Complex avec un milliard de pixels, une partie du centre de la Voie lactée avec 300 millions d'étoiles, la nébuleuse d'Orion, l'amas de galaxies Abell 3128 à 800 millions d'années-lumière de distance, et le spectral...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/fr/le-telescope-nancy-grace-roman-revele-des-images-spatiales-spectaculaires-1796862028028ca7q3h8c8.html"
+    },
+    {
+     "id": "1796862003559fbla5t8l7",
+     "titel": "Un acheteur renvoie par erreur des pièces rares vendues à la famille Spiewakowski",
+     "teaser": "La famille Spiewakowski de Mansfield, Massachusetts, a vendu lors d'une vente de succession une boîte de bijoux de costume pour seulement 6 dollars. Ce qu'elle ignorait : elle contenait des pièces rares appartenant à son père, d'une valeur de plus de 200 dollars. L'acheteur, connu sous le nom de Mike, a découvert les pièces et a retrouvé l'adresse de Steve...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/des-voisins-paient-20-000-dollars-pour-une-nouvelle-route-vers-l-arret-de-bus-sc-17966891190123t2y7b2z4.html"
+     "url": "https://brightnews.online/articles/fr/un-acheteur-renvoie-par-erreur-des-pieces-rares-vendues-a-la-famille-spiewakowsk-1796862003559fbla5t8l7.html"
+    },
+    {
+     "id": "17968619285897kbro2oa6",
+     "titel": "Le maître-nageur Jacob Siegel enseigne les limites à une petite fille",
+     "teaser": "Une vidéo de l'instructeur de natation Jacob Siegel de Superhero Swim Academy fait le tour d'internet parce qu'il a fixé une limite avec bienveillance à une petite fille. Après un cours de natation, la petite Mila l'a serré dans ses bras, ce qu'il a enthousiaste accueilli en disant « Thank you, Mila. I love Mila hugs! ». Cependant, quand elle...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/le-maitre-nageur-jacob-siegel-enseigne-les-limites-a-une-petite-fille-17968619285897kbro2oa6.html"
+    },
+    {
+     "id": "1796861901614o8hjn7g23",
+     "titel": "L'enseignante Yolanda Turner remporte un duel de danse contre son élève après les examens",
+     "teaser": "À Sumner High School & Academy à Riverview, en Floride, une élève de huitième année a défié l'enseignante Yolanda Turner lors d'un duel de danse pendant une pause après les examens. L'assistant-directeur Natalie McClain a partagé la vidéo sur Twitter en décembre 2022, où elle est devenue virale avec plus de 5 millions de vues. Turner a relevé le défi...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/l-enseignante-yolanda-turner-remporte-un-duel-de-danse-contre-son-eleve-apres-le-1796861901614o8hjn7g23.html"
     },
     {
      "id": "1796818772595yzcuas7ek",
@@ -200,33 +245,16 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/fr/le-sahel-renait-les-pluies-font-fleurir-les-agriculteurs-et-la-faune-1796818772595yzcuas7ek.html"
-    },
-    {
-     "id": "1796818697185bprz9v2og",
-     "titel": "Près de 200 000 glands collectés pour restaurer les forêts des Appalaches",
-     "teaser": "Dans les Appalaches du Sud, 193 664 glands ont été collectés pour restaurer les forêts de chênes dévastées par l'ouragan Hélène en 2024. Lors de la campagne de collecte en octobre, des agents de la US Forest Service, des organisations de conservation et des bénévoles, dont l'Appalachian Trail Conservancy et EcoForesters, ont parcouru les forêts, les parcs et les terres...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/pres-de-200-000-glands-collectes-pour-restaurer-les-forets-des-appalaches-1796818697185bprz9v2og.html"
-    },
-    {
-     "id": "1796817852590mk1h71z8y",
-     "titel": "Masako Wakamiya développe un jeu pour les seniors",
-     "teaser": "Masako Wakamiya, une femme japonaise qui n'a appris à utiliser un ordinateur qu'à soixante ans après sa retraite d'une banque, ne trouvait aucun jeu mobile qui lui plaisait. Selon elle, les jeux existants s'adressaient aux jeunes, avec des réflexes rapides et des thèmes d'action. Après que des développeurs de logiciels aient refusé de créer des jeux pour les personnes âgées,...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/fr/masako-wakamiya-developpe-un-jeu-pour-les-seniors-1796817852590mk1h71z8y.html"
-    },
-    {
-     "id": "1796817819917nyynbckaa",
-     "titel": "Zach Galifianakis ému par la question d'une fan non-parlante",
-     "teaser": "L'acteur Zach Galifianakis a fondu en larmes lors d'une interview avec Damon Kirsebom, un jeune homme largement non-parlant atteint d'autisme qui fait partie de l'équipe d'interview « The Assembly ». Kirsebom, qui communique via un tableau de lettres, a demandé à Galifianakis s'il s'était déjà senti mal compris en raison de son rôle d'Alan chaotique dans The Hangover. La question...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/zach-galifianakis-emu-par-la-question-d-une-fan-non-parlante-1796817819917nyynbckaa.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261209-dag",
+     "titel": "Des rivières qui renaissent, une développeuse autodidacte et une couronne pour une mère",
+     "categorie": null,
+     "dag": "2026-12-09",
+     "url": "https://brightnews.online/articles/fr/des-rivieres-qui-renaissent-une-developpeuse-autodidacte-et-une-couronne-pour-un-dg-20261209-dag.html"
+    },
     {
      "id": "dg-20261208-dag",
      "titel": "S'entraider et prendre soin de la nature colore cette journée",
@@ -246,12 +274,36 @@
   "es": {
    "top": [
     {
-     "id": "17966891190123t2y7b2z4",
-     "titel": "Vecinos pagan 20.000 dólares por nuevo camino hacia la parada escolar",
-     "teaser": "En Sutton Drive en Travis County, Texas, el camino estaba tan lleno de baches y grietas que Danielle Tyler, quien usa una silla de ruedas eléctrica, no podía llegar con seguridad a la parada de autobús escolar de sus hijos. Aunque el condado ya había designado el camino para reparación, esto tardaba demasiado según la vecina Adrienne Lusk. Los vecinos...",
-     "score": 10,
+     "id": "1796862028028ca7q3h8c8",
+     "titel": "El telescopio Nancy Grace Roman revela imágenes espaciales asombrosas",
+     "teaser": "NASA ha publicado siete imágenes impresionantes del Nancy Grace Roman Space Telescope, lanzado el 30 de agosto de 2026. Las imágenes muestran, entre otras, el Complejo de la Nebulosa de Carina con mil millones de píxeles, una parte del núcleo de la Vía Láctea con 300 millones de estrellas, la Nebulosa de Orión, el cúmulo de galaxias Abell 3128 a...",
+     "score": 9,
+     "categorie": "Science",
+     "url": "https://brightnews.online/articles/es/el-telescopio-nancy-grace-roman-revela-imagenes-espaciales-asombrosas-1796862028028ca7q3h8c8.html"
+    },
+    {
+     "id": "1796862003559fbla5t8l7",
+     "titel": "Comprador devuelve por error monedas raras vendidas a la familia Spiewakowski",
+     "teaser": "La familia Spiewakowski de Mansfield, Massachusetts, vendió durante una venta de bienes una caja de joyas de fantasía por apenas 6 dólares. Lo que no sabían: contenía monedas raras de su padre, con un valor de más de 200 dólares. El comprador, conocido como Mike, descubrió las monedas y rastreó la dirección de Steve Spiewakowski a través del agente inmobiliario....",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/vecinos-pagan-20-000-dolares-por-nuevo-camino-hacia-la-parada-escolar-17966891190123t2y7b2z4.html"
+     "url": "https://brightnews.online/articles/es/comprador-devuelve-por-error-monedas-raras-vendidas-a-la-familia-spiewakowski-1796862003559fbla5t8l7.html"
+    },
+    {
+     "id": "17968619285897kbro2oa6",
+     "titel": "El entrenador de natación Jacob Siegel enseña a un niño pequeño a establecer límites",
+     "teaser": "Un video del instructor de natación Jacob Siegel de Superhero Swim Academy se ha viralizado porque estableció un límite de manera cariñosa con una niña pequeña. Después de una clase de natación, la pequeña Mila lo abrazó, y él respondió entusiasmado con «Thank you, Mila. I love Mila hugs!». Sin embargo, cuando ella quiso besarlo, él rechazó amablemente diciendo «No,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/el-entrenador-de-natacion-jacob-siegel-ensena-a-un-nino-pequeno-a-establecer-lim-17968619285897kbro2oa6.html"
+    },
+    {
+     "id": "1796861901614o8hjn7g23",
+     "titel": "La maestra Yolanda Turner gana un duelo de baile contra su alumna después de los exámenes",
+     "teaser": "En Sumner High School & Academy en Riverview, Florida, una estudiante de octavo grado desafió a la maestra Yolanda Turner a un duelo de baile durante un descanso después de los exámenes. La asistente directora Natalie McClain compartió el video en Twitter en diciembre de 2022, donde se hizo viral con más de 5 millones de visualizaciones. Turner aceptó el...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/la-maestra-yolanda-turner-gana-un-duelo-de-baile-contra-su-alumna-despues-de-los-1796861901614o8hjn7g23.html"
     },
     {
      "id": "1796818772595yzcuas7ek",
@@ -260,33 +312,16 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/es/el-sahel-revive-la-lluvia-trae-prosperidad-a-agricultores-y-fauna-silvestre-1796818772595yzcuas7ek.html"
-    },
-    {
-     "id": "1796818697185bprz9v2og",
-     "titel": "Casi 200.000 bellotas recolectadas para restaurar bosques de Apalaches",
-     "teaser": "En los Apalaches meridionales se han recolectado 193.664 bellotas para restaurar bosques de robles devastados por el huracán Helene en 2024. Durante la campaña de recolección en octubre, empleados de la US Forest Service, organizaciones de conservación y voluntarios, entre ellos Appalachian Trail Conservancy y EcoForesters, rastrearon bosques, parques y terrenos privados. La finca Biltmore aportó por sí sola 27.744...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/casi-200-000-bellotas-recolectadas-para-restaurar-bosques-de-apalaches-1796818697185bprz9v2og.html"
-    },
-    {
-     "id": "1796817852590mk1h71z8y",
-     "titel": "Masako Wakamiya desarrolla un juego para personas mayores",
-     "teaser": "Masako Wakamiya, una mujer japonesa que aprendió a usar una computadora a los sesenta años después de jubilarse de un banco, no encontraba juegos móviles que le interesaran. Los juegos existentes estaban dirigidos a jóvenes, con reflejos rápidos y temáticas de acción. Después de que los desarrolladores de software se negaran a crear juegos para personas mayores, Wakamiya decidió aprender...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/es/masako-wakamiya-desarrolla-un-juego-para-personas-mayores-1796817852590mk1h71z8y.html"
-    },
-    {
-     "id": "1796817819917nyynbckaa",
-     "titel": "Zach Galifianakis se emociona por pregunta de fan no hablante",
-     "teaser": "El actor Zach Galifianakis se echó a llorar durante una entrevista con Damon Kirsebom, un joven en gran medida no hablante con autismo que forma parte del equipo de entrevistas «The Assembly». Kirsebom, quien se comunica a través de un tablero de letras, le preguntó a Galifianakis si alguna vez se había sentido incomprendido por su papel como el caótico...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/zach-galifianakis-se-emociona-por-pregunta-de-fan-no-hablante-1796817819917nyynbckaa.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261209-dag",
+     "titel": "Ríos revitalizados, una desarrolladora autodidacta y una corona para una madre",
+     "categorie": null,
+     "dag": "2026-12-09",
+     "url": "https://brightnews.online/articles/es/rios-revitalizados-una-desarrolladora-autodidacta-y-una-corona-para-una-madre-dg-20261209-dag.html"
+    },
     {
      "id": "dg-20261208-dag",
      "titel": "Cuidarse mutuamente y cuidar la naturaleza colorean este día",
