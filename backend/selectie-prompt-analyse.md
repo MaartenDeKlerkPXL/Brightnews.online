@@ -2177,3 +2177,22 @@ Niet bright-waardig: 2. Twijfel: 3.
 - **Link:** (zie artikel-id 17968177947579jc4ct24b)
 
 **Patroon:** Drie van de vijf opvallende artikelen (afgekeurd of twijfel) zitten in de categorie Lifestyle en leunen tegen celebrity- of entertainmentnieuws aan: de Miss Universe-verkiezing (afgekeurd), de Lennon-song (twijfel) en — net niet in deze lijst — het Zach Galifianakis-interview, dat wél standhield omdat de kern over een emotioneel, inclusief moment ging in plaats van over de bekendheid zelf. Het is de moeite waard om scherp te blijven op het verschil tussen "er staat een beroemdheid in" en "het verhaal gaat over de beroemdheid".
+
+### 2026-12-10, 17:19 Europe/Amsterdam
+
+Beoordeeld: 13 artikelen, gepubliceerd tussen 2026-12-10 00:18 en 2026-12-10 12:20.
+Niet bright-waardig: 0. Twijfel: 2.
+
+#### Twijfelgeval: Nancy Grace Roman-telescoop onthult verbluffende ruimtebeelden
+- **Gepubliceerd:** 2026-12-10 00:20 · Science · Upworthy.com
+- **Waar het over gaat:** NASA publiceert zeven eerste beelden van de nieuwe Nancy Grace Roman Space Telescope, waaronder nevels en sterrenstelsels op honderden miljoenen lichtjaren afstand.
+- **Waarom ik twijfel:** Dit is in essentie een presentatie van nieuw instrumentarium en resultaten daarvan, wat richting productnieuws/aankondiging kan leunen. Tegelijk is het geen commercieel product maar een wetenschappelijke doorbraak met brede maatschappelijke relevantie en een echt gevoel van verwondering, geen marketing voor een aankoopbare gadget. Ik zou het laten staan, maar de grens met "aankondiging zonder verhaal" is dun; oordeel van Erik gewenst.
+
+#### Twijfelgeval: Bristol verandert daken en straten in wetlands
+- **Gepubliceerd:** 2026-12-10 12:20 · Environment · OptimistDaily.com
+- **Waar het over gaat:** Bristol test met de Wildfowl & Wetlands Trust een vijfjarig project om regenwater vast te houden in plaats van af te voeren, met regentuinen, drijvende wetlands en hersteld rivierhabitat.
+- **Waarom ik twijfel:** Duidelijk maatschappelijk relevant en positief geformuleerd, maar het is ook een lopend overheids-/beleidsproject waarvan het resultaat nog niet vaststaat — het voelt soms meer als aankondiging van een plan dan een afgerond succesverhaal. Ik zou het laten staan vanwege de concrete, al uitgevoerde stappen (drijvende wetlands zijn al verankerd), maar meld het voor de zekerheid.
+
+Verder waren alle artikelen in deze selectie in orde: reddingen, hulp, menselijke vriendelijkheid en medische mijlpalen die precies aansluiten bij de kernregel, ook waar misdaad, armoede of ziekte de aanleiding vormden (de redding uit het kanaal, het hongerige kind, de teruggevonden munten, de transplantatiemijlpaal).
+
+**Patroon:** Geen herhaald probleem deze nacht; de twee twijfelgevallen zitten beide op de grens tussen "wetenschappelijke/beleidsmatige doorbraak" en "aankondiging zonder afgerond verhaal", wat wel iets zegt over hoe lastig die grens in de praktijk te trekken is bij Science/Environment-items.

@@ -610,3 +610,12 @@ De vertaling volgt het Nederlandse origineel nauwkeurig: eigennamen (Jackson, Du
 **Oordeel:** niets aangetroffen.
 
 Titel en tekst gebruiken correcte Franse zinsstijl, de eigennaam "Crystal-Six" blijft onvertaald, er zijn geen toegevoegde feiten en de tekst loopt natuurlijk.
+
+### 2026-12-10, Spaans
+
+**Artikel:** Lerares Yolanda Turner wint dansduel met leerling na examens
+**Oordeel:** één aandachtspunt.
+
+- **Geslacht:** het Nederlands spreekt neutraal over "een leerling" (ook "achtstegroeper" is geslachtsneutraal), maar de Spaanse titel maakt daar "su alumna" van — een expliciet vrouwelijke vorm. Dat is een detail dat in het origineel niet zo benoemd wordt en dus eigenlijk een toegevoegd feit via grammaticaal geslacht.
+
+Verder zijn alle eigennamen (Sumner High School & Academy, Riverview, Florida, Natalie McClain, Twitter) correct onvertaald gelaten, de titelstijl is terecht gewone zinsstijl, en de tekst loopt natuurlijk en dekt het verhaal.
