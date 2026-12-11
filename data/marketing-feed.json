@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-10T12:21:05.656Z",
+ "gegenereerd": "2026-12-11T00:23:30.353Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "17969483025800455f534p",
+     "titel": "Montana versnelt opleiding naar vraagberoepen",
+     "teaser": "In Montana helpt het Year-to-Career Initiative inwoners snel aan een baan in sectoren als lassen en zorg. Shayna McCann, een alleenstaande moeder van drie kinderen, volgde een zeven weken durende lascursus van Great Falls College naast haar baan als thuiszorgmedewerker. Een maand na het behalen van haar certificaat structureel lassen kreeg ze een fulltime baan bij staalbedrijf WMK & Co.,...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/montana-versnelt-opleiding-naar-vraagberoepen-17969483025800455f534p.html"
+    },
     {
      "id": "1796905206340pujhz9qt8",
      "titel": "Agenten Oklahoma City kopen boodschappen na 911-telefoontje van hongerig kind",
@@ -30,41 +38,41 @@
      "url": "https://brightnews.online/articles/nl/tiener-verkoopt-kippeneieren-voor-schoolspullen-in-zimbabwe-1796905099888j9ldk9py9.html"
     },
     {
-     "id": "1796905257529c3wn0h59y",
-     "titel": "Schoolmeisjes verwerkten raadsels in quilt voor soldaten in Burgeroorlog",
-     "teaser": "In 1863 maakte Susannah Pullen uit Maine samen met 14 meisjes uit haar zondagsschoolklas een quilt voor soldaten in de Amerikaanse Burgeroorlog. De quilt, met afmetingen van een veldbed, bevat meer dan 150 unieke inscripties en in totaal 3.675 woorden, van bijbelverzen tot raadsels. Een van de meisjes schreef zelfs een verzoek om een foto te sturen als de ontvanger...",
+     "id": "179694854043773h5zjjs1",
+     "titel": "Metalnummer van Megadeth-drummer redt 13.500 acres bos in Californië",
+     "teaser": "Megadeth-drummer Dirk Verbeuren richtte in 2022 samen met muzikant Sylvain Demercastel de milieuorganisatie Savage Lands op, die muziekroyalty's volledig besteedt aan bosherstel en natuurbehoud. Na samenwerkingen met festival Hellfest en projecten in Frankrijk, Costa Rica en Duitsland, en in 2025 een ecologische corridor met het Jane Goodall Institute in Tanzania, lanceerde de organisatie in december een nieuwe single: 'Blind Architects'...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/schoolmeisjes-verwerkten-raadsels-in-quilt-voor-soldaten-in-burgeroorlog-1796905257529c3wn0h59y.html"
-    },
-    {
-     "id": "1796905152926lbi2924dn",
-     "titel": "Jelly Roll schenkt half miljoen aan St. Jude uit naam van tienerpatiënt Faith",
-     "teaser": "Countryzanger Jelly Roll heeft 500.000 dollar gedoneerd aan St. Jude Children's Research Hospital, opgedragen aan Faith, een 17-jarige patiënte die er negen maanden wordt behandeld voor Ewingsarcoom, een zeldzame botkanker. Jelly Roll ontmoette Faith in 2025 tijdens het Country Radio Seminar in Nashville, waar ze vertelde over haar tijd als patiënt en wat het ziekenhuis voor haar gezin betekende. Haar...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/jelly-roll-schenkt-half-miljoen-aan-st-jude-uit-naam-van-tienerpatient-faith-1796905152926lbi2924dn.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/metalnummer-van-megadeth-drummer-redt-13-500-acres-bos-in-californie-179694854043773h5zjjs1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261210-dag",
+     "titel": "Hulp, zorg en een blik diep de ruimte in",
+     "categorie": null,
+     "dag": "2026-12-10",
+     "url": "https://brightnews.online/articles/nl/hulp-zorg-en-een-blik-diep-de-ruimte-in-dg-20261210-dag.html"
+    },
     {
      "id": "dg-20261209-dag",
      "titel": "Herlevende rivieren, een zelfgeleerde ontwikkelaar en een kroon voor een moeder",
      "categorie": null,
      "dag": "2026-12-09",
      "url": "https://brightnews.online/articles/nl/herlevende-rivieren-een-zelfgeleerde-ontwikkelaar-en-een-kroon-voor-een-moeder-dg-20261209-dag.html"
-    },
-    {
-     "id": "dg-20261208-dag",
-     "titel": "Zorg voor elkaar en voor de natuur kleurt deze dag",
-     "categorie": null,
-     "dag": "2026-12-08",
-     "url": "https://brightnews.online/articles/nl/zorg-voor-elkaar-en-voor-de-natuur-kleurt-deze-dag-dg-20261208-dag.html"
     }
    ]
   },
   "en": {
    "top": [
+    {
+     "id": "17969483025800455f534p",
+     "titel": "Montana accelerates training for in-demand jobs",
+     "teaser": "In Montana, the Year-to-Career Initiative helps residents quickly find work in sectors such as welding and healthcare. Shayna McCann, a single mother of three, completed a seven-week welding course at Great Falls College while working as a home care aide. A month after earning her structural welding certificate, she landed a full-time job at steel company WMK & Co., with...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/montana-accelerates-training-for-in-demand-jobs-17969483025800455f534p.html"
+    },
     {
      "id": "1796905206340pujhz9qt8",
      "titel": "Oklahoma City officers buy groceries after hungry child's 911 call",
@@ -90,41 +98,41 @@
      "url": "https://brightnews.online/articles/en/teen-sells-chicken-eggs-for-school-supplies-in-zimbabwe-1796905099888j9ldk9py9.html"
     },
     {
-     "id": "1796905257529c3wn0h59y",
-     "titel": "Schoolgirls stitched riddles into a quilt for Civil War soldiers",
-     "teaser": "In 1863, Susannah Pullen from Maine created a quilt together with 14 girls from her Sunday school class for soldiers in the American Civil War. The quilt, sized like a field bed, contains more than 150 unique inscriptions and a total of 3,675 words, ranging from Bible verses to riddles. One of the girls even wrote a request to send...",
+     "id": "179694854043773h5zjjs1",
+     "titel": "Megadeth drummer's metal single saves 13,500 acres of California forest",
+     "teaser": "Megadeth drummer Dirk Verbeuren co-founded the environmental organization Savage Lands in 2022 with musician Sylvain Demercastel, dedicating all music royalties to forest restoration and nature conservation. Following collaborations with festival Hellfest and projects in France, Costa Rica and Germany, and in 2025 an ecological corridor with the Jane Goodall Institute in Tanzania, the organization launched a new single in December:...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/schoolgirls-stitched-riddles-into-a-quilt-for-civil-war-soldiers-1796905257529c3wn0h59y.html"
-    },
-    {
-     "id": "1796905152926lbi2924dn",
-     "titel": "Jelly Roll donates half million to St. Jude in name of teen patient Faith",
-     "teaser": "Country singer Jelly Roll has donated $500,000 to St. Jude Children's Research Hospital, dedicated to Faith, a 17-year-old patient undergoing nine months of treatment for Ewing's sarcoma, a rare bone cancer. Jelly Roll met Faith in 2025 during the Country Radio Seminar in Nashville, where she shared her experience as a patient and what the hospital means to her family....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/jelly-roll-donates-half-million-to-st-jude-in-name-of-teen-patient-faith-1796905152926lbi2924dn.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/megadeth-drummer-s-metal-single-saves-13-500-acres-of-california-forest-179694854043773h5zjjs1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261210-dag",
+     "titel": "Help, care and a glimpse deep into space",
+     "categorie": null,
+     "dag": "2026-12-10",
+     "url": "https://brightnews.online/articles/en/help-care-and-a-glimpse-deep-into-space-dg-20261210-dag.html"
+    },
     {
      "id": "dg-20261209-dag",
      "titel": "Reviving rivers, a self-taught developer and a crown for a mother",
      "categorie": null,
      "dag": "2026-12-09",
      "url": "https://brightnews.online/articles/en/reviving-rivers-a-self-taught-developer-and-a-crown-for-a-mother-dg-20261209-dag.html"
-    },
-    {
-     "id": "dg-20261208-dag",
-     "titel": "Care for each other and for nature colors this day",
-     "categorie": null,
-     "dag": "2026-12-08",
-     "url": "https://brightnews.online/articles/en/care-for-each-other-and-for-nature-colors-this-day-dg-20261208-dag.html"
     }
    ]
   },
   "de": {
    "top": [
+    {
+     "id": "17969483025800455f534p",
+     "titel": "Montana beschleunigt Ausbildung in Mangelberufen",
+     "teaser": "In Montana hilft die Year-to-Career Initiative Einwohnern, schnell eine Stelle in Branchen wie Schweißen und Pflege zu finden. Shayna McCann, alleinerziehende Mutter von drei Kindern, absolvierte einen siebenwöchigen Schweißkurs des Great Falls College neben ihrer Arbeit als Heimhilfe. Einen Monat nach Erhalt ihres Zertifikats für Strukturschweißen bekam sie eine Vollzeitstelle bei dem Stahlunternehmen WMK & Co. mit höherem Lohn und...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/montana-beschleunigt-ausbildung-in-mangelberufen-17969483025800455f534p.html"
+    },
     {
      "id": "1796905206340pujhz9qt8",
      "titel": "Polizisten in Oklahoma City kaufen Lebensmittel nach Notruf eines hungrigen Kindes",
@@ -150,41 +158,41 @@
      "url": "https://brightnews.online/articles/de/teenager-verkauft-huhnereier-fur-schulbedarf-in-simbabwe-1796905099888j9ldk9py9.html"
     },
     {
-     "id": "1796905257529c3wn0h59y",
-     "titel": "Schulmädchen verarbeiteten Rätsel in Quilt für Soldaten im Bürgerkrieg",
-     "teaser": "1863 fertigte Susannah Pullen aus Maine zusammen mit 14 Mädchen aus ihrer Sonntagsschulklasse einen Quilt für Soldaten im Amerikanischen Bürgerkrieg an. Der Quilt in Feldbettgröße enthält mehr als 150 einzigartige Inschriften und insgesamt 3.675 Wörter — von Bibelverse bis zu Rätseln. Eines der Mädchen schrieb sogar eine Bitte, ein Foto zu schicken, falls der Empfänger gut aussah. Der Quilt wurde...",
+     "id": "179694854043773h5zjjs1",
+     "titel": "Metalmusik rettet 13.500 Acres Wald in Kalifornien",
+     "teaser": "Megadeth-Schlagzeuger Dirk Verbeuren gründete 2022 zusammen mit Musiker Sylvain Demercastel die Umweltorganisation Savage Lands, die Musikroyalties vollständig für Waldwiederherstellung und Naturschutz einsetzt. Nach Kooperationen mit dem Festival Hellfest und Projekten in Frankreich, Costa Rica und Deutschland sowie 2025 einem ökologischen Korridor mit dem Jane Goodall Institute in Tansania startete die Organisation im Dezember einen neuen Song: »Blind Architects« von Fernanda...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/schulmadchen-verarbeiteten-ratsel-in-quilt-fur-soldaten-im-burgerkrieg-1796905257529c3wn0h59y.html"
-    },
-    {
-     "id": "1796905152926lbi2924dn",
-     "titel": "Jelly Roll spendet halbe Million an St. Jude im Namen der Teenagerpatientin Faith",
-     "teaser": "Der Country-Sänger Jelly Roll hat 500.000 Dollar an das St. Jude Children's Research Hospital gespendet, gewidmet der 17-jährigen Patientin Faith, die dort neun Monate lang wegen Ewingsarkom, einer seltenen Knochenkrebs-Art, behandelt wird. Jelly Roll lernte Faith 2025 beim Country Radio Seminar in Nashville kennen, wo sie über ihre Zeit als Patientin und die Bedeutung des Krankenhauses für ihre Familie berichtete....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/jelly-roll-spendet-halbe-million-an-st-jude-im-namen-der-teenagerpatientin-faith-1796905152926lbi2924dn.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/metalmusik-rettet-13-500-acres-wald-in-kalifornien-179694854043773h5zjjs1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261210-dag",
+     "titel": "Hilfe, Fürsorge und ein Blick tief ins All",
+     "categorie": null,
+     "dag": "2026-12-10",
+     "url": "https://brightnews.online/articles/de/hilfe-fursorge-und-ein-blick-tief-ins-all-dg-20261210-dag.html"
+    },
     {
      "id": "dg-20261209-dag",
      "titel": "Wiederbelebte Flüsse, ein Autodidakt-Entwickler und eine Krone für eine Mutter",
      "categorie": null,
      "dag": "2026-12-09",
      "url": "https://brightnews.online/articles/de/wiederbelebte-flusse-ein-autodidakt-entwickler-und-eine-krone-fur-eine-mutter-dg-20261209-dag.html"
-    },
-    {
-     "id": "dg-20261208-dag",
-     "titel": "Fürsorge füreinander und für die Natur prägt diesen Tag",
-     "categorie": null,
-     "dag": "2026-12-08",
-     "url": "https://brightnews.online/articles/de/fursorge-fureinander-und-fur-die-natur-pragt-diesen-tag-dg-20261208-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
+    {
+     "id": "17969483025800455f534p",
+     "titel": "Le Montana accélère la formation aux métiers en demande",
+     "teaser": "Le Year-to-Career Initiative aide les habitants du Montana à trouver rapidement un emploi dans des secteurs comme la soudure et les soins. Shayna McCann, mère célibataire de trois enfants, a suivi un cours de soudure de sept semaines à Great Falls College tout en travaillant comme aide à domicile. Un mois après l'obtention de son certificat en soudure structurelle, elle...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/le-montana-accelere-la-formation-aux-metiers-en-demande-17969483025800455f534p.html"
+    },
     {
      "id": "1796905206340pujhz9qt8",
      "titel": "Des agents d'Oklahoma City font les courses après l'appel au 911 d'une enfant affamée",
@@ -210,41 +218,41 @@
      "url": "https://brightnews.online/articles/fr/un-adolescent-vend-des-ufs-de-poule-pour-du-materiel-scolaire-au-zimbabwe-1796905099888j9ldk9py9.html"
     },
     {
-     "id": "1796905257529c3wn0h59y",
-     "titel": "Des écolières ont brodé des énigmes dans une courtepointe pour les soldats de la Guerre de Sécession",
-     "teaser": "En 1863, Susannah Pullen du Maine a confectionné avec 14 jeunes filles de sa classe d'école du dimanche une courtepointe destinée aux soldats de la Guerre de Sécession américaine. La courtepointe, aux dimensions d'un lit de camp, contient plus de 150 inscriptions uniques et au total 3 675 mots, allant de versets bibliques à des énigmes. L'une des jeunes filles...",
+     "id": "179694854043773h5zjjs1",
+     "titel": "Un numéro de metal du batteur de Megadeth sauve 13.500 acres de forêt en Californie",
+     "teaser": "Le batteur de Megadeth Dirk Verbeuren a cofondé en 2022 avec le musicien Sylvain Demercastel l'organisation environnementale Savage Lands, qui consacre entièrement les royalties musicales à la restauration des forêts et à la conservation de la nature. Après des collaborations avec le festival Hellfest et des projets en France, au Costa Rica et en Allemagne, ainsi qu'en 2025 un corridor...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/des-ecolieres-ont-brode-des-enigmes-dans-une-courtepointe-pour-les-soldats-de-la-1796905257529c3wn0h59y.html"
-    },
-    {
-     "id": "1796905152926lbi2924dn",
-     "titel": "Jelly Roll offre un demi-million à St. Jude au nom d'une patiente adolescente",
-     "teaser": "Le chanteur country Jelly Roll a fait un don de 500 000 dollars à St. Jude Children's Research Hospital, dédié à Faith, une patiente de 17 ans qui y reçoit un traitement depuis neuf mois pour un sarcome d'Ewing, un cancer des os rare. Jelly Roll a rencontré Faith en 2025 lors du Country Radio Seminar à Nashville, où elle...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/jelly-roll-offre-un-demi-million-a-st-jude-au-nom-d-une-patiente-adolescente-1796905152926lbi2924dn.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/un-numero-de-metal-du-batteur-de-megadeth-sauve-13-500-acres-de-foret-en-califor-179694854043773h5zjjs1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261210-dag",
+     "titel": "Aide, soins et un regard loin dans l'espace",
+     "categorie": null,
+     "dag": "2026-12-10",
+     "url": "https://brightnews.online/articles/fr/aide-soins-et-un-regard-loin-dans-l-espace-dg-20261210-dag.html"
+    },
     {
      "id": "dg-20261209-dag",
      "titel": "Des rivières qui renaissent, une développeuse autodidacte et une couronne pour une mère",
      "categorie": null,
      "dag": "2026-12-09",
      "url": "https://brightnews.online/articles/fr/des-rivieres-qui-renaissent-une-developpeuse-autodidacte-et-une-couronne-pour-un-dg-20261209-dag.html"
-    },
-    {
-     "id": "dg-20261208-dag",
-     "titel": "S'entraider et prendre soin de la nature colore cette journée",
-     "categorie": null,
-     "dag": "2026-12-08",
-     "url": "https://brightnews.online/articles/fr/s-entraider-et-prendre-soin-de-la-nature-colore-cette-journee-dg-20261208-dag.html"
     }
    ]
   },
   "es": {
    "top": [
+    {
+     "id": "17969483025800455f534p",
+     "titel": "Montana acelera la formación en profesiones demandadas",
+     "teaser": "En Montana, la iniciativa Year-to-Career ayuda a los residentes a conseguir empleo rápidamente en sectores como la soldadura y la atención sanitaria. Shayna McCann, madre soltera de tres hijos, realizó un curso de soldadura de siete semanas en Great Falls College mientras trabajaba como asistente de cuidados en el hogar. Un mes después de obtener su certificado en soldadura estructural,...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/montana-acelera-la-formacion-en-profesiones-demandadas-17969483025800455f534p.html"
+    },
     {
      "id": "1796905206340pujhz9qt8",
      "titel": "Agentes de Oklahoma City compran comida tras llamada al 911 de una niña con hambre",
@@ -270,36 +278,28 @@
      "url": "https://brightnews.online/articles/es/adolescente-vende-huevos-de-gallina-para-utiles-escolares-en-zimbabue-1796905099888j9ldk9py9.html"
     },
     {
-     "id": "1796905257529c3wn0h59y",
-     "titel": "Alumnas confeccionaron acertijos en una colcha para soldados de la Guerra Civil",
-     "teaser": "En 1863, Susannah Pullen de Maine confeccionó junto con 14 alumnas de su clase de escuela dominical una colcha para soldados de la Guerra Civil estadounidense. La colcha, con las dimensiones de una cama de campaña, contiene más de 150 inscripciones únicas y un total de 3.675 palabras, que van desde versículos bíblicos hasta acertijos. Una de las alumnas incluso...",
+     "id": "179694854043773h5zjjs1",
+     "titel": "Una canción metal de Megadeth salva 13.500 acres de bosque en California",
+     "teaser": "El baterista de Megadeth Dirk Verbeuren fundó en 2022 junto con el músico Sylvain Demercastel la organización ambiental Savage Lands, que destina completamente los derechos de autor de la música a la restauración forestal y la conservación de la naturaleza. Tras colaboraciones con el festival Hellfest y proyectos en Francia, Costa Rica y Alemania, y en 2025 un corredor ecológico...",
      "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/alumnas-confeccionaron-acertijos-en-una-colcha-para-soldados-de-la-guerra-civil-1796905257529c3wn0h59y.html"
-    },
-    {
-     "id": "1796905152926lbi2924dn",
-     "titel": "Jelly Roll dona medio millón a St. Jude en nombre de la paciente adolescente Faith",
-     "teaser": "El cantante de country Jelly Roll ha donado 500.000 dólares a St. Jude Children's Research Hospital, dedicados a Faith, una paciente de 17 años que recibe tratamiento durante nueve meses por sarcoma de Ewing, un cáncer óseo poco frecuente. Jelly Roll conoció a Faith en 2025 durante el Country Radio Seminar en Nashville, donde ella compartió su experiencia como paciente...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/jelly-roll-dona-medio-millon-a-st-jude-en-nombre-de-la-paciente-adolescente-fait-1796905152926lbi2924dn.html"
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/una-cancion-metal-de-megadeth-salva-13-500-acres-de-bosque-en-california-179694854043773h5zjjs1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261210-dag",
+     "titel": "Ayuda, cuidado y una mirada profunda al espacio",
+     "categorie": null,
+     "dag": "2026-12-10",
+     "url": "https://brightnews.online/articles/es/ayuda-cuidado-y-una-mirada-profunda-al-espacio-dg-20261210-dag.html"
+    },
     {
      "id": "dg-20261209-dag",
      "titel": "Ríos revitalizados, una desarrolladora autodidacta y una corona para una madre",
      "categorie": null,
      "dag": "2026-12-09",
      "url": "https://brightnews.online/articles/es/rios-revitalizados-una-desarrolladora-autodidacta-y-una-corona-para-una-madre-dg-20261209-dag.html"
-    },
-    {
-     "id": "dg-20261208-dag",
-     "titel": "Cuidarse mutuamente y cuidar la naturaleza colorean este día",
-     "categorie": null,
-     "dag": "2026-12-08",
-     "url": "https://brightnews.online/articles/es/cuidarse-mutuamente-y-cuidar-la-naturaleza-colorean-este-dia-dg-20261208-dag.html"
     }
    ]
   }
