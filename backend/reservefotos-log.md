@@ -456,3 +456,21 @@ Reservefoto's op 2026-12-10 — 149 artikelen op de homepage
 Totaal: 14 nodig, 43 beschikbaar.
 Geleend uit een andere categorie: 12 foto's. Knelt bij onbekend (12).
 Aanvullen in `assets/fallback/` als `<categorie>-<nummer>.jpg`, en daarna het getal in `RESERVE_PER_CATEGORIE` in `index.js` mee ophogen.
+
+### 2026-12-11
+
+Reservefoto's op 2026-12-11 — 149 artikelen op de homepage
+
+| Categorie | Beschikbaar | Nodig | Tekort |
+|---|---|---|---|
+| Environment | 10 | 0 | — |
+| Finance | 4 | 0 | — |
+| Health | 5 | 0 | — |
+| Lifestyle | 9 | 1 | — |
+| Science | 11 | 0 | — |
+| Tech | 4 | 0 | — |
+| onbekend | 0 | 10 | 10 |
+
+Totaal: 11 nodig, 43 beschikbaar.
+Geleend uit een andere categorie: 10 foto's. Knelt bij onbekend (10).
+Aanvullen in `assets/fallback/` als `<categorie>-<nummer>.jpg`, en daarna het getal in `RESERVE_PER_CATEGORIE` in `index.js` mee ophogen.

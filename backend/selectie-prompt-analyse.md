@@ -2196,3 +2196,35 @@ Niet bright-waardig: 0. Twijfel: 2.
 Verder waren alle artikelen in deze selectie in orde: reddingen, hulp, menselijke vriendelijkheid en medische mijlpalen die precies aansluiten bij de kernregel, ook waar misdaad, armoede of ziekte de aanleiding vormden (de redding uit het kanaal, het hongerige kind, de teruggevonden munten, de transplantatiemijlpaal).
 
 **Patroon:** Geen herhaald probleem deze nacht; de twee twijfelgevallen zitten beide op de grens tussen "wetenschappelijke/beleidsmatige doorbraak" en "aankondiging zonder afgerond verhaal", wat wel iets zegt over hoe lastig die grens in de praktijk te trekken is bij Science/Environment-items.
+
+### 2026-12-11, 18:34 Europe/Amsterdam
+
+Beoordeeld: 18 artikelen, gepubliceerd tussen 2026-12-11 00:18 en 2026-12-11 12:22.
+Niet bright-waardig: 1. Twijfel: 4.
+
+#### Franse vrouw prijst Amerikaanse gewoonte van gratis complimenten
+- **Gepubliceerd:** 2026-12-11 12:21 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een Française die in de VS woont deelt op Instagram haar observatie dat Amerikanen elkaar spontaan complimenteren, met als voorbeeld een winkelsituatie.
+- **Waarom dit niet goed genoeg is:** Dit is een losse culturele anekdote zonder concreet nieuwsfeit, zonder maatschappelijke lading en zonder een verhaal met een echte ontwikkeling — het is een mening/observatie verpakt als nieuws. Dat valt onder "te weinig inhoud om zeker te zijn": leuk om te lezen, maar er gebeurt niets en niemand wordt geholpen.
+
+#### Twijfelgeval: Prue Leith beschrijft verliefdheid op 70-jarige leeftijd
+- **Gepubliceerd:** 2026-12-11 00:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Chef en Bake Off-jurylid Prue Leith vertelt op een literatuurfestival over haar verliefdheid op 70-jarige leeftijd op haar latere echtgenoot.
+- **Waarom ik twijfel:** Het is warm en herkenbaar, maar leunt dicht tegen celebritynieuws aan — de nieuwswaarde zit vooral in wie het vertelt, niet in wat er gebeurt. Relevantie is beperkt tot de persoonlijke anekdote. Ik zou hem laten staan vanwege de warmte van het verhaal, maar Eriks oordeel is hier welkom.
+
+#### Twijfelgeval: Costco-medewerker verdient $37,90 per uur na zeven jaar trouwe dienst
+- **Gepubliceerd:** 2026-12-11 00:19 · Finance · Upworthy.com
+- **Waar het over gaat:** Een TikTok-video waarin een Costco-medewerker laat zien hoe haar uurloon in zeven jaar is gestegen van $14 naar $37,90.
+- **Waarom ik twijfel:** Herkenbaar en mild positief, maar het is in de kern een viral TikTok-screenshot zonder veel diepgang — geen verhaal over hoe dit tot stand kwam, alleen een cijfer. Grensgeval tussen "herkenbaar persoonlijk" en "te weinig inhoud". Ik zou hem laten staan, met twijfel.
+
+#### Twijfelgeval: Braziliaans hondje Pituco wordt dierenwelzijnsheld van Marília
+- **Gepubliceerd:** 2026-12-11 00:20 · Lifestyle · GoodGoodGood.co
+- **Waar het over gaat:** Een straathondje dat een stripheld en stadsicoon werd, overleed in 2024 na een aanrijding; zijn baasje liet ter nagedachtenis 15.000 gratis bumperstickers maken.
+- **Waarom ik twijfel:** De kern is deels het overlijden van het hondje na een ongeluk, wat op zichzelf onder "misdaad-of-ramp" zou kunnen vallen. Maar de nasleep — een gemeenschap die het dier blijft eren via dierenwelzijnswerk — overstijgt dat verlies en past bij de kernregel over herstel en gemeenschapszin. Ik zou hem laten staan, maar het is een grensgeval dat Eriks weging verdient.
+
+#### Twijfelgeval: Metalnummer van Megadeth-drummer redt 13.500 acres bos in Californië
+- **Gepubliceerd:** 2026-12-11 00:22 · Environment · GoodGoodGood.co
+- **Waar het over gaat:** Megadeth-drummer Dirk Verbeuren steekt muziekroyalty's in bosherstel via zijn organisatie Savage Lands en lanceert daarvoor een nieuwe single.
+- **Waarom ik twijfel:** De redding van bos als kern is precies het soort verhaal dat de kernregel beschermt, ook al is de aanleiding (en de insteek van het artikel) deels een promotie van een nieuwe single. Het kantelt dicht naar productnieuws/muziekpromotie in nieuwsvorm. Ik zou hem laten staan omdat de milieu-impact reëel en relevant is, maar het muziekpromotie-element is een aandachtspunt.
+
+**Patroon:** Drie van de vier twijfelgevallen (en de afkeuring) komen van Upworthy.com en betreffen lichte, persoonlijke Instagram/TikTok-anekdotes zonder veel journalistieke diepgang — herkenbaar en warm, maar vaak dunner dan de rest van de feed. Dat is het tweede weekend op rij dat deze bron opvalt met dit soort korte "viral moment"-stukjes; het kan de moeite waard zijn om te kijken of de lat voor dit type content in de selectieprompt scherper kan.
