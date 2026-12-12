@@ -626,3 +626,10 @@ Verder zijn alle eigennamen (Sumner High School & Academy, Riverview, Florida, N
 **Oordeel:** niets aangetroffen.
 
 Geslacht, eigennamen (Year-to-Career Initiative, Great Falls College, WMK & Co.), cijfers en bedrijfsnaam zijn correct overgenomen. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-12, Duits
+
+**Artikel:** Generatie X kiest voor semi-pensioen in plaats van abrupte stop
+**Oordeel:** niets aangetroffen.
+
+Eigennaam "F&G Annuities and Life" is onvertaald gebleven, cijfers kloppen, en de tekst loopt natuurlijk. Kop dekt het verhaal.

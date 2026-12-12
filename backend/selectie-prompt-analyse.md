@@ -2228,3 +2228,20 @@ Niet bright-waardig: 1. Twijfel: 4.
 - **Waarom ik twijfel:** De redding van bos als kern is precies het soort verhaal dat de kernregel beschermt, ook al is de aanleiding (en de insteek van het artikel) deels een promotie van een nieuwe single. Het kantelt dicht naar productnieuws/muziekpromotie in nieuwsvorm. Ik zou hem laten staan omdat de milieu-impact reëel en relevant is, maar het muziekpromotie-element is een aandachtspunt.
 
 **Patroon:** Drie van de vier twijfelgevallen (en de afkeuring) komen van Upworthy.com en betreffen lichte, persoonlijke Instagram/TikTok-anekdotes zonder veel journalistieke diepgang — herkenbaar en warm, maar vaak dunner dan de rest van de feed. Dat is het tweede weekend op rij dat deze bron opvalt met dit soort korte "viral moment"-stukjes; het kan de moeite waard zijn om te kijken of de lat voor dit type content in de selectieprompt scherper kan.
+
+### 2026-12-12, 17:26 Europe/Amsterdam
+
+Beoordeeld: 9 artikelen, gepubliceerd tussen 2026-12-12 01:18 en 2026-12-12 13:19.
+Niet bright-waardig: 1. Twijfel: 1.
+
+#### Generatie X kiest voor semi-pensioen in plaats van abrupte stop
+- **Gepubliceerd:** 2026-12-12 01:18 · Finance · Upworthy.com
+- **Waar het over gaat:** Onderzoek van F&G Annuities and Life laat zien dat Generatie X de pensioenleeftijd anders invult dan vorige generaties: liever een geleidelijke afbouw dan in één keer stoppen.
+- **Waarom dit niet goed genoeg is:** Dit haalt de poort wel (geen productnieuws, geen verzameleditie, geen politiek of misdaad), maar blijft op de drie criteria te vlak. Het is vooral een droge trendbeschrijving van onderzoeksresultaten, geen verhaal waar een lezer warm van wordt. Bovendien wordt de geleidelijke pensionering deels verklaard uit financiële noodzaak ("Gen X moet zelf pensioen opbouwen"), wat de positieve framing ondermijnt — het is meer "noodgedwongen aanpassen" dan "bewuste, blije keuze". Daarmee komt het niet over de score-drempel van de selectieprompt: te weinig goed gevoel en een deels probleem-georiënteerde formulering.
+
+#### Twijfelgeval: App After The Beep verspreidt troostrijke voicemails van vreemden
+- **Gepubliceerd:** 2026-12-12 01:21 · Tech · GoodGoodGood.co
+- **Waar het over gaat:** Een Britse ontwikkelaar maakte een gratis app waarin vreemden elkaar anonieme, bemoedigende voicemailberichten sturen, geïnspireerd door een TikTok-video die hemzelf hielp in slaap te vallen.
+- **Waarom ik twijfel:** Het staat in de categorie Tech en gaat over een net gelanceerde app, wat qua vorm op productnieuws lijkt — en dat is nu juist een vaste afwijscategorie. Maar de kern is geen commerciële lancering: er is geen betaalmuur, geen verdienmodel, en het verhaal draait om troost en verbondenheid tussen vreemden, niet om de app als product. Dat maakt het meer een menselijk-interesseverhaal met een app als middel dan productmarketing. Ik zou het laten staan, maar leg het voor aan Erik omdat de grens hier dun is.
+
+Verder trof ik geen problemen aan. De overige zeven artikelen — het Uber Eats-filmpje van opa en oma, de GLP-1/landbouwgrond-studie, de gratis kerstbomen in Aude, de visserspatrouilles in Gökova-baai, de bizonredding in Polen, de Facebookpost die tot twee niertransplantaties leidde, en het No Kid Hungry-initiatief — passen allemaal binnen de maatstaf: geen van de afwijscategorieën is van toepassing, en ze scoren ruim voldoende op goed gevoel, positieve formulering en relevantie.
