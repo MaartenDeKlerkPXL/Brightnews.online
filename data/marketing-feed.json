@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-12T00:22:12.505Z",
+ "gegenereerd": "2026-12-12T12:19:52.135Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1797077985086x0hwz34tr",
+     "titel": "No Kid Hungry wil tien miljoen extra kinderen voeden",
+     "teaser": "In Smithville, Texas, traint de 15-jarige Javon Webster vier dagen per week vroeg in de ochtend aan zijn droom om NFL-speler te worden. Een zomermaaltijdenprogramma, mogelijk gemaakt door een subsidie van No Kid Hungry (onderdeel van de non-profit Share Our Strength), helpt hem aan de voeding die hij nodig heeft. Het programma inspireerde Amplify Impact, een nieuw initiatief van No...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/nl/no-kid-hungry-wil-tien-miljoen-extra-kinderen-voeden-1797077985086x0hwz34tr.html"
+    },
     {
      "id": "17969483025800455f534p",
      "titel": "Montana versnelt opleiding naar vraagberoepen",
@@ -22,28 +30,20 @@
      "url": "https://brightnews.online/articles/nl/agenten-oklahoma-city-kopen-boodschappen-na-911-telefoontje-van-hongerig-kind-1796905206340pujhz9qt8.html"
     },
     {
-     "id": "1796905182141k8oixrk2r",
-     "titel": "Atlanta-ziekenhuis voltooit duizend transplantaties in één jaar",
-     "teaser": "Het Transplant Center van Emory University Hospital in Atlanta is het eerste ziekenhuis in de Amerikaanse geschiedenis dat in één jaar duizend orgaantransplantaties heeft uitgevoerd. Patiënt Jarquavis Goober, die leed aan de zeldzame auto-immuunziekte Wegener's granulomatose, kreeg als duizendste patiënt een nieuwe nier. Chirurg William Kitchens noemt het een bijzondere mijlpaal, mede dankzij de inzet van artsen, verpleegkundigen en anesthesisten....",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/atlanta-ziekenhuis-voltooit-duizend-transplantaties-in-een-jaar-1796905182141k8oixrk2r.html"
-    },
-    {
-     "id": "1796905099888j9ldk9py9",
-     "titel": "Tiener verkoopt kippeneieren voor schoolspullen in Zimbabwe",
-     "teaser": "De 14-jarige Masimba Nathan Masenda uit Fort Worth houdt al twee jaar kippen en verkoopt de eieren. Wat begon als een manier om zijn eigen gezin van eieren te voorzien, groeide uit tot een verkoop aan mensen bij zijn kerk. De opbrengst doneert hij aan een non-profitorganisatie waar zijn moeder voor werkt, die er schoolspullen van koopt voor kinderen in...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/tiener-verkoopt-kippeneieren-voor-schoolspullen-in-zimbabwe-1796905099888j9ldk9py9.html"
-    },
-    {
-     "id": "1797034860744orsenrr2q",
-     "titel": "App After The Beep verspreidt troostrijke voicemails van vreemden",
-     "teaser": "Brit Ben Howdle ontwikkelde de app After The Beep nadat een positieve TikTok-video van een onbekende man uit Montana hem hielp in slaap te vallen. De app laat gebruikers anonieme, bemoedigende voicemailberichten achterluisteren of zelf inspreken voor wie zich angstig, eenzaam of uitgeput voelt. Er is geen betaalmuur: luisteren en inspreken blijven altijd gratis. De app telt inmiddels 184 berichten,...",
+     "id": "1797077932352lozu0swkj",
+     "titel": "Facebookpost leidt tot twee niertransplantaties",
+     "teaser": "Een Facebookpost van lerares Kathy DeBellis uit Florida, die lijdt aan polycysteuze nierziekte, zette een kettingreactie in gang die resulteerde in twee levensreddende niertransplantaties. Collega Caley Forbes zag het bericht, liet zich testen en bleek een match. Via het paired kidney exchange-programma van Tampa General Hospital werd de match uitgebreid: Forbes' nier gaat naar een ontvanger in South Carolina, terwijl...",
      "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/nl/app-after-the-beep-verspreidt-troostrijke-voicemails-van-vreemden-1797034860744orsenrr2q.html"
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/nl/facebookpost-leidt-tot-twee-niertransplantaties-1797077932352lozu0swkj.html"
+    },
+    {
+     "id": "1797077908163tj9h303vc",
+     "titel": "Reddingswerkers bevrijden kudde Europese bizons uit wegzakkende modder",
+     "teaser": "Spectaculaire beelden van een reddingsoperatie in Mirosławiec, West-Polen, gingen maandagavond viraal. Brandweer, boswachters en de natuurorganisatie West Pomeranian Nature Society (ZTP) bevrijdden samen negen Europese bizons die vastzaten in wegzakkende modder, tot aan hun hoorns toe. De dieren waren het moeras ingelopen en raakten vast; door te spartelen zakten ze alleen maar dieper weg. Met lieren werden de dieren, elk...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/reddingswerkers-bevrijden-kudde-europese-bizons-uit-wegzakkende-modder-1797077908163tj9h303vc.html"
     }
    ],
    "dagoverzichten": [
@@ -66,6 +66,14 @@
   "en": {
    "top": [
     {
+     "id": "1797077985086x0hwz34tr",
+     "titel": "No Kid Hungry aims to feed ten million more children",
+     "teaser": "In Smithville, Texas, 15-year-old Javon Webster trains four days a week early in the morning to pursue his dream of becoming an NFL player. A summer meal program, made possible by a grant from No Kid Hungry (part of the nonprofit Share Our Strength), helps him get the nutrition he needs. The program inspired Amplify Impact, a new initiative by...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/en/no-kid-hungry-aims-to-feed-ten-million-more-children-1797077985086x0hwz34tr.html"
+    },
+    {
      "id": "17969483025800455f534p",
      "titel": "Montana accelerates training for in-demand jobs",
      "teaser": "In Montana, the Year-to-Career Initiative helps residents quickly find work in sectors such as welding and healthcare. Shayna McCann, a single mother of three, completed a seven-week welding course at Great Falls College while working as a home care aide. A month after earning her structural welding certificate, she landed a full-time job at steel company WMK & Co., with...",
@@ -82,28 +90,20 @@
      "url": "https://brightnews.online/articles/en/oklahoma-city-officers-buy-groceries-after-hungry-child-s-911-call-1796905206340pujhz9qt8.html"
     },
     {
-     "id": "1796905182141k8oixrk2r",
-     "titel": "Atlanta hospital completes thousand transplants in one year",
-     "teaser": "The Transplant Center at Emory University Hospital in Atlanta has become the first hospital in American history to perform one thousand organ transplants in a single year. Patient Jarquavis Goober, who suffered from the rare autoimmune disease Wegener's granulomatosis, received a new kidney as the thousandth patient. Surgeon William Kitchens calls it a remarkable milestone, made possible in part by...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/atlanta-hospital-completes-thousand-transplants-in-one-year-1796905182141k8oixrk2r.html"
-    },
-    {
-     "id": "1796905099888j9ldk9py9",
-     "titel": "Teen sells chicken eggs for school supplies in Zimbabwe",
-     "teaser": "14-year-old Masimba Nathan Masenda from Fort Worth has been raising chickens and selling their eggs for two years. What started as a way to provide eggs for his own family grew into sales to people at his church. He donates the proceeds to a nonprofit organization where his mother works, which uses the money to buy school supplies for children...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/teen-sells-chicken-eggs-for-school-supplies-in-zimbabwe-1796905099888j9ldk9py9.html"
-    },
-    {
-     "id": "1797034860744orsenrr2q",
-     "titel": "After The Beep app shares comforting voicemails from strangers",
-     "teaser": "British developer Ben Howdle created the After The Beep app after a positive TikTok video from an unknown man in Montana helped him fall asleep. The app lets users listen to anonymous, encouraging voicemail messages or record their own for anyone feeling anxious, lonely or exhausted. There is no paywall: listening and recording remain free forever. The app now has...",
+     "id": "1797077932352lozu0swkj",
+     "titel": "Facebook post leads to two kidney transplants",
+     "teaser": "A Facebook post by Florida teacher Kathy DeBellis, who suffers from polycystic kidney disease, set off a chain reaction that resulted in two life-saving kidney transplants. Colleague Caley Forbes saw the message, got tested and turned out to be a match. Through Tampa General Hospital's paired kidney exchange program, the match was expanded: Forbes' kidney goes to a recipient in...",
      "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/en/after-the-beep-app-shares-comforting-voicemails-from-strangers-1797034860744orsenrr2q.html"
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/en/facebook-post-leads-to-two-kidney-transplants-1797077932352lozu0swkj.html"
+    },
+    {
+     "id": "1797077908163tj9h303vc",
+     "titel": "Rescue workers free herd of European bison from sinking mud",
+     "teaser": "Spectacular footage of a rescue operation in Mirosławiec, western Poland, went viral Monday evening. Firefighters, forest rangers and the nature organization West Pomeranian Nature Society (ZTP) jointly freed nine European bison that were trapped in sinking mud, up to their horns. The animals had wandered into the marsh and became stuck; by struggling they only sank deeper. Using winches, the...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/rescue-workers-free-herd-of-european-bison-from-sinking-mud-1797077908163tj9h303vc.html"
     }
    ],
    "dagoverzichten": [
@@ -126,6 +126,14 @@
   "de": {
    "top": [
     {
+     "id": "1797077985086x0hwz34tr",
+     "titel": "No Kid Hungry will zehn Millionen zusätzliche Kinder ernähren",
+     "teaser": "In Smithville, Texas, trainiert der 15-jährige Javon Webster vier Tage pro Woche früh morgens für seinen Traum, NFL-Spieler zu werden. Ein Sommerspeisenprogramm, ermöglicht durch einen Zuschuss von No Kid Hungry (Teil der gemeinnützigen Organisation Share Our Strength), hilft ihm, die Ernährung zu bekommen, die er braucht. Das Programm inspirierte Amplify Impact, eine neue Initiative von No Kid Hungry, die bis...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/de/no-kid-hungry-will-zehn-millionen-zusatzliche-kinder-ernahren-1797077985086x0hwz34tr.html"
+    },
+    {
      "id": "17969483025800455f534p",
      "titel": "Montana beschleunigt Ausbildung in Mangelberufen",
      "teaser": "In Montana hilft die Year-to-Career Initiative Einwohnern, schnell eine Stelle in Branchen wie Schweißen und Pflege zu finden. Shayna McCann, alleinerziehende Mutter von drei Kindern, absolvierte einen siebenwöchigen Schweißkurs des Great Falls College neben ihrer Arbeit als Heimhilfe. Einen Monat nach Erhalt ihres Zertifikats für Strukturschweißen bekam sie eine Vollzeitstelle bei dem Stahlunternehmen WMK & Co. mit höherem Lohn und...",
@@ -142,28 +150,20 @@
      "url": "https://brightnews.online/articles/de/polizisten-in-oklahoma-city-kaufen-lebensmittel-nach-notruf-eines-hungrigen-kind-1796905206340pujhz9qt8.html"
     },
     {
-     "id": "1796905182141k8oixrk2r",
-     "titel": "Atlantaer Krankenhaus vollendet tausend Transplantationen in einem Jahr",
-     "teaser": "Das Transplant Center des Emory University Hospital in Atlanta ist das erste Krankenhaus in der amerikanischen Geschichte, das in einem Jahr tausend Organtransplantationen durchgeführt hat. Patient Jarquavis Goober, der an der seltenen Autoimmunerkrankung Granulomatose mit Polyangiitis litt, erhielt als tausendster Patient eine neue Niere. Chirurg William Kitchens nennt es einen besonderen Meilenstein, auch dank des Einsatzes von Ärzten, Krankenpflegern und...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/atlantaer-krankenhaus-vollendet-tausend-transplantationen-in-einem-jahr-1796905182141k8oixrk2r.html"
-    },
-    {
-     "id": "1796905099888j9ldk9py9",
-     "titel": "Teenager verkauft Hühnereier für Schulbedarf in Simbabwe",
-     "teaser": "Der 14-jährige Masimba Nathan Masenda aus Fort Worth hält bereits seit zwei Jahren Hühner und verkauft deren Eier. Was als eine Möglichkeit begann, seine eigene Familie mit Eiern zu versorgen, entwickelte sich zu einem Verkauf an Menschen seiner Kirche. Die Einnahmen spendet er an eine Non-Profit-Organisation, für die seine Mutter arbeitet und die damit Schulbedarf für Kinder in Simbabwe kauft,...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/teenager-verkauft-huhnereier-fur-schulbedarf-in-simbabwe-1796905099888j9ldk9py9.html"
-    },
-    {
-     "id": "1797034860744orsenrr2q",
-     "titel": "App After The Beep verbreitet ermutigende Sprachnachrichten von Fremden",
-     "teaser": "Der Brite Ben Howdle entwickelte die App After The Beep, nachdem ihm ein positives TikTok-Video eines unbekannten Mannes aus Montana beim Einschlafen half. Die App ermöglicht es Nutzern, anonyme, ermutigende Sprachnachrichtenmitteilungen abzurufen oder selbst aufzunehmen – für Menschen, die sich ängstlich, einsam oder erschöpft fühlen. Es gibt keine Bezahlschranke: Abhören und Aufnehmen bleiben kostenlos. Die App enthält mittlerweile 184 Nachrichten,...",
+     "id": "1797077932352lozu0swkj",
+     "titel": "Facebookpost führt zu zwei Nierentransplantationen",
+     "teaser": "Ein Facebookpost der Lehrerin Kathy DeBellis aus Florida, die an polyzystischer Nierenerkrankung leidet, löste eine Kettenreaktion aus, die zu zwei lebensrettenden Nierentransplantationen führte. Kollegin Caley Forbes sah die Nachricht, ließ sich testen und stellte sich als Match heraus. Über das Paired-Kidney-Exchange-Programm des Tampa General Hospital wurde die Übereinstimmung erweitert: Forbes' Niere geht an einen Empfänger in South Carolina, während DeBellis...",
      "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/de/app-after-the-beep-verbreitet-ermutigende-sprachnachrichten-von-fremden-1797034860744orsenrr2q.html"
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/de/facebookpost-fuhrt-zu-zwei-nierentransplantationen-1797077932352lozu0swkj.html"
+    },
+    {
+     "id": "1797077908163tj9h303vc",
+     "titel": "Rettungskräfte befreien Bisonherde aus versinkender Schlamm",
+     "teaser": "Spektakuläre Aufnahmen einer Rettungsaktion in Mirosławiec, Westpolen, gingen Montagabend viral. Feuerwehr, Förster und die Naturschutzorganisation West Pomeranian Nature Society (ZTP) befreiten gemeinsam neun Europäische Bisons, die in versinkender Schlamm steckten, bis zu ihren Hörnern. Die Tiere waren in das Moor gelaufen und blieben stecken; durch das Strampeln sanken sie nur noch tiefer ein. Mit Winden wurden die Tiere, jedes zwischen...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/rettungskrafte-befreien-bisonherde-aus-versinkender-schlamm-1797077908163tj9h303vc.html"
     }
    ],
    "dagoverzichten": [
@@ -186,6 +186,14 @@
   "fr": {
    "top": [
     {
+     "id": "1797077985086x0hwz34tr",
+     "titel": "No Kid Hungry veut nourrir dix millions d'enfants supplémentaires",
+     "teaser": "À Smithville, au Texas, Javon Webster, 15 ans, s'entraîne quatre jours par semaine tôt le matin pour réaliser son rêve de devenir joueur de la NFL. Un programme de repas d'été, rendu possible grâce à une subvention de No Kid Hungry (filiale de l'organisation à but non lucratif Share Our Strength), l'aide à obtenir la nutrition dont il a besoin....",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/fr/no-kid-hungry-veut-nourrir-dix-millions-d-enfants-supplementaires-1797077985086x0hwz34tr.html"
+    },
+    {
      "id": "17969483025800455f534p",
      "titel": "Le Montana accélère la formation aux métiers en demande",
      "teaser": "Le Year-to-Career Initiative aide les habitants du Montana à trouver rapidement un emploi dans des secteurs comme la soudure et les soins. Shayna McCann, mère célibataire de trois enfants, a suivi un cours de soudure de sept semaines à Great Falls College tout en travaillant comme aide à domicile. Un mois après l'obtention de son certificat en soudure structurelle, elle...",
@@ -202,28 +210,20 @@
      "url": "https://brightnews.online/articles/fr/des-agents-d-oklahoma-city-font-les-courses-apres-l-appel-au-911-d-une-enfant-af-1796905206340pujhz9qt8.html"
     },
     {
-     "id": "1796905182141k8oixrk2r",
-     "titel": "L'hôpital d'Atlanta réalise mille transplantations en un an",
-     "teaser": "Le Transplant Center du Emory University Hospital à Atlanta est le premier hôpital de l'histoire américaine à avoir réalisé mille transplantations d'organes en une seule année. Le patient Jarquavis Goober, qui souffrait de la rare maladie auto-immune granulomatose de Wegener, a reçu un nouveau rein en tant que millième patient. Le chirurgien William Kitchens qualifie cet accomplissement de jalon remarquable,...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/l-hopital-d-atlanta-realise-mille-transplantations-en-un-an-1796905182141k8oixrk2r.html"
-    },
-    {
-     "id": "1796905099888j9ldk9py9",
-     "titel": "Un adolescent vend des œufs de poule pour du matériel scolaire au Zimbabwe",
-     "teaser": "Masimba Nathan Masenda, 14 ans, originaire de Fort Worth, élève des poules depuis deux ans et vend leurs œufs. Ce qui a commencé comme un moyen d'approvisionner sa propre famille en œufs s'est transformé en ventes auprès de membres de son église. Il en reverse les bénéfices à une organisation à but non lucratif pour laquelle travaille sa mère, qui...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/un-adolescent-vend-des-ufs-de-poule-pour-du-materiel-scolaire-au-zimbabwe-1796905099888j9ldk9py9.html"
-    },
-    {
-     "id": "1797034860744orsenrr2q",
-     "titel": "L'app After The Beep diffuse des messages vocaux réconfortants d'inconnus",
-     "teaser": "Le Britannique Ben Howdle a développé l'app After The Beep après qu'une vidéo TikTok positive d'un homme inconnu du Montana l'a aidé à s'endormir. L'app permet aux utilisateurs d'écouter des messages vocaux anonymes et encourageants ou d'en enregistrer eux-mêmes pour ceux qui se sentent anxieux, seuls ou épuisés. Il n'y a pas de mur payant : écouter et enregistrer restent...",
+     "id": "1797077932352lozu0swkj",
+     "titel": "Une publication Facebook mène à deux transplantations rénales",
+     "teaser": "Une publication Facebook de Kathy DeBellis, enseignante en Floride atteinte d'une maladie polykystique des reins, a déclenché une réaction en chaîne qui a abouti à deux transplantations rénales salvatrices. Sa collègue Caley Forbes a vu le message, s'est fait tester et s'est avérée être compatible. Via le programme paired kidney exchange du Tampa General Hospital, la compatibilité a été étendue...",
      "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/fr/l-app-after-the-beep-diffuse-des-messages-vocaux-reconfortants-d-inconnus-1797034860744orsenrr2q.html"
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/fr/une-publication-facebook-mene-a-deux-transplantations-renales-1797077932352lozu0swkj.html"
+    },
+    {
+     "id": "1797077908163tj9h303vc",
+     "titel": "Des sauveteurs libèrent un troupeau de bisons européens de la boue qui s'enfonce",
+     "teaser": "Des images spectaculaires d'une opération de sauvetage à Mirosławiec, en Pologne occidentale, sont devenues virales lundi soir. Les pompiers, les gardes forestiers et l'organisation de protection de la nature West Pomeranian Nature Society (ZTP) ont libéré ensemble neuf bisons européens qui étaient coincés dans une boue qui s'enfonçait, jusqu'à leurs cornes. Les animaux s'étaient aventurés dans le marais et s'étaient...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/des-sauveteurs-liberent-un-troupeau-de-bisons-europeens-de-la-boue-qui-s-enfonce-1797077908163tj9h303vc.html"
     }
    ],
    "dagoverzichten": [
@@ -246,6 +246,14 @@
   "es": {
    "top": [
     {
+     "id": "1797077985086x0hwz34tr",
+     "titel": "No Kid Hungry quiere alimentar a diez millones de niños más",
+     "teaser": "En Smithville, Texas, Javon Webster, de 15 años, entrena cuatro días a la semana temprano por la mañana para cumplir su sueño de convertirse en jugador de la NFL. Un programa de comidas de verano, posible gracias a una subvención de No Kid Hungry (parte de la organización sin fines de lucro Share Our Strength), lo ayuda a obtener la...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/es/no-kid-hungry-quiere-alimentar-a-diez-millones-de-ninos-mas-1797077985086x0hwz34tr.html"
+    },
+    {
      "id": "17969483025800455f534p",
      "titel": "Montana acelera la formación en profesiones demandadas",
      "teaser": "En Montana, la iniciativa Year-to-Career ayuda a los residentes a conseguir empleo rápidamente en sectores como la soldadura y la atención sanitaria. Shayna McCann, madre soltera de tres hijos, realizó un curso de soldadura de siete semanas en Great Falls College mientras trabajaba como asistente de cuidados en el hogar. Un mes después de obtener su certificado en soldadura estructural,...",
@@ -262,28 +270,20 @@
      "url": "https://brightnews.online/articles/es/agentes-de-oklahoma-city-compran-comida-tras-llamada-al-911-de-una-nina-con-hamb-1796905206340pujhz9qt8.html"
     },
     {
-     "id": "1796905182141k8oixrk2r",
-     "titel": "Hospital de Atlanta completa mil trasplantes en un año",
-     "teaser": "El Transplant Center del Emory University Hospital en Atlanta es el primer hospital en la historia estadounidense que ha realizado mil trasplantes de órganos en un año. La paciente Jarquavis Goober, quien padecía la rara enfermedad autoinmune granulomatosis de Wegener, recibió como paciente número mil un nuevo riñón. El cirujano William Kitchens califica el logro como un hito especial, gracias...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/hospital-de-atlanta-completa-mil-trasplantes-en-un-ano-1796905182141k8oixrk2r.html"
-    },
-    {
-     "id": "1796905099888j9ldk9py9",
-     "titel": "Adolescente vende huevos de gallina para útiles escolares en Zimbabue",
-     "teaser": "Masimba Nathan Masenda, de 14 años, de Fort Worth, cría gallinas desde hace dos años y vende sus huevos. Lo que comenzó como una forma de abastecer de huevos a su propia familia se convirtió en una venta a miembros de su iglesia. Las ganancias las dona a una organización sin fines de lucro donde trabaja su madre, que utiliza...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/adolescente-vende-huevos-de-gallina-para-utiles-escolares-en-zimbabue-1796905099888j9ldk9py9.html"
-    },
-    {
-     "id": "1797034860744orsenrr2q",
-     "titel": "La app After The Beep difunde mensajes de voz reconfortantes de desconocidos",
-     "teaser": "El británico Ben Howdle desarrolló la app After The Beep después de que un vídeo positivo de TikTok de un desconocido de Montana le ayudara a conciliar el sueño. La app permite a los usuarios escuchar mensajes de voz anónimos y alentadores, o grabar los suyos propios para quienes se sienten ansiosos, solos o agotados. No hay muro de pago:...",
+     "id": "1797077932352lozu0swkj",
+     "titel": "Un mensaje en Facebook genera dos trasplantes de riñón",
+     "teaser": "Un mensaje en Facebook de la maestra Kathy DeBellis de Florida, que padece enfermedad renal poliquística, desencadenó una reacción en cadena que resultó en dos trasplantes de riñón que salvaron vidas. Su colega Caley Forbes vio el mensaje, se hizo las pruebas y resultó ser compatible. A través del programa de intercambio de riñones emparejados de Tampa General Hospital, la...",
      "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/es/la-app-after-the-beep-difunde-mensajes-de-voz-reconfortantes-de-desconocidos-1797034860744orsenrr2q.html"
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/es/un-mensaje-en-facebook-genera-dos-trasplantes-de-rinon-1797077932352lozu0swkj.html"
+    },
+    {
+     "id": "1797077908163tj9h303vc",
+     "titel": "Rescatistas liberan una manada de bisontes europeos atrapados en lodo",
+     "teaser": "Imágenes espectaculares de una operación de rescate en Mirosławiec, Polonia occidental, se hicieron virales el lunes por la noche. Bomberos, guardabosques y la organización ambiental West Pomeranian Nature Society (ZTP) liberaron conjuntamente a nueve bisontes europeos que estaban atrapados en lodo que se hundía, hasta las astas. Los animales habían entrado en el pantano y quedaron atrapados; al forcejear, solo...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/rescatistas-liberan-una-manada-de-bisontes-europeos-atrapados-en-lodo-1797077908163tj9h303vc.html"
     }
    ],
    "dagoverzichten": [
