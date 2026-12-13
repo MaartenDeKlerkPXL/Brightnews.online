@@ -1,6 +1,6 @@
 {
-  "laatsteRun": "2026-12-12T16:26:38.272Z",
-  "laatsteArtikelDatum": "2026-12-12T12:19:47.538Z",
-  "aantalBeoordeeld": 9,
+  "laatsteRun": "2026-12-13T15:27:45.002Z",
+  "laatsteArtikelDatum": "2026-12-13T12:19:48.991Z",
+  "aantalBeoordeeld": 7,
   "reservefotosTabel": "| Categorie | Beschikbaar | Nodig | Tekort |\n|---|---|---|---|\n| Environment | 10 | 0 | — |\n| Finance | 4 | 0 | — |\n| Health | 5 | 0 | — |\n| Lifestyle | 9 | 1 | — |\n| Science | 11 | 0 | — |\n| Tech | 4 | 0 | — |\n| onbekend | 0 | 10 | 10 |\n\nTotaal: 11 nodig, 43 beschikbaar.\nGeleend uit een andere categorie: 10 foto's. Knelt bij onbekend (10).\nAanvullen in `assets/fallback/` als `<categorie>-<nummer>.jpg`, en daarna het getal in `RESERVE_PER_CATEGORIE` in `index.js` mee ophogen."
 }

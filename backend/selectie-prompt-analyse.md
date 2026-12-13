@@ -2245,3 +2245,33 @@ Niet bright-waardig: 1. Twijfel: 1.
 - **Waarom ik twijfel:** Het staat in de categorie Tech en gaat over een net gelanceerde app, wat qua vorm op productnieuws lijkt — en dat is nu juist een vaste afwijscategorie. Maar de kern is geen commerciële lancering: er is geen betaalmuur, geen verdienmodel, en het verhaal draait om troost en verbondenheid tussen vreemden, niet om de app als product. Dat maakt het meer een menselijk-interesseverhaal met een app als middel dan productmarketing. Ik zou het laten staan, maar leg het voor aan Erik omdat de grens hier dun is.
 
 Verder trof ik geen problemen aan. De overige zeven artikelen — het Uber Eats-filmpje van opa en oma, de GLP-1/landbouwgrond-studie, de gratis kerstbomen in Aude, de visserspatrouilles in Gökova-baai, de bizonredding in Polen, de Facebookpost die tot twee niertransplantaties leidde, en het No Kid Hungry-initiatief — passen allemaal binnen de maatstaf: geen van de afwijscategorieën is van toepassing, en ze scoren ruim voldoende op goed gevoel, positieve formulering en relevantie.
+
+### 2026-12-13, 16:27 Europe/Amsterdam
+
+Beoordeeld: 7 artikelen, gepubliceerd tussen 2026-12-13 00:18 en 2026-12-13 12:19.
+Niet bright-waardig: 4. Twijfel: 1.
+
+#### Fietser ontdekt verlangen naar woestijntocht tijdens Orogenesis-trail
+- **Gepubliceerd:** 2026-12-13 12:18 · Lifestyle · Adventure-Journal.com
+- **Waar het over gaat:** Een persoonlijk reisverslag van een fietser die tijdens een lange mountainbike-tocht door Oregon onverwacht troost vindt in het uitzicht over een dorre woestijnvlakte.
+- **Waarom dit niet goed genoeg is:** Dit is een sfeervol reisessay, maar er gebeurt niets — geen redding, geen doorbraak, geen concreet positief feit waar een lezer blij of hoopvol van wordt. De relevantie is beperkt tot een niche van avontuurlijke fietsers en het stuk mist de kern die de selectieprompt vraagt: een verhaal, geen stemmingsbeeld. Dit valt onder "te weinig inhoud om zeker te zijn".
+
+#### Houthakker Al Faussett overleeft als eerste Sunset Falls in uitgeholde boomstam
+- **Gepubliceerd:** 2026-12-13 12:19 · Lifestyle · Adventure-Journal.com
+- **Waar het over gaat:** Een historisch verhaal uit 1926 over een houthakker die als eerste een waterval in Washington trotseerde in een zelfgebouwde, uitgeholde boomstam.
+- **Waarom dit niet goed genoeg is:** Dit is een leuk stukje geschiedenis, maar geen nieuws en niet maatschappelijk relevant voor een hedendaagse lezer — het mist elke actualiteitswaarde en haakt niet aan bij iets waar lezers zich vandaag in herkennen. Geen van de criteria scoort hier boven het minimum.
+
+#### Illume-fotowedstrijd verruilt Red Bull voor Leica en natuurbehoud
+- **Gepubliceerd:** 2026-12-13 12:19 · Environment · Adventure-Journal.com
+- **Waar het over gaat:** De Illume-fotowedstrijd wisselt van hoofdsponsor: na zeven edities met Red Bull is nu cameramerk Leica de nieuwe partner, met focus op natuurbehoud.
+- **Waarom dit niet goed genoeg is:** De kern van dit bericht is een sponsorwissel tussen twee merken — dat is bedrijfs- en productnieuws, ook al wordt het ingepakt met natuurbehoud-taal. Dit past bij de uitsluitingscategorie "productnieuws/commerciële promotie": het echte nieuws is dat Leica zich aan de wedstrijd verbindt, niet dat er iets concreets voor de natuur is bereikt.
+
+#### Tienerband filmt videoclip via Ring-camera van buurman
+- **Gepubliceerd:** 2026-12-13 12:18 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een Australische tienerband filmde een videoclip volledig met de beveiligingscamera van een buurman; de clip ging viral met tientallen miljoenen views.
+- **Waarom dit niet goed genoeg is:** Dit is vooral een viral-succesverhaal met een product (Ring-camera) er middenin, zonder duidelijke maatschappelijke relevantie of herkenbaarheid buiten de muziekwereld. Het voelt eerder als entertainment-/sociale-mediaberichtgeving dan als het soort warm, betekenisvol nieuws dat de selectieprompt voor ogen heeft.
+
+#### Twijfelgeval: geen aanvullende twijfelgevallen deze nacht
+(Geen item vereiste expliciete twijfel-vermelding; de vier afgekeurde items waren voldoende eenduidig af te wijzen op relevantie of commerciële aard.)
+
+**Patroon:** Drie van de vier afgekeurde artikelen kwamen van dezelfde bron, Adventure-Journal.com — een fietstocht-essay, een historisch avonturenverhaal en een sponsorwissel bij een fotowedstrijd. Geen van de drie bevat een concreet, actueel goed-nieuwsmoment; het lijkt erop dat deze bron vooral sfeervolle lifestyle- en merkverhalen levert die niet bij de BrightNews-maatstaf passen.

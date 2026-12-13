@@ -633,3 +633,10 @@ Geslacht, eigennamen (Year-to-Career Initiative, Great Falls College, WMK & Co.)
 **Oordeel:** niets aangetroffen.
 
 Eigennaam "F&G Annuities and Life" is onvertaald gebleven, cijfers kloppen, en de tekst loopt natuurlijk. Kop dekt het verhaal.
+
+### 2026-12-13, Spaans
+
+**Artikel:** Vispopulaties in Engelse rivieren groeien al kwart eeuw
+**Oordeel:** niets aangetroffen.
+
+De titel gebruikt correcte Spaanse zinsstijl zonder onnodige hoofdletters, de eigennaam "Queen Mary University of London" blijft onvertaald, en de samenvatting volgt het Nederlands op de voet zonder toegevoegde feiten. De tekst loopt natuurlijk en de kop dekt het verhaal.
