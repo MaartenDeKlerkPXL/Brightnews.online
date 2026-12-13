@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-12T12:19:52.135Z",
+ "gegenereerd": "2026-12-13T00:20:30.627Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -14,20 +14,20 @@
      "url": "https://brightnews.online/articles/nl/no-kid-hungry-wil-tien-miljoen-extra-kinderen-voeden-1797077985086x0hwz34tr.html"
     },
     {
-     "id": "17969483025800455f534p",
-     "titel": "Montana versnelt opleiding naar vraagberoepen",
-     "teaser": "In Montana helpt het Year-to-Career Initiative inwoners snel aan een baan in sectoren als lassen en zorg. Shayna McCann, een alleenstaande moeder van drie kinderen, volgde een zeven weken durende lascursus van Great Falls College naast haar baan als thuiszorgmedewerker. Een maand na het behalen van haar certificaat structureel lassen kreeg ze een fulltime baan bij staalbedrijf WMK & Co.,...",
-     "score": 10,
+     "id": "1797121125734ilceeuke4",
+     "titel": "Blinde achtjarige Balthazar zet eerste hardloopwereldrecords neer",
+     "teaser": "De achtjarige Balthazar Winter uit Kent, Engeland, die geregistreerd blind is en nog maar 2% van zijn gezichtsveld heeft, heeft als eerste officiële hardloopwereldrecords voor blinde en slechtziende kinderen van zijn leeftijd neergezet. Op 5 en 6 december liep hij de 400m, 800m, 1,5km en 2km, waarbij hij de 2km in 10 minuten en 7 seconden aflegde. De tijden werden...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/montana-versnelt-opleiding-naar-vraagberoepen-17969483025800455f534p.html"
+     "url": "https://brightnews.online/articles/nl/blinde-achtjarige-balthazar-zet-eerste-hardloopwereldrecords-neer-1797121125734ilceeuke4.html"
     },
     {
-     "id": "1796905206340pujhz9qt8",
-     "titel": "Agenten Oklahoma City kopen boodschappen na 911-telefoontje van hongerig kind",
-     "teaser": "In Oklahoma City belde een meisje 911 omdat ze honger had en sinds de dag ervoor niets had gegeten. Ze is een van de vijf kinderen van een alleenstaande moeder die net haar baan had verloren. Zonder dat iemand erom vroeg, legden ongeveer vier agenten geld samen en deden boodschappen voor het gezin, die ze persoonlijk aan de deur bezorgden....",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/agenten-oklahoma-city-kopen-boodschappen-na-911-telefoontje-van-hongerig-kind-1796905206340pujhz9qt8.html"
+     "id": "1797121096142jb4coob7t",
+     "titel": "Vispopulaties in Engelse rivieren groeien al kwart eeuw",
+     "teaser": "Nieuw onderzoek van Queen Mary University of London toont aan dat de populaties zoetwatervis in Engelse rivieren de afgelopen twee decennia zijn toegenomen. Ook het aantal vissoorten is sinds 2000 gestegen. De studie, een van de meest uitgebreide biodiversiteitsonderzoeken ooit in Engeland, analyseerde meer dan 25.000 visonderzoeken op 2.590 locaties, verzameld door de Environment Agency tussen 2000 en 2023. Haring,...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/vispopulaties-in-engelse-rivieren-groeien-al-kwart-eeuw-1797121096142jb4coob7t.html"
     },
     {
      "id": "1797077932352lozu0swkj",
@@ -47,6 +47,13 @@
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261212-dag",
+     "titel": "Hulp voor mensen en dieren kleurt het nieuws",
+     "categorie": null,
+     "dag": "2026-12-12",
+     "url": "https://brightnews.online/articles/nl/hulp-voor-mensen-en-dieren-kleurt-het-nieuws-dg-20261212-dag.html"
+    },
     {
      "id": "dg-20261211-dag",
      "titel": "Gered bos, nieuwe banen en een thuis voor wie het nodig heeft",
@@ -74,20 +81,20 @@
      "url": "https://brightnews.online/articles/en/no-kid-hungry-aims-to-feed-ten-million-more-children-1797077985086x0hwz34tr.html"
     },
     {
-     "id": "17969483025800455f534p",
-     "titel": "Montana accelerates training for in-demand jobs",
-     "teaser": "In Montana, the Year-to-Career Initiative helps residents quickly find work in sectors such as welding and healthcare. Shayna McCann, a single mother of three, completed a seven-week welding course at Great Falls College while working as a home care aide. A month after earning her structural welding certificate, she landed a full-time job at steel company WMK & Co., with...",
-     "score": 10,
+     "id": "1797121125734ilceeuke4",
+     "titel": "Blind eight-year-old Balthazar sets first running world records",
+     "teaser": "Eight-year-old Balthazar Winter from Kent, England, who is registered blind and has only 2% of his vision, has set the first official running world records for blind and visually impaired children of his age. On 5 and 6 December, he ran the 400m, 800m, 1.5km and 2km, completing the 2km in 10 minutes and 7 seconds. The times were submitted...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/montana-accelerates-training-for-in-demand-jobs-17969483025800455f534p.html"
+     "url": "https://brightnews.online/articles/en/blind-eight-year-old-balthazar-sets-first-running-world-records-1797121125734ilceeuke4.html"
     },
     {
-     "id": "1796905206340pujhz9qt8",
-     "titel": "Oklahoma City officers buy groceries after hungry child's 911 call",
-     "teaser": "In Oklahoma City, a girl called 911 because she was hungry and hadn't eaten since the day before. She is one of five children of a single mother who had just lost her job. Without being asked, about four officers pooled their money and bought groceries for the family, which they personally delivered to their door. The officers also connected...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/oklahoma-city-officers-buy-groceries-after-hungry-child-s-911-call-1796905206340pujhz9qt8.html"
+     "id": "1797121096142jb4coob7t",
+     "titel": "Fish populations in English rivers growing for a quarter century",
+     "teaser": "New research from Queen Mary University of London shows that freshwater fish populations in English rivers have increased over the past two decades. The number of fish species has also risen since 2000. The study, one of the most comprehensive biodiversity surveys ever conducted in England, analysed more than 25,000 fish surveys across 2,590 locations, collected by the Environment Agency...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/fish-populations-in-english-rivers-growing-for-a-quarter-century-1797121096142jb4coob7t.html"
     },
     {
      "id": "1797077932352lozu0swkj",
@@ -107,6 +114,13 @@
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261212-dag",
+     "titel": "Help for people and animals colors the news",
+     "categorie": null,
+     "dag": "2026-12-12",
+     "url": "https://brightnews.online/articles/en/help-for-people-and-animals-colors-the-news-dg-20261212-dag.html"
+    },
     {
      "id": "dg-20261211-dag",
      "titel": "Rescued forest, new jobs and a home for those in need",
@@ -134,20 +148,20 @@
      "url": "https://brightnews.online/articles/de/no-kid-hungry-will-zehn-millionen-zusatzliche-kinder-ernahren-1797077985086x0hwz34tr.html"
     },
     {
-     "id": "17969483025800455f534p",
-     "titel": "Montana beschleunigt Ausbildung in Mangelberufen",
-     "teaser": "In Montana hilft die Year-to-Career Initiative Einwohnern, schnell eine Stelle in Branchen wie Schweißen und Pflege zu finden. Shayna McCann, alleinerziehende Mutter von drei Kindern, absolvierte einen siebenwöchigen Schweißkurs des Great Falls College neben ihrer Arbeit als Heimhilfe. Einen Monat nach Erhalt ihres Zertifikats für Strukturschweißen bekam sie eine Vollzeitstelle bei dem Stahlunternehmen WMK & Co. mit höherem Lohn und...",
-     "score": 10,
+     "id": "1797121125734ilceeuke4",
+     "titel": "Achtjähriger blinder Balthazar stellt erste Laufweltrekorde auf",
+     "teaser": "Der achtjährige Balthazar Winter aus Kent, England, der als blind registriert ist und nur noch 2% seines Sichtfelds hat, hat als erster offizielle Laufweltrekorde für blinde und sehbehinderte Kinder seines Alters aufgestellt. Am 5. und 6. Dezember lief er 400m, 800m, 1,5km und 2km, wobei er die 2km in 10 Minuten und 7 Sekunden absolvierte. Die Zeiten wurden an World...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/montana-beschleunigt-ausbildung-in-mangelberufen-17969483025800455f534p.html"
+     "url": "https://brightnews.online/articles/de/achtjahriger-blinder-balthazar-stellt-erste-laufweltrekorde-auf-1797121125734ilceeuke4.html"
     },
     {
-     "id": "1796905206340pujhz9qt8",
-     "titel": "Polizisten in Oklahoma City kaufen Lebensmittel nach Notruf eines hungrigen Kindes",
-     "teaser": "In Oklahoma City rief ein Mädchen die 911 an, weil es Hunger hatte und seit dem Vortag nichts gegessen hatte. Sie ist eines von fünf Kindern einer alleinerziehenden Mutter, die gerade ihre Arbeit verloren hatte. Ohne dass jemand darum bat, legten etwa vier Polizisten Geld zusammen und kauften Lebensmittel für die Familie ein, die sie persönlich an die Haustür brachten....",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/polizisten-in-oklahoma-city-kaufen-lebensmittel-nach-notruf-eines-hungrigen-kind-1796905206340pujhz9qt8.html"
+     "id": "1797121096142jb4coob7t",
+     "titel": "Fischbestände in englischen Flüssen wachsen seit einem Vierteljahrhundert",
+     "teaser": "Eine neue Studie der Queen Mary University of London zeigt, dass die Süßwasserfischbestände in englischen Flüssen in den letzten zwei Jahrzehnten zugenommen haben. Auch die Anzahl der Fischarten ist seit 2000 gestiegen. Die Studie, eine der umfassendsten Biodiversitätsuntersuchungen, die je in England durchgeführt wurden, analysierte mehr als 25.000 Fischuntersuchungen an 2.590 Standorten, die von der Environment Agency zwischen 2000 und...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/fischbestande-in-englischen-flussen-wachsen-seit-einem-vierteljahrhundert-1797121096142jb4coob7t.html"
     },
     {
      "id": "1797077932352lozu0swkj",
@@ -167,6 +181,13 @@
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261212-dag",
+     "titel": "Hilfe für Menschen und Tiere prägt die Nachrichten",
+     "categorie": null,
+     "dag": "2026-12-12",
+     "url": "https://brightnews.online/articles/de/hilfe-fur-menschen-und-tiere-pragt-die-nachrichten-dg-20261212-dag.html"
+    },
     {
      "id": "dg-20261211-dag",
      "titel": "Retteter Wald, neue Arbeitsplätze und ein Zuhause für die, die es brauchen",
@@ -194,20 +215,20 @@
      "url": "https://brightnews.online/articles/fr/no-kid-hungry-veut-nourrir-dix-millions-d-enfants-supplementaires-1797077985086x0hwz34tr.html"
     },
     {
-     "id": "17969483025800455f534p",
-     "titel": "Le Montana accélère la formation aux métiers en demande",
-     "teaser": "Le Year-to-Career Initiative aide les habitants du Montana à trouver rapidement un emploi dans des secteurs comme la soudure et les soins. Shayna McCann, mère célibataire de trois enfants, a suivi un cours de soudure de sept semaines à Great Falls College tout en travaillant comme aide à domicile. Un mois après l'obtention de son certificat en soudure structurelle, elle...",
-     "score": 10,
+     "id": "1797121125734ilceeuke4",
+     "titel": "Balthazar, huit ans et non-voyant, établit ses premiers records du monde en course à pied",
+     "teaser": "Balthazar Winter, huit ans, originaire de Kent en Angleterre, est officiellement non-voyant avec seulement 2 % de son champ visuel. Il vient d'établir les premiers records du monde officiels en course à pied pour les enfants non-voyants et malvoyants de son âge. Les 5 et 6 décembre, il a couru le 400 m, le 800 m, le 1,5 km et...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/le-montana-accelere-la-formation-aux-metiers-en-demande-17969483025800455f534p.html"
+     "url": "https://brightnews.online/articles/fr/balthazar-huit-ans-et-non-voyant-etablit-ses-premiers-records-du-monde-en-course-1797121125734ilceeuke4.html"
     },
     {
-     "id": "1796905206340pujhz9qt8",
-     "titel": "Des agents d'Oklahoma City font les courses après l'appel au 911 d'une enfant affamée",
-     "teaser": "À Oklahoma City, une fillette a appelé le 911 parce qu'elle avait faim et n'avait rien mangé depuis la veille. Elle est l'une des cinq enfants d'une mère célibataire qui venait de perdre son emploi. Sans y être invités, environ quatre agents ont mis en commun leur argent et ont fait les courses pour la famille, qu'ils ont livrées personnellement...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/des-agents-d-oklahoma-city-font-les-courses-apres-l-appel-au-911-d-une-enfant-af-1796905206340pujhz9qt8.html"
+     "id": "1797121096142jb4coob7t",
+     "titel": "Les populations de poissons dans les rivières anglaises augmentent depuis un quart de siècle",
+     "teaser": "Une nouvelle étude de Queen Mary University of London montre que les populations de poissons d'eau douce dans les rivières anglaises ont augmenté au cours des deux dernières décennies. Le nombre d'espèces de poissons a également augmenté depuis 2000. L'étude, l'une des enquêtes de biodiversité les plus complètes jamais menées en Angleterre, a analysé plus de 25 000 relevés de...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/les-populations-de-poissons-dans-les-rivieres-anglaises-augmentent-depuis-un-qua-1797121096142jb4coob7t.html"
     },
     {
      "id": "1797077932352lozu0swkj",
@@ -227,6 +248,13 @@
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261212-dag",
+     "titel": "L'aide aux personnes et aux animaux colore l'actualité",
+     "categorie": null,
+     "dag": "2026-12-12",
+     "url": "https://brightnews.online/articles/fr/l-aide-aux-personnes-et-aux-animaux-colore-l-actualite-dg-20261212-dag.html"
+    },
     {
      "id": "dg-20261211-dag",
      "titel": "Une forêt sauvée, de nouveaux emplois et un foyer pour ceux qui en ont besoin",
@@ -254,20 +282,20 @@
      "url": "https://brightnews.online/articles/es/no-kid-hungry-quiere-alimentar-a-diez-millones-de-ninos-mas-1797077985086x0hwz34tr.html"
     },
     {
-     "id": "17969483025800455f534p",
-     "titel": "Montana acelera la formación en profesiones demandadas",
-     "teaser": "En Montana, la iniciativa Year-to-Career ayuda a los residentes a conseguir empleo rápidamente en sectores como la soldadura y la atención sanitaria. Shayna McCann, madre soltera de tres hijos, realizó un curso de soldadura de siete semanas en Great Falls College mientras trabajaba como asistente de cuidados en el hogar. Un mes después de obtener su certificado en soldadura estructural,...",
-     "score": 10,
+     "id": "1797121125734ilceeuke4",
+     "titel": "Baltazar, un niño ciego de ocho años, establece sus primeros récords mundiales de atletismo",
+     "teaser": "Baltazar Winter, de ocho años, de Kent, Inglaterra, que está registrado como ciego y tiene solo el 2% de su campo visual, ha establecido los primeros récords mundiales oficiales de atletismo para niños ciegos y con discapacidad visual de su edad. El 5 y 6 de diciembre corrió los 400m, 800m, 1,5km y 2km, completando los 2km en 10 minutos...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/montana-acelera-la-formacion-en-profesiones-demandadas-17969483025800455f534p.html"
+     "url": "https://brightnews.online/articles/es/baltazar-un-nino-ciego-de-ocho-anos-establece-sus-primeros-records-mundiales-de-1797121125734ilceeuke4.html"
     },
     {
-     "id": "1796905206340pujhz9qt8",
-     "titel": "Agentes de Oklahoma City compran comida tras llamada al 911 de una niña con hambre",
-     "teaser": "En Oklahoma City, una niña llamó al 911 porque tenía hambre y no había comido desde el día anterior. Es una de cinco hijos de una madre soltera que acababa de perder su empleo. Sin que nadie se lo pidiera, aproximadamente cuatro agentes reunieron dinero e hicieron compras para la familia, que entregaron personalmente en la puerta. Los agentes también...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/agentes-de-oklahoma-city-compran-comida-tras-llamada-al-911-de-una-nina-con-hamb-1796905206340pujhz9qt8.html"
+     "id": "1797121096142jb4coob7t",
+     "titel": "Las poblaciones de peces en los ríos ingleses crecen desde hace un cuarto de siglo",
+     "teaser": "Una nueva investigación de Queen Mary University of London demuestra que las poblaciones de peces de agua dulce en los ríos ingleses han aumentado durante las últimas dos décadas. También ha crecido el número de especies de peces desde 2000. El estudio, uno de los análisis de biodiversidad más exhaustivos jamás realizados en Inglaterra, analizó más de 25.000 estudios de...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/las-poblaciones-de-peces-en-los-rios-ingleses-crecen-desde-hace-un-cuarto-de-sig-1797121096142jb4coob7t.html"
     },
     {
      "id": "1797077932352lozu0swkj",
@@ -287,6 +315,13 @@
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261212-dag",
+     "titel": "La ayuda a personas y animales colorea las noticias",
+     "categorie": null,
+     "dag": "2026-12-12",
+     "url": "https://brightnews.online/articles/es/la-ayuda-a-personas-y-animales-colorea-las-noticias-dg-20261212-dag.html"
+    },
     {
      "id": "dg-20261211-dag",
      "titel": "Bosque salvado, nuevos empleos y un hogar para quien lo necesita",

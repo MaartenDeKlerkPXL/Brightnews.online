@@ -1,5 +1,96 @@
 [
   {
+    "id": "dg-20261212-dag",
+    "type": "digest",
+    "digest_date": "2026-12-12",
+    "title": "L'aide aux personnes et aux animaux colore l'actualité",
+    "summary": "Cette journée montre comment les gens s'entraident de manières inattendues, de la nourriture aux paroles bienveillantes. Sept informations du monde de la santé, de la nature, de la technologie et de la vie quotidienne révèlent combien de bien se fait quand les gens collaborent ou se donnent simplement un coup de main. À Smithville, au Texas, Javon Webster, 15 ans, s'entraîne quatre jours par semaine pour devenir un jour joueur de la NFL. Un programme de repas d'été de No Kid Hungry l'aide à obtenir la nutrition dont il a besoin. Ce programme a inspiré Amplify Impact, une nouvelle initiative...",
+    "image_alt": "L'aide aux personnes et aux animaux colore l'actualité",
+    "meta_description": "Des bisons sauvés et de nouveaux reins aux messages vocaux réconfortants : l'actualité positive de cette journée en un seul aperçu.",
+    "meta_keywords": "Health, Environment, Tech, Lifestyle",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-13T00:20:26.138Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1797077985086x0hwz34tr",
+        "title": "No Kid Hungry veut nourrir dix millions d'enfants supplémentaires"
+      },
+      {
+        "id": "1797077932352lozu0swkj",
+        "title": "Une publication Facebook mène à deux transplantations rénales"
+      },
+      {
+        "id": "1797077908163tj9h303vc",
+        "title": "Des sauveteurs libèrent un troupeau de bisons européens de la boue qui s'enfonce"
+      },
+      {
+        "id": "1797034860744orsenrr2q",
+        "title": "L'app After The Beep diffuse des messages vocaux réconfortants d'inconnus"
+      },
+      {
+        "id": "1797034834015vzl05xh2m",
+        "title": "Des pêcheurs en patrouille pour la protection marine dans la baie de Gökova"
+      },
+      {
+        "id": "1797034804684k46ceddi0",
+        "title": "Des sapins de Noël gratuits pour les habitants de l'Aude"
+      },
+      {
+        "id": "17970347325881aza46cd0",
+        "title": "Un couple de 102 et 89 ans apprend à commander sur Uber Eats avec un carnet"
+      }
+    ],
+    "slug": "l-aide-aux-personnes-et-aux-animaux-colore-l-actualite"
+  },
+  {
+    "id": "1797121153632vfdydu9m7",
+    "title": "Le télescope Nancy Grace Roman capture ses premières images en quête de matière noire",
+    "summary": "Le Nancy Grace Roman Space Telescope (RST), le plus récent télescope spatial de la NASA, a capturé ses premières images à près d'un million de miles de la Terre. Les photographies révèlent des amas d'étoiles, des nébuleuses et des galaxies avec un champ de vision sans précédent, d'une largeur et d'une netteté remarquables, notamment la nébuleuse de la Carène et...",
+    "image_alt": "Image de la nébuleuse de la Carène capturée par le Nancy Grace Roman Space Telescope",
+    "meta_description": "Le télescope Nancy Grace Roman de la NASA capture ses premières images nettes et larges en quête de matière noire et d'exoplanètes.",
+    "meta_keywords": "Nancy Grace Roman Space Telescope, NASA, matière noire, énergie noire, Hubble, James Webb, exoplanètes, nébuleuse de la Carène, Voie lactée",
+    "link": "https://www.goodnewsnetwork.org/nasas-newest-space-telescope-debuts-its-incredible-wide-angle-views-of-the-universe/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/carina-nebula.jpg",
+    "date": "2026-12-13T00:19:15.386Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "le-telescope-nancy-grace-roman-capture-ses-premieres-images-en-quete-de-matiere"
+  },
+  {
+    "id": "1797121125734ilceeuke4",
+    "title": "Balthazar, huit ans et non-voyant, établit ses premiers records du monde en course à pied",
+    "summary": "Balthazar Winter, huit ans, originaire de Kent en Angleterre, est officiellement non-voyant avec seulement 2 % de son champ visuel. Il vient d'établir les premiers records du monde officiels en course à pied pour les enfants non-voyants et malvoyants de son âge. Les 5 et 6 décembre, il a couru le 400 m, le 800 m, le 1,5 km et...",
+    "image_alt": "Garçon non-voyant de huit ans courant avec un guide lors d'une compétition de course à pied",
+    "meta_description": "Balthazar Winter, huit ans et non-voyant, établit les premiers records du monde en course à pied pour les enfants malvoyants de son âge.",
+    "meta_keywords": "Balthazar Winter, course à pied non-voyant, record du monde, déficience visuelle, Kent, Jeux paralympiques, enfants en situation de handicap",
+    "link": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
+    "date": "2026-12-13T00:18:48.854Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "balthazar-huit-ans-et-non-voyant-etablit-ses-premiers-records-du-monde-en-course"
+  },
+  {
+    "id": "1797121096142jb4coob7t",
+    "title": "Les populations de poissons dans les rivières anglaises augmentent depuis un quart de siècle",
+    "summary": "Une nouvelle étude de Queen Mary University of London montre que les populations de poissons d'eau douce dans les rivières anglaises ont augmenté au cours des deux dernières décennies. Le nombre d'espèces de poissons a également augmenté depuis 2000. L'étude, l'une des enquêtes de biodiversité les plus complètes jamais menées en Angleterre, a analysé plus de 25 000 relevés de...",
+    "image_alt": "Des poissons nagent dans une rivière anglaise claire et coulante",
+    "meta_description": "L'étude montre une augmentation des populations de poissons d'eau douce et de la diversité des espèces dans les rivières anglaises depuis 2000.",
+    "meta_keywords": "poisson d'eau douce, rivières anglaises, biodiversité, qualité de l'eau, Queen Mary University, populations de poissons, Environment Agency",
+    "link": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/herring-fish-in-river-by-Renato-Leal-For-Unsplash-XoCYztmBVS8-unsplash.jpeg",
+    "date": "2026-12-13T00:18:19.031Z",
+    "category": "Environment",
+    "score": 9,
+    "slug": "les-populations-de-poissons-dans-les-rivieres-anglaises-augmentent-depuis-un-qua"
+  },
+  {
     "id": "1797077985086x0hwz34tr",
     "title": "No Kid Hungry veut nourrir dix millions d'enfants supplémentaires",
     "summary": "À Smithville, au Texas, Javon Webster, 15 ans, s'entraîne quatre jours par semaine tôt le matin pour réaliser son rêve de devenir joueur de la NFL. Un programme de repas d'été, rendu possible grâce à une subvention de No Kid Hungry (filiale de l'organisation à but non lucratif Share Our Strength), l'aide à obtenir la nutrition dont il a besoin....",
@@ -2506,65 +2597,5 @@
     "category": "Environment",
     "score": 9,
     "slug": "un-chene-centenaire-a-saint-maur-des-fosses-remporte-son-proces-contre-un-projet"
-  },
-  {
-    "id": "1796170776540jgvhfsz5l",
-    "title": "L'énergie solaire et éolienne produiront souvent des surplus, selon une étude",
-    "summary": "Une nouvelle étude montre que dès lors que le soleil et le vent fourniront la majeure partie de l'électricité américaine, il y aura régulièrement plus de courant vert disponible que nécessaire. Des chercheurs de Georgia Tech et d'autres institutions ont intégré quarante ans de données météorologiques dans un modèle pour déterminer quand et où ce surplus se produit. Les pics...",
-    "image_alt": "Panneaux solaires et éoliennes sous un ciel dégagé",
-    "meta_description": "Étude : l'énergie solaire et éolienne produiront bientôt souvent plus de courant que nécessaire. Les chercheurs cherchent des moyens d'exploiter ce surplus.",
-    "meta_keywords": "énergies renouvelables, énergie solaire, énergie éolienne, surplus énergétique, délestage, réseau électrique",
-    "link": "https://www.anthropocenemagazine.org/2026/12/renewables-will-soon-make-more-power-than-we-need-here-are-at-least-4-ways-to-use-it/?utm_source=rss&utm_medium=rss&utm_campaign=as-renewable-electricity-grows-so-does-a-surprising-challenge-too-much-power",
-    "source": "AnthropoceneMagazine.org",
-    "image": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/12/unnamed-3.gif",
-    "date": "2026-12-02T00:19:38.903Z",
-    "category": "Environment",
-    "score": 8,
-    "slug": "l-energie-solaire-et-eolienne-produiront-souvent-des-surplus-selon-une-etude"
-  },
-  {
-    "id": "17961707516680gj2hjtrk",
-    "title": "Une hôtesse de Cracker Barrel reçoit 387 000 dollars d'une inconnue",
-    "summary": "Reina Mendez a vu l'hôtesse de Cracker Barrel Donna Gingrich, 79 ans, marcher avec une canne et avoir du mal à se tenir droite. Gingrich travaille au restaurant de Mount Airy, en Caroline du Nord, depuis son ouverture en 2015, en tant que mère célibataire d'un fils adopté en situation de handicap. Elle souffre depuis deux ans d'une compression nerveuse...",
-    "image_alt": "Donna Gingrich, hôtesse chez Cracker Barrel, reçoit des fleurs et des ballons",
-    "meta_description": "Une femme inconnue lance une collecte GoFundMe pour l'hôtesse de Cracker Barrel Donna Gingrich, 79 ans : plus de 387 000 dollars collectés.",
-    "meta_keywords": "Cracker Barrel, Donna Gingrich, GoFundMe, Reina Mendez, œuvres de charité, générosité, Mount Airy Caroline du Nord",
-    "link": "https://www.upworthy.com/a-79-year-old-cracker-barrel-hostess-couldnt-stand-up-straight-a-stranger-raised-387000-for-her/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/miss-donna-cracker-barrel-hostess-gofundme.jpg?w=1200&quality=82",
-    "date": "2026-12-02T00:19:13.301Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "une-hotesse-de-cracker-barrel-recoit-387-000-dollars-d-une-inconnue"
-  },
-  {
-    "id": "1796170728009jn23bksup",
-    "title": "Le couple Peterson échange sa retraite pour un tour du monde",
-    "summary": "Shelly et Shayne Peterson ont cessé de travailler à 53 et 56 ans et ont acheté quelques billets d'avion pour Bali. Le couple Gen X originaire de l'Arizona a vendu sa maison, ses voitures, ses meubles et son cabinet de physiothérapie pour voyager à temps plein. La décision de Shelly a été influencée par le décès de sa mère d'un...",
-    "image_alt": "Shelly et Shayne Peterson lors de leur tour du monde en tant que couple retraité",
-    "meta_description": "Le couple Gen X Shelly et Shayne Peterson a pris une retraite anticipée et voyage désormais autour du monde avec 3 000 dollars par mois.",
-    "meta_keywords": "retraite anticipée, tour du monde, Gen X, slow travel, Shelly Peterson, Shayne Peterson, voyager à la retraite",
-    "link": "https://www.upworthy.com/a-gen-x-couple-retired-at-53-and-56-their-next-big-purchase-was-a-pair-of-one-way-tickets/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/jet-set-petersons-travel.jpg?w=1024",
-    "date": "2026-12-02T00:18:49.776Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "le-couple-peterson-echange-sa-retraite-pour-un-tour-du-monde"
-  },
-  {
-    "id": "1796170703153y2ml8hpod",
-    "title": "Donald (80 ans) apprend la guitare et chante désormais pour sa famille",
-    "summary": "Un homme de 80 ans prénommé Donald a commencé des cours de guitare il y a cinq ans, de manière inattendue, après que sa famille ait remporté une guitare lors d'une tombola lors d'un concert. Sa fille Emma a d'abord cru à une plaisanterie, mais son père a suivi des cours chaque semaine et s'est entraîné quotidiennement, bien qu'il ne...",
-    "image_alt": "Un homme de 80 ans joue de la guitare dans une chemise à carreaux, reflété dans une vitre",
-    "meta_description": "Donald, 80 ans, a appris la guitare il y a cinq ans et chante désormais pour sa famille. Une histoire de persévérance.",
-    "meta_keywords": "apprendre la guitare, 80 ans, Johnny Cash, famille, musique, jamais trop tard",
-    "link": "https://www.upworthy.com/an-80-year-old-man-picked-up-the-guitar-out-of-the-blue-5-years-later-hes-singing-to-his-family-ex1/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/08/guitar-80.jpg",
-    "date": "2026-12-02T00:18:26.373Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "donald-80-ans-apprend-la-guitare-et-chante-desormais-pour-sa-famille"
   }
 ]

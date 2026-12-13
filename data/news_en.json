@@ -1,5 +1,96 @@
 [
   {
+    "id": "dg-20261212-dag",
+    "type": "digest",
+    "digest_date": "2026-12-12",
+    "title": "Help for people and animals colors the news",
+    "summary": "This day shows how people help each other in unexpected ways, from food to kind words. Seven stories from the world of health, nature, technology and everyday life demonstrate how much good happens when people work together or simply lend a hand. In Smithville, Texas, 15-year-old Javon Webster trains four days a week to become an NFL player one day. A summer meal program from No Kid Hungry provides him with the nutrition he needs for that goal. That program inspired Amplify Impact, a new initiative that aims to help ten million additional American children access daily meals by 2032....",
+    "image_alt": "Help for people and animals colors the news",
+    "meta_description": "From rescued bison and new kidneys to comforting voicemails: today's positive news in one overview.",
+    "meta_keywords": "Health, Environment, Tech, Lifestyle",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-13T00:20:26.138Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1797077985086x0hwz34tr",
+        "title": "No Kid Hungry aims to feed ten million more children"
+      },
+      {
+        "id": "1797077932352lozu0swkj",
+        "title": "Facebook post leads to two kidney transplants"
+      },
+      {
+        "id": "1797077908163tj9h303vc",
+        "title": "Rescue workers free herd of European bison from sinking mud"
+      },
+      {
+        "id": "1797034860744orsenrr2q",
+        "title": "After The Beep app shares comforting voicemails from strangers"
+      },
+      {
+        "id": "1797034834015vzl05xh2m",
+        "title": "Fishers patrol to protect Gökova Bay"
+      },
+      {
+        "id": "1797034804684k46ceddi0",
+        "title": "Free Christmas trees for Aude residents"
+      },
+      {
+        "id": "17970347325881aza46cd0",
+        "title": "102-year-old and 89-year-old learn to order from Uber Eats with notebook"
+      }
+    ],
+    "slug": "help-for-people-and-animals-colors-the-news"
+  },
+  {
+    "id": "1797121153632vfdydu9m7",
+    "title": "Nancy Grace Roman telescope reveals first images in dark matter hunt",
+    "summary": "NASA's newest space telescope, the Nancy Grace Roman Space Telescope (RST), has captured its first images from nearly a million miles away from Earth. The photographs showcase star clusters, nebulae and galaxies with an unprecedented wide and sharp field of view, including the Carina Nebula and the Milky Way in 10 billion pixels. The telescope can produce images 100 times...",
+    "image_alt": "Image of the Carina Nebula captured by the Nancy Grace Roman Space Telescope",
+    "meta_description": "NASA's Nancy Grace Roman telescope captures first sharp, wide images while hunting dark matter and exoplanets.",
+    "meta_keywords": "Nancy Grace Roman Space Telescope, NASA, dark matter, dark energy, Hubble, James Webb, exoplanets, Carina Nebula, Milky Way",
+    "link": "https://www.goodnewsnetwork.org/nasas-newest-space-telescope-debuts-its-incredible-wide-angle-views-of-the-universe/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/carina-nebula.jpg",
+    "date": "2026-12-13T00:19:15.386Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "nancy-grace-roman-telescope-reveals-first-images-in-dark-matter-hunt"
+  },
+  {
+    "id": "1797121125734ilceeuke4",
+    "title": "Blind eight-year-old Balthazar sets first running world records",
+    "summary": "Eight-year-old Balthazar Winter from Kent, England, who is registered blind and has only 2% of his vision, has set the first official running world records for blind and visually impaired children of his age. On 5 and 6 December, he ran the 400m, 800m, 1.5km and 2km, completing the 2km in 10 minutes and 7 seconds. The times were submitted...",
+    "image_alt": "Blind eight-year-old boy runs with guide runner during a running race",
+    "meta_description": "Blind eight-year-old Balthazar Winter sets first running world records for visually impaired children of his age.",
+    "meta_keywords": "Balthazar Winter, blind running, world record, visual impairment, Kent, Paralympics, children with disabilities",
+    "link": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
+    "date": "2026-12-13T00:18:48.854Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "blind-eight-year-old-balthazar-sets-first-running-world-records"
+  },
+  {
+    "id": "1797121096142jb4coob7t",
+    "title": "Fish populations in English rivers growing for a quarter century",
+    "summary": "New research from Queen Mary University of London shows that freshwater fish populations in English rivers have increased over the past two decades. The number of fish species has also risen since 2000. The study, one of the most comprehensive biodiversity surveys ever conducted in England, analysed more than 25,000 fish surveys across 2,590 locations, collected by the Environment Agency...",
+    "image_alt": "Fish swim in a clear flowing English river",
+    "meta_description": "Research shows increase in freshwater fish populations and species diversity in English rivers since 2000.",
+    "meta_keywords": "freshwater fish, English rivers, biodiversity, water quality, Queen Mary University, fish populations, Environment Agency",
+    "link": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/herring-fish-in-river-by-Renato-Leal-For-Unsplash-XoCYztmBVS8-unsplash.jpeg",
+    "date": "2026-12-13T00:18:19.031Z",
+    "category": "Environment",
+    "score": 9,
+    "slug": "fish-populations-in-english-rivers-growing-for-a-quarter-century"
+  },
+  {
     "id": "1797077985086x0hwz34tr",
     "title": "No Kid Hungry aims to feed ten million more children",
     "summary": "In Smithville, Texas, 15-year-old Javon Webster trains four days a week early in the morning to pursue his dream of becoming an NFL player. A summer meal program, made possible by a grant from No Kid Hungry (part of the nonprofit Share Our Strength), helps him get the nutrition he needs. The program inspired Amplify Impact, a new initiative by...",
@@ -2506,65 +2597,5 @@
     "category": "Environment",
     "score": 9,
     "slug": "centuries-old-oak-in-saint-maur-des-fosses-wins-legal-battle-against-development"
-  },
-  {
-    "id": "1796170776540jgvhfsz5l",
-    "title": "Solar and wind energy will often produce surpluses, study shows",
-    "summary": "A new study reveals that once solar and wind provide the majority of U.S. electricity, there will be regular periods when more green power is available than needed. Researchers from Georgia Tech and other institutions fed forty years of weather data into a model to determine when and where these surpluses occur. Peak moments fall mainly in spring and autumn,...",
-    "image_alt": "Solar panels and wind turbines under a clear sky",
-    "meta_description": "Study: solar and wind will soon often supply more power than needed. Researchers seek ways to use this surplus.",
-    "meta_keywords": "renewable energy, solar energy, wind energy, energy surplus, curtailment, electricity grid",
-    "link": "https://www.anthropocenemagazine.org/2026/12/renewables-will-soon-make-more-power-than-we-need-here-are-at-least-4-ways-to-use-it/?utm_source=rss&utm_medium=rss&utm_campaign=as-renewable-electricity-grows-so-does-a-surprising-challenge-too-much-power",
-    "source": "AnthropoceneMagazine.org",
-    "image": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/12/unnamed-3.gif",
-    "date": "2026-12-02T00:19:38.903Z",
-    "category": "Environment",
-    "score": 8,
-    "slug": "solar-and-wind-energy-will-often-produce-surpluses-study-shows"
-  },
-  {
-    "id": "17961707516680gj2hjtrk",
-    "title": "Cracker Barrel hostess Donna Gingrich receives $387,000 from stranger",
-    "summary": "Reina Mendez watched as 79-year-old Cracker Barrel hostess Donna Gingrich walked with a cane and struggled to stand upright. Gingrich has worked at the restaurant in Mount Airy, North Carolina, since its opening in 2015, raising an adopted son with a disability as a single mother. She has been dealing with pinched nerves in her neck and financial hardship for...",
-    "image_alt": "Donna Gingrich, hostess at Cracker Barrel, receives flowers and balloons",
-    "meta_description": "Unknown woman launches GoFundMe for 79-year-old Cracker Barrel hostess Donna Gingrich: over $387,000 raised.",
-    "meta_keywords": "Cracker Barrel, Donna Gingrich, GoFundMe, Reina Mendez, charity, generosity, Mount Airy North Carolina",
-    "link": "https://www.upworthy.com/a-79-year-old-cracker-barrel-hostess-couldnt-stand-up-straight-a-stranger-raised-387000-for-her/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/miss-donna-cracker-barrel-hostess-gofundme.jpg?w=1200&quality=82",
-    "date": "2026-12-02T00:19:13.301Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "cracker-barrel-hostess-donna-gingrich-receives-387-000-from-stranger"
-  },
-  {
-    "id": "1796170728009jn23bksup",
-    "title": "Couple Peterson trades retirement for world travel",
-    "summary": "Shelly and Shayne Peterson stopped working at ages 53 and 56 and bought tickets to Bali. The Gen X couple from Arizona sold their house, cars, furniture and their physical therapy practice to travel full-time. Shelly's decision was influenced by her mother's death from cancer, shortly before her retirement, and a health scare of her own at age 51. They...",
-    "image_alt": "Shelly and Shayne Peterson during their world travels as a retired couple",
-    "meta_description": "Gen X couple Shelly and Shayne Peterson stopped working early and now travel the world on 3,000 dollars per month.",
-    "meta_keywords": "early retirement, world travel, Gen X, slow travel, Shelly Peterson, Shayne Peterson, retirement travel",
-    "link": "https://www.upworthy.com/a-gen-x-couple-retired-at-53-and-56-their-next-big-purchase-was-a-pair-of-one-way-tickets/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/jet-set-petersons-travel.jpg?w=1024",
-    "date": "2026-12-02T00:18:49.776Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "couple-peterson-trades-retirement-for-world-travel"
-  },
-  {
-    "id": "1796170703153y2ml8hpod",
-    "title": "Donald (80) learns to play guitar and now sings for his family",
-    "summary": "An 80-year-old man named Donald unexpectedly started taking guitar lessons five years ago after his family won a guitar at a raffle at a music performance. His daughter Emma initially thought it was a joke, but her father took lessons every week and practiced daily, even though he couldn't read sheet music and struggled with the strings. Emma filmed him...",
-    "image_alt": "An 80-year-old man plays guitar in a checked shirt, reflected in a window",
-    "meta_description": "80-year-old Donald learned to play guitar five years ago and now sings for his family. A story about perseverance.",
-    "meta_keywords": "learning guitar, 80 years old, Johnny Cash, family, music, never too late",
-    "link": "https://www.upworthy.com/an-80-year-old-man-picked-up-the-guitar-out-of-the-blue-5-years-later-hes-singing-to-his-family-ex1/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/08/guitar-80.jpg",
-    "date": "2026-12-02T00:18:26.373Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "donald-80-learns-to-play-guitar-and-now-sings-for-his-family"
   }
 ]

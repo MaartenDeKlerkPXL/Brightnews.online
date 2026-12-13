@@ -1,5 +1,96 @@
 [
   {
+    "id": "dg-20261212-dag",
+    "type": "digest",
+    "digest_date": "2026-12-12",
+    "title": "Hulp voor mensen en dieren kleurt het nieuws",
+    "summary": "Deze dag laat zien hoe mensen elkaar op onverwachte manieren helpen, van voedsel tot vriendelijke woorden. Zeven berichten uit de wereld van gezondheid, natuur, techniek en dagelijks leven tonen hoeveel goeds er gebeurt wanneer mensen samenwerken of gewoon een handje helpen. In Smithville, Texas, traint de 15-jarige Javon Webster vier dagen per week om ooit NFL-speler te worden. Een zomermaaltijdenprogramma van No Kid Hungry helpt hem aan de voeding die hij daarvoor nodig heeft. Dat programma was de aanleiding voor Amplify Impact, een nieuw initiatief dat tegen 2032 tien miljoen extra Amerikaanse kinderen aan dagelijkse maaltijden wil helpen. Ter viering...",
+    "image_alt": "Hulp voor mensen en dieren kleurt het nieuws",
+    "meta_description": "Van geredde bizons en nieuwe nieren tot troostrijke voicemails: het positieve nieuws van deze dag in één overzicht.",
+    "meta_keywords": "Health, Environment, Tech, Lifestyle",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-13T00:20:26.138Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1797077985086x0hwz34tr",
+        "title": "No Kid Hungry wil tien miljoen extra kinderen voeden"
+      },
+      {
+        "id": "1797077932352lozu0swkj",
+        "title": "Facebookpost leidt tot twee niertransplantaties"
+      },
+      {
+        "id": "1797077908163tj9h303vc",
+        "title": "Reddingswerkers bevrijden kudde Europese bizons uit wegzakkende modder"
+      },
+      {
+        "id": "1797034860744orsenrr2q",
+        "title": "App After The Beep verspreidt troostrijke voicemails van vreemden"
+      },
+      {
+        "id": "1797034834015vzl05xh2m",
+        "title": "Vissers patrouilleren voor zeebescherming in Gökova-baai"
+      },
+      {
+        "id": "1797034804684k46ceddi0",
+        "title": "Gratis kerstbomen voor inwoners van Aude"
+      },
+      {
+        "id": "17970347325881aza46cd0",
+        "title": "102-jarige en 89-jarige leren Uber Eats bestellen met notitieboekje"
+      }
+    ],
+    "slug": "hulp-voor-mensen-en-dieren-kleurt-het-nieuws"
+  },
+  {
+    "id": "1797121153632vfdydu9m7",
+    "title": "Nancy Grace Roman-telescoop toont eerste beelden in jacht op donkere materie",
+    "summary": "NASA's nieuwste ruimtetelescoop, de Nancy Grace Roman Space Telescope (RST), heeft zijn eerste beelden gemaakt op bijna een miljoen mijl van de aarde. De foto's tonen sterrenhopen, nevels en sterrenstelsels met een ongekend breed en scherp gezichtsveld, waaronder de Carina-nevel en de Melkweg in 10 miljard pixels. De telescoop kan beelden produceren die 100 keer groter zijn dan die van...",
+    "image_alt": "Beeld van de Carina-nevel vastgelegd door de Nancy Grace Roman Space Telescope",
+    "meta_description": "NASA's Nancy Grace Roman-telescoop maakt eerste scherpe, brede beelden en jaagt op donkere materie en exoplaneten.",
+    "meta_keywords": "Nancy Grace Roman Space Telescope, NASA, donkere materie, donkere energie, Hubble, James Webb, exoplaneten, Carina-nevel, Melkweg",
+    "link": "https://www.goodnewsnetwork.org/nasas-newest-space-telescope-debuts-its-incredible-wide-angle-views-of-the-universe/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/carina-nebula.jpg",
+    "date": "2026-12-13T00:19:15.386Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "nancy-grace-roman-telescoop-toont-eerste-beelden-in-jacht-op-donkere-materie"
+  },
+  {
+    "id": "1797121125734ilceeuke4",
+    "title": "Blinde achtjarige Balthazar zet eerste hardloopwereldrecords neer",
+    "summary": "De achtjarige Balthazar Winter uit Kent, Engeland, die geregistreerd blind is en nog maar 2% van zijn gezichtsveld heeft, heeft als eerste officiële hardloopwereldrecords voor blinde en slechtziende kinderen van zijn leeftijd neergezet. Op 5 en 6 december liep hij de 400m, 800m, 1,5km en 2km, waarbij hij de 2km in 10 minuten en 7 seconden aflegde. De tijden werden...",
+    "image_alt": "Blinde achtjarige jongen rent met gidsrunner tijdens een hardloopwedstrijd",
+    "meta_description": "Blinde achtjarige Balthazar Winter zet eerste wereldrecords hardlopen neer voor slechtziende kinderen van zijn leeftijd.",
+    "meta_keywords": "Balthazar Winter, blind hardlopen, wereldrecord, visuele beperking, Kent, Paralympics, kinderen met beperking",
+    "link": "https://www.goodnewsnetwork.org/blind-boy-creates-first-track-records-for-8-yo-age-group/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/blind-boy-running-track-by-Kedra-Winter-and-SWNS-cropped.jpeg",
+    "date": "2026-12-13T00:18:48.854Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "blinde-achtjarige-balthazar-zet-eerste-hardloopwereldrecords-neer"
+  },
+  {
+    "id": "1797121096142jb4coob7t",
+    "title": "Vispopulaties in Engelse rivieren groeien al kwart eeuw",
+    "summary": "Nieuw onderzoek van Queen Mary University of London toont aan dat de populaties zoetwatervis in Engelse rivieren de afgelopen twee decennia zijn toegenomen. Ook het aantal vissoorten is sinds 2000 gestegen. De studie, een van de meest uitgebreide biodiversiteitsonderzoeken ooit in Engeland, analyseerde meer dan 25.000 visonderzoeken op 2.590 locaties, verzameld door de Environment Agency tussen 2000 en 2023. Haring,...",
+    "image_alt": "Vissen zwemmen in een helder stromende Engelse rivier",
+    "meta_description": "Onderzoek toont toename van zoetwatervispopulaties en soortenrijkdom in Engelse rivieren sinds 2000.",
+    "meta_keywords": "zoetwatervis, Engelse rivieren, biodiversiteit, waterkwaliteit, Queen Mary University, vispopulaties, Environment Agency",
+    "link": "https://www.goodnewsnetwork.org/freshwater-fish-populations-increased-over-last-1-4-century-in-england/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/herring-fish-in-river-by-Renato-Leal-For-Unsplash-XoCYztmBVS8-unsplash.jpeg",
+    "date": "2026-12-13T00:18:19.031Z",
+    "category": "Environment",
+    "score": 9,
+    "slug": "vispopulaties-in-engelse-rivieren-groeien-al-kwart-eeuw"
+  },
+  {
     "id": "1797077985086x0hwz34tr",
     "title": "No Kid Hungry wil tien miljoen extra kinderen voeden",
     "summary": "In Smithville, Texas, traint de 15-jarige Javon Webster vier dagen per week vroeg in de ochtend aan zijn droom om NFL-speler te worden. Een zomermaaltijdenprogramma, mogelijk gemaakt door een subsidie van No Kid Hungry (onderdeel van de non-profit Share Our Strength), helpt hem aan de voeding die hij nodig heeft. Het programma inspireerde Amplify Impact, een nieuw initiatief van No...",
@@ -2506,65 +2597,5 @@
     "category": "Environment",
     "score": 9,
     "slug": "eeuwenoude-eik-in-saint-maur-des-fosses-wint-rechtszaak-van-bouwproject"
-  },
-  {
-    "id": "1796170776540jgvhfsz5l",
-    "title": "Zonne- en windenergie zullen vaak overschotten opleveren, blijkt uit studie",
-    "summary": "Een nieuwe studie laat zien dat zodra zon en wind het grootste deel van de Amerikaanse elektriciteit leveren, er regelmatig meer groene stroom beschikbaar zal zijn dan nodig is. Onderzoekers van onder meer Georgia Tech voerden veertig jaar aan weergegevens in een model in om te bepalen wanneer en waar dit overschot optreedt. De piekmomenten vallen vooral in de lente...",
-    "image_alt": "Zonnepanelen en windturbines onder een heldere hemel",
-    "meta_description": "Studie: zon en wind leveren straks vaak meer stroom dan nodig. Onderzoekers zoeken manieren om dit overschot te benutten.",
-    "meta_keywords": "hernieuwbare energie, zonne-energie, windenergie, energieoverschot, curtailment, elektriciteitsnet",
-    "link": "https://www.anthropocenemagazine.org/2026/12/renewables-will-soon-make-more-power-than-we-need-here-are-at-least-4-ways-to-use-it/?utm_source=rss&utm_medium=rss&utm_campaign=as-renewable-electricity-grows-so-does-a-surprising-challenge-too-much-power",
-    "source": "AnthropoceneMagazine.org",
-    "image": "https://www.anthropocenemagazine.org/wp-content/uploads/2026/12/unnamed-3.gif",
-    "date": "2026-12-02T00:19:38.903Z",
-    "category": "Environment",
-    "score": 8,
-    "slug": "zonne-en-windenergie-zullen-vaak-overschotten-opleveren-blijkt-uit-studie"
-  },
-  {
-    "id": "17961707516680gj2hjtrk",
-    "title": "Cracker Barrel-gastvrouw Donna Gingrich krijgt 387.000 dollar van onbekende",
-    "summary": "Reina Mendez zag hoe de 79-jarige Cracker Barrel-gastvrouw Donna Gingrich met een stok liep en moeite had om rechtop te staan. Gingrich werkt sinds de opening in 2015 bij het restaurant in Mount Airy, North Carolina, als alleenstaande moeder van een geadopteerde zoon met een beperking. Ze kampt al twee jaar met beknelde zenuwen in haar nek en financiële problemen....",
-    "image_alt": "Donna Gingrich, gastvrouw bij Cracker Barrel, ontvangt bloemen en ballonnen",
-    "meta_description": "Onbekende vrouw start GoFundMe voor 79-jarige Cracker Barrel-gastvrouw Donna Gingrich: meer dan 387.000 dollar opgehaald.",
-    "meta_keywords": "Cracker Barrel, Donna Gingrich, GoFundMe, Reina Mendez, goede doelen, vrijgevigheid, Mount Airy North Carolina",
-    "link": "https://www.upworthy.com/a-79-year-old-cracker-barrel-hostess-couldnt-stand-up-straight-a-stranger-raised-387000-for-her/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/miss-donna-cracker-barrel-hostess-gofundme.jpg?w=1200&quality=82",
-    "date": "2026-12-02T00:19:13.301Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "cracker-barrel-gastvrouw-donna-gingrich-krijgt-387-000-dollar-van-onbekende"
-  },
-  {
-    "id": "1796170728009jn23bksup",
-    "title": "Echtpaar Peterson verruilt pensioen voor wereldreis",
-    "summary": "Shelly en Shayne Peterson stopten op hun 53e en 56e met werken en kochten enkele reistickets naar Bali. Het Gen X-echtpaar uit Arizona verkocht hun huis, auto's, meubels en hun fysiotherapiepraktijk om fulltime te gaan reizen. Shelly's beslissing werd beïnvloed door het overlijden van haar moeder aan kanker, kort voor haar pensioen, en een eigen gezondheidsschrik op haar 51e. Inmiddels...",
-    "image_alt": "Shelly en Shayne Peterson tijdens hun wereldreis als gepensioneerd stel",
-    "meta_description": "Gen X-stel Shelly en Shayne Peterson stopte vroeg met werken en reist nu de wereld rond met 3.000 dollar per maand.",
-    "meta_keywords": "vervroegd pensioen, wereldreis, Gen X, slow travel, Shelly Peterson, Shayne Peterson, reizen met pensioen",
-    "link": "https://www.upworthy.com/a-gen-x-couple-retired-at-53-and-56-their-next-big-purchase-was-a-pair-of-one-way-tickets/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/11/jet-set-petersons-travel.jpg?w=1024",
-    "date": "2026-12-02T00:18:49.776Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "echtpaar-peterson-verruilt-pensioen-voor-wereldreis"
-  },
-  {
-    "id": "1796170703153y2ml8hpod",
-    "title": "Donald (80) leert gitaarspelen en zingt nu voor zijn familie",
-    "summary": "Een 80-jarige man genaamd Donald begon vijf jaar geleden onverwacht met gitaarlessen, nadat zijn familie een gitaar had gewonnen bij een tombola op een muziekoptreden. Zijn dochter Emma dacht eerst dat het een grapje was, maar haar vader nam elke week les en oefende dagelijks, ook al kon hij geen bladmuziek lezen en had hij moeite met de snaren. Emma...",
-    "image_alt": "Een 80-jarige man speelt gitaar in een checked overhemd, weerspiegeld in een raam",
-    "meta_description": "80-jarige Donald leerde vijf jaar geleden gitaarspelen en zingt nu voor zijn familie. Een verhaal over doorzettingsvermogen.",
-    "meta_keywords": "gitaar leren, 80 jaar oud, Johnny Cash, familie, muziek, nooit te laat",
-    "link": "https://www.upworthy.com/an-80-year-old-man-picked-up-the-guitar-out-of-the-blue-5-years-later-hes-singing-to-his-family-ex1/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/08/guitar-80.jpg",
-    "date": "2026-12-02T00:18:26.373Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "donald-80-leert-gitaarspelen-en-zingt-nu-voor-zijn-familie"
   }
 ]
