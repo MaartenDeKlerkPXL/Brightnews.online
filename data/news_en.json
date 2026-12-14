@@ -1,5 +1,88 @@
 [
   {
+    "id": "dg-20261213-dag",
+    "type": "digest",
+    "digest_date": "2026-12-13",
+    "title": "Nature and perseverance take center stage",
+    "summary": "This day is about people and animals pushing boundaries, and about nature often playing the leading role in the process. From a photography contest embracing nature conservation to an eight-year-old making history on the athletics track: today's news shows that progress sometimes grows quietly and sometimes makes a forceful impact. The Illume Photography Contest, once founded by former Red Bull athlete Ulrich Grill, is charting a new course. After seven editions with Red Bull as partner, Leica is now the main sponsor, and the contest is shifting toward earn-your-stoke activities and protection of natural places worldwide [1]. Partnerships with organizations...",
+    "image_alt": "Nature and perseverance take center stage",
+    "meta_description": "Photography contest embraces nature conservation, fish populations grow, a blind eight-year-old breaks records and more positive news from today.",
+    "meta_keywords": "Environment, Lifestyle",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-14T12:20:09.834Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1797164386782t5se401xy",
+        "title": "Illume photography contest swaps Red Bull for Leica and nature conservation"
+      },
+      {
+        "id": "1797121125734ilceeuke4",
+        "title": "Blind eight-year-old Balthazar sets first running world records"
+      },
+      {
+        "id": "1797121096142jb4coob7t",
+        "title": "Fish populations in English rivers growing for a quarter century"
+      },
+      {
+        "id": "1797164357980k4ivytg0j",
+        "title": "Lumberjack Al Faussett survives Sunset Falls in hollowed log"
+      },
+      {
+        "id": "1797164330649auptws8dm",
+        "title": "Cyclist discovers desire for desert crossing during Orogenesis trail"
+      }
+    ],
+    "slug": "nature-and-perseverance-take-center-stage"
+  },
+  {
+    "id": "1797250747336ct7n4cfh2",
+    "title": "AI chatbots for teachers boost student test scores",
+    "summary": "A new national study from the National Bureau of Economic Research shows that school districts purchasing AI tools for teachers achieved better test results. Economists from the University of Chicago, University of Texas at Austin and University of Rochester examined districts in 36 states that bought AI tools enabling teachers to create lessons, quizzes and worksheets. Two years after implementation,...",
+    "image_alt": "A teacher uses an AI chatbot on a laptop in a classroom",
+    "meta_description": "Study: districts with AI chatbots for teachers see test scores rise, especially in math for secondary students.",
+    "meta_keywords": "AI in education, teacher chatbots, test scores, differentiation, MagicSchool, Brisk Teaching, SchoolAI",
+    "link": "https://ww2.kqed.org/mindshift/2026/12/14/ai-for-differentiation-districts-that-purchased-chatbots-for-teachers-show-increase-in-test-scores-according-to-study/",
+    "source": "Ww2.kqed.org/mindshift",
+    "image": "https://cdn.kqed.org/wp-content/uploads/sites/23/2026/12/proof-ai-teach-tool-scaled-1-01ac070a-2000x1324.jpg",
+    "date": "2026-12-14T12:19:08.547Z",
+    "category": "Tech",
+    "score": 10,
+    "slug": "ai-chatbots-for-teachers-boost-student-test-scores"
+  },
+  {
+    "id": "1797250722923hxxmt4a1o",
+    "title": "Fire tower and bunker reborn as homes",
+    "summary": "A new book, Factory Convent Schoolhouse Home by Lynda Gardener and photographer Lean Timms, showcases how distinctive buildings have been converted into residences. In Ohio, Beth and Jerry Herschberger transformed 26 bulletproof shipping containers with an underground bunker into a seven-bedroom, eight-bathroom home, complete with a swimming pool and fireplace. In southern Sweden, Petra and Anders Jönsson converted a dilapidated...",
+    "image_alt": "A former red fire tower from the 1930s in Sweden, converted into a residential home",
+    "meta_description": "How a bunker made from shipping containers and an old fire tower were transformed into unique homes.",
+    "meta_keywords": "renovation, building reuse, fire station, bunker living, sustainable living, Factory Convent Schoolhouse Home",
+    "link": "https://www.bbc.com/culture/article/20261211-remarkable-homes-converted-from-unusual-buildings?ocid=global_culture_rss",
+    "source": "BBC.com/culture",
+    "image": "https://ychef.files.bbci.co.uk/800x450/p0psr9gf.jpg",
+    "date": "2026-12-14T12:18:44.797Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "fire-tower-and-bunker-reborn-as-homes"
+  },
+  {
+    "id": "17972506949792dcr5q27x",
+    "title": "Australia introduces digital duty of care for tech companies",
+    "summary": "Australia's parliament passed the Digital Duty of Care on 25 November, legislation requiring tech companies to actively prevent harmful content and features. Companies that fail to comply risk fines of up to five percent of their global revenue or 109 million Australian dollars (approximately 72 million dollars), whichever is higher. The law takes effect in one year and replaces existing...",
+    "image_alt": "Symbol of online safety and legislation in Australia",
+    "meta_description": "Australia introduces strict digital duty of care holding tech companies accountable for online safety, with substantial penalties for violations.",
+    "meta_keywords": "Australia, online safety, digital duty of care, tech regulation, eSafety Commissioner, social media regulation",
+    "link": "https://www.optimistdaily.com/2026/12/australia-passes-a-sweeping-online-safety-law/",
+    "source": "OptimistDaily.com",
+    "image": "https://www.optimistdaily.com/wp-content/uploads/brunette-teen-looking-smart-phone-Depositphotos_784233762_S.jpg",
+    "date": "2026-12-14T12:18:18.258Z",
+    "category": "Tech",
+    "score": 10,
+    "slug": "australia-introduces-digital-duty-of-care-for-tech-companies"
+  },
+  {
     "id": "1797207622838o8jnq84e3",
     "title": "Five-year-old boy stands out with sharp eye for detail in pilot handbook",
     "summary": "William Hines from Arvada, Colorado, is five years old and dreams of a career as a pilot. His fascination with aircraft began in infancy. After a commercial pilot named Josh gave him a Southwest training handbook, William discovered within minutes that two terrain monitors in the document did not match. Southwest later confirmed that there was no actual error in...",
@@ -2502,65 +2585,5 @@
     "category": "Lifestyle",
     "score": 8,
     "slug": "gen-x-ages-differently-says-59-year-old-rick-osborn"
-  },
-  {
-    "id": "1796257096107ddy117vcj",
-    "title": "Warren Buffett donated nearly his entire fortune to charity",
-    "summary": "Warren Buffett, known as the 'Oracle of Omaha', passed away on December 1, 2026, at the age of 96. His net worth at the time was approximately 160 billion dollars. Buffett began his entrepreneurial career at a young age, purchasing his first shares at eleven and later building Berkshire Hathaway into a financial giant with around 400,000 employees. He was...",
-    "image_alt": "Warren Buffett, renowned investor and philanthropist",
-    "meta_description": "Warren Buffett (96) passed away and left nearly his entire fortune of 160 billion dollars to charity through five foundations.",
-    "meta_keywords": "Warren Buffett, Berkshire Hathaway, philanthropy, The Giving Pledge, Oracle of Omaha, charity",
-    "link": "https://nicenews.com/humanity/warren-buffett-philanthropy-inner-scorecard/",
-    "source": "NiceNews.com",
-    "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/file-20210809-27-g22k0d.jpg",
-    "date": "2026-12-03T00:18:18.648Z",
-    "category": "Finance",
-    "score": 9,
-    "slug": "warren-buffett-donated-nearly-his-entire-fortune-to-charity"
-  },
-  {
-    "id": "179621395309072az1831z",
-    "title": "Songs in the Key of Life celebrates fifty years of hope and soul",
-    "summary": "In September 1976, Stevie Wonder released the double album Songs in the Key of Life, amid American Bicentennial celebrations and national malaise following Watergate, the Vietnam War, and social injustice. Tracks such as Love's in Need of Love Today, Village Ghetto Land, and Pastime Paradise combined musical beauty with social critique. More than 130 artists contributed, including Herbie Hancock and...",
-    "image_alt": "Stevie Wonder performing, a symbol of the album Songs in the Key of Life",
-    "meta_description": "Fifty years after its release, Stevie Wonder's Songs in the Key of Life continues to bring hope and positivity to the world.",
-    "meta_keywords": "Stevie Wonder, Songs in the Key of Life, soul music, anniversary, Motown, positive news",
-    "link": "https://www.bbc.com/culture/article/20261201-the-1976-album-that-hit-back-against-us-despair?ocid=global_culture_rss",
-    "source": "BBC.com/culture",
-    "image": "https://ychef.files.bbci.co.uk/800x450/p0pqxx9v.jpg",
-    "date": "2026-12-02T12:19:14.642Z",
-    "category": "Lifestyle",
-    "score": 8,
-    "slug": "songs-in-the-key-of-life-celebrates-fifty-years-of-hope-and-soul"
-  },
-  {
-    "id": "17962139275909wvx3dcfv",
-    "title": "Gaia telescope discovers 26 hidden black holes",
-    "summary": "The Gaia space telescope has discovered 26 hidden 'dormant' black holes by carefully tracking the movements of stars. These black holes emit no X-rays or gravitational waves, making them invisible. Gaia mapped the positions and brightness of 2 billion stars in the Milky Way. When a star appears to orbit an invisible companion, it points to a hidden black hole....",
-    "image_alt": "Illustration of the Gaia space telescope mapping stars in the Milky Way",
-    "meta_description": "Gaia telescope spots 26 hidden black holes by tracking star movements, including a record of 37 solar masses.",
-    "meta_keywords": "Gaia telescope, black holes, Milky Way, astronomy, Astronomy & Astrophysics, dormant black holes",
-    "link": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
-    "source": "Sciencenews.org",
-    "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120126_MB_GAIA_main.jpg?w=800",
-    "date": "2026-12-02T12:18:48.695Z",
-    "category": "Science",
-    "score": 8,
-    "slug": "gaia-telescope-discovers-26-hidden-black-holes"
-  },
-  {
-    "id": "1796213901683i14k1yyw6",
-    "title": "Autistic Channing writes his first letter to his family",
-    "summary": "Ten-year-old Channing is autistic and non-speaking. Two years ago, he began Spelling To Communicate, a program that teaches people with motor challenges to point to letters and communicate that way. Four weeks ago, he became „open,\" meaning he can spell out his own thoughts. For Thanksgiving, Channing wrote a moving letter to his family, telling them he has always felt...",
-    "image_alt": "A mother reads a moving letter to her autistic son during Thanksgiving",
-    "meta_description": "Non-speaking autistic boy Channing learns to spell and writes moving letter to family for Thanksgiving.",
-    "meta_keywords": "autism, non-verbal, Spelling To Communicate, communication, Thanksgiving, family",
-    "link": "https://www.upworthy.com/a-non-speaking-autistic-boy-learned-to-spell-his-first-letter-to-his-family-brought-them-to-tears/",
-    "source": "Upworthy.com",
-    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png",
-    "date": "2026-12-02T12:18:23.938Z",
-    "category": "Lifestyle",
-    "score": 10,
-    "slug": "autistic-channing-writes-his-first-letter-to-his-family"
   }
 ]

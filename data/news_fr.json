@@ -1,5 +1,88 @@
 [
   {
+    "id": "dg-20261213-dag",
+    "type": "digest",
+    "digest_date": "2026-12-13",
+    "title": "La nature et la persévérance au cœur de l'actualité",
+    "summary": "Cette journée tourne autour de personnes et d'animaux qui repoussent les limites, et de la nature qui joue souvent le rôle principal. D'un concours photo qui embrasse la conservation de la nature à une fillette de huit ans qui écrit l'histoire sur la piste d'athlétisme : l'actualité de cette journée montre que le progrès se fait parfois en silence et parfois avec toute sa force. Le Illume Photography Contest, autrefois fondé par l'ancien athlète Red Bull Ulrich Grill, change de cap. Après sept éditions avec Red Bull comme partenaire, Leica est désormais le sponsor principal, et le concours mise désormais...",
+    "image_alt": "La nature et la persévérance au cœur de l'actualité",
+    "meta_description": "Un concours photo se tourne vers la conservation, les populations de poissons augmentent, une fillette aveugle établit des records et autres bonnes nouvell",
+    "meta_keywords": "Environment, Lifestyle",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-14T12:20:09.834Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1797164386782t5se401xy",
+        "title": "Le concours photo Illume abandonne Red Bull pour Leica et la conservation"
+      },
+      {
+        "id": "1797121125734ilceeuke4",
+        "title": "Balthazar, huit ans et non-voyant, établit ses premiers records du monde en course à pied"
+      },
+      {
+        "id": "1797121096142jb4coob7t",
+        "title": "Les populations de poissons dans les rivières anglaises augmentent depuis un quart de siècle"
+      },
+      {
+        "id": "1797164357980k4ivytg0j",
+        "title": "Le bûcheron Al Faussett survit en premier aux chutes de Sunset Falls dans un tronc évidé"
+      },
+      {
+        "id": "1797164330649auptws8dm",
+        "title": "Cycliste découvre l'appel du désert lors de la traversée Orogenesis"
+      }
+    ],
+    "slug": "la-nature-et-la-perseverance-au-c-ur-de-l-actualite"
+  },
+  {
+    "id": "1797250747336ct7n4cfh2",
+    "title": "Les chatbots IA pour les enseignants améliorent les résultats aux tests des élèves",
+    "summary": "Une nouvelle étude nationale du National Bureau of Economic Research montre que les districts scolaires qui se procurent des outils IA pour les enseignants ont obtenu de meilleurs résultats aux tests. Des économistes de l'University of Chicago, l'University of Texas at Austin et l'University of Rochester ont examiné des districts dans 36 États qui ont acheté des outils IA permettant...",
+    "image_alt": "Un enseignant utilise un chatbot IA sur un ordinateur portable dans une salle de classe",
+    "meta_description": "Étude : les districts avec des chatbots IA pour les enseignants voient les résultats aux tests augmenter, notamment en mathématiques au secondaire.",
+    "meta_keywords": "IA dans l'éducation, chatbots enseignants, résultats aux tests, différenciation, MagicSchool, Brisk Teaching, SchoolAI",
+    "link": "https://ww2.kqed.org/mindshift/2026/12/14/ai-for-differentiation-districts-that-purchased-chatbots-for-teachers-show-increase-in-test-scores-according-to-study/",
+    "source": "Ww2.kqed.org/mindshift",
+    "image": "https://cdn.kqed.org/wp-content/uploads/sites/23/2026/12/proof-ai-teach-tool-scaled-1-01ac070a-2000x1324.jpg",
+    "date": "2026-12-14T12:19:08.547Z",
+    "category": "Tech",
+    "score": 10,
+    "slug": "les-chatbots-ia-pour-les-enseignants-ameliorent-les-resultats-aux-tests-des-elev"
+  },
+  {
+    "id": "1797250722923hxxmt4a1o",
+    "title": "Tour de pompiers et bunker renaissent en maison d'habitation",
+    "summary": "Un nouveau livre, Factory Convent Schoolhouse Home de Lynda Gardener et du photographe Lean Timms, montre comment des bâtiments exceptionnels ont été transformés en habitations. En Ohio, Beth et Jerry Herschberger ont aménagé 26 conteneurs de navire blindés avec un bunker souterrain en une maison de sept chambres et huit salles de bains, dotée d'une piscine et d'une cheminée. Dans...",
+    "image_alt": "Une ancienne tour de pompiers rouge des années trente en Suède, transformée en maison d'habitation",
+    "meta_description": "Comment un bunker de conteneurs de navire et une ancienne tour de pompiers ont été convertis en habitations uniques.",
+    "meta_keywords": "rénovation, réutilisation de bâtiments, caserne de pompiers, vivre en bunker, habitat durable, Factory Convent Schoolhouse Home",
+    "link": "https://www.bbc.com/culture/article/20261211-remarkable-homes-converted-from-unusual-buildings?ocid=global_culture_rss",
+    "source": "BBC.com/culture",
+    "image": "https://ychef.files.bbci.co.uk/800x450/p0psr9gf.jpg",
+    "date": "2026-12-14T12:18:44.797Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "tour-de-pompiers-et-bunker-renaissent-en-maison-d-habitation"
+  },
+  {
+    "id": "17972506949792dcr5q27x",
+    "title": "L'Australie impose un devoir de diligence numérique aux entreprises technologiques",
+    "summary": "Le parlement australien a adopté le 25 novembre la Digital Duty of Care, une loi qui oblige les entreprises technologiques à prévenir activement les contenus et fonctionnalités nuisibles. Les entreprises qui ne s'y conforment pas risquent des amendes pouvant atteindre cinq pour cent de leur chiffre d'affaires mondial ou 109 millions de dollars australiens (environ 72 millions de dollars), selon...",
+    "image_alt": "Symbole de la sécurité en ligne et de la législation en Australie",
+    "meta_description": "L'Australie impose un devoir de diligence numérique strict qui rend les entreprises technologiques responsables de la sécurité en ligne, avec des amendes élevées en cas de violation.",
+    "meta_keywords": "Australie, sécurité en ligne, devoir de diligence numérique, législation technologique, eSafety Commissioner, régulation des réseaux sociaux",
+    "link": "https://www.optimistdaily.com/2026/12/australia-passes-a-sweeping-online-safety-law/",
+    "source": "OptimistDaily.com",
+    "image": "https://www.optimistdaily.com/wp-content/uploads/brunette-teen-looking-smart-phone-Depositphotos_784233762_S.jpg",
+    "date": "2026-12-14T12:18:18.258Z",
+    "category": "Tech",
+    "score": 10,
+    "slug": "l-australie-impose-un-devoir-de-diligence-numerique-aux-entreprises-technologiqu"
+  },
+  {
     "id": "1797207622838o8jnq84e3",
     "title": "Un garçon de cinq ans remarqué pour son œil aiguisé dans un manuel de pilote",
     "summary": "William Hines d'Arvada, au Colorado, a cinq ans et rêve d'une carrière de pilote. Sa fascination pour les avions a commencé dès la petite enfance. Après qu'un pilote commercial nommé Josh lui eut remis un manuel de formation Southwest, William a découvert en quelques minutes que deux moniteurs de terrain dans le document ne correspondaient pas. Southwest a confirmé plus...",
@@ -2502,65 +2585,5 @@
     "category": "Lifestyle",
     "score": 8,
     "slug": "la-generation-x-vieillit-differemment-selon-rick-osborn-59-ans"
-  },
-  {
-    "id": "1796257096107ddy117vcj",
-    "title": "Warren Buffett a donné presque toute sa fortune à des œuvres de charité",
-    "summary": "Warren Buffett, connu sous le surnom d'« Oracle d'Omaha », est décédé le 1er décembre 2026 à l'âge de 96 ans. Sa fortune nette s'élevait alors à environ 160 milliards de dollars. Buffett a commencé à entreprendre dès son plus jeune âge, achetant ses premières actions à onze ans, avant de transformer Berkshire Hathaway en un géant financier employant quelque...",
-    "image_alt": "Warren Buffett, investisseur et philanthrope réputé",
-    "meta_description": "Warren Buffett (96 ans) est décédé et a légué presque toute sa fortune de 160 milliards de dollars à des œuvres de charité via cinq fondations.",
-    "meta_keywords": "Warren Buffett, Berkshire Hathaway, philanthropie, The Giving Pledge, Oracle d'Omaha, œuvres de charité",
-    "link": "https://nicenews.com/humanity/warren-buffett-philanthropy-inner-scorecard/",
-    "source": "NiceNews.com",
-    "image": "https://media.nicenews.com/s3:inbox-media-offload.nicenews.com/wp-content/uploads/2026/12/file-20210809-27-g22k0d.jpg",
-    "date": "2026-12-03T00:18:18.648Z",
-    "category": "Finance",
-    "score": 9,
-    "slug": "warren-buffett-a-donne-presque-toute-sa-fortune-a-des-uvres-de-charite"
-  },
-  {
-    "id": "179621395309072az1831z",
-    "title": "Songs in the Key of Life célèbre cinquante ans d'espoir et de soul",
-    "summary": "En septembre 1976, Stevie Wonder a sorti l'album double Songs in the Key of Life, en plein cœur des célébrations du Bicentenaire américain et du malaise national qui a suivi le Watergate, la guerre du Viêtnam et les injustices sociales. Des morceaux comme Love's in Need of Love Today, Village Ghetto Land et Pastime Paradise combinaient la beauté musicale à...",
-    "image_alt": "Stevie Wonder lors d'une performance, symbole de l'album Songs in the Key of Life",
-    "meta_description": "Cinquante ans après sa sortie, Songs in the Key of Life de Stevie Wonder continue d'apporter espoir et positivité au monde.",
-    "meta_keywords": "Stevie Wonder, Songs in the Key of Life, soul, jubilé, Motown, actualités positives",
-    "link": "https://www.bbc.com/culture/article/20261201-the-1976-album-that-hit-back-against-us-despair?ocid=global_culture_rss",
-    "source": "BBC.com/culture",
-    "image": "https://ychef.files.bbci.co.uk/800x450/p0pqxx9v.jpg",
-    "date": "2026-12-02T12:19:14.642Z",
-    "category": "Lifestyle",
-    "score": 8,
-    "slug": "songs-in-the-key-of-life-celebre-cinquante-ans-d-espoir-et-de-soul"
-  },
-  {
-    "id": "17962139275909wvx3dcfv",
-    "title": "Le télescope Gaia découvre 26 trous noirs cachés",
-    "summary": "Le télescope spatial Gaia a découvert 26 trous noirs « dormants » cachés en suivant précisément les mouvements des étoiles. Ces trous noirs n'émettent ni rayonnement X ni ondes gravitationnelles, ce qui les rendait invisibles. Gaia a cartographié les positions et la luminosité de 2 milliards d'étoiles de la Voie lactée. Lorsqu'une étoile semble tourner autour d'un compagnon invisible, cela...",
-    "image_alt": "Illustration du télescope spatial Gaia cartographiant les étoiles de la Voie lactée",
-    "meta_description": "Le télescope Gaia détecte 26 trous noirs cachés en suivant les mouvements stellaires, dont un record de 37 masses solaires.",
-    "meta_keywords": "Télescope Gaia, trous noirs, Voie lactée, astronomie, Astronomy & Astrophysics, trous noirs dormants",
-    "link": "https://www.sciencenews.org/article/gaia-spotted-26-hidden-black-holes-star",
-    "source": "Sciencenews.org",
-    "image": "https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120126_MB_GAIA_main.jpg?w=800",
-    "date": "2026-12-02T12:18:48.695Z",
-    "category": "Science",
-    "score": 8,
-    "slug": "le-telescope-gaia-decouvre-26-trous-noirs-caches"
-  },
-  {
-    "id": "1796213901683i14k1yyw6",
-    "title": "Channing, autiste, écrit sa première lettre à sa famille",
-    "summary": "Channing a 10 ans, il est autiste et ne parle pas. Il y a deux ans, il a commencé le Spelling To Communicate, un programme qui enseigne aux personnes confrontées à des défis moteurs à désigner des lettres pour communiquer. Il y a quatre semaines, il est devenu « ouvert », ce qui signifie qu'il peut épeler ses propres pensées....",
-    "image_alt": "Une mère lit une lettre émouvante à son fils autiste pendant Thanksgiving",
-    "meta_description": "Le jeune garçon autiste non-verbal Channing apprend à épeler et écrit une lettre émouvante à sa famille pour Thanksgiving.",
-    "meta_keywords": "autisme, non-verbal, Spelling To Communicate, communication, Thanksgiving, famille",
-    "link": "https://www.upworthy.com/a-non-speaking-autistic-boy-learned-to-spell-his-first-letter-to-his-family-brought-them-to-tears/",
-    "source": "Upworthy.com",
-    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png",
-    "date": "2026-12-02T12:18:23.938Z",
-    "category": "Lifestyle",
-    "score": 10,
-    "slug": "channing-autiste-ecrit-sa-premiere-lettre-a-sa-famille"
   }
 ]

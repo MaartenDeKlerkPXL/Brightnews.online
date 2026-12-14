@@ -1,17 +1,33 @@
 {
- "gegenereerd": "2026-12-14T00:21:26.850Z",
+ "gegenereerd": "2026-12-14T12:20:15.670Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
     {
-     "id": "1797077985086x0hwz34tr",
-     "titel": "No Kid Hungry wil tien miljoen extra kinderen voeden",
-     "teaser": "In Smithville, Texas, traint de 15-jarige Javon Webster vier dagen per week vroeg in de ochtend aan zijn droom om NFL-speler te worden. Een zomermaaltijdenprogramma, mogelijk gemaakt door een subsidie van No Kid Hungry (onderdeel van de non-profit Share Our Strength), helpt hem aan de voeding die hij nodig heeft. Het programma inspireerde Amplify Impact, een nieuw initiatief van No...",
+     "id": "1797250747336ct7n4cfh2",
+     "titel": "AI-chatbots voor leraren verhogen testscores van leerlingen",
+     "teaser": "Een nieuwe landelijke studie van het National Bureau of Economic Research laat zien dat schooldistricten die AI-tools voor leraren aanschaften, betere testresultaten behaalden. Economen van de University of Chicago, University of Texas at Austin en University of Rochester onderzochten districten in 36 staten die AI-tools kochten waarmee leraren lessen, quizzen en werkbladen kunnen maken. Twee jaar na invoering stegen de...",
      "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/no-kid-hungry-wil-tien-miljoen-extra-kinderen-voeden-1797077985086x0hwz34tr.html"
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/nl/ai-chatbots-voor-leraren-verhogen-testscores-van-leerlingen-1797250747336ct7n4cfh2.html"
+    },
+    {
+     "id": "17972506949792dcr5q27x",
+     "titel": "Australië voert digitale zorgplicht in voor techbedrijven",
+     "teaser": "Het Australische parlement heeft op 25 november de Digital Duty of Care aangenomen, een wet die techbedrijven verplicht schadelijke content en functies actief te weren. Bedrijven die dit niet doen, riskeren boetes tot vijf procent van hun wereldwijde omzet of 109 miljoen Australische dollar (ongeveer 72 miljoen dollar), afhankelijk van wat hoger is. De wet treedt over een jaar in...",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/nl/australie-voert-digitale-zorgplicht-in-voor-techbedrijven-17972506949792dcr5q27x.html"
+    },
+    {
+     "id": "1797250722923hxxmt4a1o",
+     "titel": "Brandweertoren en bunker herboren als woonhuis",
+     "teaser": "Een nieuw boek, Factory Convent Schoolhouse Home van Lynda Gardener en fotograaf Lean Timms, toont hoe bijzondere gebouwen zijn omgebouwd tot woningen. In Ohio verbouwden Beth en Jerry Herschberger 26 kogelvrije scheepscontainers met een ondergrondse bunker tot een huis met zeven slaapkamers en acht badkamers, compleet met zwembad en vuurplaats. In Zuid-Zweden transformeerden Petra en Anders Jönsson een vervallen brandweertoren...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/brandweertoren-en-bunker-herboren-als-woonhuis-1797250722923hxxmt4a1o.html"
     },
     {
      "id": "1797207622838o8jnq84e3",
@@ -28,50 +44,50 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/vrouw-schrijft-eigen-grappige-overlijdensbericht-voor-overlijden-aan-als-1797207597602aw8xk3u6a.html"
-    },
-    {
-     "id": "1797207547217rhxi02xei",
-     "titel": "Californië opent grootste wildbrug ter wereld voor poema's",
-     "teaser": "Californië heeft de Wallis Annenberg Wildlife Crossing geopend, de grootste wildbrug ter wereld, over tien rijstroken van Highway 101 in Los Angeles County. De brug verbindt de Santa Monica Mountains met wildernisgebied ten noorden van de snelweg en moet de California Mountain Lion-populatie en tientallen andere bedreigde soorten helpen. Sinds 2002 kwamen 34 poema's om door verkeer in het onderzoeksgebied...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/californie-opent-grootste-wildbrug-ter-wereld-voor-poema-s-1797207547217rhxi02xei.html"
-    },
-    {
-     "id": "1797207516279in1nf6g8w",
-     "titel": "Vrouw plant voortuin vol bloemen en bouwt zo een hechte buurtgemeenschap op",
-     "teaser": "In 2023 plantte een vrouw in Grand Rapids, Michigan, een cottagetuin in haar voortuin omdat ze meer bloemen in haar leven wilde. Al snel bleek de tuin meer te doen: buren die eerst alleen zwaaiden, bleven nu staan praten, kinderen vroegen of ze bloemen mochten plukken en hondenuitlaters kwamen speciaal kijken wat er bloeide. Dit inspireerde haar tot de oprichting...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/vrouw-plant-voortuin-vol-bloemen-en-bouwt-zo-een-hechte-buurtgemeenschap-op-1797207516279in1nf6g8w.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261213-dag",
+     "titel": "Natuur en doorzettingsvermogen staan centraal",
+     "categorie": null,
+     "dag": "2026-12-13",
+     "url": "https://brightnews.online/articles/nl/natuur-en-doorzettingsvermogen-staan-centraal-dg-20261213-dag.html"
+    },
     {
      "id": "dg-20261212-dag",
      "titel": "Hulp voor mensen en dieren kleurt het nieuws",
      "categorie": null,
      "dag": "2026-12-12",
      "url": "https://brightnews.online/articles/nl/hulp-voor-mensen-en-dieren-kleurt-het-nieuws-dg-20261212-dag.html"
-    },
-    {
-     "id": "dg-20261211-dag",
-     "titel": "Gered bos, nieuwe banen en een thuis voor wie het nodig heeft",
-     "categorie": null,
-     "dag": "2026-12-11",
-     "url": "https://brightnews.online/articles/nl/gered-bos-nieuwe-banen-en-een-thuis-voor-wie-het-nodig-heeft-dg-20261211-dag.html"
     }
    ]
   },
   "en": {
    "top": [
     {
-     "id": "1797077985086x0hwz34tr",
-     "titel": "No Kid Hungry aims to feed ten million more children",
-     "teaser": "In Smithville, Texas, 15-year-old Javon Webster trains four days a week early in the morning to pursue his dream of becoming an NFL player. A summer meal program, made possible by a grant from No Kid Hungry (part of the nonprofit Share Our Strength), helps him get the nutrition he needs. The program inspired Amplify Impact, a new initiative by...",
+     "id": "1797250747336ct7n4cfh2",
+     "titel": "AI chatbots for teachers boost student test scores",
+     "teaser": "A new national study from the National Bureau of Economic Research shows that school districts purchasing AI tools for teachers achieved better test results. Economists from the University of Chicago, University of Texas at Austin and University of Rochester examined districts in 36 states that bought AI tools enabling teachers to create lessons, quizzes and worksheets. Two years after implementation,...",
      "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/no-kid-hungry-aims-to-feed-ten-million-more-children-1797077985086x0hwz34tr.html"
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/en/ai-chatbots-for-teachers-boost-student-test-scores-1797250747336ct7n4cfh2.html"
+    },
+    {
+     "id": "17972506949792dcr5q27x",
+     "titel": "Australia introduces digital duty of care for tech companies",
+     "teaser": "Australia's parliament passed the Digital Duty of Care on 25 November, legislation requiring tech companies to actively prevent harmful content and features. Companies that fail to comply risk fines of up to five percent of their global revenue or 109 million Australian dollars (approximately 72 million dollars), whichever is higher. The law takes effect in one year and replaces existing...",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/en/australia-introduces-digital-duty-of-care-for-tech-companies-17972506949792dcr5q27x.html"
+    },
+    {
+     "id": "1797250722923hxxmt4a1o",
+     "titel": "Fire tower and bunker reborn as homes",
+     "teaser": "A new book, Factory Convent Schoolhouse Home by Lynda Gardener and photographer Lean Timms, showcases how distinctive buildings have been converted into residences. In Ohio, Beth and Jerry Herschberger transformed 26 bulletproof shipping containers with an underground bunker into a seven-bedroom, eight-bathroom home, complete with a swimming pool and fireplace. In southern Sweden, Petra and Anders Jönsson converted a dilapidated...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/fire-tower-and-bunker-reborn-as-homes-1797250722923hxxmt4a1o.html"
     },
     {
      "id": "1797207622838o8jnq84e3",
@@ -88,50 +104,50 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/woman-writes-her-own-humorous-obituary-before-dying-of-als-1797207597602aw8xk3u6a.html"
-    },
-    {
-     "id": "1797207547217rhxi02xei",
-     "titel": "California opens world's largest wildlife crossing for mountain lions",
-     "teaser": "California has opened the Wallis Annenberg Wildlife Crossing, the world's largest wildlife bridge, spanning ten lanes of Highway 101 in Los Angeles County. The bridge connects the Santa Monica Mountains with wilderness area north of the freeway and is designed to help the California Mountain Lion population and dozens of other endangered species. Since 2002, 34 mountain lions have been...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/california-opens-world-s-largest-wildlife-crossing-for-mountain-lions-1797207547217rhxi02xei.html"
-    },
-    {
-     "id": "1797207516279in1nf6g8w",
-     "titel": "Woman plants flowers in front yard, builds tight-knit neighborhood community",
-     "teaser": "In 2023, a woman in Grand Rapids, Michigan, planted a cottage garden in her front yard because she wanted more flowers in her life. Soon the garden proved to do much more: neighbors who once only waved now stopped to chat, children asked if they could pick flowers, and dog walkers came by specifically to see what was blooming. This...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/woman-plants-flowers-in-front-yard-builds-tight-knit-neighborhood-community-1797207516279in1nf6g8w.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261213-dag",
+     "titel": "Nature and perseverance take center stage",
+     "categorie": null,
+     "dag": "2026-12-13",
+     "url": "https://brightnews.online/articles/en/nature-and-perseverance-take-center-stage-dg-20261213-dag.html"
+    },
     {
      "id": "dg-20261212-dag",
      "titel": "Help for people and animals colors the news",
      "categorie": null,
      "dag": "2026-12-12",
      "url": "https://brightnews.online/articles/en/help-for-people-and-animals-colors-the-news-dg-20261212-dag.html"
-    },
-    {
-     "id": "dg-20261211-dag",
-     "titel": "Rescued forest, new jobs and a home for those in need",
-     "categorie": null,
-     "dag": "2026-12-11",
-     "url": "https://brightnews.online/articles/en/rescued-forest-new-jobs-and-a-home-for-those-in-need-dg-20261211-dag.html"
     }
    ]
   },
   "de": {
    "top": [
     {
-     "id": "1797077985086x0hwz34tr",
-     "titel": "No Kid Hungry will zehn Millionen zusätzliche Kinder ernähren",
-     "teaser": "In Smithville, Texas, trainiert der 15-jährige Javon Webster vier Tage pro Woche früh morgens für seinen Traum, NFL-Spieler zu werden. Ein Sommerspeisenprogramm, ermöglicht durch einen Zuschuss von No Kid Hungry (Teil der gemeinnützigen Organisation Share Our Strength), hilft ihm, die Ernährung zu bekommen, die er braucht. Das Programm inspirierte Amplify Impact, eine neue Initiative von No Kid Hungry, die bis...",
+     "id": "1797250747336ct7n4cfh2",
+     "titel": "AI-Chatbots für Lehrkräfte erhöhen Testleistungen von Schülern",
+     "teaser": "Eine neue landesweite Studie des National Bureau of Economic Research zeigt, dass Schulbezirke, die AI-Tools für Lehrkräfte anschaffen, bessere Testergebnisse erzielen. Ökonomen der University of Chicago, University of Texas at Austin und University of Rochester untersuchten Bezirke in 36 Bundesstaaten, die AI-Tools kauften, mit denen Lehrkräfte Unterrichtsstunden, Quizze und Arbeitsblätter erstellen können. Zwei Jahre nach der Einführung stiegen die Leistungen...",
      "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/no-kid-hungry-will-zehn-millionen-zusatzliche-kinder-ernahren-1797077985086x0hwz34tr.html"
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/de/ai-chatbots-fur-lehrkrafte-erhohen-testleistungen-von-schulern-1797250747336ct7n4cfh2.html"
+    },
+    {
+     "id": "17972506949792dcr5q27x",
+     "titel": "Australien führt digitale Sorgfaltspflicht für Techunternehmen ein",
+     "teaser": "Das australische Parlament hat am 25. November die Digital Duty of Care verabschiedet, ein Gesetz, das Techunternehmen verpflichtet, schädliche Inhalte und Funktionen aktiv zu unterbinden. Unternehmen, die dies nicht tun, riskieren Bußgelder von bis zu fünf Prozent ihres weltweiten Umsatzes oder 109 Millionen Australische Dollar (etwa 72 Millionen Dollar), je nachdem, welcher Betrag höher ist. Das Gesetz tritt in einem...",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/de/australien-fuhrt-digitale-sorgfaltspflicht-fur-techunternehmen-ein-17972506949792dcr5q27x.html"
+    },
+    {
+     "id": "1797250722923hxxmt4a1o",
+     "titel": "Feuerwehrturm und Bunker als Wohnhaus wiedergeboren",
+     "teaser": "Ein neues Buch, Factory Convent Schoolhouse Home von Lynda Gardener und Fotograf Lean Timms, zeigt, wie besondere Gebäude zu Wohnhäusern umgebaut wurden. In Ohio bauten Beth und Jerry Herschberger 26 kugelsichere Schiffscontainer mit einem unterirdischen Bunker zu einem Haus mit sieben Schlafzimmern und acht Badezimmern um, komplett mit Schwimmbad und Kamin. In Südschweden verwandelten Petra und Anders Jönsson einen verfallenen...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/feuerwehrturm-und-bunker-als-wohnhaus-wiedergeboren-1797250722923hxxmt4a1o.html"
     },
     {
      "id": "1797207622838o8jnq84e3",
@@ -148,50 +164,50 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/frau-schreibt-eigenen-humorvollen-nachruf-vor-ihrem-tod-an-als-1797207597602aw8xk3u6a.html"
-    },
-    {
-     "id": "1797207547217rhxi02xei",
-     "titel": "Kalifornien eröffnet größte Wildbrücke der Welt für Pumas",
-     "teaser": "Kalifornien hat die Wallis Annenberg Wildlife Crossing eröffnet, die größte Wildbrücke der Welt, über zehn Fahrspuren des Highway 101 in Los Angeles County. Die Brücke verbindet die Santa Monica Mountains mit Wildnisgebiet nördlich der Schnellstraße und soll die California Mountain Lion-Population und Dutzende weitere bedrohte Arten unterstützen. Seit 2002 kamen 34 Pumas durch Verkehr im Untersuchungsgebiet des National Park Service...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/kalifornien-eroffnet-gro-te-wildbrucke-der-welt-fur-pumas-1797207547217rhxi02xei.html"
-    },
-    {
-     "id": "1797207516279in1nf6g8w",
-     "titel": "Frau bepflanzt Vorgarten mit Blumen und schafft so starken Nachbarschaftszusammenhalt",
-     "teaser": "2023 bepflanzte eine Frau in Grand Rapids, Michigan, ihren Vorgarten mit einem Cottage-Garten, weil sie mehr Blumen in ihrem Leben haben wollte. Schnell zeigte sich: Der Garten bewirkte mehr als erwartet. Nachbarn, die sich vorher nur zugewinkt hatten, blieben nun stehen und plauderten, Kinder fragten, ob sie Blumen pflücken durften, und Hundeausführer kamen gezielt vorbei, um zu sehen, was gerade...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/frau-bepflanzt-vorgarten-mit-blumen-und-schafft-so-starken-nachbarschaftszusamme-1797207516279in1nf6g8w.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261213-dag",
+     "titel": "Natur und Durchhaltevermögen stehen im Mittelpunkt",
+     "categorie": null,
+     "dag": "2026-12-13",
+     "url": "https://brightnews.online/articles/de/natur-und-durchhaltevermogen-stehen-im-mittelpunkt-dg-20261213-dag.html"
+    },
     {
      "id": "dg-20261212-dag",
      "titel": "Hilfe für Menschen und Tiere prägt die Nachrichten",
      "categorie": null,
      "dag": "2026-12-12",
      "url": "https://brightnews.online/articles/de/hilfe-fur-menschen-und-tiere-pragt-die-nachrichten-dg-20261212-dag.html"
-    },
-    {
-     "id": "dg-20261211-dag",
-     "titel": "Retteter Wald, neue Arbeitsplätze und ein Zuhause für die, die es brauchen",
-     "categorie": null,
-     "dag": "2026-12-11",
-     "url": "https://brightnews.online/articles/de/retteter-wald-neue-arbeitsplatze-und-ein-zuhause-fur-die-die-es-brauchen-dg-20261211-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
     {
-     "id": "1797077985086x0hwz34tr",
-     "titel": "No Kid Hungry veut nourrir dix millions d'enfants supplémentaires",
-     "teaser": "À Smithville, au Texas, Javon Webster, 15 ans, s'entraîne quatre jours par semaine tôt le matin pour réaliser son rêve de devenir joueur de la NFL. Un programme de repas d'été, rendu possible grâce à une subvention de No Kid Hungry (filiale de l'organisation à but non lucratif Share Our Strength), l'aide à obtenir la nutrition dont il a besoin....",
+     "id": "1797250747336ct7n4cfh2",
+     "titel": "Les chatbots IA pour les enseignants améliorent les résultats aux tests des élèves",
+     "teaser": "Une nouvelle étude nationale du National Bureau of Economic Research montre que les districts scolaires qui se procurent des outils IA pour les enseignants ont obtenu de meilleurs résultats aux tests. Des économistes de l'University of Chicago, l'University of Texas at Austin et l'University of Rochester ont examiné des districts dans 36 États qui ont acheté des outils IA permettant...",
      "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/no-kid-hungry-veut-nourrir-dix-millions-d-enfants-supplementaires-1797077985086x0hwz34tr.html"
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/fr/les-chatbots-ia-pour-les-enseignants-ameliorent-les-resultats-aux-tests-des-elev-1797250747336ct7n4cfh2.html"
+    },
+    {
+     "id": "17972506949792dcr5q27x",
+     "titel": "L'Australie impose un devoir de diligence numérique aux entreprises technologiques",
+     "teaser": "Le parlement australien a adopté le 25 novembre la Digital Duty of Care, une loi qui oblige les entreprises technologiques à prévenir activement les contenus et fonctionnalités nuisibles. Les entreprises qui ne s'y conforment pas risquent des amendes pouvant atteindre cinq pour cent de leur chiffre d'affaires mondial ou 109 millions de dollars australiens (environ 72 millions de dollars), selon...",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/fr/l-australie-impose-un-devoir-de-diligence-numerique-aux-entreprises-technologiqu-17972506949792dcr5q27x.html"
+    },
+    {
+     "id": "1797250722923hxxmt4a1o",
+     "titel": "Tour de pompiers et bunker renaissent en maison d'habitation",
+     "teaser": "Un nouveau livre, Factory Convent Schoolhouse Home de Lynda Gardener et du photographe Lean Timms, montre comment des bâtiments exceptionnels ont été transformés en habitations. En Ohio, Beth et Jerry Herschberger ont aménagé 26 conteneurs de navire blindés avec un bunker souterrain en une maison de sept chambres et huit salles de bains, dotée d'une piscine et d'une cheminée. Dans...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/tour-de-pompiers-et-bunker-renaissent-en-maison-d-habitation-1797250722923hxxmt4a1o.html"
     },
     {
      "id": "1797207622838o8jnq84e3",
@@ -208,50 +224,50 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/femme-redige-son-propre-avis-de-deces-humoristique-avant-de-mourir-d-une-sla-1797207597602aw8xk3u6a.html"
-    },
-    {
-     "id": "1797207547217rhxi02xei",
-     "titel": "La Californie inaugure le plus grand passage pour la faune du monde pour les pumas",
-     "teaser": "La Californie a inauguré la Wallis Annenberg Wildlife Crossing, le plus grand passage pour la faune du monde, enjambant dix voies de l'autoroute 101 dans le comté de Los Angeles. Le passage relie les Santa Monica Mountains à des zones sauvages situées au nord de l'autoroute et doit aider la population de California Mountain Lion et des dizaines d'autres espèces...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/la-californie-inaugure-le-plus-grand-passage-pour-la-faune-du-monde-pour-les-pum-1797207547217rhxi02xei.html"
-    },
-    {
-     "id": "1797207516279in1nf6g8w",
-     "titel": "Une femme fleurit son jardin et crée ainsi une communauté de quartier unie",
-     "teaser": "En 2023, une femme à Grand Rapids, au Michigan, a planté un jardin de cottage dans sa cour avant parce qu'elle voulait plus de fleurs dans sa vie. Très vite, le jardin s'est avéré faire bien plus : des voisins qui auparavant se saluaient à peine restaient maintenant discuter, des enfants demandaient s'ils pouvaient cueillir des fleurs et des promeneurs...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/une-femme-fleurit-son-jardin-et-cree-ainsi-une-communaute-de-quartier-unie-1797207516279in1nf6g8w.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261213-dag",
+     "titel": "La nature et la persévérance au cœur de l'actualité",
+     "categorie": null,
+     "dag": "2026-12-13",
+     "url": "https://brightnews.online/articles/fr/la-nature-et-la-perseverance-au-c-ur-de-l-actualite-dg-20261213-dag.html"
+    },
     {
      "id": "dg-20261212-dag",
      "titel": "L'aide aux personnes et aux animaux colore l'actualité",
      "categorie": null,
      "dag": "2026-12-12",
      "url": "https://brightnews.online/articles/fr/l-aide-aux-personnes-et-aux-animaux-colore-l-actualite-dg-20261212-dag.html"
-    },
-    {
-     "id": "dg-20261211-dag",
-     "titel": "Une forêt sauvée, de nouveaux emplois et un foyer pour ceux qui en ont besoin",
-     "categorie": null,
-     "dag": "2026-12-11",
-     "url": "https://brightnews.online/articles/fr/une-foret-sauvee-de-nouveaux-emplois-et-un-foyer-pour-ceux-qui-en-ont-besoin-dg-20261211-dag.html"
     }
    ]
   },
   "es": {
    "top": [
     {
-     "id": "1797077985086x0hwz34tr",
-     "titel": "No Kid Hungry quiere alimentar a diez millones de niños más",
-     "teaser": "En Smithville, Texas, Javon Webster, de 15 años, entrena cuatro días a la semana temprano por la mañana para cumplir su sueño de convertirse en jugador de la NFL. Un programa de comidas de verano, posible gracias a una subvención de No Kid Hungry (parte de la organización sin fines de lucro Share Our Strength), lo ayuda a obtener la...",
+     "id": "1797250747336ct7n4cfh2",
+     "titel": "Chatbots de IA para docentes aumentan las puntuaciones de pruebas de estudiantes",
+     "teaser": "Un nuevo estudio nacional del National Bureau of Economic Research muestra que los distritos escolares que adquieren herramientas de IA para docentes obtuvieron mejores resultados en pruebas. Economistas de la University of Chicago, University of Texas at Austin y University of Rochester examinaron distritos en 36 estados que compraron herramientas de IA que permiten a los docentes crear lecciones, cuestionarios...",
      "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/no-kid-hungry-quiere-alimentar-a-diez-millones-de-ninos-mas-1797077985086x0hwz34tr.html"
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/es/chatbots-de-ia-para-docentes-aumentan-las-puntuaciones-de-pruebas-de-estudiantes-1797250747336ct7n4cfh2.html"
+    },
+    {
+     "id": "17972506949792dcr5q27x",
+     "titel": "Australia implementa deber de diligencia digital para empresas tecnológicas",
+     "teaser": "El parlamento australiano aprobó el 25 de noviembre la Digital Duty of Care, una ley que obliga a las empresas tecnológicas a prevenir activamente contenidos y funciones dañinos. Las empresas que no cumplan arriesgan multas de hasta el cinco por ciento de su facturación mundial o 109 millones de dólares australianos (aproximadamente 72 millones de dólares), según cuál sea mayor....",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/es/australia-implementa-deber-de-diligencia-digital-para-empresas-tecnologicas-17972506949792dcr5q27x.html"
+    },
+    {
+     "id": "1797250722923hxxmt4a1o",
+     "titel": "Torre de bomberos y búnker renacen como vivienda",
+     "teaser": "Un nuevo libro, Factory Convent Schoolhouse Home de Lynda Gardener y la fotógrafa Lean Timms, muestra cómo edificios singulares han sido transformados en viviendas. En Ohio, Beth y Jerry Herschberger convirtieron 26 contenedores de barco a prueba de balas con un búnker subterráneo en una casa con siete dormitorios y ocho baños, completa con piscina y chimenea. En el sur...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/torre-de-bomberos-y-bunker-renacen-como-vivienda-1797250722923hxxmt4a1o.html"
     },
     {
      "id": "1797207622838o8jnq84e3",
@@ -268,38 +284,22 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/mujer-escribe-su-propio-obituario-humoristico-antes-de-morir-por-ela-1797207597602aw8xk3u6a.html"
-    },
-    {
-     "id": "1797207547217rhxi02xei",
-     "titel": "California abre el mayor paso de fauna silvestre del mundo para pumas",
-     "teaser": "California ha inaugurado la Wallis Annenberg Wildlife Crossing, el mayor paso de fauna silvestre del mundo, que atraviesa diez carriles de la Highway 101 en el condado de Los Ángeles. El puente conecta las Santa Monica Mountains con áreas silvestres al norte de la autopista y tiene como objetivo ayudar a la población de pumas de California y a decenas...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/california-abre-el-mayor-paso-de-fauna-silvestre-del-mundo-para-pumas-1797207547217rhxi02xei.html"
-    },
-    {
-     "id": "1797207516279in1nf6g8w",
-     "titel": "Una mujer planta flores en su jardín delantero y construye así una comunidad vecinal unida",
-     "teaser": "En 2023, una mujer en Grand Rapids, Michigan, plantó un jardín de estilo cottage en su jardín delantero porque quería más flores en su vida. Pronto el jardín demostró ser algo más: vecinos que antes solo saludaban ahora se detenían a conversar, niños pedían permiso para recoger flores y paseadores de perros venían especialmente a ver qué estaba floreciendo. Esto...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/una-mujer-planta-flores-en-su-jardin-delantero-y-construye-asi-una-comunidad-vec-1797207516279in1nf6g8w.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261213-dag",
+     "titel": "La naturaleza y la perseverancia en el centro de atención",
+     "categorie": null,
+     "dag": "2026-12-13",
+     "url": "https://brightnews.online/articles/es/la-naturaleza-y-la-perseverancia-en-el-centro-de-atencion-dg-20261213-dag.html"
+    },
     {
      "id": "dg-20261212-dag",
      "titel": "La ayuda a personas y animales colorea las noticias",
      "categorie": null,
      "dag": "2026-12-12",
      "url": "https://brightnews.online/articles/es/la-ayuda-a-personas-y-animales-colorea-las-noticias-dg-20261212-dag.html"
-    },
-    {
-     "id": "dg-20261211-dag",
-     "titel": "Bosque salvado, nuevos empleos y un hogar para quien lo necesita",
-     "categorie": null,
-     "dag": "2026-12-11",
-     "url": "https://brightnews.online/articles/es/bosque-salvado-nuevos-empleos-y-un-hogar-para-quien-lo-necesita-dg-20261211-dag.html"
     }
    ]
   }
