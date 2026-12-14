@@ -640,3 +640,10 @@ Eigennaam "F&G Annuities and Life" is onvertaald gebleven, cijfers kloppen, en d
 **Oordeel:** niets aangetroffen.
 
 De titel gebruikt correcte Spaanse zinsstijl zonder onnodige hoofdletters, de eigennaam "Queen Mary University of London" blijft onvertaald, en de samenvatting volgt het Nederlands op de voet zonder toegevoegde feiten. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-14, Engels
+
+**Artikel:** Gen X blijkt anders oud te worden, zegt 59-jarige Rick Osborn
+**Oordeel:** geen problemen aangetroffen.
+
+De vertaling volgt het Nederlands op de voet: eigennaam Rick Osborn blijft staan, leeftijd en functie kloppen, de drie genoemde redenen komen overeen zonder toegevoegde feiten, en de titelstijl (gewone zinsstijl) is correct voor het Engels. De tekst loopt natuurlijk en de kop dekt het verhaal.

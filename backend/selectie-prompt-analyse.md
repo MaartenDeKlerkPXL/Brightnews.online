@@ -2275,3 +2275,61 @@ Niet bright-waardig: 4. Twijfel: 1.
 (Geen item vereiste expliciete twijfel-vermelding; de vier afgekeurde items waren voldoende eenduidig af te wijzen op relevantie of commerciële aard.)
 
 **Patroon:** Drie van de vier afgekeurde artikelen kwamen van dezelfde bron, Adventure-Journal.com — een fietstocht-essay, een historisch avonturenverhaal en een sponsorwissel bij een fotowedstrijd. Geen van de drie bevat een concreet, actueel goed-nieuwsmoment; het lijkt erop dat deze bron vooral sfeervolle lifestyle- en merkverhalen levert die niet bij de BrightNews-maatstaf passen.
+
+### 2026-12-14, 17:48 Europe/Amsterdam
+
+Dit was de wekelijkse volledige controle (maandag): de hele feed van `data/news_nl.json` is beoordeeld, niet alleen het nieuwe deel.
+
+Beoordeeld: 139 artikelen, gepubliceerd tussen 2026-12-03 00:18 en 2026-12-14 12:19.
+Niet bright-waardig: 4. Twijfel: 5.
+
+#### Bananenschillen beschermen tuinmassieven deze herfst
+- **Gepubliceerd:** 2026-12-04 12:18 · Lifestyle · Positivr.fr
+- **Waar het over gaat:** Een korte tekst die aanraadt bananenschillen in de tuin te begraven om bloemperken te beschermen tegen de eerste winterse vorst.
+- **Waarom dit niet goed genoeg is:** Dit is in essentie een losse tuintip zonder verhaal, mens of gebeurtenis — precies het soort zelfhulp-/"zo doe je het"-content dat de afwijslijst benoemt, ook al staat er geen genummerde lijst boven de kop. Er wordt niemand geholpen en er is niets om blij van te worden, alleen een huishoudadviesje.
+- **Link:** (artikel-id 17963867068061ihg67d1v)
+
+#### Zes concrete manieren om iemand in crisis te helpen
+- **Gepubliceerd:** 2026-12-07 12:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een adviesartikel met zes concrete acties om iemand in een crisis (zoals rouw) te steunen, in plaats van vrijblijvend "laat het me weten als je iets nodig hebt" te zeggen.
+- **Waarom dit niet goed genoeg is:** Dit is een klassieke listicle — genummerde tips zonder een concreet verhaal over een specifiek persoon of gebeurtenis. Hoe bruikbaar het advies ook is, de afwijslijst sluit zelfhulp-opsommingen als deze expliciet uit.
+- **Link:** (artikel-id 1796646052442jfnukd3iy)
+
+#### Japanse rechtbank erkent huwelijk van vrouwenstel voor het eerst
+- **Gepubliceerd:** 2026-12-08 12:18 · Lifestyle · OptimistDaily.com
+- **Waar het over gaat:** Een Japanse familierechtbank verplicht de stad Amagasaki het in Frankrijk gesloten huwelijk van twee vrouwen te erkennen — de eerste uitspraak van dit type in Japan.
+- **Waarom dit niet goed genoeg is:** Dit is een politiek gekleurd onderwerp: het voelt alleen als onverdeeld goed nieuws als je er een bepaalde maatschappelijke opvatting over het homohuwelijk op nahoudt, en de kern van het verhaal is een juridisch gevecht tegen een systeem dat het aanvankelijk niet erkende. Dat is precies de categorie die de selectieprompt uitsluit, hoe sympathiek de uitkomst ook is.
+- **Link:** (artikel-id 1796732307855asy0g2yb4)
+
+#### Vrouw schrijft eigen grappige overlijdensbericht voor overlijden aan ALS
+- **Gepubliceerd:** 2026-12-14 00:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Linda Murphy schreef voor haar dood aan ALS een humoristisch eigen overlijdensbericht, nadat ze eerder ook borstkanker had overwonnen.
+- **Waarom dit niet goed genoeg is:** De kern van dit verhaal is iemands overlijden, ook al is de toon luchtig. Dit is geen redding, herstel of transformatie zoals de kernregel vereist om zo'n item alsnog toe te laten — het draait echt om het sterven zelf. Daarmee valt het onder de uitsluiting "misdaad-of-ramp" (overlijden) uit de afwijslijst.
+- **Link:** (artikel-id 1797207597602aw8xk3u6a)
+
+#### Twijfelgeval: Grootste elektrische veerboten varen 40 knopen en laden op in 30 minuten
+- **Gepubliceerd:** 2026-12-04 00:20 · Environment · GoodNewsNetwork.org
+- **Waar het over gaat:** Drie catamaran-veerboten die vanaf 2028 tussen Denemarken varen, worden de grootste elektrische veerboten ter wereld, met zeer snel oplaadbare batterijen.
+- **Waarom ik twijfel:** Dit leest voor een deel als een aankondiging van nog niet gebouwde voertuigen, wat richting "productnieuws" trekt. Maar het gaat om een reële mijlpaal in verduurzaming van openbaar vervoer met echte maatschappelijke relevantie, niet om een consumententeaser. Ik zou het laten staan; oordeel van Erik gewenst.
+
+#### Twijfelgeval: Verlaten vrachtwagen bij Portland draagt vol hoopvolle graffiti
+- **Gepubliceerd:** 2026-12-04 00:22 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een met mos begroeide, verlaten vrachtwagen diep in een bos bij Portland is volgeschreven met bemoedigende teksten van voorbijgangers.
+- **Waarom ik twijfel:** Sfeervol en mild positief, maar er is geen concreet verhaal, hoofdpersoon of gebeurtenis — vooral sfeerbeschrijving van een bezienswaardigheid. Dat raakt aan "te weinig inhoud". Toch is de boodschap oprecht warm, dus ik zou het laten staan.
+
+#### Twijfelgeval: Tijgers herstellen, maar wereldwijde dierenpopulaties kelderen volgens WWF
+- **Gepubliceerd:** 2026-12-08 23:51 · Environment · PBS.org
+- **Waar het over gaat:** Het Living Planet Report 2026 van het WWF meldt sterk herstel bij tijgers, zeeschildpadden en blauwvintonijn, maar ook een daling van 73% in wereldwijd gemonitorde dierpopulaties sinds 1970.
+- **Waarom ik twijfel:** De successen zijn echt en relevant, maar het stuk plaatst ze zelf nadrukkelijk tegenover een crisiscijfer, wat de positieve formulering ondermijnt. Ik zou het laten staan vanwege de concrete goede cijfers, maar met twijfel over de framing.
+
+#### Twijfelgeval: Gratis kerstbomen voor inwoners van Aude
+- **Gepubliceerd:** 2026-12-12 00:20 · Environment · Positivr.fr
+- **Waar het over gaat:** Een regionaal natuurpark in Frankrijk deelt duizend gratis dennenbomen uit aan inwoners voor Kerstmis.
+- **Waarom ik twijfel:** Het onderwerp is precies BrightNews-materiaal, maar de samenvatting bestaat uit twee droge zinnen zonder mens, cijfer of detail. Dat raakt de ondergrens van "te weinig inhoud" om zeker te zijn. Ik zou het laten staan, maar het stuk verdient meer diepgang.
+
+#### Twijfelgeval: Illume-fotowedstrijd verruilt Red Bull voor Leica en natuurbehoud
+- **Gepubliceerd:** 2026-12-13 12:19 · Environment · Adventure-Journal.com
+- **Waar het over gaat:** De Illume Photography Contest wisselt na zeven edities van hoofdsponsor Red Bull naar cameramerk Leica en richt zich op natuurbehoud.
+- **Waarom ik twijfel:** Dit leunt sterk tegen sponsornieuws aan (welk merk de hoofdsponsor is), wat richting productnieuws/commerciële promotie trekt. Maar de wedstrijd zelf gaat om natuurbehoud en het stuk benadrukt die missie, niet een product. Ik zou het laten staan; oordeel van Erik gewenst.
+
+**Patroon:** Van de negen gesignaleerde items (afgekeurd én twijfel) kwamen er drie van Upworthy.com — twee keer puur sfeerbeeld/listicle-achtige content zonder concreet verhaal, één keer een item dat feitelijk om overlijden draait. Dat is dezelfde bron die ook in eerdere steekproeven al opviel.
