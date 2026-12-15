@@ -2333,3 +2333,35 @@ Niet bright-waardig: 4. Twijfel: 5.
 - **Waarom ik twijfel:** Dit leunt sterk tegen sponsornieuws aan (welk merk de hoofdsponsor is), wat richting productnieuws/commerciële promotie trekt. Maar de wedstrijd zelf gaat om natuurbehoud en het stuk benadrukt die missie, niet een product. Ik zou het laten staan; oordeel van Erik gewenst.
 
 **Patroon:** Van de negen gesignaleerde items (afgekeurd én twijfel) kwamen er drie van Upworthy.com — twee keer puur sfeerbeeld/listicle-achtige content zonder concreet verhaal, één keer een item dat feitelijk om overlijden draait. Dat is dezelfde bron die ook in eerdere steekproeven al opviel.
+
+### 2026-12-15, 22:08 Europe/Amsterdam
+
+Beoordeeld: 11 artikelen, gepubliceerd tussen 2026-12-15 00:18 en 2026-12-15 12:19.
+Niet bright-waardig: 4. Twijfel: 1.
+
+#### Miljonair Fiddes noemt andere vader een betere ouder na gezinswissel
+- **Gepubliceerd:** 2026-12-15 00:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een miljonair ruilt voor de Britse realityserie "Rich House, Poor House" een week van leven met een gezin dat van 230 dollar per week moet rondkomen, terwijl hijzelf duizenden dollars per week te besteden heeft.
+- **Waarom dit niet goed genoeg is:** De kern van dit verhaal is het contrast tussen rijkdom en armoede, en dat is alleen "goed nieuws" als je er een mening over sociale ongelijkheid op nahoudt — precies de politiek-categorie uit de afwijslijst. Daarnaast is het in feite promotie voor een bestaand tv-format, geen zelfstandig verhaal over redding of herstel.
+
+#### Dolores O'Riordans cover van Fleetwood Mac ontroert fans opnieuw
+- **Gepubliceerd:** 2026-12-15 00:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een oude, opnieuw opgedoken liveclip van de (inmiddels overleden) Cranberries-zangeres die Fleetwood Mac covert, gaat viraal op social media.
+- **Waarom dit niet goed genoeg is:** Dit is nostalgische celebritycontent zonder maatschappelijke relevantie en zonder een verhaal van herstel of verandering — er gebeurt niets, er wordt alleen een oude clip gedeeld. De relevantiescore komt daarmee niet boven de drempel uit; dit hoort eerder bij de categorie roddel/celebritynieuws dan bij BrightNews.
+
+#### Herontdekt BBC-fragment uit 1971 toont meisjes die pleiten voor gelijkheid
+- **Gepubliceerd:** 2026-12-15 00:21 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een heruitgezonden interview uit 1971 waarin twee scholieren reageren op stellingen over vrouwen op de werkvloer en gelijkheid.
+- **Waarom dit niet goed genoeg is:** De kern draait om gender- en rolpatronen op de werkvloer, een onderwerp dat alleen als onverdeeld positief wordt ervaren als je er een bepaalde maatschappelijke opvatting op nahoudt. Dat is exact de politiek-categorie uit de afwijslijst, ook als het fragment zelf oud en ogenschijnlijk onschuldig is.
+
+#### EU trekt 50 miljoen euro uit voor slimme duurzame steden
+- **Gepubliceerd:** 2026-12-15 12:19 · Environment · Openaccessgovernment.org
+- **Waar het over gaat:** De Europese Unie kondigt een financieringsinitiatief van 50 miljoen euro aan voor start-ups en mkb-bedrijven die technologie voor klimaatneutrale steden ontwikkelen.
+- **Waarom dit niet goed genoeg is:** Dit is een droge beleids- en financieringsaankondiging zonder concreet resultaat, zonder mens en zonder verhaal — vergelijkbaar met het ijkvoorbeeld van financieringsnieuws dat alleen voor wie de EU-aanpak toejuicht als positief geldt. Er is niemand geholpen, er is alleen een bedrag toegezegd; dat is te weinig inhoud om "goed gevoel" te scoren.
+
+#### Twijfelgeval: Onderzoek: wat kankerpatiënten echt willen als cadeau
+- **Gepubliceerd:** 2026-12-15 12:18 · Health · OptimistDaily.com
+- **Waar het over gaat:** Twee sociologen interviewden vijftig jonge vrouwen met kanker over welke cadeaus tijdens hun ziekte wél en niet aansloten bij hun behoeften.
+- **Waarom ik twijfel:** De insteek ("wat echt helpt") leunt tegen een listicle aan, en de toon is informatief-neutraal eerder dan warm. Tegelijk is het een serieus onderzoek met maatschappelijke relevantie (zorg, patiëntervaring) en geen productpromotie. Ik zou het laten staan, maar met twijfel over de "goed gevoel"-score; oordeel van Erik gewenst.
+
+**Patroon:** drie van de vier afgekeurde artikelen komen van Upworthy.com, en alle drie leunen tegen politiek gekleurde of polariserende onderwerpen aan (sociale ongelijkheid, genderrollen) in plaats van tegen de gebruikelijke productnieuws- of verzameleditie-fouten. Dat wijst erop dat bij deze bron vooral op de politiek-poort gelet moet worden, niet alleen op productnieuws.

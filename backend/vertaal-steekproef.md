@@ -647,3 +647,12 @@ De titel gebruikt correcte Spaanse zinsstijl zonder onnodige hoofdletters, de ei
 **Oordeel:** geen problemen aangetroffen.
 
 De vertaling volgt het Nederlands op de voet: eigennaam Rick Osborn blijft staan, leeftijd en functie kloppen, de drie genoemde redenen komen overeen zonder toegevoegde feiten, en de titelstijl (gewone zinsstijl) is correct voor het Engels. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-15, Duits
+
+**Artikel:** Ouderen in Frankrijk dol op GTA 6
+**Oordeel:** één punt van twijfel.
+
+- **Mogelijk toegevoegd feit:** het Duits specificeert "nach dem Verlust ihres Mannes vor acht Monaten", terwijl de Nederlandse samenvatting afbreekt bij "na het verlies van haar..." Ik kan niet verifiëren of "haar man" en "acht maanden geleden" in het volledige Nederlandse artikel staan of dat de vertaler dit heeft ingevuld. Gezien de regel over toegevoegde feiten noteer ik dit als aandachtspunt voor Erik, met de kanttekening dat de afkapping in de brontekst dit lastig te beoordelen maakt.
+
+Eigennamen (Domitys, Grand Theft Auto VI, Jason, Lucia, Karine Gomes) zijn correct onvertaald gelaten, het geslacht van Jacqueline Bogais ("ihres") klopt, en de titelstijl met hoofdletters op zelfstandige naamwoorden is in het Duits normaal. De tekst loopt verder natuurlijk en de kop dekt het verhaal.
