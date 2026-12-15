@@ -70,6 +70,11 @@ Eén verhaal, vijf markten — de pipeline levert alle content al vijftalig:
   organisaties die al in een BrightNews-artikel staan. Claude schrijft
   concepten, Maarten verstuurt. Geen bulkmail, geen persona's, geen
   beloftes die we niet waarmaken (de les van Explee, december 2026).
+- **Eigen verhalen** (feedback Student Startup, 2026-12-15, punt 90 in
+  `TODO.md`): alleen overschrijven wat al online staat onderscheidt ons
+  niet. Organisaties uit onze artikelen krijgen een paar vragen, hun
+  antwoorden worden een eigen vervolgstuk. Later ook lokaal goed nieuws dat
+  lezers zelf insturen. Wie erin staat, deelt het: dat is distributie.
 - **Bewust niet** (2026-12-06): Hooky en andere "AI UGC" (nep-personen
   passen niet bij een nieuwsmerk), en Fiverr-promotiegigs (bots en
   spam-backlinks). Zie punt 88.

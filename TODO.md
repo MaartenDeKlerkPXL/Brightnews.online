@@ -3157,6 +3157,57 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   erbij.
 
 
+- [ ] **90. Feedback van Student Startup: wat we overnemen en wat niet.**
+  *(Maarten, gesprek 2026-12-15. BrightNews haalde de finale niet: 3 van de
+  15 kandidaten mochten pitchen.)*
+
+  **Meteen doen**
+  - *De vragenlijst invullen zodra die binnenkomt.* Student Startup maakt
+    een Instagram-post en een artikel op hun site, met een link naar
+    brightnews.online. Dat is een echte backlink van een Belgische site, en
+    die kunnen we goed gebruiken.
+  - *De kalender van pitchplease.be bekijken.* Gratis activiteiten voor
+    ondernemende studenten: netwerken en een sessie over communicatie.
+
+  **Overnemen**
+  1. *Eigen verhalen.* De hardste kritiek was dat we alleen nieuws
+     overschrijven dat al online staat, en dat er dus geen reden is om juist
+     bij ons te komen. Het idee uit het gesprek past bij punt 87: stuur
+     organisaties uit onze artikelen een paar vragen, en maak van hun
+     antwoorden een eigen vervolgstuk ("BrightNews sprak met …"). Dat is
+     nieuws dat nergens anders staat, en wie erin staat deelt het.
+  2. *Lokaler.* De Nederlandse versie toont nu vooral internationaal nieuws.
+     Meer goed nieuws uit Nederland en Vlaanderen maakt die versie
+     herkenbaarder. Dat begint bij bronnen (zie PR #69, Erik).
+  3. *Lezers sturen goed nieuws in.* Het voorbeeld uit het gesprek: lokaal
+     nieuws van verenigingen scoort in de krant, omdat mensen zichzelf
+     erin zien en het doorsturen. Voor ons: een formulier, wij of de AI
+     maken er een stuk van, en niets gaat online zonder controle. Dat raakt
+     Supabase en persoonsgegevens, dus samen met Erik, en pas na punt 89.
+  4. *Pakkendere titels.* Nieuwsgierig maken zonder clickbait. De titels
+     zijn nu vooral beschrijvend. Dat zit in de schrijfprompt in
+     `backend/processor.js`, dus via een PR met Erik.
+  5. *De naam.* Er bestaan meer sites die BrightNews heten. Omdopen is nu
+     te duur, maar Google moet wel snappen welke BrightNews wij zijn. De
+     homepage heeft nog geen gestructureerde gegevens (JSON-LD) met de naam,
+     het logo en de links naar Instagram en LinkedIn. Dat is een klein
+     klusje voor Maarten.
+
+  **Niet overnemen, of niet nu**
+  - *Advertenties via Google.* Met de huidige bezoekersaantallen levert dat
+    centen op, en het vraagt een cookiebanner. De tip dat adverteren bij
+    Google je hoger in de zoekresultaten zet, klopt niet: betaalde
+    advertenties en de gewone ranglijst staan los van elkaar.
+  - *Bedrijven die betalen om hun goede nieuws te laten plaatsen.* Dat botst
+    met wat we de Explee-ontvangers schreven: BrightNews verkoopt geen
+    aandacht. Als het ooit komt, dan alleen met een duidelijk label
+    "gesponsord". Punt 62 (bedrijven geven hun mensen toegang) blijft de
+    betere route naar bedrijven.
+
+  **Klaar als:** de vragenlijst is ingevuld en de post van Student Startup
+  staat online, en er een eerste eigen vervolgstuk op basis van antwoorden
+  van een organisatie gepubliceerd is.
+
 - [x] **23. Search Console teruggekeken (2026-09-21).** Maarten stuurde de
   schermen; hieronder wat eruit te halen valt.
 
