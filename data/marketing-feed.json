@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-15T00:22:54.671Z",
+ "gegenereerd": "2026-12-15T12:19:39.196Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "17973371709729h46w3175",
+     "titel": "EU trekt 50 miljoen euro uit voor slimme duurzame steden",
+     "teaser": "De Europese Unie heeft een financieringsinitiatief van 50 miljoen euro gelanceerd om start-ups en kleine en middelgrote ondernemingen (MKB) te ondersteunen. Het geld is bedoeld voor bedrijven die innovatieve technologieën ontwikkelen die de overgang naar klimaatneutrale, slimme steden versnellen.",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/eu-trekt-50-miljoen-euro-uit-voor-slimme-duurzame-steden-17973371709729h46w3175.html"
+    },
     {
      "id": "1797294091715yr7v2gmlp",
      "titel": "Schoolkinderen planten 1.080 bomen om kudde bij Nantes te redden",
@@ -30,20 +38,12 @@
      "url": "https://brightnews.online/articles/nl/australie-voert-digitale-zorgplicht-in-voor-techbedrijven-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797294062658ow5uotj02",
-     "titel": "Herontdekt BBC-fragment uit 1971 toont meisjes die pleiten voor gelijkheid",
-     "teaser": "Een heruitgezonden BBC-fragment uit 1971 gaat viraal: journalist Harold Williamson interviewt twee meisjes op middelbareschoolleeftijd over vrouwen op de werkvloer. De meisjes reageren beargumenteerd en zelfverzekerd op stellingen als 'een vrouwenplaats is thuis' en wijzen erop dat mannelijke bazen vooral mannen aannemen. Ze stellen dat vrouwen gelijk zijn, al noemen ze moederschap als unieke kracht. Destijds waren vrouwelijke nieuwslezers nog...",
+     "id": "17973371546102e11jpidg",
+     "titel": "Stripteasedansers halen 250.000 dollar op voor kinderziekenhuis in Portland",
+     "teaser": "In Portland, Oregon, is \"Tatas for Toys\" uitgegroeid tot een vaste traditie: een jaarlijks benefietevenement waarbij volwassen entertainers dansen, zingen, comedy brengen en burlesqueshows opvoeren om geld in te zamelen voor het Doernbecher Children's Hospital. Het evenement, gestart door comedian Aaron Ross en entertainer ToX!c, bracht in het eerste jaar 500 dollar op voor een speelgoedactie. Inmiddels is dat bedrag...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/herontdekt-bbc-fragment-uit-1971-toont-meisjes-die-pleiten-voor-gelijkheid-1797294062658ow5uotj02.html"
-    },
-    {
-     "id": "1797294005814eign8zf3v",
-     "titel": "Familie nodigt uitgeputte UPS-bezorger uit voor paasbarbecue",
-     "teaser": "Tijdens een paasweekend in 2025 zag een familie hoe een UPS-bezorger hard aan het werk was in hun buurt terwijl zij samen een fish fry cookout hielden. De oom van TikToker @1fanto hield de bezorger staande en nodigde hem uit om naar binnen te gaan en 'een bord vol te scheppen'. De familie vroeg de chauffeur wat hij wel en...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/familie-nodigt-uitgeputte-ups-bezorger-uit-voor-paasbarbecue-1797294005814eign8zf3v.html"
+     "url": "https://brightnews.online/articles/nl/stripteasedansers-halen-250-000-dollar-op-voor-kinderziekenhuis-in-portland-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
@@ -65,6 +65,14 @@
   },
   "en": {
    "top": [
+    {
+     "id": "17973371709729h46w3175",
+     "titel": "EU allocates 50 million euros for smart sustainable cities",
+     "teaser": "The European Union has launched a 50 million euro financing initiative to support start-ups and small and medium-sized enterprises (SMEs). The funds are intended for companies developing innovative technologies that accelerate the transition to climate-neutral, smart cities.",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/eu-allocates-50-million-euros-for-smart-sustainable-cities-17973371709729h46w3175.html"
+    },
     {
      "id": "1797294091715yr7v2gmlp",
      "titel": "Schoolchildren plant 1,080 trees to protect herd near Nantes",
@@ -90,20 +98,12 @@
      "url": "https://brightnews.online/articles/en/australia-introduces-digital-duty-of-care-for-tech-companies-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797294062658ow5uotj02",
-     "titel": "Rediscovered BBC clip from 1971 shows girls advocating for equality",
-     "teaser": "A resurfaced BBC clip from 1971 has gone viral: journalist Harold Williamson interviews two schoolgirls about women in the workplace. The girls respond thoughtfully and confidently to statements such as „a woman's place is in the home,\" pointing out that male bosses primarily hire men. They argue that women are equal, though they mention motherhood as a unique strength. At...",
+     "id": "17973371546102e11jpidg",
+     "titel": "Exotic dancers raise $250,000 for children's hospital in Portland",
+     "teaser": "In Portland, Oregon, \"Tatas for Toys\" has become an established tradition: an annual benefit event where adult entertainers dance, sing, perform comedy and burlesque shows to raise money for Doernbecher Children's Hospital. The event, started by comedian Aaron Ross and entertainer ToX!c, raised $500 for a toy drive in its first year. Since then, the amount has grown to more...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/rediscovered-bbc-clip-from-1971-shows-girls-advocating-for-equality-1797294062658ow5uotj02.html"
-    },
-    {
-     "id": "1797294005814eign8zf3v",
-     "titel": "Family invites exhausted UPS driver to Easter barbecue",
-     "teaser": "During an Easter weekend in 2025, a family watched a UPS driver working hard in their neighborhood while they held a fish fry cookout together. The uncle of TikToker @1fanto stopped the driver and invited him inside to „fill up a plate\". The family asked the driver what he did and didn't want to eat, so he would be well...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/family-invites-exhausted-ups-driver-to-easter-barbecue-1797294005814eign8zf3v.html"
+     "url": "https://brightnews.online/articles/en/exotic-dancers-raise-250-000-for-children-s-hospital-in-portland-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
@@ -125,6 +125,14 @@
   },
   "de": {
    "top": [
+    {
+     "id": "17973371709729h46w3175",
+     "titel": "EU stellt 50 Millionen Euro für intelligente nachhaltige Städte bereit",
+     "teaser": "Die Europäische Union hat eine Finanzierungsinitiative in Höhe von 50 Millionen Euro gestartet, um Start-ups und kleine und mittlere Unternehmen (KMU) zu unterstützen. Das Geld ist für Unternehmen bestimmt, die innovative Technologien entwickeln, um den Übergang zu klimaneutralen, intelligenten Städten zu beschleunigen.",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/eu-stellt-50-millionen-euro-fur-intelligente-nachhaltige-stadte-bereit-17973371709729h46w3175.html"
+    },
     {
      "id": "1797294091715yr7v2gmlp",
      "titel": "Schulkinder pflanzen 1.080 Bäume, um Ziegenherde bei Nantes zu retten",
@@ -150,20 +158,12 @@
      "url": "https://brightnews.online/articles/de/australien-fuhrt-digitale-sorgfaltspflicht-fur-techunternehmen-ein-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797294062658ow5uotj02",
-     "titel": "Wiederentdecktes BBC-Fragment von 1971 zeigt Mädchen, die für Gleichberechtigung plädieren",
-     "teaser": "Ein wiederausgestrahltes BBC-Fragment von 1971 wird viral: Journalist Harold Williamson interviewt zwei Mädchen im Schulalter über Frauen am Arbeitsplatz. Die Mädchen reagieren argumentativ und selbstbewusst auf Aussagen wie „der Platz einer Frau ist zu Hause\" und weisen darauf hin, dass männliche Chefs vor allem Männer einstellen. Sie stellen fest, dass Frauen gleichberechtigt sind, nennen aber Mutterschaft als einzigartige Stärke. Damals...",
+     "id": "17973371546102e11jpidg",
+     "titel": "Stripteasetänzer sammeln 250.000 Dollar für Kinderkrankenhaus in Portland",
+     "teaser": "In Portland, Oregon, ist „Tatas for Toys\" zu einer festen Tradition geworden: ein jährliches Benefizevent, bei dem erwachsene Entertainer tanzen, singen, Comedy bringen und Burlesqueshows aufführen, um Geld für das Doernbecher Children's Hospital zu sammeln. Die Veranstaltung wurde von Comedian Aaron Ross und Entertainer ToX!c ins Leben gerufen und brachte im ersten Jahr 500 Dollar für eine Spielzeugaktion ein. Inzwischen...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/wiederentdecktes-bbc-fragment-von-1971-zeigt-madchen-die-fur-gleichberechtigung-1797294062658ow5uotj02.html"
-    },
-    {
-     "id": "1797294005814eign8zf3v",
-     "titel": "Familie lädt erschöpften UPS-Fahrer zum Osterbarbekue ein",
-     "teaser": "An einem Osterwochenende 2025 beobachtete eine Familie, wie ein UPS-Fahrer in ihrer Nachbarschaft hart arbeitete, während sie zusammen ein Fish-Fry-Cookout abhielten. Der Onkel des TikTokers @1fanto hielt den Fahrer an und lud ihn ein, hereinzukommen und sich „einen vollen Teller zu nehmen\". Die Familie fragte den Fahrer, was er essen wollte und was nicht, damit er gut versorgt wurde. Nach...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/familie-ladt-erschopften-ups-fahrer-zum-osterbarbekue-ein-1797294005814eign8zf3v.html"
+     "url": "https://brightnews.online/articles/de/stripteasetanzer-sammeln-250-000-dollar-fur-kinderkrankenhaus-in-portland-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
@@ -185,6 +185,14 @@
   },
   "fr": {
    "top": [
+    {
+     "id": "17973371709729h46w3175",
+     "titel": "L'UE débloque 50 millions d'euros pour des villes intelligentes durables",
+     "teaser": "L'Union européenne a lancé une initiative de financement de 50 millions d'euros pour soutenir les start-ups et les petites et moyennes entreprises (PME). L'argent est destiné aux entreprises qui développent des technologies innovantes accélérant la transition vers des villes intelligentes et neutres en carbone.",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/l-ue-debloque-50-millions-d-euros-pour-des-villes-intelligentes-durables-17973371709729h46w3175.html"
+    },
     {
      "id": "1797294091715yr7v2gmlp",
      "titel": "Des écoliers plantent 1 080 arbres pour sauver un troupeau près de Nantes",
@@ -210,20 +218,12 @@
      "url": "https://brightnews.online/articles/fr/l-australie-impose-un-devoir-de-diligence-numerique-aux-entreprises-technologiqu-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797294062658ow5uotj02",
-     "titel": "Fragment BBC redécouvert de 1971 montre des filles plaidant pour l'égalité",
-     "teaser": "Un fragment BBC réémis de 1971 devient viral : le journaliste Harold Williamson interroge deux filles d'âge collégien sur les femmes sur le lieu de travail. Les filles réagissent de manière argumentée et confiante face à des affirmations comme « la place d'une femme est à la maison » et soulignent que les patrons masculins embauchent principalement des hommes. Elles...",
+     "id": "17973371546102e11jpidg",
+     "titel": "Des danseuses de cabaret collectent 250 000 dollars pour l'hôpital pédiatrique de Portland",
+     "teaser": "À Portland, en Oregon, « Tatas for Toys » est devenue une tradition établie : un événement caritatif annuel au cours duquel des artistes adultes dansent, chantent, font du spectacle comique et présentent des shows de burlesque pour collecter des fonds destinés au Doernbecher Children's Hospital. L'événement, lancé par le comédien Aaron Ross et l'artiste ToX!c, a rapporté 500 dollars...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/fragment-bbc-redecouvert-de-1971-montre-des-filles-plaidant-pour-l-egalite-1797294062658ow5uotj02.html"
-    },
-    {
-     "id": "1797294005814eign8zf3v",
-     "titel": "Une famille invite un livreur UPS épuisé à son barbecue de Pâques",
-     "teaser": "Lors d'un week-end de Pâques en 2025, une famille a observé un livreur UPS qui travaillait dur dans leur quartier tandis qu'ils organisaient ensemble un fish fry cookout. L'oncle du TikToker @1fanto a interpellé le livreur et l'a invité à entrer pour « se servir généreusement ». La famille a demandé au chauffeur ce qu'il aimait et n'aimait pas manger,...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/une-famille-invite-un-livreur-ups-epuise-a-son-barbecue-de-paques-1797294005814eign8zf3v.html"
+     "url": "https://brightnews.online/articles/fr/des-danseuses-de-cabaret-collectent-250-000-dollars-pour-l-hopital-pediatrique-d-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
@@ -245,6 +245,14 @@
   },
   "es": {
    "top": [
+    {
+     "id": "17973371709729h46w3175",
+     "titel": "La UE destina 50 millones de euros para ciudades inteligentes y sostenibles",
+     "teaser": "La Unión Europea ha lanzado una iniciativa de financiación de 50 millones de euros para apoyar a start-ups y pequeñas y medianas empresas (pymes). El dinero está destinado a empresas que desarrollan tecnologías innovadoras que aceleran la transición hacia ciudades inteligentes y climáticamente neutras.",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/la-ue-destina-50-millones-de-euros-para-ciudades-inteligentes-y-sostenibles-17973371709729h46w3175.html"
+    },
     {
      "id": "1797294091715yr7v2gmlp",
      "titel": "Escolares plantan 1.080 árboles para proteger un rebaño cerca de Nantes",
@@ -270,20 +278,12 @@
      "url": "https://brightnews.online/articles/es/australia-implementa-deber-de-diligencia-digital-para-empresas-tecnologicas-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797294062658ow5uotj02",
-     "titel": "Fragmento de la BBC redescubierto de 1971 muestra niñas que abogan por la igualdad",
-     "teaser": "Un fragmento de la BBC retransmitido de 1971 se vuelve viral: el periodista Harold Williamson entrevista a dos niñas en edad de secundaria sobre las mujeres en el lugar de trabajo. Las niñas responden de manera argumentada y segura ante afirmaciones como «el lugar de la mujer es el hogar» y señalan que los jefes masculinos contratan principalmente a hombres....",
+     "id": "17973371546102e11jpidg",
+     "titel": "Bailarinas de striptease recaudan 250.000 dólares para hospital infantil en Portland",
+     "teaser": "En Portland, Oregón, «Tatas for Toys» se ha convertido en una tradición consolidada: un evento benéfico anual en el que artistas adultos bailan, cantan, hacen comedia y presentan espectáculos de burlesque para recaudar fondos para el Doernbecher Children's Hospital. El evento, iniciado por el comediante Aaron Ross y la artista ToX!c, recaudó 500 dólares en su primer año para una...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/fragmento-de-la-bbc-redescubierto-de-1971-muestra-ninas-que-abogan-por-la-iguald-1797294062658ow5uotj02.html"
-    },
-    {
-     "id": "1797294005814eign8zf3v",
-     "titel": "Familia invita a repartidor agotado de UPS a su barbacoa de Pascua",
-     "teaser": "Durante un fin de semana de Pascua en 2025, una familia presenció cómo un repartidor de UPS trabajaba sin descanso en su vecindario mientras ellos disfrutaban de una comida al aire libre. El tío del creador de TikTok @1fanto detuvo al repartidor e lo invitó a entrar para «llenarse un plato». La familia le preguntó al conductor qué quería y...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/familia-invita-a-repartidor-agotado-de-ups-a-su-barbacoa-de-pascua-1797294005814eign8zf3v.html"
+     "url": "https://brightnews.online/articles/es/bailarinas-de-striptease-recaudan-250-000-dolares-para-hospital-infantil-en-port-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
