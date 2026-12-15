@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-14T12:20:15.670Z",
+ "gegenereerd": "2026-12-15T00:22:54.671Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1797294091715yr7v2gmlp",
+     "titel": "Schoolkinderen planten 1.080 bomen om kudde bij Nantes te redden",
+     "teaser": "Na een dramatische zomer waarin hij een bok, vijf schapen en lammeren verloor, besloot geitenhouder Yoan Aguer van de ferme du Hallay in La Haye-Fouassière iets te doen tegen de hitte. Een hittegolf deed zijn melkproductie in twee weken tijd halveren. Zijn oplossing: een 540 meter lange haag in drie rijen, die natuurlijke schaduw moet bieden zodat zijn geiten meer...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/schoolkinderen-planten-1-080-bomen-om-kudde-bij-nantes-te-redden-1797294091715yr7v2gmlp.html"
+    },
     {
      "id": "1797250747336ct7n4cfh2",
      "titel": "AI-chatbots voor leraren verhogen testscores van leerlingen",
@@ -22,49 +30,49 @@
      "url": "https://brightnews.online/articles/nl/australie-voert-digitale-zorgplicht-in-voor-techbedrijven-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797250722923hxxmt4a1o",
-     "titel": "Brandweertoren en bunker herboren als woonhuis",
-     "teaser": "Een nieuw boek, Factory Convent Schoolhouse Home van Lynda Gardener en fotograaf Lean Timms, toont hoe bijzondere gebouwen zijn omgebouwd tot woningen. In Ohio verbouwden Beth en Jerry Herschberger 26 kogelvrije scheepscontainers met een ondergrondse bunker tot een huis met zeven slaapkamers en acht badkamers, compleet met zwembad en vuurplaats. In Zuid-Zweden transformeerden Petra en Anders Jönsson een vervallen brandweertoren...",
+     "id": "1797294062658ow5uotj02",
+     "titel": "Herontdekt BBC-fragment uit 1971 toont meisjes die pleiten voor gelijkheid",
+     "teaser": "Een heruitgezonden BBC-fragment uit 1971 gaat viraal: journalist Harold Williamson interviewt twee meisjes op middelbareschoolleeftijd over vrouwen op de werkvloer. De meisjes reageren beargumenteerd en zelfverzekerd op stellingen als 'een vrouwenplaats is thuis' en wijzen erop dat mannelijke bazen vooral mannen aannemen. Ze stellen dat vrouwen gelijk zijn, al noemen ze moederschap als unieke kracht. Destijds waren vrouwelijke nieuwslezers nog...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/brandweertoren-en-bunker-herboren-als-woonhuis-1797250722923hxxmt4a1o.html"
+     "url": "https://brightnews.online/articles/nl/herontdekt-bbc-fragment-uit-1971-toont-meisjes-die-pleiten-voor-gelijkheid-1797294062658ow5uotj02.html"
     },
     {
-     "id": "1797207622838o8jnq84e3",
-     "titel": "Vijfjarige jongen valt op door scherp oog voor detail in pilotenhandboek",
-     "teaser": "William Hines uit Arvada, Colorado, is vijf jaar oud en droomt van een carrière als piloot. Zijn fascinatie voor vliegtuigen begon al op babyleeftijd. Nadat een commerciële piloot genaamd Josh hem een Southwest-trainingshandboek had gegeven, ontdekte William binnen enkele minuten dat twee terreinmonitoren in het document niet overeenkwamen. Southwest bevestigde later dat er geen echte fout in het handboek zat,...",
+     "id": "1797294005814eign8zf3v",
+     "titel": "Familie nodigt uitgeputte UPS-bezorger uit voor paasbarbecue",
+     "teaser": "Tijdens een paasweekend in 2025 zag een familie hoe een UPS-bezorger hard aan het werk was in hun buurt terwijl zij samen een fish fry cookout hielden. De oom van TikToker @1fanto hield de bezorger staande en nodigde hem uit om naar binnen te gaan en 'een bord vol te scheppen'. De familie vroeg de chauffeur wat hij wel en...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/vijfjarige-jongen-valt-op-door-scherp-oog-voor-detail-in-pilotenhandboek-1797207622838o8jnq84e3.html"
-    },
-    {
-     "id": "1797207597602aw8xk3u6a",
-     "titel": "Vrouw schrijft eigen grappige overlijdensbericht voor overlijden aan ALS",
-     "teaser": "Linda Murphy uit Massachusetts, die op 21 september 2025 op 60-jarige leeftijd overleed aan Bulbar ALS, schreef voor haar dood haar eigen overlijdensbericht vol humor. Ze had eerder borstkanker overwonnen voordat bij haar ALS werd vastgesteld, een ziekte die ook in haar familie voorkwam. In haar tekst maakte ze grappen over haar aandoening, het missen van lekker eten en haar...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/vrouw-schrijft-eigen-grappige-overlijdensbericht-voor-overlijden-aan-als-1797207597602aw8xk3u6a.html"
+     "url": "https://brightnews.online/articles/nl/familie-nodigt-uitgeputte-ups-bezorger-uit-voor-paasbarbecue-1797294005814eign8zf3v.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261214-dag",
+     "titel": "Zorg voor elkaar, van klaslokaal tot voortuin",
+     "categorie": null,
+     "dag": "2026-12-14",
+     "url": "https://brightnews.online/articles/nl/zorg-voor-elkaar-van-klaslokaal-tot-voortuin-dg-20261214-dag.html"
+    },
     {
      "id": "dg-20261213-dag",
      "titel": "Natuur en doorzettingsvermogen staan centraal",
      "categorie": null,
      "dag": "2026-12-13",
      "url": "https://brightnews.online/articles/nl/natuur-en-doorzettingsvermogen-staan-centraal-dg-20261213-dag.html"
-    },
-    {
-     "id": "dg-20261212-dag",
-     "titel": "Hulp voor mensen en dieren kleurt het nieuws",
-     "categorie": null,
-     "dag": "2026-12-12",
-     "url": "https://brightnews.online/articles/nl/hulp-voor-mensen-en-dieren-kleurt-het-nieuws-dg-20261212-dag.html"
     }
    ]
   },
   "en": {
    "top": [
+    {
+     "id": "1797294091715yr7v2gmlp",
+     "titel": "Schoolchildren plant 1,080 trees to protect herd near Nantes",
+     "teaser": "After a devastating summer in which he lost a billy goat, five sheep and lambs, goat farmer Yoan Aguer of ferme du Hallay in La Haye-Fouassière decided to take action against the heat. A heat wave cut his milk production in half within two weeks. His solution: a 540-meter-long hedge in three rows, designed to provide natural shade so his...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/schoolchildren-plant-1-080-trees-to-protect-herd-near-nantes-1797294091715yr7v2gmlp.html"
+    },
     {
      "id": "1797250747336ct7n4cfh2",
      "titel": "AI chatbots for teachers boost student test scores",
@@ -82,49 +90,49 @@
      "url": "https://brightnews.online/articles/en/australia-introduces-digital-duty-of-care-for-tech-companies-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797250722923hxxmt4a1o",
-     "titel": "Fire tower and bunker reborn as homes",
-     "teaser": "A new book, Factory Convent Schoolhouse Home by Lynda Gardener and photographer Lean Timms, showcases how distinctive buildings have been converted into residences. In Ohio, Beth and Jerry Herschberger transformed 26 bulletproof shipping containers with an underground bunker into a seven-bedroom, eight-bathroom home, complete with a swimming pool and fireplace. In southern Sweden, Petra and Anders Jönsson converted a dilapidated...",
+     "id": "1797294062658ow5uotj02",
+     "titel": "Rediscovered BBC clip from 1971 shows girls advocating for equality",
+     "teaser": "A resurfaced BBC clip from 1971 has gone viral: journalist Harold Williamson interviews two schoolgirls about women in the workplace. The girls respond thoughtfully and confidently to statements such as „a woman's place is in the home,\" pointing out that male bosses primarily hire men. They argue that women are equal, though they mention motherhood as a unique strength. At...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/fire-tower-and-bunker-reborn-as-homes-1797250722923hxxmt4a1o.html"
+     "url": "https://brightnews.online/articles/en/rediscovered-bbc-clip-from-1971-shows-girls-advocating-for-equality-1797294062658ow5uotj02.html"
     },
     {
-     "id": "1797207622838o8jnq84e3",
-     "titel": "Five-year-old boy stands out with sharp eye for detail in pilot handbook",
-     "teaser": "William Hines from Arvada, Colorado, is five years old and dreams of a career as a pilot. His fascination with aircraft began in infancy. After a commercial pilot named Josh gave him a Southwest training handbook, William discovered within minutes that two terrain monitors in the document did not match. Southwest later confirmed that there was no actual error in...",
+     "id": "1797294005814eign8zf3v",
+     "titel": "Family invites exhausted UPS driver to Easter barbecue",
+     "teaser": "During an Easter weekend in 2025, a family watched a UPS driver working hard in their neighborhood while they held a fish fry cookout together. The uncle of TikToker @1fanto stopped the driver and invited him inside to „fill up a plate\". The family asked the driver what he did and didn't want to eat, so he would be well...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/five-year-old-boy-stands-out-with-sharp-eye-for-detail-in-pilot-handbook-1797207622838o8jnq84e3.html"
-    },
-    {
-     "id": "1797207597602aw8xk3u6a",
-     "titel": "Woman writes her own humorous obituary before dying of ALS",
-     "teaser": "Linda Murphy from Massachusetts, who died on September 21, 2025, at age 60 from Bulbar ALS, wrote her own obituary full of humor before her death. She had previously overcome breast cancer before being diagnosed with ALS, a disease that also ran in her family. In her text, she made jokes about her condition, missing good food, and her 42-year...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/woman-writes-her-own-humorous-obituary-before-dying-of-als-1797207597602aw8xk3u6a.html"
+     "url": "https://brightnews.online/articles/en/family-invites-exhausted-ups-driver-to-easter-barbecue-1797294005814eign8zf3v.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261214-dag",
+     "titel": "Care for one another, from classroom to front yard",
+     "categorie": null,
+     "dag": "2026-12-14",
+     "url": "https://brightnews.online/articles/en/care-for-one-another-from-classroom-to-front-yard-dg-20261214-dag.html"
+    },
     {
      "id": "dg-20261213-dag",
      "titel": "Nature and perseverance take center stage",
      "categorie": null,
      "dag": "2026-12-13",
      "url": "https://brightnews.online/articles/en/nature-and-perseverance-take-center-stage-dg-20261213-dag.html"
-    },
-    {
-     "id": "dg-20261212-dag",
-     "titel": "Help for people and animals colors the news",
-     "categorie": null,
-     "dag": "2026-12-12",
-     "url": "https://brightnews.online/articles/en/help-for-people-and-animals-colors-the-news-dg-20261212-dag.html"
     }
    ]
   },
   "de": {
    "top": [
+    {
+     "id": "1797294091715yr7v2gmlp",
+     "titel": "Schulkinder pflanzen 1.080 Bäume, um Ziegenherde bei Nantes zu retten",
+     "teaser": "Nach einem dramatischen Sommer, in dem er einen Bock, fünf Schafe und Lämmer verlor, beschloss Ziegenzüchter Yoan Aguer von der ferme du Hallay in La Haye-Fouassière, etwas gegen die Hitze zu unternehmen. Eine Hitzewelle hatte seine Milchproduktion in zwei Wochen halbiert. Seine Lösung: eine 540 Meter lange Hecke in drei Reihen, die natürlichen Schatten spenden soll, damit seine Ziegen mehr...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/schulkinder-pflanzen-1-080-baume-um-ziegenherde-bei-nantes-zu-retten-1797294091715yr7v2gmlp.html"
+    },
     {
      "id": "1797250747336ct7n4cfh2",
      "titel": "AI-Chatbots für Lehrkräfte erhöhen Testleistungen von Schülern",
@@ -142,49 +150,49 @@
      "url": "https://brightnews.online/articles/de/australien-fuhrt-digitale-sorgfaltspflicht-fur-techunternehmen-ein-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797250722923hxxmt4a1o",
-     "titel": "Feuerwehrturm und Bunker als Wohnhaus wiedergeboren",
-     "teaser": "Ein neues Buch, Factory Convent Schoolhouse Home von Lynda Gardener und Fotograf Lean Timms, zeigt, wie besondere Gebäude zu Wohnhäusern umgebaut wurden. In Ohio bauten Beth und Jerry Herschberger 26 kugelsichere Schiffscontainer mit einem unterirdischen Bunker zu einem Haus mit sieben Schlafzimmern und acht Badezimmern um, komplett mit Schwimmbad und Kamin. In Südschweden verwandelten Petra und Anders Jönsson einen verfallenen...",
+     "id": "1797294062658ow5uotj02",
+     "titel": "Wiederentdecktes BBC-Fragment von 1971 zeigt Mädchen, die für Gleichberechtigung plädieren",
+     "teaser": "Ein wiederausgestrahltes BBC-Fragment von 1971 wird viral: Journalist Harold Williamson interviewt zwei Mädchen im Schulalter über Frauen am Arbeitsplatz. Die Mädchen reagieren argumentativ und selbstbewusst auf Aussagen wie „der Platz einer Frau ist zu Hause\" und weisen darauf hin, dass männliche Chefs vor allem Männer einstellen. Sie stellen fest, dass Frauen gleichberechtigt sind, nennen aber Mutterschaft als einzigartige Stärke. Damals...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/feuerwehrturm-und-bunker-als-wohnhaus-wiedergeboren-1797250722923hxxmt4a1o.html"
+     "url": "https://brightnews.online/articles/de/wiederentdecktes-bbc-fragment-von-1971-zeigt-madchen-die-fur-gleichberechtigung-1797294062658ow5uotj02.html"
     },
     {
-     "id": "1797207622838o8jnq84e3",
-     "titel": "Fünfjähriger Junge fällt durch scharfsinnigen Blick auf Details im Pilotenhandbuch auf",
-     "teaser": "William Hines aus Arvada, Colorado, ist fünf Jahre alt und träumt von einer Karriere als Pilot. Seine Faszination für Flugzeuge begann bereits im Babyalter. Nachdem ihm ein kommerzieller Pilot namens Josh ein Southwest-Trainingshandbuch gegeben hatte, entdeckte William innerhalb weniger Minuten, dass zwei Geländemonitore im Dokument nicht übereinstimmten. Southwest bestätigte später, dass es keinen echten Fehler im Handbuch gab, sondern dass...",
+     "id": "1797294005814eign8zf3v",
+     "titel": "Familie lädt erschöpften UPS-Fahrer zum Osterbarbekue ein",
+     "teaser": "An einem Osterwochenende 2025 beobachtete eine Familie, wie ein UPS-Fahrer in ihrer Nachbarschaft hart arbeitete, während sie zusammen ein Fish-Fry-Cookout abhielten. Der Onkel des TikTokers @1fanto hielt den Fahrer an und lud ihn ein, hereinzukommen und sich „einen vollen Teller zu nehmen\". Die Familie fragte den Fahrer, was er essen wollte und was nicht, damit er gut versorgt wurde. Nach...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/funfjahriger-junge-fallt-durch-scharfsinnigen-blick-auf-details-im-pilotenhandbu-1797207622838o8jnq84e3.html"
-    },
-    {
-     "id": "1797207597602aw8xk3u6a",
-     "titel": "Frau schreibt eigenen humorvollen Nachruf vor ihrem Tod an ALS",
-     "teaser": "Linda Murphy aus Massachusetts, die am 21. September 2025 im Alter von 60 Jahren an Bulbar ALS starb, schrieb vor ihrem Tod ihren eigenen Nachruf voller Humor. Sie hatte zuvor Brustkrebs überwunden, bevor bei ihr ALS diagnostiziert wurde – eine Krankheit, die auch in ihrer Familie auftrat. In ihrem Text machte sie Witze über ihre Erkrankung, das Vermissen von gutem...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/frau-schreibt-eigenen-humorvollen-nachruf-vor-ihrem-tod-an-als-1797207597602aw8xk3u6a.html"
+     "url": "https://brightnews.online/articles/de/familie-ladt-erschopften-ups-fahrer-zum-osterbarbekue-ein-1797294005814eign8zf3v.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261214-dag",
+     "titel": "Fürsorge füreinander, vom Klassenzimmer bis zum Vorgarten",
+     "categorie": null,
+     "dag": "2026-12-14",
+     "url": "https://brightnews.online/articles/de/fursorge-fureinander-vom-klassenzimmer-bis-zum-vorgarten-dg-20261214-dag.html"
+    },
     {
      "id": "dg-20261213-dag",
      "titel": "Natur und Durchhaltevermögen stehen im Mittelpunkt",
      "categorie": null,
      "dag": "2026-12-13",
      "url": "https://brightnews.online/articles/de/natur-und-durchhaltevermogen-stehen-im-mittelpunkt-dg-20261213-dag.html"
-    },
-    {
-     "id": "dg-20261212-dag",
-     "titel": "Hilfe für Menschen und Tiere prägt die Nachrichten",
-     "categorie": null,
-     "dag": "2026-12-12",
-     "url": "https://brightnews.online/articles/de/hilfe-fur-menschen-und-tiere-pragt-die-nachrichten-dg-20261212-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
+    {
+     "id": "1797294091715yr7v2gmlp",
+     "titel": "Des écoliers plantent 1 080 arbres pour sauver un troupeau près de Nantes",
+     "teaser": "Après un été dramatique au cours duquel il a perdu un bouc, cinq brebis et des agneaux, l'éleveur de chèvres Yoan Aguer de la ferme du Hallay à La Haye-Fouassière a décidé d'agir contre la chaleur. Une vague de chaleur a réduit de moitié sa production laitière en deux semaines. Sa solution : une haie de 540 mètres de long...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/des-ecoliers-plantent-1-080-arbres-pour-sauver-un-troupeau-pres-de-nantes-1797294091715yr7v2gmlp.html"
+    },
     {
      "id": "1797250747336ct7n4cfh2",
      "titel": "Les chatbots IA pour les enseignants améliorent les résultats aux tests des élèves",
@@ -202,49 +210,49 @@
      "url": "https://brightnews.online/articles/fr/l-australie-impose-un-devoir-de-diligence-numerique-aux-entreprises-technologiqu-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797250722923hxxmt4a1o",
-     "titel": "Tour de pompiers et bunker renaissent en maison d'habitation",
-     "teaser": "Un nouveau livre, Factory Convent Schoolhouse Home de Lynda Gardener et du photographe Lean Timms, montre comment des bâtiments exceptionnels ont été transformés en habitations. En Ohio, Beth et Jerry Herschberger ont aménagé 26 conteneurs de navire blindés avec un bunker souterrain en une maison de sept chambres et huit salles de bains, dotée d'une piscine et d'une cheminée. Dans...",
+     "id": "1797294062658ow5uotj02",
+     "titel": "Fragment BBC redécouvert de 1971 montre des filles plaidant pour l'égalité",
+     "teaser": "Un fragment BBC réémis de 1971 devient viral : le journaliste Harold Williamson interroge deux filles d'âge collégien sur les femmes sur le lieu de travail. Les filles réagissent de manière argumentée et confiante face à des affirmations comme « la place d'une femme est à la maison » et soulignent que les patrons masculins embauchent principalement des hommes. Elles...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/tour-de-pompiers-et-bunker-renaissent-en-maison-d-habitation-1797250722923hxxmt4a1o.html"
+     "url": "https://brightnews.online/articles/fr/fragment-bbc-redecouvert-de-1971-montre-des-filles-plaidant-pour-l-egalite-1797294062658ow5uotj02.html"
     },
     {
-     "id": "1797207622838o8jnq84e3",
-     "titel": "Un garçon de cinq ans remarqué pour son œil aiguisé dans un manuel de pilote",
-     "teaser": "William Hines d'Arvada, au Colorado, a cinq ans et rêve d'une carrière de pilote. Sa fascination pour les avions a commencé dès la petite enfance. Après qu'un pilote commercial nommé Josh lui eut remis un manuel de formation Southwest, William a découvert en quelques minutes que deux moniteurs de terrain dans le document ne correspondaient pas. Southwest a confirmé plus...",
+     "id": "1797294005814eign8zf3v",
+     "titel": "Une famille invite un livreur UPS épuisé à son barbecue de Pâques",
+     "teaser": "Lors d'un week-end de Pâques en 2025, une famille a observé un livreur UPS qui travaillait dur dans leur quartier tandis qu'ils organisaient ensemble un fish fry cookout. L'oncle du TikToker @1fanto a interpellé le livreur et l'a invité à entrer pour « se servir généreusement ». La famille a demandé au chauffeur ce qu'il aimait et n'aimait pas manger,...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/un-garcon-de-cinq-ans-remarque-pour-son-il-aiguise-dans-un-manuel-de-pilote-1797207622838o8jnq84e3.html"
-    },
-    {
-     "id": "1797207597602aw8xk3u6a",
-     "titel": "Femme rédige son propre avis de décès humoristique avant de mourir d'une SLA",
-     "teaser": "Linda Murphy du Massachusetts, décédée le 21 septembre 2025 à l'âge de 60 ans d'une SLA bulbaire, a rédigé avant sa mort son propre avis de décès rempli d'humour. Elle avait auparavant vaincu un cancer du sein avant qu'on lui diagnostique une SLA, une maladie qui touchait également sa famille. Dans son texte, elle plaisantait sur sa maladie, le manque...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/femme-redige-son-propre-avis-de-deces-humoristique-avant-de-mourir-d-une-sla-1797207597602aw8xk3u6a.html"
+     "url": "https://brightnews.online/articles/fr/une-famille-invite-un-livreur-ups-epuise-a-son-barbecue-de-paques-1797294005814eign8zf3v.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261214-dag",
+     "titel": "Prendre soin les uns des autres, de la salle de classe au jardin de devant",
+     "categorie": null,
+     "dag": "2026-12-14",
+     "url": "https://brightnews.online/articles/fr/prendre-soin-les-uns-des-autres-de-la-salle-de-classe-au-jardin-de-devant-dg-20261214-dag.html"
+    },
     {
      "id": "dg-20261213-dag",
      "titel": "La nature et la persévérance au cœur de l'actualité",
      "categorie": null,
      "dag": "2026-12-13",
      "url": "https://brightnews.online/articles/fr/la-nature-et-la-perseverance-au-c-ur-de-l-actualite-dg-20261213-dag.html"
-    },
-    {
-     "id": "dg-20261212-dag",
-     "titel": "L'aide aux personnes et aux animaux colore l'actualité",
-     "categorie": null,
-     "dag": "2026-12-12",
-     "url": "https://brightnews.online/articles/fr/l-aide-aux-personnes-et-aux-animaux-colore-l-actualite-dg-20261212-dag.html"
     }
    ]
   },
   "es": {
    "top": [
+    {
+     "id": "1797294091715yr7v2gmlp",
+     "titel": "Escolares plantan 1.080 árboles para proteger un rebaño cerca de Nantes",
+     "teaser": "Tras un verano dramático en el que perdió un macho cabrío, cinco ovejas y corderos, el ganadero Yoan Aguer de la ferme du Hallay en La Haye-Fouassière decidió actuar contra el calor. Una ola de calor redujo a la mitad su producción de leche en dos semanas. Su solución: un seto de 540 metros de largo en tres filas, que...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/escolares-plantan-1-080-arboles-para-proteger-un-rebano-cerca-de-nantes-1797294091715yr7v2gmlp.html"
+    },
     {
      "id": "1797250747336ct7n4cfh2",
      "titel": "Chatbots de IA para docentes aumentan las puntuaciones de pruebas de estudiantes",
@@ -262,44 +270,36 @@
      "url": "https://brightnews.online/articles/es/australia-implementa-deber-de-diligencia-digital-para-empresas-tecnologicas-17972506949792dcr5q27x.html"
     },
     {
-     "id": "1797250722923hxxmt4a1o",
-     "titel": "Torre de bomberos y búnker renacen como vivienda",
-     "teaser": "Un nuevo libro, Factory Convent Schoolhouse Home de Lynda Gardener y la fotógrafa Lean Timms, muestra cómo edificios singulares han sido transformados en viviendas. En Ohio, Beth y Jerry Herschberger convirtieron 26 contenedores de barco a prueba de balas con un búnker subterráneo en una casa con siete dormitorios y ocho baños, completa con piscina y chimenea. En el sur...",
+     "id": "1797294062658ow5uotj02",
+     "titel": "Fragmento de la BBC redescubierto de 1971 muestra niñas que abogan por la igualdad",
+     "teaser": "Un fragmento de la BBC retransmitido de 1971 se vuelve viral: el periodista Harold Williamson entrevista a dos niñas en edad de secundaria sobre las mujeres en el lugar de trabajo. Las niñas responden de manera argumentada y segura ante afirmaciones como «el lugar de la mujer es el hogar» y señalan que los jefes masculinos contratan principalmente a hombres....",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/torre-de-bomberos-y-bunker-renacen-como-vivienda-1797250722923hxxmt4a1o.html"
+     "url": "https://brightnews.online/articles/es/fragmento-de-la-bbc-redescubierto-de-1971-muestra-ninas-que-abogan-por-la-iguald-1797294062658ow5uotj02.html"
     },
     {
-     "id": "1797207622838o8jnq84e3",
-     "titel": "Niño de cinco años destaca por su ojo agudo para los detalles en manual de pilotos",
-     "teaser": "William Hines, de Arvada, Colorado, tiene cinco años y sueña con una carrera como piloto. Su fascinación por los aviones comenzó en la infancia. Después de que un piloto comercial llamado Josh le entregara un manual de entrenamiento de Southwest, William descubrió en cuestión de minutos que dos monitores de terreno en el documento no coincidían. Southwest confirmó posteriormente que...",
+     "id": "1797294005814eign8zf3v",
+     "titel": "Familia invita a repartidor agotado de UPS a su barbacoa de Pascua",
+     "teaser": "Durante un fin de semana de Pascua en 2025, una familia presenció cómo un repartidor de UPS trabajaba sin descanso en su vecindario mientras ellos disfrutaban de una comida al aire libre. El tío del creador de TikTok @1fanto detuvo al repartidor e lo invitó a entrar para «llenarse un plato». La familia le preguntó al conductor qué quería y...",
      "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/nino-de-cinco-anos-destaca-por-su-ojo-agudo-para-los-detalles-en-manual-de-pilot-1797207622838o8jnq84e3.html"
-    },
-    {
-     "id": "1797207597602aw8xk3u6a",
-     "titel": "Mujer escribe su propio obituario humorístico antes de morir por ELA",
-     "teaser": "Linda Murphy de Massachusetts, quien falleció el 21 de septiembre de 2025 a los 60 años por ELA bulbar, escribió su propio obituario lleno de humor antes de su muerte. Había superado previamente un cáncer de mama antes de que le diagnosticaran ELA, una enfermedad que también afectaba a su familia. En su texto bromeaba sobre su enfermedad, la falta...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/mujer-escribe-su-propio-obituario-humoristico-antes-de-morir-por-ela-1797207597602aw8xk3u6a.html"
+     "url": "https://brightnews.online/articles/es/familia-invita-a-repartidor-agotado-de-ups-a-su-barbacoa-de-pascua-1797294005814eign8zf3v.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261214-dag",
+     "titel": "Cuidarse mutuamente, del aula al jardín delantero",
+     "categorie": null,
+     "dag": "2026-12-14",
+     "url": "https://brightnews.online/articles/es/cuidarse-mutuamente-del-aula-al-jardin-delantero-dg-20261214-dag.html"
+    },
     {
      "id": "dg-20261213-dag",
      "titel": "La naturaleza y la perseverancia en el centro de atención",
      "categorie": null,
      "dag": "2026-12-13",
      "url": "https://brightnews.online/articles/es/la-naturaleza-y-la-perseverancia-en-el-centro-de-atencion-dg-20261213-dag.html"
-    },
-    {
-     "id": "dg-20261212-dag",
-     "titel": "La ayuda a personas y animales colorea las noticias",
-     "categorie": null,
-     "dag": "2026-12-12",
-     "url": "https://brightnews.online/articles/es/la-ayuda-a-personas-y-animales-colorea-las-noticias-dg-20261212-dag.html"
     }
    ]
   }
