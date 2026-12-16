@@ -1,10 +1,26 @@
 {
- "gegenereerd": "2026-12-15T12:19:39.196Z",
+ "gegenereerd": "2026-12-16T00:22:02.251Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "17973804334969mbwhglvr",
+     "titel": "App Hearing Buddy vertaalt gesprekken voor mensen met gehoorverlies",
+     "teaser": "Lily Seay en Scott Krager, een koppel uit Portland, ontwikkelden de app 'Hearing Buddy' nadat Apple in 2025 verbeterde spraak-naar-tekst-technologie onthulde. Seay, die matig gehoorverlies heeft, gebruikte de term 'hearing buddy' al jaren voor iemand die gesprekken voor haar samenvat. Haar gehoorproblemen namen toe toen ze in 2023 engineering manager werd en moeite had gesprekken te volgen in grote vergaderruimtes....",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/nl/app-hearing-buddy-vertaalt-gesprekken-voor-mensen-met-gehoorverlies-17973804334969mbwhglvr.html"
+    },
+    {
+     "id": "1797380359217lkzjjz9lu",
+     "titel": "Zeldzame zwarte alpenzegge duikt op in Schots herstelproject",
+     "teaser": "In de Schotse Cairngorms loopt sinds 2023 een natuurherstelproject van Durrell Wildlife Conservation op het 7.500 hectare grote landgoed Dalnacardoch, met een looptijd van wel honderd jaar. Na slechts drie jaar is de zeldzame zwarte alpenzegge teruggevonden, een plant die sinds de jaren tachtig niet meer was gezien. In totaal zijn er al ruim 1.000 planten- en diersoorten geregistreerd, waaronder...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/zeldzame-zwarte-alpenzegge-duikt-op-in-schots-herstelproject-1797380359217lkzjjz9lu.html"
+    },
     {
      "id": "17973371709729h46w3175",
      "titel": "EU trekt 50 miljoen euro uit voor slimme duurzame steden",
@@ -28,25 +44,16 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/nl/ai-chatbots-voor-leraren-verhogen-testscores-van-leerlingen-1797250747336ct7n4cfh2.html"
-    },
-    {
-     "id": "17972506949792dcr5q27x",
-     "titel": "Australië voert digitale zorgplicht in voor techbedrijven",
-     "teaser": "Het Australische parlement heeft op 25 november de Digital Duty of Care aangenomen, een wet die techbedrijven verplicht schadelijke content en functies actief te weren. Bedrijven die dit niet doen, riskeren boetes tot vijf procent van hun wereldwijde omzet of 109 miljoen Australische dollar (ongeveer 72 miljoen dollar), afhankelijk van wat hoger is. De wet treedt over een jaar in...",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/nl/australie-voert-digitale-zorgplicht-in-voor-techbedrijven-17972506949792dcr5q27x.html"
-    },
-    {
-     "id": "17973371546102e11jpidg",
-     "titel": "Stripteasedansers halen 250.000 dollar op voor kinderziekenhuis in Portland",
-     "teaser": "In Portland, Oregon, is \"Tatas for Toys\" uitgegroeid tot een vaste traditie: een jaarlijks benefietevenement waarbij volwassen entertainers dansen, zingen, comedy brengen en burlesqueshows opvoeren om geld in te zamelen voor het Doernbecher Children's Hospital. Het evenement, gestart door comedian Aaron Ross en entertainer ToX!c, bracht in het eerste jaar 500 dollar op voor een speelgoedactie. Inmiddels is dat bedrag...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/stripteasedansers-halen-250-000-dollar-op-voor-kinderziekenhuis-in-portland-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261215-dag",
+     "titel": "Van geitenweides tot kraamkamers: de goede verhalen van deze dag",
+     "categorie": null,
+     "dag": "2026-12-15",
+     "url": "https://brightnews.online/articles/nl/van-geitenweides-tot-kraamkamers-de-goede-verhalen-van-deze-dag-dg-20261215-dag.html"
+    },
     {
      "id": "dg-20261214-dag",
      "titel": "Zorg voor elkaar, van klaslokaal tot voortuin",
@@ -65,6 +72,22 @@
   },
   "en": {
    "top": [
+    {
+     "id": "17973804334969mbwhglvr",
+     "titel": "Hearing Buddy app translates conversations for people with hearing loss",
+     "teaser": "Lily Seay and Scott Krager, a couple from Portland, developed the app 'Hearing Buddy' after Apple unveiled improved speech-to-text technology in 2025. Seay, who has moderate hearing loss, had been using the term 'hearing buddy' for years to describe someone who summarizes conversations for her. Her hearing difficulties increased when she became an engineering manager in 2023 and struggled to...",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/en/hearing-buddy-app-translates-conversations-for-people-with-hearing-loss-17973804334969mbwhglvr.html"
+    },
+    {
+     "id": "1797380359217lkzjjz9lu",
+     "titel": "Rare black alpine sedge emerges in Scottish restoration project",
+     "teaser": "Since 2023, Durrell Wildlife Conservation has been running a nature restoration project on the 7,500-hectare Dalnacardoch estate in the Scottish Cairngorms, with a timeframe of a hundred years. After just three years, the rare black alpine sedge has been rediscovered, a plant that had not been seen since the 1980s. In total, over 1,000 plant and animal species have already...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/rare-black-alpine-sedge-emerges-in-scottish-restoration-project-1797380359217lkzjjz9lu.html"
+    },
     {
      "id": "17973371709729h46w3175",
      "titel": "EU allocates 50 million euros for smart sustainable cities",
@@ -88,25 +111,16 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/en/ai-chatbots-for-teachers-boost-student-test-scores-1797250747336ct7n4cfh2.html"
-    },
-    {
-     "id": "17972506949792dcr5q27x",
-     "titel": "Australia introduces digital duty of care for tech companies",
-     "teaser": "Australia's parliament passed the Digital Duty of Care on 25 November, legislation requiring tech companies to actively prevent harmful content and features. Companies that fail to comply risk fines of up to five percent of their global revenue or 109 million Australian dollars (approximately 72 million dollars), whichever is higher. The law takes effect in one year and replaces existing...",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/en/australia-introduces-digital-duty-of-care-for-tech-companies-17972506949792dcr5q27x.html"
-    },
-    {
-     "id": "17973371546102e11jpidg",
-     "titel": "Exotic dancers raise $250,000 for children's hospital in Portland",
-     "teaser": "In Portland, Oregon, \"Tatas for Toys\" has become an established tradition: an annual benefit event where adult entertainers dance, sing, perform comedy and burlesque shows to raise money for Doernbecher Children's Hospital. The event, started by comedian Aaron Ross and entertainer ToX!c, raised $500 for a toy drive in its first year. Since then, the amount has grown to more...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/exotic-dancers-raise-250-000-for-children-s-hospital-in-portland-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261215-dag",
+     "titel": "From goat pastures to delivery rooms: the good stories of this day",
+     "categorie": null,
+     "dag": "2026-12-15",
+     "url": "https://brightnews.online/articles/en/from-goat-pastures-to-delivery-rooms-the-good-stories-of-this-day-dg-20261215-dag.html"
+    },
     {
      "id": "dg-20261214-dag",
      "titel": "Care for one another, from classroom to front yard",
@@ -125,6 +139,22 @@
   },
   "de": {
    "top": [
+    {
+     "id": "17973804334969mbwhglvr",
+     "titel": "App Hearing Buddy übersetzt Gespräche für Menschen mit Hörverlust",
+     "teaser": "Lily Seay und Scott Krager, ein Paar aus Portland, entwickelten die App „Hearing Buddy\", nachdem Apple 2025 verbesserte Sprach-zu-Text-Technologie vorstellte. Seay, die einen mittleren Hörverlust hat, verwendet den Begriff „hearing buddy\" bereits seit Jahren für jemanden, der Gespräche für sie zusammenfasst. Ihre Hörprobleme verschärften sich, als sie 2023 Engineering Manager wurde und Schwierigkeiten hatte, Gesprächen in großen Konferenzräumen zu folgen....",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/de/app-hearing-buddy-ubersetzt-gesprache-fur-menschen-mit-horverlust-17973804334969mbwhglvr.html"
+    },
+    {
+     "id": "1797380359217lkzjjz9lu",
+     "titel": "Seltene schwarze Alpensegge taucht in schottischem Restaurationsprojekt auf",
+     "teaser": "In den schottischen Cairngorms läuft seit 2023 ein Naturrestaurierungsprojekt von Durrell Wildlife Conservation auf dem 7.500 Hektar großen Landgut Dalnacardoch mit einer Laufzeit von hundert Jahren. Nach nur drei Jahren wurde die seltene schwarze Alpensegge wiedergefunden, eine Pflanze, die seit den achtziger Jahren nicht mehr gesichtet worden war. Insgesamt wurden bereits über 1.000 Pflanzen- und Tierarten registriert, darunter die azurblau...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/seltene-schwarze-alpensegge-taucht-in-schottischem-restaurationsprojekt-auf-1797380359217lkzjjz9lu.html"
+    },
     {
      "id": "17973371709729h46w3175",
      "titel": "EU stellt 50 Millionen Euro für intelligente nachhaltige Städte bereit",
@@ -148,25 +178,16 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/de/ai-chatbots-fur-lehrkrafte-erhohen-testleistungen-von-schulern-1797250747336ct7n4cfh2.html"
-    },
-    {
-     "id": "17972506949792dcr5q27x",
-     "titel": "Australien führt digitale Sorgfaltspflicht für Techunternehmen ein",
-     "teaser": "Das australische Parlament hat am 25. November die Digital Duty of Care verabschiedet, ein Gesetz, das Techunternehmen verpflichtet, schädliche Inhalte und Funktionen aktiv zu unterbinden. Unternehmen, die dies nicht tun, riskieren Bußgelder von bis zu fünf Prozent ihres weltweiten Umsatzes oder 109 Millionen Australische Dollar (etwa 72 Millionen Dollar), je nachdem, welcher Betrag höher ist. Das Gesetz tritt in einem...",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/de/australien-fuhrt-digitale-sorgfaltspflicht-fur-techunternehmen-ein-17972506949792dcr5q27x.html"
-    },
-    {
-     "id": "17973371546102e11jpidg",
-     "titel": "Stripteasetänzer sammeln 250.000 Dollar für Kinderkrankenhaus in Portland",
-     "teaser": "In Portland, Oregon, ist „Tatas for Toys\" zu einer festen Tradition geworden: ein jährliches Benefizevent, bei dem erwachsene Entertainer tanzen, singen, Comedy bringen und Burlesqueshows aufführen, um Geld für das Doernbecher Children's Hospital zu sammeln. Die Veranstaltung wurde von Comedian Aaron Ross und Entertainer ToX!c ins Leben gerufen und brachte im ersten Jahr 500 Dollar für eine Spielzeugaktion ein. Inzwischen...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/stripteasetanzer-sammeln-250-000-dollar-fur-kinderkrankenhaus-in-portland-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261215-dag",
+     "titel": "Von Ziegenweiden bis Kreißsäle: die guten Geschichten dieses Tages",
+     "categorie": null,
+     "dag": "2026-12-15",
+     "url": "https://brightnews.online/articles/de/von-ziegenweiden-bis-krei-sale-die-guten-geschichten-dieses-tages-dg-20261215-dag.html"
+    },
     {
      "id": "dg-20261214-dag",
      "titel": "Fürsorge füreinander, vom Klassenzimmer bis zum Vorgarten",
@@ -185,6 +206,22 @@
   },
   "fr": {
    "top": [
+    {
+     "id": "17973804334969mbwhglvr",
+     "titel": "L'app Hearing Buddy traduit les conversations pour les malentendants",
+     "teaser": "Lily Seay et Scott Krager, un couple de Portland, ont développé l'application « Hearing Buddy » après qu'Apple ait révélé une technologie améliorée de reconnaissance vocale en 2025. Seay, qui souffre d'une perte auditive modérée, utilisait depuis des années le terme « hearing buddy » pour désigner quelqu'un qui lui résumait les conversations. Ses problèmes auditifs se sont aggravés lorsqu'elle...",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/fr/l-app-hearing-buddy-traduit-les-conversations-pour-les-malentendants-17973804334969mbwhglvr.html"
+    },
+    {
+     "id": "1797380359217lkzjjz9lu",
+     "titel": "Une rare laîche alpine noire réapparaît dans un projet de restauration écossais",
+     "teaser": "Depuis 2023, un projet de restauration de la nature mené par Durrell Wildlife Conservation s'étend sur le domaine de Dalnacardoch en Écosse, dans les Cairngorms, sur 7.500 hectares, avec une durée prévue de cent ans. Après seulement trois ans, la rare laîche alpine noire a été retrouvée, une plante qui n'avait pas été observée depuis les années quatre-vingts. Au total,...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/une-rare-laiche-alpine-noire-reapparait-dans-un-projet-de-restauration-ecossais-1797380359217lkzjjz9lu.html"
+    },
     {
      "id": "17973371709729h46w3175",
      "titel": "L'UE débloque 50 millions d'euros pour des villes intelligentes durables",
@@ -208,25 +245,16 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/fr/les-chatbots-ia-pour-les-enseignants-ameliorent-les-resultats-aux-tests-des-elev-1797250747336ct7n4cfh2.html"
-    },
-    {
-     "id": "17972506949792dcr5q27x",
-     "titel": "L'Australie impose un devoir de diligence numérique aux entreprises technologiques",
-     "teaser": "Le parlement australien a adopté le 25 novembre la Digital Duty of Care, une loi qui oblige les entreprises technologiques à prévenir activement les contenus et fonctionnalités nuisibles. Les entreprises qui ne s'y conforment pas risquent des amendes pouvant atteindre cinq pour cent de leur chiffre d'affaires mondial ou 109 millions de dollars australiens (environ 72 millions de dollars), selon...",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/fr/l-australie-impose-un-devoir-de-diligence-numerique-aux-entreprises-technologiqu-17972506949792dcr5q27x.html"
-    },
-    {
-     "id": "17973371546102e11jpidg",
-     "titel": "Des danseuses de cabaret collectent 250 000 dollars pour l'hôpital pédiatrique de Portland",
-     "teaser": "À Portland, en Oregon, « Tatas for Toys » est devenue une tradition établie : un événement caritatif annuel au cours duquel des artistes adultes dansent, chantent, font du spectacle comique et présentent des shows de burlesque pour collecter des fonds destinés au Doernbecher Children's Hospital. L'événement, lancé par le comédien Aaron Ross et l'artiste ToX!c, a rapporté 500 dollars...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/des-danseuses-de-cabaret-collectent-250-000-dollars-pour-l-hopital-pediatrique-d-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261215-dag",
+     "titel": "Des pâturages de chèvres aux salles de maternité : les belles histoires de cette journée",
+     "categorie": null,
+     "dag": "2026-12-15",
+     "url": "https://brightnews.online/articles/fr/des-paturages-de-chevres-aux-salles-de-maternite-les-belles-histoires-de-cette-j-dg-20261215-dag.html"
+    },
     {
      "id": "dg-20261214-dag",
      "titel": "Prendre soin les uns des autres, de la salle de classe au jardin de devant",
@@ -245,6 +273,22 @@
   },
   "es": {
    "top": [
+    {
+     "id": "17973804334969mbwhglvr",
+     "titel": "La app Hearing Buddy traduce conversaciones para personas con pérdida auditiva",
+     "teaser": "Lily Seay y Scott Krager, una pareja de Portland, desarrollaron la app «Hearing Buddy» después de que Apple revelara en 2025 una tecnología mejorada de conversión de voz a texto. Seay, que tiene pérdida auditiva moderada, llevaba años utilizando el término «hearing buddy» para referirse a alguien que le resumía las conversaciones. Sus problemas auditivos se agravaron cuando en 2023...",
+     "score": 10,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/es/la-app-hearing-buddy-traduce-conversaciones-para-personas-con-perdida-auditiva-17973804334969mbwhglvr.html"
+    },
+    {
+     "id": "1797380359217lkzjjz9lu",
+     "titel": "Planta rara negra de los Alpes reaparece en proyecto de restauración escocés",
+     "teaser": "En las Cairngorms escocesas, desde 2023 se desarrolla un proyecto de restauración de la naturaleza de Durrell Wildlife Conservation en la finca de 7.500 hectáreas de Dalnacardoch, con una duración de cien años. Tras solo tres años, ha reaparecido la rara planta negra de los Alpes, una especie que no se veía desde los años ochenta. En total, ya se...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/planta-rara-negra-de-los-alpes-reaparece-en-proyecto-de-restauracion-escoces-1797380359217lkzjjz9lu.html"
+    },
     {
      "id": "17973371709729h46w3175",
      "titel": "La UE destina 50 millones de euros para ciudades inteligentes y sostenibles",
@@ -268,25 +312,16 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/es/chatbots-de-ia-para-docentes-aumentan-las-puntuaciones-de-pruebas-de-estudiantes-1797250747336ct7n4cfh2.html"
-    },
-    {
-     "id": "17972506949792dcr5q27x",
-     "titel": "Australia implementa deber de diligencia digital para empresas tecnológicas",
-     "teaser": "El parlamento australiano aprobó el 25 de noviembre la Digital Duty of Care, una ley que obliga a las empresas tecnológicas a prevenir activamente contenidos y funciones dañinos. Las empresas que no cumplan arriesgan multas de hasta el cinco por ciento de su facturación mundial o 109 millones de dólares australianos (aproximadamente 72 millones de dólares), según cuál sea mayor....",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/es/australia-implementa-deber-de-diligencia-digital-para-empresas-tecnologicas-17972506949792dcr5q27x.html"
-    },
-    {
-     "id": "17973371546102e11jpidg",
-     "titel": "Bailarinas de striptease recaudan 250.000 dólares para hospital infantil en Portland",
-     "teaser": "En Portland, Oregón, «Tatas for Toys» se ha convertido en una tradición consolidada: un evento benéfico anual en el que artistas adultos bailan, cantan, hacen comedia y presentan espectáculos de burlesque para recaudar fondos para el Doernbecher Children's Hospital. El evento, iniciado por el comediante Aaron Ross y la artista ToX!c, recaudó 500 dólares en su primer año para una...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/bailarinas-de-striptease-recaudan-250-000-dolares-para-hospital-infantil-en-port-17973371546102e11jpidg.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261215-dag",
+     "titel": "De los pastos de cabras a las salas de maternidad: las buenas noticias de hoy",
+     "categorie": null,
+     "dag": "2026-12-15",
+     "url": "https://brightnews.online/articles/es/de-los-pastos-de-cabras-a-las-salas-de-maternidad-las-buenas-noticias-de-hoy-dg-20261215-dag.html"
+    },
     {
      "id": "dg-20261214-dag",
      "titel": "Cuidarse mutuamente, del aula al jardín delantero",
