@@ -656,3 +656,10 @@ De vertaling volgt het Nederlands op de voet: eigennaam Rick Osborn blijft staan
 - **Mogelijk toegevoegd feit:** het Duits specificeert "nach dem Verlust ihres Mannes vor acht Monaten", terwijl de Nederlandse samenvatting afbreekt bij "na het verlies van haar..." Ik kan niet verifiëren of "haar man" en "acht maanden geleden" in het volledige Nederlandse artikel staan of dat de vertaler dit heeft ingevuld. Gezien de regel over toegevoegde feiten noteer ik dit als aandachtspunt voor Erik, met de kanttekening dat de afkapping in de brontekst dit lastig te beoordelen maakt.
 
 Eigennamen (Domitys, Grand Theft Auto VI, Jason, Lucia, Karine Gomes) zijn correct onvertaald gelaten, het geslacht van Jacqueline Bogais ("ihres") klopt, en de titelstijl met hoofdletters op zelfstandige naamwoorden is in het Duits normaal. De tekst loopt verder natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-16, Frans
+
+**Artikel:** Motorrijder Vinny verspreidt vreugde met popmuziek op zijn Harley-Davidson
+**Oordeel:** niets aangetroffen.
+
+De titel gebruikt gewone zinsstijl, eigennamen (Vinny Fleury, Boston, Harley-Davidson, Adele, Taylor Swift, "Shake It Off") blijven onvertaald, en er zijn geen toegevoegde feiten te zien in het beschikbare fragment. De tekst loopt natuurlijk en de kop dekt het verhaal.

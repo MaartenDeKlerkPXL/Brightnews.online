@@ -2365,3 +2365,26 @@ Niet bright-waardig: 4. Twijfel: 1.
 - **Waarom ik twijfel:** De insteek ("wat echt helpt") leunt tegen een listicle aan, en de toon is informatief-neutraal eerder dan warm. Tegelijk is het een serieus onderzoek met maatschappelijke relevantie (zorg, patiëntervaring) en geen productpromotie. Ik zou het laten staan, maar met twijfel over de "goed gevoel"-score; oordeel van Erik gewenst.
 
 **Patroon:** drie van de vier afgekeurde artikelen komen van Upworthy.com, en alle drie leunen tegen politiek gekleurde of polariserende onderwerpen aan (sociale ongelijkheid, genderrollen) in plaats van tegen de gebruikelijke productnieuws- of verzameleditie-fouten. Dat wijst erop dat bij deze bron vooral op de politiek-poort gelet moet worden, niet alleen op productnieuws.
+
+### 2026-12-16, 14:07 Europe/Amsterdam
+
+Beoordeeld: 11 artikelen, gepubliceerd tussen 2026-12-16 00:18 en 2026-12-16 12:20.
+Niet bright-waardig: 1. Twijfel: 2.
+
+#### Elektrische auto's verslaan benzineauto's in 12 EU-landen
+- **Gepubliceerd:** 2026-12-16 12:19 · Environment · OptimistDaily.com
+- **Waar het over gaat:** Cijfers van energie-denktank Ember laten zien dat volledig elektrische auto's voor het eerst een vol jaar lang beter verkopen dan puur benzineauto's in de EU.
+- **Waarom dit niet goed genoeg is:** Dit is in de kern marktaandeel-nieuws over de energietransitie, en of je dat als "goed nieuws" ervaart hangt sterk af van hoe je tegenover elektrificatie en klimaatbeleid staat — precies de toets uit de politiek-categorie in de selectieprompt (vergelijk het surveillancecamera-ijkvoorbeeld). Er is geen persoonlijk verhaal, alleen statistiek die één kant van een gepolariseerd debat bevestigt.
+- **Link:** (niet in aanlevering vermeld)
+
+#### Twijfelgeval: App Hearing Buddy vertaalt gesprekken voor mensen met gehoorverlies
+- **Gepubliceerd:** 2026-12-16 00:20 · Tech · GoodGoodGood.co
+- **Waar het over gaat:** Een koppel uit Portland ontwikkelde een app die gesprekken samenvat voor mensen met gehoorverlies, naar aanleiding van eigen ervaring met matig gehoorverlies in drukke vergaderruimtes.
+- **Waarom ik twijfel:** Het heeft kenmerken van een productaankondiging (nieuwe app, ontstaan na een Apple-technologieonthulling), wat normaal onder "productnieuws" zou vallen. Maar de kern is een persoonlijk, herkenbaar probleem dat wordt opgelost voor een kwetsbare groep, niet marketing voor marketing's wil. Ik zou hem laten staan; oordeel van Erik gewenst.
+
+#### Twijfelgeval: Amy Poehler bedankt haar nanny's in virale speech
+- **Gepubliceerd:** 2026-12-16 00:18 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een oude, opnieuw viraal gegane speech van Amy Poehler waarin ze bij een prestigieuze eer niet zichzelf maar haar twee nanny's bedankt.
+- **Waarom ik twijfel:** Het leunt op celebritynieuws, wat in de afwijslijst samen met listicles wordt genoemd. Tegelijk is de kern waardering en erkenning voor onzichtbaar werk, geen roddel over een beroemdheid — dat pleit juist voor plaatsing. Ik zou hem laten staan; oordeel van Erik gewenst.
+
+Geen patroon te melden vannacht; de problemen zaten in drie verschillende categorieën en kwamen van drie verschillende bronnen.
