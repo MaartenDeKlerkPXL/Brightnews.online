@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-17T00:26:45.341Z",
+ "gegenereerd": "2026-12-17T12:20:08.482Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1797509943304ud6qvoith",
+     "titel": "Gratis zorg verlaagt moedersterfte in Libanon en Sierra Leone",
+     "teaser": "Libanon en Sierra Leone hebben de moedersterfte sterk teruggebracht, en beide landen wijzen op dezelfde oorzaak: zwangerschapszorg zonder kosten voor de vrouw zelf. Libanon noteerde in 2025 met 14,9 sterfgevallen per 100.000 levende geboorten het laagste cijfer ooit, ruim onder het wereldwijde gemiddelde van 197. Sierra Leone zag de moedersterfte sinds 2000 met bijna 80 procent dalen, van meer dan...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/nl/gratis-zorg-verlaagt-moedersterfte-in-libanon-en-sierra-leone-1797509943304ud6qvoith.html"
+    },
     {
      "id": "1797466993967aidjwn71s",
      "titel": "Resortgrond bij Hanalei Bay wordt permanent natuurgebied",
@@ -36,14 +44,6 @@
      "score": 10,
      "categorie": "Finance",
      "url": "https://brightnews.online/articles/nl/mackenzie-scott-schenkt-recordbedrag-van-1-miljard-dollar-aan-voedselbanken-1797466755515z9d7ctw9n.html"
-    },
-    {
-     "id": "17973804334969mbwhglvr",
-     "titel": "App Hearing Buddy vertaalt gesprekken voor mensen met gehoorverlies",
-     "teaser": "Lily Seay en Scott Krager, een koppel uit Portland, ontwikkelden de app 'Hearing Buddy' nadat Apple in 2025 verbeterde spraak-naar-tekst-technologie onthulde. Seay, die matig gehoorverlies heeft, gebruikte de term 'hearing buddy' al jaren voor iemand die gesprekken voor haar samenvat. Haar gehoorproblemen namen toe toen ze in 2023 engineering manager werd en moeite had gesprekken te volgen in grote vergaderruimtes....",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/nl/app-hearing-buddy-vertaalt-gesprekken-voor-mensen-met-gehoorverlies-17973804334969mbwhglvr.html"
     }
    ],
    "dagoverzichten": [
@@ -65,6 +65,14 @@
   },
   "en": {
    "top": [
+    {
+     "id": "1797509943304ud6qvoith",
+     "titel": "Free healthcare reduces maternal mortality in Lebanon and Sierra Leone",
+     "teaser": "Lebanon and Sierra Leone have significantly reduced maternal mortality, and both countries point to the same cause: pregnancy care at no cost to women themselves. Lebanon recorded 14.9 deaths per 100,000 live births in 2025, the lowest figure ever and well below the global average of 197. Sierra Leone has seen maternal mortality decline by nearly 80 percent since 2000,...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/en/free-healthcare-reduces-maternal-mortality-in-lebanon-and-sierra-leone-1797509943304ud6qvoith.html"
+    },
     {
      "id": "1797466993967aidjwn71s",
      "titel": "Resort land at Hanalei Bay becomes permanent nature preserve",
@@ -96,14 +104,6 @@
      "score": 10,
      "categorie": "Finance",
      "url": "https://brightnews.online/articles/en/mackenzie-scott-donates-record-1-billion-to-food-banks-1797466755515z9d7ctw9n.html"
-    },
-    {
-     "id": "17973804334969mbwhglvr",
-     "titel": "Hearing Buddy app translates conversations for people with hearing loss",
-     "teaser": "Lily Seay and Scott Krager, a couple from Portland, developed the app 'Hearing Buddy' after Apple unveiled improved speech-to-text technology in 2025. Seay, who has moderate hearing loss, had been using the term 'hearing buddy' for years to describe someone who summarizes conversations for her. Her hearing difficulties increased when she became an engineering manager in 2023 and struggled to...",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/en/hearing-buddy-app-translates-conversations-for-people-with-hearing-loss-17973804334969mbwhglvr.html"
     }
    ],
    "dagoverzichten": [
@@ -125,6 +125,14 @@
   },
   "de": {
    "top": [
+    {
+     "id": "1797509943304ud6qvoith",
+     "titel": "Kostenlose Versorgung senkt Müttersterblichkeit im Libanon und Sierra Leone",
+     "teaser": "Der Libanon und Sierra Leone haben die Müttersterblichkeit stark gesenkt, und beide Länder führen dies auf denselben Grund zurück: kostenlose Schwangerschaftsversorgung für Frauen. Der Libanon verzeichnete 2025 mit 14,9 Todesfällen pro 100.000 Lebendgeburten den niedrigsten Wert aller Zeiten, deutlich unter dem weltweiten Durchschnitt von 197. Sierra Leone sah die Müttersterblichkeit seit 2000 um fast 80 Prozent sinken, von über 1600...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/de/kostenlose-versorgung-senkt-muttersterblichkeit-im-libanon-und-sierra-leone-1797509943304ud6qvoith.html"
+    },
     {
      "id": "1797466993967aidjwn71s",
      "titel": "Resortgrundstück bei Hanalei Bay wird permanentes Naturschutzgebiet",
@@ -156,14 +164,6 @@
      "score": 10,
      "categorie": "Finance",
      "url": "https://brightnews.online/articles/de/mackenzie-scott-spendet-rekordsumme-von-1-milliarde-dollar-an-lebensmittelbanken-1797466755515z9d7ctw9n.html"
-    },
-    {
-     "id": "17973804334969mbwhglvr",
-     "titel": "App Hearing Buddy übersetzt Gespräche für Menschen mit Hörverlust",
-     "teaser": "Lily Seay und Scott Krager, ein Paar aus Portland, entwickelten die App „Hearing Buddy\", nachdem Apple 2025 verbesserte Sprach-zu-Text-Technologie vorstellte. Seay, die einen mittleren Hörverlust hat, verwendet den Begriff „hearing buddy\" bereits seit Jahren für jemanden, der Gespräche für sie zusammenfasst. Ihre Hörprobleme verschärften sich, als sie 2023 Engineering Manager wurde und Schwierigkeiten hatte, Gesprächen in großen Konferenzräumen zu folgen....",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/de/app-hearing-buddy-ubersetzt-gesprache-fur-menschen-mit-horverlust-17973804334969mbwhglvr.html"
     }
    ],
    "dagoverzichten": [
@@ -185,6 +185,14 @@
   },
   "fr": {
    "top": [
+    {
+     "id": "1797509943304ud6qvoith",
+     "titel": "Les soins gratuits réduisent la mortalité maternelle au Liban et en Sierra Leone",
+     "teaser": "Le Liban et la Sierra Leone ont considérablement réduit la mortalité maternelle, et les deux pays pointent vers la même cause : des soins prénatals gratuits pour les femmes. Le Liban a enregistré en 2025 le chiffre le plus bas jamais atteint avec 14,9 décès pour 100 000 naissances vivantes, bien en dessous de la moyenne mondiale de 197. La...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/fr/les-soins-gratuits-reduisent-la-mortalite-maternelle-au-liban-et-en-sierra-leone-1797509943304ud6qvoith.html"
+    },
     {
      "id": "1797466993967aidjwn71s",
      "titel": "Les terres du resort à Hanalei Bay deviennent une réserve naturelle permanente",
@@ -216,14 +224,6 @@
      "score": 10,
      "categorie": "Finance",
      "url": "https://brightnews.online/articles/fr/mackenzie-scott-fait-un-don-record-d-un-milliard-de-dollars-aux-banques-alimenta-1797466755515z9d7ctw9n.html"
-    },
-    {
-     "id": "17973804334969mbwhglvr",
-     "titel": "L'app Hearing Buddy traduit les conversations pour les malentendants",
-     "teaser": "Lily Seay et Scott Krager, un couple de Portland, ont développé l'application « Hearing Buddy » après qu'Apple ait révélé une technologie améliorée de reconnaissance vocale en 2025. Seay, qui souffre d'une perte auditive modérée, utilisait depuis des années le terme « hearing buddy » pour désigner quelqu'un qui lui résumait les conversations. Ses problèmes auditifs se sont aggravés lorsqu'elle...",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/fr/l-app-hearing-buddy-traduit-les-conversations-pour-les-malentendants-17973804334969mbwhglvr.html"
     }
    ],
    "dagoverzichten": [
@@ -245,6 +245,14 @@
   },
   "es": {
    "top": [
+    {
+     "id": "1797509943304ud6qvoith",
+     "titel": "La atención sanitaria gratuita reduce la mortalidad materna en Líbano y Sierra Leona",
+     "teaser": "Líbano y Sierra Leona han reducido drásticamente la mortalidad materna, y ambos países señalan la misma causa: atención del embarazo sin costos para las mujeres. Líbano registró en 2025 la cifra más baja de su historia con 14,9 muertes por 100.000 nacidos vivos, muy por debajo del promedio mundial de 197. Sierra Leona ha visto descender la mortalidad materna desde...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/es/la-atencion-sanitaria-gratuita-reduce-la-mortalidad-materna-en-libano-y-sierra-l-1797509943304ud6qvoith.html"
+    },
     {
      "id": "1797466993967aidjwn71s",
      "titel": "Terreno de resort en Hanalei Bay se convierte en área natural permanente",
@@ -276,14 +284,6 @@
      "score": 10,
      "categorie": "Finance",
      "url": "https://brightnews.online/articles/es/mackenzie-scott-dona-cantidad-record-de-1-000-millones-de-dolares-a-bancos-de-al-1797466755515z9d7ctw9n.html"
-    },
-    {
-     "id": "17973804334969mbwhglvr",
-     "titel": "La app Hearing Buddy traduce conversaciones para personas con pérdida auditiva",
-     "teaser": "Lily Seay y Scott Krager, una pareja de Portland, desarrollaron la app «Hearing Buddy» después de que Apple revelara en 2025 una tecnología mejorada de conversión de voz a texto. Seay, que tiene pérdida auditiva moderada, llevaba años utilizando el término «hearing buddy» para referirse a alguien que le resumía las conversaciones. Sus problemas auditivos se agravaron cuando en 2023...",
-     "score": 10,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/es/la-app-hearing-buddy-traduce-conversaciones-para-personas-con-perdida-auditiva-17973804334969mbwhglvr.html"
     }
    ],
    "dagoverzichten": [
