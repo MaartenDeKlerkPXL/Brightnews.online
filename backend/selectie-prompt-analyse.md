@@ -2388,3 +2388,33 @@ Niet bright-waardig: 1. Twijfel: 2.
 - **Waarom ik twijfel:** Het leunt op celebritynieuws, wat in de afwijslijst samen met listicles wordt genoemd. Tegelijk is de kern waardering en erkenning voor onzichtbaar werk, geen roddel over een beroemdheid — dat pleit juist voor plaatsing. Ik zou hem laten staan; oordeel van Erik gewenst.
 
 Geen patroon te melden vannacht; de problemen zaten in drie verschillende categorieën en kwamen van drie verschillende bronnen.
+
+### 2026-12-17, 09:00 Europe/Amsterdam
+
+Beoordeeld: 16 artikelen, gepubliceerd tussen 2026-12-17 00:18 en 2026-12-17 00:25.
+Niet bright-waardig: 2. Twijfel: 2.
+
+#### Andie MacDowell reageert op vraag over 'verlies van schoonheid'
+- **Gepubliceerd:** 2026-12-17 00:24 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** De actrice vertelt in een Instagram-video over een oud interview waarin een journalist haar vroeg hoe het voelt om haar schoonheid te verliezen, en reageert daar nu op.
+- **Waarom dit niet goed genoeg is:** Dit is in de kern celebritynieuws: een actrice die commentaar geeft op een oude vraag, zonder dat er iets gebeurt, verandert of wordt opgelost. Er is geen verhaal, alleen een mening over een interview. Dat valt onder de afwijscategorie "te weinig inhoud" en grenst aan roddel-/celebritycontent, die expliciet in de afwijslijst staat.
+- **Link:** (zie data/news_nl.json, id 1797467045194l9rz4qr3s)
+
+#### Solo weekend in Boise blijkt onvergetelijke vakantie
+- **Gepubliceerd:** 2026-12-17 00:24 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een vrouw beschrijft hoe een solo weekendtrip naar Boise, Idaho, een van haar fijnste vakanties ooit werd, vooral omdat ze even niemand hoefde te verzorgen.
+- **Waarom dit niet goed genoeg is:** Dit is in essentie een persoonlijk reisverhaal zonder bredere maatschappelijke lading: geen gemeenschap, geen hulp, geen doorbraak, alleen een individuele vakantie-ervaring. Dat valt onder "reisaanbeveling en andere puur consumptieve content zonder verhaal" uit de afwijslijst, ook al is de toon warm.
+- **Link:** (zie data/news_nl.json, id 1797467070162gadkjfwzj)
+
+#### Twijfelgeval: Chemodiversiteit blijkt onmisbare partner van biodiversiteit
+- **Gepubliceerd:** 2026-12-17 00:24 · Science · AnthropoceneMagazine.org
+- **Waar het over gaat:** Onderzoekers tonen aan dat niet alleen biodiversiteit maar ook de chemische variatie in een ecosysteem bepalend is voor de gezondheid ervan, op basis van laboratoriumproeven met watermonsters.
+- **Waarom ik twijfel:** De relevantie is evident (milieu/wetenschap), maar het "goed gevoel" is laag: het stuk is vrij technisch en afstandelijk geformuleerd, zonder een warm of hoopgevend moment voor de gewone lezer. Dat zou op het criterium "gevoel" onder de drempel van 2 kunnen uitkomen. Ik zou hem laten staan vanwege de wetenschappelijke waarde, maar twijfel of hij de toets doorstaat; oordeel van Erik gewenst.
+
+#### Twijfelgeval: NASA-ruimtesonde bekijkt Aarde als buitenaardse planeet
+- **Gepubliceerd:** 2026-12-17 00:25 · Science · Sciencenews.org
+- **Waar het over gaat:** De asteroïdesonde OSIRIS-APEX wordt ingezet om de Aarde te observeren alsof het een onbekende planeet is, als oefening voor het zoeken naar bewoonbare werelden elders.
+- **Waarom ik twijfel:** Interessant en wetenschappelijk relevant, maar het stuk mist een duidelijk emotioneel aangrijpingspunt; het leest neutraal-technisch eerder dan hoopgevend of warm. Dat raakt mogelijk de ondergrens op "goed gevoel". Ik neig naar laten staan omdat het geen kwaad verhaal is, maar het is minder overduidelijk bright dan de meeste andere items vannacht.
+
+#### Patroon
+Beide afgekeurde artikelen zijn afkomstig van Upworthy.com en delen hetzelfde euvel: een persoonlijke, reflectieve lifestyle-tekst zonder concreet nieuwsfeit of verhaal met een kern (redding, hulp, doorbraak). Dat is nu twee van de twee Upworthy-items vannacht; het is de moeite waard om te kijken of dit patroon zich bij die bron vaker voordoet.

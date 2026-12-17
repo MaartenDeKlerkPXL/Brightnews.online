@@ -663,3 +663,10 @@ Eigennamen (Domitys, Grand Theft Auto VI, Jason, Lucia, Karine Gomes) zijn corre
 **Oordeel:** niets aangetroffen.
 
 De titel gebruikt gewone zinsstijl, eigennamen (Vinny Fleury, Boston, Harley-Davidson, Adele, Taylor Swift, "Shake It Off") blijven onvertaald, en er zijn geen toegevoegde feiten te zien in het beschikbare fragment. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-17, Spaans
+
+**Artikel:** Hulpdiensten redden bestuurders vlak voor vuurbal in tunnel Nevada
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands getrouw: geen toegevoegde feiten, eigennamen (I-80, Carlin, Nevada) blijven onvertaald, de titelstijl gebruikt gewone zinsstijl zoals het hoort in het Spaans, en de kop dekt het verhaal. De tekst loopt natuurlijk.
