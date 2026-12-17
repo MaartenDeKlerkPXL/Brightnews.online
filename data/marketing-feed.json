@@ -1,10 +1,42 @@
 {
- "gegenereerd": "2026-12-16T12:20:21.572Z",
+ "gegenereerd": "2026-12-17T00:26:45.341Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1797466993967aidjwn71s",
+     "titel": "Resortgrond bij Hanalei Bay wordt permanent natuurgebied",
+     "teaser": "Een groene bergkam boven Hanalei Bay in Hawaï, ooit bestemd voor een luxeresort van 86 units, is nu een permanent natuurgebied. eBay-oprichter Pierre Omidyar en zijn vrouw Pam hebben alle 122 hectare van hun Hanalei-grond geschonken aan Hawaiʻi Land Trust (HILT), die de gift op 10 december bekendmaakte. De grond, getaxeerd op 91,9 miljoen dollar, is de hoogst gewaardeerde schenking...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/resortgrond-bij-hanalei-bay-wordt-permanent-natuurgebied-1797466993967aidjwn71s.html"
+    },
+    {
+     "id": "1797466848301reho7rx90",
+     "titel": "Tiener met kanker schenkt Make-A-Wish-wens aan daklozen",
+     "teaser": "De 14-jarige Jude Baker uit Summerville, Georgia, overwon de zeldzame kanker Ewing sarcoom en kreeg via Make-A-Wish Georgia de kans om een wens te laten uitkomen. In plaats van een reis of ontmoeting koos hij ervoor om meer dan 300 daklozen te voorzien van eten, rugzakken met benodigdheden en slaapzakken. Zelf at hij pas nadat iedereen in de rij geholpen...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/tiener-met-kanker-schenkt-make-a-wish-wens-aan-daklozen-1797466848301reho7rx90.html"
+    },
+    {
+     "id": "17974667908940r9kx4qv3",
+     "titel": "Voedselallergie bij Australische kinderen daalt met een derde",
+     "teaser": "Australische kinderen hebben tien jaar na nieuwe voedingsrichtlijnen voor baby's een derde minder voedselallergieën. De richtlijnen uit 2016 adviseren om allergene voedingsmiddelen zoals pinda en ei al in het eerste levensjaar te introduceren, in plaats van pas na 1 tot 3 jaar zoals voorheen werd aangeraden. Onderzoek van het Murdoch Children's Research Institute, gepubliceerd in Pediatrics, volgde meer dan 7.200...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/nl/voedselallergie-bij-australische-kinderen-daalt-met-een-derde-17974667908940r9kx4qv3.html"
+    },
+    {
+     "id": "1797466755515z9d7ctw9n",
+     "titel": "MacKenzie Scott schenkt recordbedrag van 1 miljard dollar aan voedselbanken",
+     "teaser": "MacKenzie Scott heeft een recordgift van 1 miljard dollar gedaan aan Feeding America, het grootste netwerk van voedselbanken in de Verenigde Staten. Het geld wordt zonder voorwaarden verdeeld over meer dan 250 aangesloten voedselbanken, terwijl Feeding America zelf nog eens 75 miljoen dollar ontving. Onder meer de Los Angeles Regional Food Bank en City Harvest in New York krijgen elk...",
+     "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/nl/mackenzie-scott-schenkt-recordbedrag-van-1-miljard-dollar-aan-voedselbanken-1797466755515z9d7ctw9n.html"
+    },
     {
      "id": "17973804334969mbwhglvr",
      "titel": "App Hearing Buddy vertaalt gesprekken voor mensen met gehoorverlies",
@@ -12,59 +44,59 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/nl/app-hearing-buddy-vertaalt-gesprekken-voor-mensen-met-gehoorverlies-17973804334969mbwhglvr.html"
-    },
-    {
-     "id": "1797380359217lkzjjz9lu",
-     "titel": "Zeldzame zwarte alpenzegge duikt op in Schots herstelproject",
-     "teaser": "In de Schotse Cairngorms loopt sinds 2023 een natuurherstelproject van Durrell Wildlife Conservation op het 7.500 hectare grote landgoed Dalnacardoch, met een looptijd van wel honderd jaar. Na slechts drie jaar is de zeldzame zwarte alpenzegge teruggevonden, een plant die sinds de jaren tachtig niet meer was gezien. In totaal zijn er al ruim 1.000 planten- en diersoorten geregistreerd, waaronder...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/zeldzame-zwarte-alpenzegge-duikt-op-in-schots-herstelproject-1797380359217lkzjjz9lu.html"
-    },
-    {
-     "id": "17973371709729h46w3175",
-     "titel": "EU trekt 50 miljoen euro uit voor slimme duurzame steden",
-     "teaser": "De Europese Unie heeft een financieringsinitiatief van 50 miljoen euro gelanceerd om start-ups en kleine en middelgrote ondernemingen (MKB) te ondersteunen. Het geld is bedoeld voor bedrijven die innovatieve technologieën ontwikkelen die de overgang naar klimaatneutrale, slimme steden versnellen.",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/eu-trekt-50-miljoen-euro-uit-voor-slimme-duurzame-steden-17973371709729h46w3175.html"
-    },
-    {
-     "id": "1797294091715yr7v2gmlp",
-     "titel": "Schoolkinderen planten 1.080 bomen om kudde bij Nantes te redden",
-     "teaser": "Na een dramatische zomer waarin hij een bok, vijf schapen en lammeren verloor, besloot geitenhouder Yoan Aguer van de ferme du Hallay in La Haye-Fouassière iets te doen tegen de hitte. Een hittegolf deed zijn melkproductie in twee weken tijd halveren. Zijn oplossing: een 540 meter lange haag in drie rijen, die natuurlijke schaduw moet bieden zodat zijn geiten meer...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/schoolkinderen-planten-1-080-bomen-om-kudde-bij-nantes-te-redden-1797294091715yr7v2gmlp.html"
-    },
-    {
-     "id": "17974236145138flxs9fbn",
-     "titel": "Rugbyers overleefden vliegtuigcrash in de Andes",
-     "teaser": "In oktober 1972 stortte een gecharterd vliegtuig met een Uruguayaanse rugbyploeg neer in de Argentijnse Andes. Van de 45 inzittenden overleefden er 16 de crash en de maanden erna, waarin ze kou, honger en zware verwondingen moesten doorstaan. Na meer dan twee maanden trokken twee overlevenden, Nando Parrado en Roberto Canessa, tien dagen door de sneeuw op zoek naar hulp....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/rugbyers-overleefden-vliegtuigcrash-in-de-andes-17974236145138flxs9fbn.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261216-dag",
+     "titel": "Natuur herstelt, techniek verbindt en auto's rijden schoner",
+     "categorie": null,
+     "dag": "2026-12-16",
+     "url": "https://brightnews.online/articles/nl/natuur-herstelt-techniek-verbindt-en-auto-s-rijden-schoner-dg-20261216-dag.html"
+    },
     {
      "id": "dg-20261215-dag",
      "titel": "Van geitenweides tot kraamkamers: de goede verhalen van deze dag",
      "categorie": null,
      "dag": "2026-12-15",
      "url": "https://brightnews.online/articles/nl/van-geitenweides-tot-kraamkamers-de-goede-verhalen-van-deze-dag-dg-20261215-dag.html"
-    },
-    {
-     "id": "dg-20261214-dag",
-     "titel": "Zorg voor elkaar, van klaslokaal tot voortuin",
-     "categorie": null,
-     "dag": "2026-12-14",
-     "url": "https://brightnews.online/articles/nl/zorg-voor-elkaar-van-klaslokaal-tot-voortuin-dg-20261214-dag.html"
     }
    ]
   },
   "en": {
    "top": [
+    {
+     "id": "1797466993967aidjwn71s",
+     "titel": "Resort land at Hanalei Bay becomes permanent nature preserve",
+     "teaser": "A verdant ridge above Hanalei Bay in Hawaiʻi, once slated for a luxury resort of 86 units, is now a permanent nature preserve. eBay founder Pierre Omidyar and his wife Pam have donated all 122 hectares of their Hanalei land to Hawaiʻi Land Trust (HILT), which announced the gift on December 10. The land, valued at $91.9 million, is the...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/resort-land-at-hanalei-bay-becomes-permanent-nature-preserve-1797466993967aidjwn71s.html"
+    },
+    {
+     "id": "1797466848301reho7rx90",
+     "titel": "Teen with cancer gives Make-A-Wish gift to homeless",
+     "teaser": "Fourteen-year-old Jude Baker from Summerville, Georgia, overcame rare cancer Ewing sarcoma and received the opportunity through Make-A-Wish Georgia to make a wish come true. Instead of a trip or meeting, he chose to provide more than 300 homeless people with food, backpacks with supplies, and sleeping bags. He only ate after everyone in line had been helped. Make-A-Wish America awarded...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/teen-with-cancer-gives-make-a-wish-gift-to-homeless-1797466848301reho7rx90.html"
+    },
+    {
+     "id": "17974667908940r9kx4qv3",
+     "titel": "Food allergies in Australian children drop by a third",
+     "teaser": "Ten years after new infant feeding guidelines, Australian children have a third fewer food allergies. The 2016 guidelines recommend introducing allergenic foods such as peanuts and eggs in the first year of life, rather than after one to three years as previously advised. Research from the Murdoch Children's Research Institute, published in Pediatrics, followed more than 7,200 children in Melbourne,...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/en/food-allergies-in-australian-children-drop-by-a-third-17974667908940r9kx4qv3.html"
+    },
+    {
+     "id": "1797466755515z9d7ctw9n",
+     "titel": "MacKenzie Scott donates record $1 billion to food banks",
+     "teaser": "MacKenzie Scott has made a record gift of $1 billion to Feeding America, the largest network of food banks in the United States. The money will be distributed without conditions across more than 250 affiliated food banks, while Feeding America itself received an additional $75 million. Among the recipients are the Los Angeles Regional Food Bank and City Harvest in...",
+     "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/en/mackenzie-scott-donates-record-1-billion-to-food-banks-1797466755515z9d7ctw9n.html"
+    },
     {
      "id": "17973804334969mbwhglvr",
      "titel": "Hearing Buddy app translates conversations for people with hearing loss",
@@ -72,59 +104,59 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/en/hearing-buddy-app-translates-conversations-for-people-with-hearing-loss-17973804334969mbwhglvr.html"
-    },
-    {
-     "id": "1797380359217lkzjjz9lu",
-     "titel": "Rare black alpine sedge emerges in Scottish restoration project",
-     "teaser": "Since 2023, Durrell Wildlife Conservation has been running a nature restoration project on the 7,500-hectare Dalnacardoch estate in the Scottish Cairngorms, with a timeframe of a hundred years. After just three years, the rare black alpine sedge has been rediscovered, a plant that had not been seen since the 1980s. In total, over 1,000 plant and animal species have already...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/rare-black-alpine-sedge-emerges-in-scottish-restoration-project-1797380359217lkzjjz9lu.html"
-    },
-    {
-     "id": "17973371709729h46w3175",
-     "titel": "EU allocates 50 million euros for smart sustainable cities",
-     "teaser": "The European Union has launched a 50 million euro financing initiative to support start-ups and small and medium-sized enterprises (SMEs). The funds are intended for companies developing innovative technologies that accelerate the transition to climate-neutral, smart cities.",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/eu-allocates-50-million-euros-for-smart-sustainable-cities-17973371709729h46w3175.html"
-    },
-    {
-     "id": "1797294091715yr7v2gmlp",
-     "titel": "Schoolchildren plant 1,080 trees to protect herd near Nantes",
-     "teaser": "After a devastating summer in which he lost a billy goat, five sheep and lambs, goat farmer Yoan Aguer of ferme du Hallay in La Haye-Fouassière decided to take action against the heat. A heat wave cut his milk production in half within two weeks. His solution: a 540-meter-long hedge in three rows, designed to provide natural shade so his...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/schoolchildren-plant-1-080-trees-to-protect-herd-near-nantes-1797294091715yr7v2gmlp.html"
-    },
-    {
-     "id": "17974236145138flxs9fbn",
-     "titel": "Rugby players survived plane crash in the Andes",
-     "teaser": "In October 1972, a chartered plane carrying a Uruguayan rugby team crashed in the Argentine Andes. Of the 45 people on board, 16 survived the crash and the months that followed, enduring cold, hunger and severe injuries. After more than two months, two survivors, Nando Parrado and Roberto Canessa, trekked through the snow for ten days in search of help....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/rugby-players-survived-plane-crash-in-the-andes-17974236145138flxs9fbn.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261216-dag",
+     "titel": "Nature recovers, technology connects and cars run cleaner",
+     "categorie": null,
+     "dag": "2026-12-16",
+     "url": "https://brightnews.online/articles/en/nature-recovers-technology-connects-and-cars-run-cleaner-dg-20261216-dag.html"
+    },
     {
      "id": "dg-20261215-dag",
      "titel": "From goat pastures to delivery rooms: the good stories of this day",
      "categorie": null,
      "dag": "2026-12-15",
      "url": "https://brightnews.online/articles/en/from-goat-pastures-to-delivery-rooms-the-good-stories-of-this-day-dg-20261215-dag.html"
-    },
-    {
-     "id": "dg-20261214-dag",
-     "titel": "Care for one another, from classroom to front yard",
-     "categorie": null,
-     "dag": "2026-12-14",
-     "url": "https://brightnews.online/articles/en/care-for-one-another-from-classroom-to-front-yard-dg-20261214-dag.html"
     }
    ]
   },
   "de": {
    "top": [
+    {
+     "id": "1797466993967aidjwn71s",
+     "titel": "Resortgrundstück bei Hanalei Bay wird permanentes Naturschutzgebiet",
+     "teaser": "Ein grüner Bergrücken über der Hanalei Bay auf Hawaiʻ, ursprünglich für ein Luxusresort mit 86 Einheiten vorgesehen, ist nun ein permanentes Naturschutzgebiet. eBay-Gründer Pierre Omidyar und seine Frau Pam haben alle 122 Hektar ihres Grundstücks in Hanalei an Hawaiʻi Land Trust (HILT) verschenkt, die die Schenkung am 10. Dezember bekannt gab. Das Grundstück, geschätzt auf 91,9 Millionen Dollar, ist die...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/resortgrundstuck-bei-hanalei-bay-wird-permanentes-naturschutzgebiet-1797466993967aidjwn71s.html"
+    },
+    {
+     "id": "1797466848301reho7rx90",
+     "titel": "Teenager mit Krebs erfüllt Make-A-Wish-Wunsch für Obdachlose",
+     "teaser": "Der 14-jährige Jude Baker aus Summerville, Georgia, überwand den seltenen Krebs Ewing-Sarkom und erhielt über Make-A-Wish Georgia die Chance, sich einen Wunsch zu erfüllen. Statt einer Reise oder einem Treffen entschied er sich dafür, mehr als 300 Obdachlose mit Essen, Rucksäcken mit Bedarfsartikeln und Schlafsäcken zu versorgen. Er selbst aß erst, nachdem alle in der Schlange geholfen worden waren. Make-A-Wish...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/teenager-mit-krebs-erfullt-make-a-wish-wunsch-fur-obdachlose-1797466848301reho7rx90.html"
+    },
+    {
+     "id": "17974667908940r9kx4qv3",
+     "titel": "Lebensmittelallergie bei australischen Kindern um ein Drittel gesunken",
+     "teaser": "Australische Kinder haben zehn Jahre nach neuen Ernährungsrichtlinien für Babys ein Drittel weniger Lebensmittelallergien. Die Richtlinien aus 2016 empfehlen, allergene Lebensmittel wie Erdnüsse und Eier bereits im ersten Lebensjahr einzuführen, statt erst nach 1 bis 3 Jahren wie zuvor empfohlen. Eine Untersuchung des Murdoch Children's Research Institute, veröffentlicht in Pediatrics, verfolgte mehr als 7.200 Kinder in Melbourne, aufgeteilt in zwei...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/de/lebensmittelallergie-bei-australischen-kindern-um-ein-drittel-gesunken-17974667908940r9kx4qv3.html"
+    },
+    {
+     "id": "1797466755515z9d7ctw9n",
+     "titel": "MacKenzie Scott spendet Rekordsumme von 1 Milliarde Dollar an Lebensmittelbanken",
+     "teaser": "MacKenzie Scott hat eine Rekordsumme von 1 Milliarde Dollar an Feeding America gespendet, das größte Netzwerk von Lebensmittelbanken in den Vereinigten Staaten. Das Geld wird ohne Auflagen auf mehr als 250 angeschlossene Lebensmittelbanken verteilt, während Feeding America selbst weitere 75 Millionen Dollar erhielt. Unter anderem erhalten die Los Angeles Regional Food Bank und City Harvest in New York jeweils 8,5...",
+     "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/de/mackenzie-scott-spendet-rekordsumme-von-1-milliarde-dollar-an-lebensmittelbanken-1797466755515z9d7ctw9n.html"
+    },
     {
      "id": "17973804334969mbwhglvr",
      "titel": "App Hearing Buddy übersetzt Gespräche für Menschen mit Hörverlust",
@@ -132,59 +164,59 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/de/app-hearing-buddy-ubersetzt-gesprache-fur-menschen-mit-horverlust-17973804334969mbwhglvr.html"
-    },
-    {
-     "id": "1797380359217lkzjjz9lu",
-     "titel": "Seltene schwarze Alpensegge taucht in schottischem Restaurationsprojekt auf",
-     "teaser": "In den schottischen Cairngorms läuft seit 2023 ein Naturrestaurierungsprojekt von Durrell Wildlife Conservation auf dem 7.500 Hektar großen Landgut Dalnacardoch mit einer Laufzeit von hundert Jahren. Nach nur drei Jahren wurde die seltene schwarze Alpensegge wiedergefunden, eine Pflanze, die seit den achtziger Jahren nicht mehr gesichtet worden war. Insgesamt wurden bereits über 1.000 Pflanzen- und Tierarten registriert, darunter die azurblau...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/seltene-schwarze-alpensegge-taucht-in-schottischem-restaurationsprojekt-auf-1797380359217lkzjjz9lu.html"
-    },
-    {
-     "id": "17973371709729h46w3175",
-     "titel": "EU stellt 50 Millionen Euro für intelligente nachhaltige Städte bereit",
-     "teaser": "Die Europäische Union hat eine Finanzierungsinitiative in Höhe von 50 Millionen Euro gestartet, um Start-ups und kleine und mittlere Unternehmen (KMU) zu unterstützen. Das Geld ist für Unternehmen bestimmt, die innovative Technologien entwickeln, um den Übergang zu klimaneutralen, intelligenten Städten zu beschleunigen.",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/eu-stellt-50-millionen-euro-fur-intelligente-nachhaltige-stadte-bereit-17973371709729h46w3175.html"
-    },
-    {
-     "id": "1797294091715yr7v2gmlp",
-     "titel": "Schulkinder pflanzen 1.080 Bäume, um Ziegenherde bei Nantes zu retten",
-     "teaser": "Nach einem dramatischen Sommer, in dem er einen Bock, fünf Schafe und Lämmer verlor, beschloss Ziegenzüchter Yoan Aguer von der ferme du Hallay in La Haye-Fouassière, etwas gegen die Hitze zu unternehmen. Eine Hitzewelle hatte seine Milchproduktion in zwei Wochen halbiert. Seine Lösung: eine 540 Meter lange Hecke in drei Reihen, die natürlichen Schatten spenden soll, damit seine Ziegen mehr...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/schulkinder-pflanzen-1-080-baume-um-ziegenherde-bei-nantes-zu-retten-1797294091715yr7v2gmlp.html"
-    },
-    {
-     "id": "17974236145138flxs9fbn",
-     "titel": "Rugbyspieler überlebten Flugzeugabsturz in den Anden",
-     "teaser": "Im Oktober 1972 stürzte ein gecharterte Flugzeug mit einer uruguayischen Rugbymannschaft in den argentinischen Anden ab. Von den 45 Insassen überlebten 16 den Absturz und die folgenden Monate, in denen sie Kälte, Hunger und schwere Verletzungen ertragen mussten. Nach mehr als zwei Monaten machten sich zwei Überlebende, Nando Parrado und Roberto Canessa, zehn Tage lang durch den Schnee auf die...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/rugbyspieler-uberlebten-flugzeugabsturz-in-den-anden-17974236145138flxs9fbn.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261216-dag",
+     "titel": "Natur erholt sich, Technik verbindet und Autos fahren sauberer",
+     "categorie": null,
+     "dag": "2026-12-16",
+     "url": "https://brightnews.online/articles/de/natur-erholt-sich-technik-verbindet-und-autos-fahren-sauberer-dg-20261216-dag.html"
+    },
     {
      "id": "dg-20261215-dag",
      "titel": "Von Ziegenweiden bis Kreißsäle: die guten Geschichten dieses Tages",
      "categorie": null,
      "dag": "2026-12-15",
      "url": "https://brightnews.online/articles/de/von-ziegenweiden-bis-krei-sale-die-guten-geschichten-dieses-tages-dg-20261215-dag.html"
-    },
-    {
-     "id": "dg-20261214-dag",
-     "titel": "Fürsorge füreinander, vom Klassenzimmer bis zum Vorgarten",
-     "categorie": null,
-     "dag": "2026-12-14",
-     "url": "https://brightnews.online/articles/de/fursorge-fureinander-vom-klassenzimmer-bis-zum-vorgarten-dg-20261214-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
+    {
+     "id": "1797466993967aidjwn71s",
+     "titel": "Les terres du resort à Hanalei Bay deviennent une réserve naturelle permanente",
+     "teaser": "Une crête verte surplombant Hanalei Bay à Hawaï, autrefois destinée à un luxueux resort de 86 unités, est désormais une réserve naturelle permanente. Pierre Omidyar, fondateur d'eBay, et son épouse Pam ont donné l'intégralité de leurs 122 hectares de terrain à Hanalei à Hawaiʻi Land Trust (HILT), qui a annoncé le don le 10 décembre. Le terrain, évalué à 91,9...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/les-terres-du-resort-a-hanalei-bay-deviennent-une-reserve-naturelle-permanente-1797466993967aidjwn71s.html"
+    },
+    {
+     "id": "1797466848301reho7rx90",
+     "titel": "Adolescent atteint du cancer offre son vœu Make-A-Wish aux sans-abri",
+     "teaser": "Jude Baker, 14 ans, originaire de Summerville en Géorgie, a surmonté le sarcome d'Ewing, un cancer rare, et a eu la possibilité de réaliser un vœu grâce à Make-A-Wish Georgia. Au lieu de choisir un voyage ou une rencontre, il a décidé de fournir à plus de 300 sans-abri de la nourriture, des sacs à dos remplis de fournitures essentielles...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/adolescent-atteint-du-cancer-offre-son-v-u-make-a-wish-aux-sans-abri-1797466848301reho7rx90.html"
+    },
+    {
+     "id": "17974667908940r9kx4qv3",
+     "titel": "L'allergie alimentaire chez les enfants australiens baisse d'un tiers",
+     "teaser": "Dix ans après de nouvelles directives nutritionnelles pour les nourrissons, les enfants australiens souffrent d'un tiers moins d'allergies alimentaires. Les directives de 2016 recommandent d'introduire les aliments allergènes comme l'arachide et l'œuf dès la première année de vie, au lieu de les éviter jusqu'à 1 à 3 ans comme cela était conseillé auparavant. Une étude du Murdoch Children's Research Institute,...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/fr/l-allergie-alimentaire-chez-les-enfants-australiens-baisse-d-un-tiers-17974667908940r9kx4qv3.html"
+    },
+    {
+     "id": "1797466755515z9d7ctw9n",
+     "titel": "MacKenzie Scott fait un don record d'un milliard de dollars aux banques alimentaires",
+     "teaser": "MacKenzie Scott a fait un don record d'un milliard de dollars à Feeding America, le plus grand réseau de banques alimentaires des États-Unis. L'argent sera distribué sans conditions à plus de 250 banques alimentaires affiliées, tandis que Feeding America elle-même a reçu 75 millions de dollars supplémentaires. Parmi les bénéficiaires figurent notamment la Los Angeles Regional Food Bank et City...",
+     "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/fr/mackenzie-scott-fait-un-don-record-d-un-milliard-de-dollars-aux-banques-alimenta-1797466755515z9d7ctw9n.html"
+    },
     {
      "id": "17973804334969mbwhglvr",
      "titel": "L'app Hearing Buddy traduit les conversations pour les malentendants",
@@ -192,59 +224,59 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/fr/l-app-hearing-buddy-traduit-les-conversations-pour-les-malentendants-17973804334969mbwhglvr.html"
-    },
-    {
-     "id": "1797380359217lkzjjz9lu",
-     "titel": "Une rare laîche alpine noire réapparaît dans un projet de restauration écossais",
-     "teaser": "Depuis 2023, un projet de restauration de la nature mené par Durrell Wildlife Conservation s'étend sur le domaine de Dalnacardoch en Écosse, dans les Cairngorms, sur 7.500 hectares, avec une durée prévue de cent ans. Après seulement trois ans, la rare laîche alpine noire a été retrouvée, une plante qui n'avait pas été observée depuis les années quatre-vingts. Au total,...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/une-rare-laiche-alpine-noire-reapparait-dans-un-projet-de-restauration-ecossais-1797380359217lkzjjz9lu.html"
-    },
-    {
-     "id": "17973371709729h46w3175",
-     "titel": "L'UE débloque 50 millions d'euros pour des villes intelligentes durables",
-     "teaser": "L'Union européenne a lancé une initiative de financement de 50 millions d'euros pour soutenir les start-ups et les petites et moyennes entreprises (PME). L'argent est destiné aux entreprises qui développent des technologies innovantes accélérant la transition vers des villes intelligentes et neutres en carbone.",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/l-ue-debloque-50-millions-d-euros-pour-des-villes-intelligentes-durables-17973371709729h46w3175.html"
-    },
-    {
-     "id": "1797294091715yr7v2gmlp",
-     "titel": "Des écoliers plantent 1 080 arbres pour sauver un troupeau près de Nantes",
-     "teaser": "Après un été dramatique au cours duquel il a perdu un bouc, cinq brebis et des agneaux, l'éleveur de chèvres Yoan Aguer de la ferme du Hallay à La Haye-Fouassière a décidé d'agir contre la chaleur. Une vague de chaleur a réduit de moitié sa production laitière en deux semaines. Sa solution : une haie de 540 mètres de long...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/des-ecoliers-plantent-1-080-arbres-pour-sauver-un-troupeau-pres-de-nantes-1797294091715yr7v2gmlp.html"
-    },
-    {
-     "id": "17974236145138flxs9fbn",
-     "titel": "Des rugbymen ont survécu à un crash aérien dans les Andes",
-     "teaser": "En octobre 1972, un avion affrété transportant une équipe de rugby uruguayenne s'est écrasé dans les Andes argentines. Sur les 45 occupants, 16 ont survécu au crash et aux mois suivants, durant lesquels ils ont dû affronter le froid, la faim et de graves blessures. Après plus de deux mois, deux survivants, Nando Parrado et Roberto Canessa, ont marché dix...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/des-rugbymen-ont-survecu-a-un-crash-aerien-dans-les-andes-17974236145138flxs9fbn.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261216-dag",
+     "titel": "La nature se rétablit, la technologie relie et les voitures roulent plus proprement",
+     "categorie": null,
+     "dag": "2026-12-16",
+     "url": "https://brightnews.online/articles/fr/la-nature-se-retablit-la-technologie-relie-et-les-voitures-roulent-plus-propreme-dg-20261216-dag.html"
+    },
     {
      "id": "dg-20261215-dag",
      "titel": "Des pâturages de chèvres aux salles de maternité : les belles histoires de cette journée",
      "categorie": null,
      "dag": "2026-12-15",
      "url": "https://brightnews.online/articles/fr/des-paturages-de-chevres-aux-salles-de-maternite-les-belles-histoires-de-cette-j-dg-20261215-dag.html"
-    },
-    {
-     "id": "dg-20261214-dag",
-     "titel": "Prendre soin les uns des autres, de la salle de classe au jardin de devant",
-     "categorie": null,
-     "dag": "2026-12-14",
-     "url": "https://brightnews.online/articles/fr/prendre-soin-les-uns-des-autres-de-la-salle-de-classe-au-jardin-de-devant-dg-20261214-dag.html"
     }
    ]
   },
   "es": {
    "top": [
+    {
+     "id": "1797466993967aidjwn71s",
+     "titel": "Terreno de resort en Hanalei Bay se convierte en área natural permanente",
+     "teaser": "Una cresta verde sobre Hanalei Bay en Hawái, alguna vez destinada a un lujoso resort de 86 unidades, es ahora un área natural permanente. Pierre Omidyar, fundador de eBay, y su esposa Pam han donado las 122 hectáreas completas de su terreno en Hanalei a Hawaiʻi Land Trust (HILT), que anunció el regalo el 10 de diciembre. El terreno, tasado...",
+     "score": 10,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/terreno-de-resort-en-hanalei-bay-se-convierte-en-area-natural-permanente-1797466993967aidjwn71s.html"
+    },
+    {
+     "id": "1797466848301reho7rx90",
+     "titel": "Adolescente con cáncer dona su deseo de Make-A-Wish a personas sin hogar",
+     "teaser": "Jude Baker, de 14 años, de Summerville, Georgia, superó el raro sarcoma de Ewing y a través de Make-A-Wish Georgia tuvo la oportunidad de hacer realidad un deseo. En lugar de un viaje o un encuentro, eligió proporcionar comida, mochilas con artículos esenciales y sacos de dormir a más de 300 personas sin hogar. Él mismo comió solo después de...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/adolescente-con-cancer-dona-su-deseo-de-make-a-wish-a-personas-sin-hogar-1797466848301reho7rx90.html"
+    },
+    {
+     "id": "17974667908940r9kx4qv3",
+     "titel": "La alergia alimentaria en niños australianos desciende una tercera parte",
+     "teaser": "Diez años después de nuevas directrices nutricionales para bebés, los niños australianos presentan una tercera parte menos de alergias alimentarias. Las directrices de 2016 recomiendan introducir alimentos alergénicos como cacahuete y huevo durante el primer año de vida, en lugar de después de 1 a 3 años como se aconsejaba anteriormente. Una investigación del Murdoch Children's Research Institute, publicada en...",
+     "score": 10,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/es/la-alergia-alimentaria-en-ninos-australianos-desciende-una-tercera-parte-17974667908940r9kx4qv3.html"
+    },
+    {
+     "id": "1797466755515z9d7ctw9n",
+     "titel": "MacKenzie Scott dona cantidad récord de 1.000 millones de dólares a bancos de alimentos",
+     "teaser": "MacKenzie Scott ha realizado una donación récord de 1.000 millones de dólares a Feeding America, la mayor red de bancos de alimentos de Estados Unidos. El dinero se distribuirá sin condiciones entre más de 250 bancos de alimentos afiliados, mientras que Feeding America recibió otros 75 millones de dólares. Entre otros, Los Angeles Regional Food Bank y City Harvest en...",
+     "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/es/mackenzie-scott-dona-cantidad-record-de-1-000-millones-de-dolares-a-bancos-de-al-1797466755515z9d7ctw9n.html"
+    },
     {
      "id": "17973804334969mbwhglvr",
      "titel": "La app Hearing Buddy traduce conversaciones para personas con pérdida auditiva",
@@ -252,54 +284,22 @@
      "score": 10,
      "categorie": "Tech",
      "url": "https://brightnews.online/articles/es/la-app-hearing-buddy-traduce-conversaciones-para-personas-con-perdida-auditiva-17973804334969mbwhglvr.html"
-    },
-    {
-     "id": "1797380359217lkzjjz9lu",
-     "titel": "Planta rara negra de los Alpes reaparece en proyecto de restauración escocés",
-     "teaser": "En las Cairngorms escocesas, desde 2023 se desarrolla un proyecto de restauración de la naturaleza de Durrell Wildlife Conservation en la finca de 7.500 hectáreas de Dalnacardoch, con una duración de cien años. Tras solo tres años, ha reaparecido la rara planta negra de los Alpes, una especie que no se veía desde los años ochenta. En total, ya se...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/planta-rara-negra-de-los-alpes-reaparece-en-proyecto-de-restauracion-escoces-1797380359217lkzjjz9lu.html"
-    },
-    {
-     "id": "17973371709729h46w3175",
-     "titel": "La UE destina 50 millones de euros para ciudades inteligentes y sostenibles",
-     "teaser": "La Unión Europea ha lanzado una iniciativa de financiación de 50 millones de euros para apoyar a start-ups y pequeñas y medianas empresas (pymes). El dinero está destinado a empresas que desarrollan tecnologías innovadoras que aceleran la transición hacia ciudades inteligentes y climáticamente neutras.",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/la-ue-destina-50-millones-de-euros-para-ciudades-inteligentes-y-sostenibles-17973371709729h46w3175.html"
-    },
-    {
-     "id": "1797294091715yr7v2gmlp",
-     "titel": "Escolares plantan 1.080 árboles para proteger un rebaño cerca de Nantes",
-     "teaser": "Tras un verano dramático en el que perdió un macho cabrío, cinco ovejas y corderos, el ganadero Yoan Aguer de la ferme du Hallay en La Haye-Fouassière decidió actuar contra el calor. Una ola de calor redujo a la mitad su producción de leche en dos semanas. Su solución: un seto de 540 metros de largo en tres filas, que...",
-     "score": 10,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/escolares-plantan-1-080-arboles-para-proteger-un-rebano-cerca-de-nantes-1797294091715yr7v2gmlp.html"
-    },
-    {
-     "id": "17974236145138flxs9fbn",
-     "titel": "Rugbistas sobrevivieron a un accidente aéreo en los Andes",
-     "teaser": "En octubre de 1972, un avión fletado con un equipo de rugby uruguayo se estrelló en los Andes argentinos. De los 45 ocupantes, 16 sobrevivieron al accidente y a los meses posteriores, durante los cuales tuvieron que soportar el frío, el hambre y heridas graves. Tras más de dos meses, dos sobrevivientes, Nando Parrado y Roberto Canessa, caminaron durante diez...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/rugbistas-sobrevivieron-a-un-accidente-aereo-en-los-andes-17974236145138flxs9fbn.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261216-dag",
+     "titel": "La naturaleza se recupera, la tecnología conecta y los coches circulan más limpios",
+     "categorie": null,
+     "dag": "2026-12-16",
+     "url": "https://brightnews.online/articles/es/la-naturaleza-se-recupera-la-tecnologia-conecta-y-los-coches-circulan-mas-limpio-dg-20261216-dag.html"
+    },
     {
      "id": "dg-20261215-dag",
      "titel": "De los pastos de cabras a las salas de maternidad: las buenas noticias de hoy",
      "categorie": null,
      "dag": "2026-12-15",
      "url": "https://brightnews.online/articles/es/de-los-pastos-de-cabras-a-las-salas-de-maternidad-las-buenas-noticias-de-hoy-dg-20261215-dag.html"
-    },
-    {
-     "id": "dg-20261214-dag",
-     "titel": "Cuidarse mutuamente, del aula al jardín delantero",
-     "categorie": null,
-     "dag": "2026-12-14",
-     "url": "https://brightnews.online/articles/es/cuidarse-mutuamente-del-aula-al-jardin-delantero-dg-20261214-dag.html"
     }
    ]
   }
