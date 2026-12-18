@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-17T12:20:08.482Z",
+ "gegenereerd": "2026-12-18T00:23:19.250Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -48,18 +48,18 @@
    ],
    "dagoverzichten": [
     {
+     "id": "dg-20261217-dag",
+     "titel": "Giften, zorg en nieuwe kansen kleuren deze dag",
+     "categorie": null,
+     "dag": "2026-12-17",
+     "url": "https://brightnews.online/articles/nl/giften-zorg-en-nieuwe-kansen-kleuren-deze-dag-dg-20261217-dag.html"
+    },
+    {
      "id": "dg-20261216-dag",
      "titel": "Natuur herstelt, techniek verbindt en auto's rijden schoner",
      "categorie": null,
      "dag": "2026-12-16",
      "url": "https://brightnews.online/articles/nl/natuur-herstelt-techniek-verbindt-en-auto-s-rijden-schoner-dg-20261216-dag.html"
-    },
-    {
-     "id": "dg-20261215-dag",
-     "titel": "Van geitenweides tot kraamkamers: de goede verhalen van deze dag",
-     "categorie": null,
-     "dag": "2026-12-15",
-     "url": "https://brightnews.online/articles/nl/van-geitenweides-tot-kraamkamers-de-goede-verhalen-van-deze-dag-dg-20261215-dag.html"
     }
    ]
   },
@@ -108,18 +108,18 @@
    ],
    "dagoverzichten": [
     {
+     "id": "dg-20261217-dag",
+     "titel": "Gifts, care and new opportunities color this day",
+     "categorie": null,
+     "dag": "2026-12-17",
+     "url": "https://brightnews.online/articles/en/gifts-care-and-new-opportunities-color-this-day-dg-20261217-dag.html"
+    },
+    {
      "id": "dg-20261216-dag",
      "titel": "Nature recovers, technology connects and cars run cleaner",
      "categorie": null,
      "dag": "2026-12-16",
      "url": "https://brightnews.online/articles/en/nature-recovers-technology-connects-and-cars-run-cleaner-dg-20261216-dag.html"
-    },
-    {
-     "id": "dg-20261215-dag",
-     "titel": "From goat pastures to delivery rooms: the good stories of this day",
-     "categorie": null,
-     "dag": "2026-12-15",
-     "url": "https://brightnews.online/articles/en/from-goat-pastures-to-delivery-rooms-the-good-stories-of-this-day-dg-20261215-dag.html"
     }
    ]
   },
@@ -168,18 +168,18 @@
    ],
    "dagoverzichten": [
     {
+     "id": "dg-20261217-dag",
+     "titel": "Geschenke, Fürsorge und neue Chancen prägen diesen Tag",
+     "categorie": null,
+     "dag": "2026-12-17",
+     "url": "https://brightnews.online/articles/de/geschenke-fursorge-und-neue-chancen-pragen-diesen-tag-dg-20261217-dag.html"
+    },
+    {
      "id": "dg-20261216-dag",
      "titel": "Natur erholt sich, Technik verbindet und Autos fahren sauberer",
      "categorie": null,
      "dag": "2026-12-16",
      "url": "https://brightnews.online/articles/de/natur-erholt-sich-technik-verbindet-und-autos-fahren-sauberer-dg-20261216-dag.html"
-    },
-    {
-     "id": "dg-20261215-dag",
-     "titel": "Von Ziegenweiden bis Kreißsäle: die guten Geschichten dieses Tages",
-     "categorie": null,
-     "dag": "2026-12-15",
-     "url": "https://brightnews.online/articles/de/von-ziegenweiden-bis-krei-sale-die-guten-geschichten-dieses-tages-dg-20261215-dag.html"
     }
    ]
   },
@@ -228,18 +228,18 @@
    ],
    "dagoverzichten": [
     {
+     "id": "dg-20261217-dag",
+     "titel": "Dons, soins et nouvelles chances colorent cette journée",
+     "categorie": null,
+     "dag": "2026-12-17",
+     "url": "https://brightnews.online/articles/fr/dons-soins-et-nouvelles-chances-colorent-cette-journee-dg-20261217-dag.html"
+    },
+    {
      "id": "dg-20261216-dag",
      "titel": "La nature se rétablit, la technologie relie et les voitures roulent plus proprement",
      "categorie": null,
      "dag": "2026-12-16",
      "url": "https://brightnews.online/articles/fr/la-nature-se-retablit-la-technologie-relie-et-les-voitures-roulent-plus-propreme-dg-20261216-dag.html"
-    },
-    {
-     "id": "dg-20261215-dag",
-     "titel": "Des pâturages de chèvres aux salles de maternité : les belles histoires de cette journée",
-     "categorie": null,
-     "dag": "2026-12-15",
-     "url": "https://brightnews.online/articles/fr/des-paturages-de-chevres-aux-salles-de-maternite-les-belles-histoires-de-cette-j-dg-20261215-dag.html"
     }
    ]
   },
@@ -288,18 +288,18 @@
    ],
    "dagoverzichten": [
     {
+     "id": "dg-20261217-dag",
+     "titel": "Donaciones, cuidados y nuevas oportunidades colorean este día",
+     "categorie": null,
+     "dag": "2026-12-17",
+     "url": "https://brightnews.online/articles/es/donaciones-cuidados-y-nuevas-oportunidades-colorean-este-dia-dg-20261217-dag.html"
+    },
+    {
      "id": "dg-20261216-dag",
      "titel": "La naturaleza se recupera, la tecnología conecta y los coches circulan más limpios",
      "categorie": null,
      "dag": "2026-12-16",
      "url": "https://brightnews.online/articles/es/la-naturaleza-se-recupera-la-tecnologia-conecta-y-los-coches-circulan-mas-limpio-dg-20261216-dag.html"
-    },
-    {
-     "id": "dg-20261215-dag",
-     "titel": "De los pastos de cabras a las salas de maternidad: las buenas noticias de hoy",
-     "categorie": null,
-     "dag": "2026-12-15",
-     "url": "https://brightnews.online/articles/es/de-los-pastos-de-cabras-a-las-salas-de-maternidad-las-buenas-noticias-de-hoy-dg-20261215-dag.html"
     }
    ]
   }
