@@ -670,3 +670,10 @@ De titel gebruikt gewone zinsstijl, eigennamen (Vinny Fleury, Boston, Harley-Dav
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands getrouw: geen toegevoegde feiten, eigennamen (I-80, Carlin, Nevada) blijven onvertaald, de titelstijl gebruikt gewone zinsstijl zoals het hoort in het Spaans, en de kop dekt het verhaal. De tekst loopt natuurlijk.
+
+### 2026-12-18, Engels
+
+**Artikel:** Paddenstoelen maken muziek via bio-elektrische signalen
+**Oordeel:** niets aangetroffen.
+
+De vertaling is accurate, namen (Jon Ross, Andy Kidd, Bionic and the Wires) blijven onvertaald, soortnamen (lion's mane, oyster mushroom, button mushroom) kloppen, en de titel volgt gewone zinsstijl zonder toegevoegde feiten.

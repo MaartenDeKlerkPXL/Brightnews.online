@@ -2418,3 +2418,15 @@ Niet bright-waardig: 2. Twijfel: 2.
 
 #### Patroon
 Beide afgekeurde artikelen zijn afkomstig van Upworthy.com en delen hetzelfde euvel: een persoonlijke, reflectieve lifestyle-tekst zonder concreet nieuwsfeit of verhaal met een kern (redding, hulp, doorbraak). Dat is nu twee van de twee Upworthy-items vannacht; het is de moeite waard om te kijken of dit patroon zich bij die bron vaker voordoet.
+
+### 2026-12-18, 08:42 Europe/Amsterdam
+
+Beoordeeld: 10 artikelen, gepubliceerd tussen 2026-12-17 12:18 en 2026-12-18 00:22.
+Niet bright-waardig: 0. Twijfel: 1.
+
+#### Twijfelgeval: IKEA Croydon verandert in marathonparcours met zelfbouwmedaille
+- **Gepubliceerd:** 2026-12-17 12:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** 120 lopers renden een marathon van 34 ronden door de showroom, markthal, lift en het magazijn van IKEA Croydon, met rustpunten op naam genoemde IKEA-meubels (Vimle-banken, Poäng-stoelen, Nordli-bedden).
+- **Waarom ik twijfel:** Het is een leuk, menselijk verhaal over een ongebruikelijk community-evenement, en dat is op zich precies het soort herkenbare, warme content die bright-waardig is. Maar de tekst noemt opvallend veel specifieke productnamen van één winkelketen, zonder dat er bijvoorbeeld een goed doel of liefdadigheidsdoel aan gekoppeld wordt dat de maatschappelijke relevantie zou onderbouwen. Dat doet denken aan de afwijscategorie "commerciële promotie... zonder bredere maatschappelijke betekenis", terwijl de kern (een grappige, gezamenlijke sportieve prestatie) juist wél in de geest van BrightNews past. Ik zou hem voorlopig laten staan, maar met de kanttekening dat de productnamen het richting marketing trekken; oordeel van Erik gewenst.
+
+Verder trof ik deze nacht geen problemen aan. De overige negen artikelen (paddenstoelmuziek, moedersterfte Libanon/Sierra Leone, Grandma Moses, Lucy Taylor's prom, de BARK Act, Marc Martel en Queen, phacelia voor bijen, het vrijwilligersrecord in Amerika, en de dammenverwijdering door de Yurok-stam) voldoen aan de maatstaf: geen verzamelposts, geen listicles, geen productpromotie, geen politiek gekleurde framing, en waar misdaad of verlies als aanleiding voorkomt (zoals bij de Klamath-rivier) ligt de kern duidelijk bij herstel en gemeenschapszin.
