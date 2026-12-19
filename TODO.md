@@ -1,5 +1,19 @@
 # TODO BrightNews
 
+> 🚨 **STORING SINDS 6 DECEMBER, 01:17 — Erik, punt 26.** Anthropic weigert
+> de sleutel in `ANTHROPIC_API_KEY` met `401 invalid x-api-key`. Dat is geen
+> leeg tegoed, de sleutel zelf is ongeldig: verwijderd, uitgeschakeld of
+> automatisch ingetrokken. Om 13:17 op 5 december werkte hij nog. Sindsdien
+> komen er geen artikelen, geen dagoverzicht van 5 december en geen
+> conceptposts meer. De controle in de nieuws-Action slaat terecht alarm.
+> In de repo staat geen gelekte sleutel (alle branches doorzocht op `sk-ant-`).
+> **Erik:** kijk in console.anthropic.com → API Keys wat er met de sleutel is
+> gebeurd en of er een mail van Anthropic over is. Maak een nieuwe en zet die
+> als GitHub-secret `ANTHROPIC_API_KEY`. Draai daarna de nieuws-Action
+> handmatig. Klaar als: de stap "🚨 Controle" groen is, `AI-aanroepen` boven
+> 0 staat en er een nieuw artikel op de site staat. Kijk ook of het
+> dagoverzicht van 5 december nog vanzelf komt.
+
 > 🚨 **ZEER HOGE PRIORITEIT (2026-10-30): punt 67** — een skill "Is mijn
 > website goed beschermd" maken aan de hand van de pdf en een foto, en Oh My
 > Claude met al zijn agents over de site laten lopen om te zien of er nog
