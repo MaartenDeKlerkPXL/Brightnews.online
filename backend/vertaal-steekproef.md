@@ -677,3 +677,10 @@ De vertaling volgt het Nederlands getrouw: geen toegevoegde feiten, eigennamen (
 **Oordeel:** niets aangetroffen.
 
 De vertaling is accurate, namen (Jon Ross, Andy Kidd, Bionic and the Wires) blijven onvertaald, soortnamen (lion's mane, oyster mushroom, button mushroom) kloppen, en de titel volgt gewone zinsstijl zonder toegevoegde feiten.
+
+### 2026-12-19, Duits
+
+**Artikel:** Chauvet-Höhle mit ältesten Höhlenmalereien vor 31 Jahren entdeckt
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands nauwkeurig: eigennamen (Chauvet-Pont-d'Arc-Höhle, Ardèche) blijven onvertaald, er zijn geen toegevoegde feiten te zien in het beschikbare fragment, en de Duitse hoofdlettergebruik in de titel is correct omdat het zelfstandige naamwoorden betreft. De tekst loopt natuurlijk en de kop dekt het verhaal.

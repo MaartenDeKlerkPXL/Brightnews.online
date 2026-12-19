@@ -2430,3 +2430,28 @@ Niet bright-waardig: 0. Twijfel: 1.
 - **Waarom ik twijfel:** Het is een leuk, menselijk verhaal over een ongebruikelijk community-evenement, en dat is op zich precies het soort herkenbare, warme content die bright-waardig is. Maar de tekst noemt opvallend veel specifieke productnamen van één winkelketen, zonder dat er bijvoorbeeld een goed doel of liefdadigheidsdoel aan gekoppeld wordt dat de maatschappelijke relevantie zou onderbouwen. Dat doet denken aan de afwijscategorie "commerciële promotie... zonder bredere maatschappelijke betekenis", terwijl de kern (een grappige, gezamenlijke sportieve prestatie) juist wél in de geest van BrightNews past. Ik zou hem voorlopig laten staan, maar met de kanttekening dat de productnamen het richting marketing trekken; oordeel van Erik gewenst.
 
 Verder trof ik deze nacht geen problemen aan. De overige negen artikelen (paddenstoelmuziek, moedersterfte Libanon/Sierra Leone, Grandma Moses, Lucy Taylor's prom, de BARK Act, Marc Martel en Queen, phacelia voor bijen, het vrijwilligersrecord in Amerika, en de dammenverwijdering door de Yurok-stam) voldoen aan de maatstaf: geen verzamelposts, geen listicles, geen productpromotie, geen politiek gekleurde framing, en waar misdaad of verlies als aanleiding voorkomt (zoals bij de Klamath-rivier) ligt de kern duidelijk bij herstel en gemeenschapszin.
+
+### 2026-12-19, 08:24 Europe/Amsterdam
+
+Beoordeeld: 13 artikelen, gepubliceerd tussen 2026-12-18 13:18 en 2026-12-19 01:22.
+Niet bright-waardig: 1. Twijfel: 2.
+
+#### Groepsidentiteit als sleutel tot beter beleid
+- **Gepubliceerd:** 2026-12-18 13:19 · Science · Openaccessgovernment.org
+- **Waar het over gaat:** Een hoogleraar onderwijspsychologie legt uit hoe gedeelde groepsidentiteiten overheidsbeleid effectiever kunnen maken, met een verschuiving van individueel naar collectief denken.
+- **Waarom dit niet goed genoeg is:** Dit is een droge, academische beleidsanalyse zonder verhaal, zonder mensen en zonder gebeurtenis. Er wordt niemand geholpen en er valt niets te vieren; het leest als een vakpublicatie, niet als iets waar een gewone lezer warm of hoopvol van wordt. De kern mist het "goed gevoel"-element volledig, ook al is het onderwerp op zich maatschappelijk relevant.
+- **Link:** (geen directe link meegegeven in de brondata)
+
+#### Twijfelgeval: Noorderlicht Photographer of the Year toont adembenemende winnaars 2026
+- **Gepubliceerd:** 2026-12-18 13:19 · Lifestyle · NiceNews.com
+- **Waar het over gaat:** Een reisfotografieblog kiest de 25 beste noorderlicht- (en zuiderlicht-)foto's van het jaar uit 1.500 inzendingen, met beelden uit negen landen.
+- **Waarom ik twijfel:** Het is prettig en positief om naar te kijken, maar het is in de kern een fotowedstrijd-overzicht van een andere publicatie, zonder een echt verhaal over mensen of verandering. Dat ligt dicht tegen "verzameleditie" aan, al gaat het om één onderwerp in plaats van losse nieuwtjes. Relevantie voor een breed publiek is ook beperkt. Ik zou het laten staan vanwege de duidelijk positieve toon, maar leg het voor aan Erik.
+- **Link:** (geen directe link meegegeven in de brondata)
+
+#### Twijfelgeval: Arthur C. Clarke voorspelde in 1964 ons digitale leven
+- **Gepubliceerd:** 2026-12-19 01:20 · Tech · Upworthy.com
+- **Waar het over gaat:** Een terugblik op een BBC-fragment uit 1964 waarin sciencefictionschrijver Arthur C. Clarke opvallend accuraat satellietcommunicatie, thuiswerken en kunstmatige intelligentie voorspelde.
+- **Waarom ik twijfel:** Het is een leuke trivia-achtige terugblik, maar de kern is vooral "kijk eens wat deze man ooit voorspelde" zonder actuele gebeurtenis, redding of menselijk verhaal. Het voelt meer als tech-nostalgie dan als een warm of hoopgevend bericht, en de maatschappelijke relevantie van vandaag is beperkt. Niet overduidelijk fout, maar de goed-gevoel- en relevantiescore liggen aan de lage kant; graag een tweede blik van Erik.
+- **Link:** (geen directe link meegegeven in de brondata)
+
+De overige acht artikelen (Chauvet-grot, jaguarreservaat Brazilië, Galileo-manuscript, Orinoco-krokodil, kerstverlichting ongediertebestrijder, Robin Williams-brieven aan Charlie Korsmo, cacao-en-regenwoud-onderzoek, gekozen familie na vervreemding, hond Gibson, en Bullis Charter School) voldoen aan de maatstaf: ze hebben een echte kern van herstel, ontdekking, gemeenschapszin of persoonlijke groei, zijn positief geformuleerd en voldoende maatschappelijk relevant of herkenbaar.
