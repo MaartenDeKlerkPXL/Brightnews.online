@@ -1,17 +1,25 @@
 {
- "gegenereerd": "2026-12-19T00:23:29.460Z",
+ "gegenereerd": "2026-12-19T12:19:05.366Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
     {
-     "id": "1797509943304ud6qvoith",
-     "titel": "Gratis zorg verlaagt moedersterfte in Libanon en Sierra Leone",
-     "teaser": "Libanon en Sierra Leone hebben de moedersterfte sterk teruggebracht, en beide landen wijzen op dezelfde oorzaak: zwangerschapszorg zonder kosten voor de vrouw zelf. Libanon noteerde in 2025 met 14,9 sterfgevallen per 100.000 levende geboorten het laagste cijfer ooit, ruim onder het wereldwijde gemiddelde van 197. Sierra Leone zag de moedersterfte sinds 2000 met bijna 80 procent dalen, van meer dan...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/gratis-zorg-verlaagt-moedersterfte-in-libanon-en-sierra-leone-1797509943304ud6qvoith.html"
+     "id": "17976827372041et0ugq7r",
+     "titel": "Sixtijnse Kapel van de Andes heropent na jarenlange restauratie",
+     "teaser": "De Kerk van Curahuara de Carangas in Bolivia, bekend als de 'Sistine Chapel of the Andes', is heropend na een uitgebreide restauratie. De 17e-eeuwse kerk staat bekend om haar muurschilderingen van bijbelse taferelen vermengd met inheemse Andes-beelden, waaronder een Laatste Avondmaal met een cavia op tafel. De heropening werd gevierd met een mis en traditionele Andes-fluitmuziek. Burgemeester Lalo Alconz Sarmiento...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/sixtijnse-kapel-van-de-andes-heropent-na-jarenlange-restauratie-17976827372041et0ugq7r.html"
+    },
+    {
+     "id": "1797682707365z0kz93vgn",
+     "titel": "Thomas Paine publiceert Common Sense",
+     "teaser": "Op 19 december kijkt BrightNews terug op positief nieuws uit de geschiedenis. Precies 250 jaar geleden publiceerde Thomas Paine onder het pseudoniem Common Sense zijn essay The American Crisis, dat Amerikaanse kolonisten moest overtuigen de Revolutionaire Oorlog te steunen. Het werd voorgelezen aan het Continental Army vlak voor de Slag bij Trenton. Ook 110 jaar geleden werd zangeres Edith Piaf...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/thomas-paine-publiceert-common-sense-1797682707365z0kz93vgn.html"
     },
     {
      "id": "17976397485694ltq88oo1",
@@ -36,14 +44,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/gekozen-familie-brengt-troost-na-vervreemding-van-vader-1797639695990hn5sckl7h.html"
-    },
-    {
-     "id": "179763957378339jbp8gni",
-     "titel": "Kerstverlichting houdt personeel van ongediertebestrijder aan het werk",
-     "teaser": "Bryan Carbone, eigenaar van het New Jersey-bedrijf Ticked Off Mosquito, sloot zijn ongediertebestrijdingsbedrijf jarenlang tussen november en maart, waardoor hij personeel kwijtraakte. Om zijn team het hele jaar aan het werk te houden, bedacht hij een nieuw plan: het ophangen van gemeentelijke kerstverlichting in Bergen County. Het team schafte nieuw klimmateriaal aan en testte de aanpak eerst op Carbones eigen...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/kerstverlichting-houdt-personeel-van-ongediertebestrijder-aan-het-werk-179763957378339jbp8gni.html"
     }
    ],
    "dagoverzichten": [
@@ -60,25 +60,26 @@
      "categorie": null,
      "dag": "2026-12-17",
      "url": "https://brightnews.online/articles/nl/giften-zorg-en-nieuwe-kansen-kleuren-deze-dag-dg-20261217-dag.html"
-    },
-    {
-     "id": "dg-20261216-dag",
-     "titel": "Natuur herstelt, techniek verbindt en auto's rijden schoner",
-     "categorie": null,
-     "dag": "2026-12-16",
-     "url": "https://brightnews.online/articles/nl/natuur-herstelt-techniek-verbindt-en-auto-s-rijden-schoner-dg-20261216-dag.html"
     }
    ]
   },
   "en": {
    "top": [
     {
-     "id": "1797509943304ud6qvoith",
-     "titel": "Free healthcare reduces maternal mortality in Lebanon and Sierra Leone",
-     "teaser": "Lebanon and Sierra Leone have significantly reduced maternal mortality, and both countries point to the same cause: pregnancy care at no cost to women themselves. Lebanon recorded 14.9 deaths per 100,000 live births in 2025, the lowest figure ever and well below the global average of 197. Sierra Leone has seen maternal mortality decline by nearly 80 percent since 2000,...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/free-healthcare-reduces-maternal-mortality-in-lebanon-and-sierra-leone-1797509943304ud6qvoith.html"
+     "id": "17976827372041et0ugq7r",
+     "titel": "Sistine Chapel of the Andes reopens after years of restoration",
+     "teaser": "The Church of Curahuara de Carangas in Bolivia, known as the 'Sistine Chapel of the Andes', has reopened following extensive restoration work. The 17th-century church is renowned for its murals depicting biblical scenes blended with indigenous Andean imagery, including a Last Supper featuring a guinea pig at the table. The reopening was celebrated with a mass and traditional Andean flute...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/sistine-chapel-of-the-andes-reopens-after-years-of-restoration-17976827372041et0ugq7r.html"
+    },
+    {
+     "id": "1797682707365z0kz93vgn",
+     "titel": "Thomas Paine publishes Common Sense",
+     "teaser": "On December 19, BrightNews looks back on positive news from history. Exactly 250 years ago, Thomas Paine published his essay The American Crisis under the pseudonym Common Sense, which was meant to convince American colonists to support the Revolutionary War. It was read aloud to the Continental Army shortly before the Battle of Trenton. Singer Edith Piaf was also born...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/thomas-paine-publishes-common-sense-1797682707365z0kz93vgn.html"
     },
     {
      "id": "17976397485694ltq88oo1",
@@ -103,14 +104,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/chosen-family-brings-comfort-after-estrangement-from-father-1797639695990hn5sckl7h.html"
-    },
-    {
-     "id": "179763957378339jbp8gni",
-     "titel": "Christmas lights keep pest control staff working year-round",
-     "teaser": "Bryan Carbone, owner of the New Jersey-based Ticked Off Mosquito, closed his pest control business every year between November and March, causing him to lose staff. To keep his team employed year-round, he came up with a new plan: installing municipal Christmas lights in Bergen County. The team purchased new climbing equipment and tested the approach first on Carbone's own...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/christmas-lights-keep-pest-control-staff-working-year-round-179763957378339jbp8gni.html"
     }
    ],
    "dagoverzichten": [
@@ -127,25 +120,26 @@
      "categorie": null,
      "dag": "2026-12-17",
      "url": "https://brightnews.online/articles/en/gifts-care-and-new-opportunities-color-this-day-dg-20261217-dag.html"
-    },
-    {
-     "id": "dg-20261216-dag",
-     "titel": "Nature recovers, technology connects and cars run cleaner",
-     "categorie": null,
-     "dag": "2026-12-16",
-     "url": "https://brightnews.online/articles/en/nature-recovers-technology-connects-and-cars-run-cleaner-dg-20261216-dag.html"
     }
    ]
   },
   "de": {
    "top": [
     {
-     "id": "1797509943304ud6qvoith",
-     "titel": "Kostenlose Versorgung senkt Müttersterblichkeit im Libanon und Sierra Leone",
-     "teaser": "Der Libanon und Sierra Leone haben die Müttersterblichkeit stark gesenkt, und beide Länder führen dies auf denselben Grund zurück: kostenlose Schwangerschaftsversorgung für Frauen. Der Libanon verzeichnete 2025 mit 14,9 Todesfällen pro 100.000 Lebendgeburten den niedrigsten Wert aller Zeiten, deutlich unter dem weltweiten Durchschnitt von 197. Sierra Leone sah die Müttersterblichkeit seit 2000 um fast 80 Prozent sinken, von über 1600...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/kostenlose-versorgung-senkt-muttersterblichkeit-im-libanon-und-sierra-leone-1797509943304ud6qvoith.html"
+     "id": "17976827372041et0ugq7r",
+     "titel": "Sixtinische Kapelle der Anden wiedereröffnet nach jahrelanger Restaurierung",
+     "teaser": "Die Kirche von Curahuara de Carangas in Bolivien, bekannt als die „Sistine Chapel of the Andes\", ist nach einer umfassenden Restaurierung wiedereröffnet worden. Die Kirche aus dem 17. Jahrhundert ist berühmt für ihre Wandmalereien mit biblischen Szenen, vermischt mit indigenen Anden-Motiven, darunter ein Letztes Abendmahl mit einem Meerschweinchen auf dem Tisch. Die Wiedereröffnung wurde mit einer Messe und traditioneller Anden-Flötenmusik...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/sixtinische-kapelle-der-anden-wiedereroffnet-nach-jahrelanger-restaurierung-17976827372041et0ugq7r.html"
+    },
+    {
+     "id": "1797682707365z0kz93vgn",
+     "titel": "Thomas Paine veröffentlicht Common Sense",
+     "teaser": "Am 19. Dezember blickt BrightNews auf positive Nachrichten aus der Geschichte zurück. Vor genau 250 Jahren veröffentlichte Thomas Paine unter dem Pseudonym Common Sense sein Essay The American Crisis, das amerikanische Kolonisten zum Unterstützen des Unabhängigkeitskriegs bewegen sollte. Es wurde der Continental Army kurz vor der Schlacht von Trenton vorgelesen. Auch vor 110 Jahren wurde Sängerin Edith Piaf in Paris...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/thomas-paine-veroffentlicht-common-sense-1797682707365z0kz93vgn.html"
     },
     {
      "id": "17976397485694ltq88oo1",
@@ -170,14 +164,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/wahlfamilie-bringt-trost-nach-entfremdung-vom-vater-1797639695990hn5sckl7h.html"
-    },
-    {
-     "id": "179763957378339jbp8gni",
-     "titel": "Weihnachtsbeleuchtung hält Personal der Schädlingsbekämpfung beschäftigt",
-     "teaser": "Bryan Carbone, Eigentümer des New Jersey-Unternehmens Ticked Off Mosquito, schloss sein Schädlingsbekämpfungsgeschäft jahrelang zwischen November und März, wodurch er Personal verlor. Um sein Team das ganze Jahr über beschäftigt zu halten, entwickelte er einen neuen Plan: das Anbringen von städtischer Weihnachtsbeleuchtung in Bergen County. Das Team schaffte neues Klettermaterial an und testete den Ansatz zunächst an Carbones eigenem Haus. Inzwischen...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/weihnachtsbeleuchtung-halt-personal-der-schadlingsbekampfung-beschaftigt-179763957378339jbp8gni.html"
     }
    ],
    "dagoverzichten": [
@@ -194,25 +180,26 @@
      "categorie": null,
      "dag": "2026-12-17",
      "url": "https://brightnews.online/articles/de/geschenke-fursorge-und-neue-chancen-pragen-diesen-tag-dg-20261217-dag.html"
-    },
-    {
-     "id": "dg-20261216-dag",
-     "titel": "Natur erholt sich, Technik verbindet und Autos fahren sauberer",
-     "categorie": null,
-     "dag": "2026-12-16",
-     "url": "https://brightnews.online/articles/de/natur-erholt-sich-technik-verbindet-und-autos-fahren-sauberer-dg-20261216-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
     {
-     "id": "1797509943304ud6qvoith",
-     "titel": "Les soins gratuits réduisent la mortalité maternelle au Liban et en Sierra Leone",
-     "teaser": "Le Liban et la Sierra Leone ont considérablement réduit la mortalité maternelle, et les deux pays pointent vers la même cause : des soins prénatals gratuits pour les femmes. Le Liban a enregistré en 2025 le chiffre le plus bas jamais atteint avec 14,9 décès pour 100 000 naissances vivantes, bien en dessous de la moyenne mondiale de 197. La...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/les-soins-gratuits-reduisent-la-mortalite-maternelle-au-liban-et-en-sierra-leone-1797509943304ud6qvoith.html"
+     "id": "17976827372041et0ugq7r",
+     "titel": "La Chapelle Sixtine des Andes rouvre après des années de restauration",
+     "teaser": "L'Église de Curahuara de Carangas en Bolivie, connue sous le nom de « Chapelle Sixtine des Andes », a rouverte après une restauration complète. Cette église du XVIIe siècle est célèbre pour ses fresques murales représentant des scènes bibliques mêlées à des images indigènes des Andes, notamment une Cène avec un cobaye sur la table. La réouverture a été célébrée...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/la-chapelle-sixtine-des-andes-rouvre-apres-des-annees-de-restauration-17976827372041et0ugq7r.html"
+    },
+    {
+     "id": "1797682707365z0kz93vgn",
+     "titel": "Thomas Paine publie Common Sense",
+     "teaser": "Le 19 décembre, BrightNews revient sur une bonne nouvelle de l'histoire. Il y a exactement 250 ans, Thomas Paine publiait sous le pseudonyme Common Sense son essai The American Crisis, destiné à convaincre les colons américains de soutenir la Guerre de l'indépendance. Il a été lu devant la Continental Army juste avant la bataille de Trenton. Il y a aussi...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/thomas-paine-publie-common-sense-1797682707365z0kz93vgn.html"
     },
     {
      "id": "17976397485694ltq88oo1",
@@ -237,14 +224,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/la-famille-choisie-apaise-apres-l-eloignement-du-pere-1797639695990hn5sckl7h.html"
-    },
-    {
-     "id": "179763957378339jbp8gni",
-     "titel": "Les illuminations de Noël gardent le personnel de Ticked Off Mosquito occupé toute l'année",
-     "teaser": "Bryan Carbone, propriétaire de l'entreprise new-jersiaise Ticked Off Mosquito, fermait son entreprise de lutte antiparasitaire chaque année entre novembre et mars, ce qui lui faisait perdre du personnel. Pour garder son équipe au travail toute l'année, il a eu une idée novatrice : installer les illuminations de Noël municipales dans le comté de Bergen. L'équipe s'est procuré du nouvel équipement...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/les-illuminations-de-noel-gardent-le-personnel-de-ticked-off-mosquito-occupe-tou-179763957378339jbp8gni.html"
     }
    ],
    "dagoverzichten": [
@@ -261,25 +240,26 @@
      "categorie": null,
      "dag": "2026-12-17",
      "url": "https://brightnews.online/articles/fr/dons-soins-et-nouvelles-chances-colorent-cette-journee-dg-20261217-dag.html"
-    },
-    {
-     "id": "dg-20261216-dag",
-     "titel": "La nature se rétablit, la technologie relie et les voitures roulent plus proprement",
-     "categorie": null,
-     "dag": "2026-12-16",
-     "url": "https://brightnews.online/articles/fr/la-nature-se-retablit-la-technologie-relie-et-les-voitures-roulent-plus-propreme-dg-20261216-dag.html"
     }
    ]
   },
   "es": {
    "top": [
     {
-     "id": "1797509943304ud6qvoith",
-     "titel": "La atención sanitaria gratuita reduce la mortalidad materna en Líbano y Sierra Leona",
-     "teaser": "Líbano y Sierra Leona han reducido drásticamente la mortalidad materna, y ambos países señalan la misma causa: atención del embarazo sin costos para las mujeres. Líbano registró en 2025 la cifra más baja de su historia con 14,9 muertes por 100.000 nacidos vivos, muy por debajo del promedio mundial de 197. Sierra Leona ha visto descender la mortalidad materna desde...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/la-atencion-sanitaria-gratuita-reduce-la-mortalidad-materna-en-libano-y-sierra-l-1797509943304ud6qvoith.html"
+     "id": "17976827372041et0ugq7r",
+     "titel": "La Capilla Sixtina de los Andes reabre tras años de restauración",
+     "teaser": "La Iglesia de Curahuara de Carangas en Bolivia, conocida como la «Capilla Sixtina de los Andes», ha reabierto sus puertas tras una exhaustiva restauración. El templo del siglo XVII es célebre por sus murales que representan escenas bíblicas fusionadas con iconografía indígena andina, incluyendo una Última Cena con un conejillo de Indias sobre la mesa. La reapertura fue celebrada con...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/la-capilla-sixtina-de-los-andes-reabre-tras-anos-de-restauracion-17976827372041et0ugq7r.html"
+    },
+    {
+     "id": "1797682707365z0kz93vgn",
+     "titel": "Thomas Paine publica Common Sense",
+     "teaser": "El 19 de diciembre, BrightNews repasa noticias positivas de la historia. Hace exactamente 250 años, Thomas Paine publicó bajo el seudónimo Common Sense su ensayo The American Crisis, que buscaba convencer a los colonos estadounidenses de apoyar la Guerra Revolucionaria. Fue leído ante el Continental Army poco antes de la Batalla de Trenton. También hace 110 años nació en París...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/thomas-paine-publica-common-sense-1797682707365z0kz93vgn.html"
     },
     {
      "id": "17976397485694ltq88oo1",
@@ -304,14 +284,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/la-familia-elegida-trae-consuelo-tras-el-distanciamiento-del-padre-1797639695990hn5sckl7h.html"
-    },
-    {
-     "id": "179763957378339jbp8gni",
-     "titel": "Las luces navideñas mantienen ocupado al personal de control de plagas",
-     "teaser": "Bryan Carbone, propietario de la empresa Ticked Off Mosquito con sede en Nueva Jersey, cerraba su negocio de control de plagas durante años entre noviembre y marzo, lo que le hacía perder personal. Para mantener a su equipo trabajando todo el año, ideó un nuevo plan: instalar iluminación navideña municipal en Bergen County. El equipo adquirió nuevo material de escalada...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/las-luces-navidenas-mantienen-ocupado-al-personal-de-control-de-plagas-179763957378339jbp8gni.html"
     }
    ],
    "dagoverzichten": [
@@ -328,13 +300,6 @@
      "categorie": null,
      "dag": "2026-12-17",
      "url": "https://brightnews.online/articles/es/donaciones-cuidados-y-nuevas-oportunidades-colorean-este-dia-dg-20261217-dag.html"
-    },
-    {
-     "id": "dg-20261216-dag",
-     "titel": "La naturaleza se recupera, la tecnología conecta y los coches circulan más limpios",
-     "categorie": null,
-     "dag": "2026-12-16",
-     "url": "https://brightnews.online/articles/es/la-naturaleza-se-recupera-la-tecnologia-conecta-y-los-coches-circulan-mas-limpio-dg-20261216-dag.html"
     }
    ]
   }
