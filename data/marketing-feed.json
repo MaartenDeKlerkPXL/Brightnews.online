@@ -1,10 +1,26 @@
 {
- "gegenereerd": "2026-12-19T12:19:05.366Z",
+ "gegenereerd": "2026-12-20T00:21:01.697Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "179772600796152kof10ki",
+     "titel": "Zo red je een bevroren tuinvogel deze winter",
+     "teaser": "Op een ijskoude nacht kan een tuinvogel tot 10% van zijn lichaamsgewicht verliezen om warm te blijven. Wie een verstijfde vogel aantreft, moet eerst rustig observeren: een vogel die tegen een raam vloog is slechts 'versuft' en heeft enkel rust nodig. Pas bij stilzitten, opgezet verenkleed, halfgesloten ogen of een hangende vleugel is ingrijpen nodig. Vang de vogel nooit met...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/zo-red-je-een-bevroren-tuinvogel-deze-winter-179772600796152kof10ki.html"
+    },
+    {
+     "id": "17977259776367iserip2z",
+     "titel": "INXS weigerde miljoenendeal en schreef rockgeschiedenis met 'Kick'",
+     "teaser": "Bijna veertig jaar geleden waagde de Australische band INXS een grote gok. Hun platenlabel vond het nieuwe album 'Kick' te lichtgewicht voor rockradio en bood de band 1 miljoen dollar om het album te schrappen en opnieuw te beginnen. INXS weigerde en bleef vertrouwen op hun eigen geluid, een mix van rock, funk en pop. Die beslissing bleek gouden waard:...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/inxs-weigerde-miljoenendeal-en-schreef-rockgeschiedenis-met-kick-17977259776367iserip2z.html"
+    },
     {
      "id": "17976827372041et0ugq7r",
      "titel": "Sixtijnse Kapel van de Andes heropent na jarenlange restauratie",
@@ -28,25 +44,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/bullis-charter-school-leert-kinderen-via-projectweken-17976397485694ltq88oo1.html"
-    },
-    {
-     "id": "17976397227069bh1zwnd6",
-     "titel": "Hond Gibson overleeft kankerprognose met zeven jaar",
-     "teaser": "Gibson, een gemengd rashondje, kwam in 2019 terecht bij het Best Friends Pet Adoption Center in Los Angeles met een snelgroeiende tumor. Na verwijdering bleek hij sarcoom te hebben, een zeldzame vorm van kanker, en kreeg hij nog drie maanden te leven. Zijn verzorgers stelden een bucketlist samen met onder meer een bezoek aan Dodger Stadium en een dag op...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/hond-gibson-overleeft-kankerprognose-met-zeven-jaar-17976397227069bh1zwnd6.html"
-    },
-    {
-     "id": "1797639695990hn5sckl7h",
-     "titel": "Gekozen familie brengt troost na vervreemding van vader",
-     "teaser": "Kinderrechtenactiviste Val Weisler schrijft in een gastessay over haar vervreemding van haar vader sinds haar achttiende. Na de scheiding van haar ouders verloor ze haar rol als troosteres van zijn frustraties, wat leidde tot toenemende afstand. Op haar 26e bouwde ze een 'gekozen familie' op van vrienden: ze woont nu in Brooklyn met partner Ky en hond Howdy. Vrienden als...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/gekozen-familie-brengt-troost-na-vervreemding-van-vader-1797639695990hn5sckl7h.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261219-dag",
+     "titel": "Herstel, nieuwe kansen en een wonder in de rivier",
+     "categorie": null,
+     "dag": "2026-12-19",
+     "url": "https://brightnews.online/articles/nl/herstel-nieuwe-kansen-en-een-wonder-in-de-rivier-dg-20261219-dag.html"
+    },
     {
      "id": "dg-20261218-dag",
      "titel": "Natuur krijgt ruimte en mensen vinden elkaar",
@@ -65,6 +72,22 @@
   },
   "en": {
    "top": [
+    {
+     "id": "179772600796152kof10ki",
+     "titel": "How to save a frozen garden bird this winter",
+     "teaser": "On a freezing night, a garden bird can lose up to 10% of its body weight to stay warm. If you find a stiffened bird, first observe calmly: a bird that flew into a window is merely „stunned\" and needs only rest. Intervention is only necessary if the bird is sitting still, has fluffed-up plumage, half-closed eyes, or a drooping...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/how-to-save-a-frozen-garden-bird-this-winter-179772600796152kof10ki.html"
+    },
+    {
+     "id": "17977259776367iserip2z",
+     "titel": "INXS refused million-dollar deal and wrote rock history with 'Kick'",
+     "teaser": "Nearly forty years ago, Australian band INXS took a major gamble. Their record label thought the new album 'Kick' was too lightweight for rock radio and offered the band 1 million dollars to scrap the album and start over. INXS refused and stuck with their own sound, a mix of rock, funk and pop. That decision proved golden: 'Kick' sold...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/inxs-refused-million-dollar-deal-and-wrote-rock-history-with-kick-17977259776367iserip2z.html"
+    },
     {
      "id": "17976827372041et0ugq7r",
      "titel": "Sistine Chapel of the Andes reopens after years of restoration",
@@ -88,25 +111,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/bullis-charter-school-teaches-children-through-project-weeks-17976397485694ltq88oo1.html"
-    },
-    {
-     "id": "17976397227069bh1zwnd6",
-     "titel": "Dog Gibson survives cancer diagnosis by seven years",
-     "teaser": "Gibson, a mixed-breed dog, arrived at the Best Friends Pet Adoption Center in Los Angeles in 2019 with a rapidly growing tumor. After its removal, he was diagnosed with sarcoma, a rare form of cancer, and given three months to live. His caregivers created a bucket list that included a visit to Dodger Stadium and a day at the beach....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/dog-gibson-survives-cancer-diagnosis-by-seven-years-17976397227069bh1zwnd6.html"
-    },
-    {
-     "id": "1797639695990hn5sckl7h",
-     "titel": "Chosen family brings comfort after estrangement from father",
-     "teaser": "Children's rights activist Val Weisler writes in a guest essay about her estrangement from her father since turning eighteen. After her parents' divorce, she lost her role as comforter of his frustrations, which led to growing distance. At 26, she built a „chosen family\" of friends: she now lives in Brooklyn with partner Ky and dog Howdy. Friends like Jade,...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/chosen-family-brings-comfort-after-estrangement-from-father-1797639695990hn5sckl7h.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261219-dag",
+     "titel": "Recovery, new chances and a miracle in the river",
+     "categorie": null,
+     "dag": "2026-12-19",
+     "url": "https://brightnews.online/articles/en/recovery-new-chances-and-a-miracle-in-the-river-dg-20261219-dag.html"
+    },
     {
      "id": "dg-20261218-dag",
      "titel": "Nature finds space and people find each other",
@@ -125,6 +139,22 @@
   },
   "de": {
    "top": [
+    {
+     "id": "179772600796152kof10ki",
+     "titel": "So rettest du einen erfrorenen Gartenvogel diesen Winter",
+     "teaser": "In einer eiskalten Nacht kann ein Gartenvogel bis zu 10% seines Körpergewichts verlieren, um warm zu bleiben. Wer einen erstarrten Vogel findet, sollte zunächst ruhig beobachten: Ein Vogel, der gegen ein Fenster geflogen ist, ist nur „benommen\" und benötigt lediglich Ruhe. Erst bei Reglosigkeit, aufgeplustertem Gefieder, halbgeschlossenen Augen oder hängender Flügel ist ein Eingreifen nötig. Fange den Vogel niemals mit...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/so-rettest-du-einen-erfrorenen-gartenvogel-diesen-winter-179772600796152kof10ki.html"
+    },
+    {
+     "id": "17977259776367iserip2z",
+     "titel": "INXS lehnte Millionendeal ab und schrieb Rockgeschichte mit »Kick«",
+     "teaser": "Vor knapp vierzig Jahren wagte die australische Band INXS einen großen Schritt. Ihr Plattenlabel hielt das neue Album »Kick« für zu leicht für Rockradio und bot der Band 1 Million Dollar an, um das Album zu verwerfen und neu anzufangen. INXS lehnte ab und vertraute auf ihren eigenen Sound, eine Mischung aus Rock, Funk und Pop. Diese Entscheidung sollte sich...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/inxs-lehnte-millionendeal-ab-und-schrieb-rockgeschichte-mit-kick-17977259776367iserip2z.html"
+    },
     {
      "id": "17976827372041et0ugq7r",
      "titel": "Sixtinische Kapelle der Anden wiedereröffnet nach jahrelanger Restaurierung",
@@ -148,25 +178,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/bullis-charter-school-lehrt-kinder-durch-projektwochen-17976397485694ltq88oo1.html"
-    },
-    {
-     "id": "17976397227069bh1zwnd6",
-     "titel": "Hund Gibson überlebt Krebsprognose um sieben Jahre",
-     "teaser": "Gibson, ein Mischlingshund, kam 2019 ins Best Friends Pet Adoption Center in Los Angeles, wo bei ihm ein schnell wachsender Tumor festgestellt wurde. Nach der Entfernung stellte sich heraus, dass er Sarkom hatte, eine seltene Krebsform, und ihm wurden nur noch drei Monate zu leben gegeben. Seine Betreuer erstellten eine Bucket-List mit unter anderem einem Besuch im Dodger Stadium und...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/hund-gibson-uberlebt-krebsprognose-um-sieben-jahre-17976397227069bh1zwnd6.html"
-    },
-    {
-     "id": "1797639695990hn5sckl7h",
-     "titel": "Wahlfamilie bringt Trost nach Entfremdung vom Vater",
-     "teaser": "Die Kinderrechtsaktivistin Val Weisler schreibt in einem Gastbeitrag über ihre Entfremdung vom Vater seit ihrem achtzehnten Lebensjahr. Nach der Trennung ihrer Eltern verlor sie ihre Rolle als Trösterin seiner Frustrationen, was zu zunehmender Distanz führte. Mit 26 Jahren baute sie sich eine „Wahlfamilie\" aus Freunden auf: Sie lebt nun in Brooklyn mit ihrer Partnerin Ky und Hund Howdy. Freunde wie...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/wahlfamilie-bringt-trost-nach-entfremdung-vom-vater-1797639695990hn5sckl7h.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261219-dag",
+     "titel": "Wiederherstellung, neue Chancen und ein Wunder im Fluss",
+     "categorie": null,
+     "dag": "2026-12-19",
+     "url": "https://brightnews.online/articles/de/wiederherstellung-neue-chancen-und-ein-wunder-im-fluss-dg-20261219-dag.html"
+    },
     {
      "id": "dg-20261218-dag",
      "titel": "Natur bekommt Raum und Menschen finden zueinander",
@@ -185,6 +206,22 @@
   },
   "fr": {
    "top": [
+    {
+     "id": "179772600796152kof10ki",
+     "titel": "Comment sauver un oiseau de jardin gelé cet hiver",
+     "teaser": "Par une nuit glaciale, un oiseau de jardin peut perdre jusqu'à 10 % de son poids corporel pour rester au chaud. Celui qui trouve un oiseau figé doit d'abord observer calmement : un oiseau qui a heurté une vitre est simplement « étourdi » et n'a besoin que de repos. L'intervention n'est nécessaire que s'il reste immobile, les plumes gonflées,...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/comment-sauver-un-oiseau-de-jardin-gele-cet-hiver-179772600796152kof10ki.html"
+    },
+    {
+     "id": "17977259776367iserip2z",
+     "titel": "INXS a refusé un contrat de plusieurs millions et a écrit l'histoire du rock avec « Kick »",
+     "teaser": "Il y a près de quarante ans, le groupe australien INXS a pris un grand risque. Leur maison de disques trouvait le nouvel album « Kick » trop léger pour les radios rock et a offert au groupe 1 million de dollars pour abandonner l'album et recommencer. INXS a refusé et a continué à faire confiance à son propre son,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/inxs-a-refuse-un-contrat-de-plusieurs-millions-et-a-ecrit-l-histoire-du-rock-ave-17977259776367iserip2z.html"
+    },
     {
      "id": "17976827372041et0ugq7r",
      "titel": "La Chapelle Sixtine des Andes rouvre après des années de restauration",
@@ -208,25 +245,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/bullis-charter-school-enseigne-aux-enfants-par-des-semaines-de-projets-17976397485694ltq88oo1.html"
-    },
-    {
-     "id": "17976397227069bh1zwnd6",
-     "titel": "Le chien Gibson survit à un pronostic de cancer de sept ans",
-     "teaser": "Gibson, un chien de race mixte, s'est retrouvé en 2019 au Best Friends Pet Adoption Center à Los Angeles avec une tumeur à croissance rapide. Après son ablation, il s'est avéré qu'il souffrait d'un sarcome, une forme rare de cancer, et on lui donnait trois mois à vivre. Ses soignants ont établi une liste de souhaits comprenant notamment une visite...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/le-chien-gibson-survit-a-un-pronostic-de-cancer-de-sept-ans-17976397227069bh1zwnd6.html"
-    },
-    {
-     "id": "1797639695990hn5sckl7h",
-     "titel": "La famille choisie apaise après l'éloignement du père",
-     "teaser": "L'activiste pour les droits de l'enfant Val Weisler écrit dans une tribune invitée sur son éloignement de son père depuis ses dix-huit ans. Après le divorce de ses parents, elle a perdu son rôle de consolatrice de ses frustrations, ce qui a creusé la distance. À 26 ans, elle s'est construit une « famille choisie » composée d'amis : elle...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/la-famille-choisie-apaise-apres-l-eloignement-du-pere-1797639695990hn5sckl7h.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261219-dag",
+     "titel": "Restauration, nouvelles opportunités et un miracle dans le fleuve",
+     "categorie": null,
+     "dag": "2026-12-19",
+     "url": "https://brightnews.online/articles/fr/restauration-nouvelles-opportunites-et-un-miracle-dans-le-fleuve-dg-20261219-dag.html"
+    },
     {
      "id": "dg-20261218-dag",
      "titel": "La nature reprend de l'espace et les gens se retrouvent",
@@ -245,6 +273,22 @@
   },
   "es": {
    "top": [
+    {
+     "id": "179772600796152kof10ki",
+     "titel": "Cómo salvar un pájaro de jardín congelado este invierno",
+     "teaser": "En una noche de frío extremo, un pájaro de jardín puede perder hasta el 10% de su peso corporal para mantenerse caliente. Quien encuentre un pájaro entumecido debe observar con calma en primer lugar: un pájaro que chocó contra una ventana solo está «aturdido» y solo necesita descanso. Solo es necesario intervenir si el pájaro está inmóvil, con las plumas...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/como-salvar-un-pajaro-de-jardin-congelado-este-invierno-179772600796152kof10ki.html"
+    },
+    {
+     "id": "17977259776367iserip2z",
+     "titel": "INXS rechazó un acuerdo millonario y escribió historia del rock con 'Kick'",
+     "teaser": "Hace casi cuarenta años, la banda australiana INXS se atrevió a tomar una gran apuesta. Su discográfica consideró que el nuevo álbum 'Kick' era demasiado ligero para la radio de rock y ofreció a la banda 1 millón de dólares para que lo descartara y comenzara de nuevo. INXS rechazó y confió en su propio sonido, una mezcla de rock,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/inxs-rechazo-un-acuerdo-millonario-y-escribio-historia-del-rock-con-kick-17977259776367iserip2z.html"
+    },
     {
      "id": "17976827372041et0ugq7r",
      "titel": "La Capilla Sixtina de los Andes reabre tras años de restauración",
@@ -268,25 +312,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/bullis-charter-school-ensena-a-los-estudiantes-mediante-semanas-de-proyectos-17976397485694ltq88oo1.html"
-    },
-    {
-     "id": "17976397227069bh1zwnd6",
-     "titel": "La perra Gibson sobrevive a un pronóstico de cáncer con siete años",
-     "teaser": "Gibson, una perrita mestiza, llegó en 2019 al Best Friends Pet Adoption Center en Los Ángeles con un tumor de rápido crecimiento. Tras su extirpación, se descubrió que tenía sarcoma, una forma rara de cáncer, y le dieron tres meses de vida. Sus cuidadores elaboraron una lista de deseos que incluía una visita al Dodger Stadium y un día en...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/la-perra-gibson-sobrevive-a-un-pronostico-de-cancer-con-siete-anos-17976397227069bh1zwnd6.html"
-    },
-    {
-     "id": "1797639695990hn5sckl7h",
-     "titel": "La familia elegida trae consuelo tras el distanciamiento del padre",
-     "teaser": "La activista por los derechos de la infancia Val Weisler escribe en un ensayo de invitada sobre su distanciamiento de su padre desde los dieciocho años. Tras la separación de sus padres, perdió su rol como consoladora de sus frustraciones, lo que llevó a una distancia cada vez mayor. A los 26 años, construyó una «familia elegida» de amigos: ahora...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/la-familia-elegida-trae-consuelo-tras-el-distanciamiento-del-padre-1797639695990hn5sckl7h.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261219-dag",
+     "titel": "Recuperación, nuevas oportunidades y un milagro en el río",
+     "categorie": null,
+     "dag": "2026-12-19",
+     "url": "https://brightnews.online/articles/es/recuperacion-nuevas-oportunidades-y-un-milagro-en-el-rio-dg-20261219-dag.html"
+    },
     {
      "id": "dg-20261218-dag",
      "titel": "La naturaleza gana espacio y las personas se encuentran",
