@@ -684,3 +684,14 @@ De vertaling is accurate, namen (Jon Ross, Andy Kidd, Bionic and the Wires) blij
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands nauwkeurig: eigennamen (Chauvet-Pont-d'Arc-Höhle, Ardèche) blijven onvertaald, er zijn geen toegevoegde feiten te zien in het beschikbare fragment, en de Duitse hoofdlettergebruik in de titel is correct omdat het zelfstandige naamwoorden betreft. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-20, Spaans
+
+**Artikel:** Thomas Paine publica Common Sense
+**Oordeel:** verder in orde, één punt dat ik niet volledig kan verifiëren.
+
+- **Titelstijl:** "Thomas Paine publica Common Sense" is correcte Spaanse zinsstijl, geen hoofdletters op elk woord. Geen punt.
+- **Eigennamen en pseudoniem:** "Common Sense", "The American Crisis" en "Continental Army" blijven onvertaald staan, net als in het Nederlands. Correct overgenomen.
+- **Mogelijk toegevoegd feit:** de Spaanse tekst zegt dat Edith Piaf "en París" geboren werd, maar het Nederlandse origineel breekt af vóór die zin ("Ook 110 jaar geleden werd zangeres Edith Piaf…"), waardoor ik niet kan nagaan of "in Parijs" daadwerkelijk in de brontekst stond. Dit is geen harde fout, maar wel een punt om te checken zodra de volledige Nederlandse tekst beschikbaar is.
+
+Voor het overige dekt de vertaling het stuk tekst dat vergelijkbaar is één op één, loopt de zin natuurlijk en komt er geen geslachts- of productnaamprobleem in voor.

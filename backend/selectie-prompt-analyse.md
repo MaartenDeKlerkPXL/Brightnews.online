@@ -2455,3 +2455,37 @@ Niet bright-waardig: 1. Twijfel: 2.
 - **Link:** (geen directe link meegegeven in de brondata)
 
 De overige acht artikelen (Chauvet-grot, jaguarreservaat Brazilië, Galileo-manuscript, Orinoco-krokodil, kerstverlichting ongediertebestrijder, Robin Williams-brieven aan Charlie Korsmo, cacao-en-regenwoud-onderzoek, gekozen familie na vervreemding, hond Gibson, en Bullis Charter School) voldoen aan de maatstaf: ze hebben een echte kern van herstel, ontdekking, gemeenschapszin of persoonlijke groei, zijn positief geformuleerd en voldoende maatschappelijk relevant of herkenbaar.
+
+### 2026-12-20, 08:32 Europe/Amsterdam
+
+Beoordeeld: 7 artikelen, gepubliceerd tussen 2026-12-19 12:18 en 2026-12-20 00:20.
+Niet bright-waardig: 2. Twijfel: 3.
+
+#### Thomas Paine publiceert Common Sense
+- **Gepubliceerd:** 2026-12-19 12:18 · Lifestyle · GoodNewsNetwork.org
+- **Waar het over gaat:** Een "op deze dag in de geschiedenis"-rubriek die meerdere losse gebeurtenissen aan elkaar rijgt: Thomas Paine's essay uit 1776, de geboorte van Edith Piaf, en nog meer historische weetjes onder één kop.
+- **Waarom dit niet goed genoeg is:** Dit is in opzet een verzameleditie: meerdere niet-verwante onderwerpen gebundeld onder één titel, precies het patroon dat de selectieprompt uitsluit ("verzameleditie"), ook al is elk afzonderlijk feitje op zichzelf onschuldig of zelfs positief.
+- **Link:** /articles/nl/thomas-paine-publiceert-common-sense-1797682707365z0kz93vgn.html
+
+#### Zo red je een bevroren tuinvogel deze winter
+- **Gepubliceerd:** 2026-12-20 00:20 · Environment · Positivr.fr
+- **Waar het over gaat:** Praktische uitleg hoe je een verstijfde of bevroren tuinvogel in de winter kunt herkennen, beoordelen en eventueel helpen.
+- **Waarom dit niet goed genoeg is:** Ondanks het sympathieke onderwerp is dit qua vorm een instructie-listicle ("zo doe je…"), en dat valt expliciet onder de afwijscategorie listicles en zelfhulp, hoe bruikbaar het advies ook is. Er is geen concreet verhaal van een geholpen vogel of persoon, alleen een handleiding.
+- **Link:** /articles/nl/zo-red-je-een-bevroren-tuinvogel-deze-winter-179772600796152kof10ki.html
+
+#### Twijfelgeval: India bouwt grootste museum ter wereld in New Delhi
+- **Gepubliceerd:** 2026-12-20 00:18 · Lifestyle · NiceNews.com
+- **Waar het over gaat:** India verbouwt een regeringsgebouw tot het grootste museum ter wereld, dat pas vanaf eind 2027 gefaseerd opent en 1,8 miljoen objecten moet gaan tonen.
+- **Waarom ik twijfel:** Het is cultureel en maatschappelijk relevant, maar de kern is een aankondiging van een toekomstig bouwproject zonder dat er nu al iets te beleven of te voelen valt — dat doet qua opzet denken aan de productaankondigingen die de selectieprompt afwijst, alleen dan met een museum in plaats van een gadget. Ik zou hem laten staan vanwege de culturele relevantie, maar vind de "goed gevoel"-score mager; oordeel van Erik gewenst.
+
+#### Twijfelgeval: Generatie X herdefinieert pensioen
+- **Gepubliceerd:** 2026-12-20 00:18 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een YouTuber beschrijft hoe generatie X, in tegenstelling tot de Boomers, pensioen anders invult: emigreren, in een busje wonen, opnieuw studeren.
+- **Waarom ik twijfel:** Er is geen concreet nieuwsfeit of één hoofdpersoon met een afgerond verhaal, eerder een trendbeschrijving op basis van observaties van één influencer. Dat raakt de grens met "te weinig inhoud" en voelt dicht bij lifestyle-filosofie zonder harde kern. Niet overduidelijk fout, dus ik leg hem voor in plaats van af te keuren.
+
+#### Twijfelgeval: INXS weigerde miljoenendeal en schreef rockgeschiedenis met 'Kick'
+- **Gepubliceerd:** 2026-12-20 00:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Terugblik op hoe de band INXS in de jaren tachtig een miljoenenbod van hun platenlabel afsloeg om trouw te blijven aan hun eigen geluid, wat uiteindelijk hun doorbraakalbum 'Kick' opleverde.
+- **Waarom ik twijfel:** Het is een inspirerend verhaal over artistieke integriteit, maar het is in de kern celebrity- en muziekindustrienieuws met beperkte maatschappelijke relevantie, en leunt dicht tegen de uitgesloten categorie roddel-/celebritynieuws aan zonder er precies in te vallen. Ik zou het voorlopig laten staan vanwege het ontbreken van een hard afwijscriterium, maar de relevantiescore is mager.
+
+**Patroon:** Twee van de drie Upworthy-artikelen vannacht (Generatie X, INXS) zijn achtergrondverhalen of trendbeschrijvingen zonder een concreet, actueel nieuwsfeit of eenduidige hoofdpersoon die geholpen of gered wordt — dat maakt ze lastiger te toetsen aan de kernregel dan de klassieke BrightNews-casus. Het is geen harde overtreding, maar wel een terugkerend type twijfelgeval bij deze bron dat het signaleren waard is.
