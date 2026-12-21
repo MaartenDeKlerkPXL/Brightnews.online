@@ -1,10 +1,34 @@
 {
- "gegenereerd": "2026-12-21T00:20:23.605Z",
+ "gegenereerd": "2026-12-21T12:19:45.112Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1797855502188yrj82lss7",
+     "titel": "Autistische man recyclet 1 miljoen blikjes en flessen voor goed doel",
+     "teaser": "Een autistische inwoner van de Australische hoofdstad Canberra heeft meer dan 1 miljoen glazen flessen en metalen blikjes gerecycled om geld in te zamelen voor een goed doel. Via zijn sociale onderneming 'RecycleAbilities' bewijst Ryan Gilligan dat iedereen een waardevolle bijdrage aan de gemeenschap kan leveren. Gilligan wordt omschreven als autistisch, non-verbaal en verstandelijk beperkt. Zijn moeder Carinna richtte RecycleAbilities...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/autistische-man-recyclet-1-miljoen-blikjes-en-flessen-voor-goed-doel-1797855502188yrj82lss7.html"
+    },
+    {
+     "id": "1797855578547jgu9pvek2",
+     "titel": "Kunstmatige intelligentie spoort gestolen kunstwerken op",
+     "teaser": "Opsporingsdiensten zetten steeds vaker kunstmatige intelligentie in om gestolen kunstwerken terug te vinden. In Italië ontdekte software een in 1972 gestolen schilderij van Filippo Palizzi bij een veilinghuis; het keerde in april 2026 terug naar het museum in Feltre. De Italiaanse Carabinieri vonden met het systeem S.W.O.A.D.S. in 2024 zo 63 gestolen kunstwerken. In Turkije hielp het systeem TraceArt bij...",
+     "score": 9,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/nl/kunstmatige-intelligentie-spoort-gestolen-kunstwerken-op-1797855578547jgu9pvek2.html"
+    },
+    {
+     "id": "1797855553872enxkz4lu0",
+     "titel": "Avonturier kajakt 300 mijl over gevaarlijke zeeën voor dementieonderzoek",
+     "teaser": "De Britse avonturier Louis Alexander, die al drie Guinness World Records op zijn naam heeft staan, gaat in 2027 zeven van de gevaarlijkste zee-oversteken ter wereld kajakken. Hij peddelt meer dan 300 mijl open water over onder meer het Engels Kanaal, de Straat van Gibraltar en de Cookstraat bij Nieuw-Zeeland. Met deze uitdaging wil hij geld inzamelen voor de liefdadigheidsinstelling...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/avonturier-kajakt-300-mijl-over-gevaarlijke-zeeen-voor-dementieonderzoek-1797855553872enxkz4lu0.html"
+    },
     {
      "id": "1797812340945nzqyorsr7",
      "titel": "Studenten geven docent Fasano boek van 152 pagina's met zijn wijze uitspraken",
@@ -20,30 +44,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/nl/zo-red-je-een-bevroren-tuinvogel-deze-winter-179772600796152kof10ki.html"
-    },
-    {
-     "id": "17977259776367iserip2z",
-     "titel": "INXS weigerde miljoenendeal en schreef rockgeschiedenis met 'Kick'",
-     "teaser": "Bijna veertig jaar geleden waagde de Australische band INXS een grote gok. Hun platenlabel vond het nieuwe album 'Kick' te lichtgewicht voor rockradio en bood de band 1 miljoen dollar om het album te schrappen en opnieuw te beginnen. INXS weigerde en bleef vertrouwen op hun eigen geluid, een mix van rock, funk en pop. Die beslissing bleek gouden waard:...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/inxs-weigerde-miljoenendeal-en-schreef-rockgeschiedenis-met-kick-17977259776367iserip2z.html"
-    },
-    {
-     "id": "17976827372041et0ugq7r",
-     "titel": "Sixtijnse Kapel van de Andes heropent na jarenlange restauratie",
-     "teaser": "De Kerk van Curahuara de Carangas in Bolivia, bekend als de 'Sistine Chapel of the Andes', is heropend na een uitgebreide restauratie. De 17e-eeuwse kerk staat bekend om haar muurschilderingen van bijbelse taferelen vermengd met inheemse Andes-beelden, waaronder een Laatste Avondmaal met een cavia op tafel. De heropening werd gevierd met een mis en traditionele Andes-fluitmuziek. Burgemeester Lalo Alconz Sarmiento...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/sixtijnse-kapel-van-de-andes-heropent-na-jarenlange-restauratie-17976827372041et0ugq7r.html"
-    },
-    {
-     "id": "1797682707365z0kz93vgn",
-     "titel": "Thomas Paine publiceert Common Sense",
-     "teaser": "Op 19 december kijkt BrightNews terug op positief nieuws uit de geschiedenis. Precies 250 jaar geleden publiceerde Thomas Paine onder het pseudoniem Common Sense zijn essay The American Crisis, dat Amerikaanse kolonisten moest overtuigen de Revolutionaire Oorlog te steunen. Het werd voorgelezen aan het Continental Army vlak voor de Slag bij Trenton. Ook 110 jaar geleden werd zangeres Edith Piaf...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/thomas-paine-publiceert-common-sense-1797682707365z0kz93vgn.html"
     }
    ],
    "dagoverzichten": [
@@ -60,18 +60,35 @@
      "categorie": null,
      "dag": "2026-12-19",
      "url": "https://brightnews.online/articles/nl/herstel-nieuwe-kansen-en-een-wonder-in-de-rivier-dg-20261219-dag.html"
-    },
-    {
-     "id": "dg-20261218-dag",
-     "titel": "Natuur krijgt ruimte en mensen vinden elkaar",
-     "categorie": null,
-     "dag": "2026-12-18",
-     "url": "https://brightnews.online/articles/nl/natuur-krijgt-ruimte-en-mensen-vinden-elkaar-dg-20261218-dag.html"
     }
    ]
   },
   "en": {
    "top": [
+    {
+     "id": "1797855502188yrj82lss7",
+     "titel": "Autistic man recycles 1 million cans and bottles for charity",
+     "teaser": "An autistic resident of the Australian capital Canberra has recycled more than 1 million glass bottles and metal cans to raise money for charity. Through his social enterprise 'RecycleAbilities', Ryan Gilligan proves that everyone can make a valuable contribution to the community. Gilligan is described as autistic, non-verbal and intellectually disabled. His mother Carinna founded RecycleAbilities in 2021 with support...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/autistic-man-recycles-1-million-cans-and-bottles-for-charity-1797855502188yrj82lss7.html"
+    },
+    {
+     "id": "1797855578547jgu9pvek2",
+     "titel": "Artificial intelligence tracks down stolen artworks",
+     "teaser": "Law enforcement agencies are increasingly using artificial intelligence to recover stolen artworks. In Italy, software discovered a painting by Filippo Palizzi stolen in 1972 at an auction house; it returned to the museum in Feltre in April 2026. Italian Carabinieri found 63 stolen artworks using the S.W.O.A.D.S. system in 2024. In Turkey, the TraceArt system helped recover stolen İznik tiles...",
+     "score": 9,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/en/artificial-intelligence-tracks-down-stolen-artworks-1797855578547jgu9pvek2.html"
+    },
+    {
+     "id": "1797855553872enxkz4lu0",
+     "titel": "Adventurer kayaks 300 miles across treacherous seas for dementia research",
+     "teaser": "British adventurer Louis Alexander, who already holds three Guinness World Records, will kayak seven of the world's most dangerous sea crossings in 2027. He will paddle more than 300 miles of open water across the English Channel, the Strait of Gibraltar and Cook Strait near New Zealand, among others. Through this challenge, he aims to raise funds for the charity...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/adventurer-kayaks-300-miles-across-treacherous-seas-for-dementia-research-1797855553872enxkz4lu0.html"
+    },
     {
      "id": "1797812340945nzqyorsr7",
      "titel": "Students give professor Joseph Fasano a 152-page book of his wise remarks",
@@ -87,30 +104,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/en/how-to-save-a-frozen-garden-bird-this-winter-179772600796152kof10ki.html"
-    },
-    {
-     "id": "17977259776367iserip2z",
-     "titel": "INXS refused million-dollar deal and wrote rock history with 'Kick'",
-     "teaser": "Nearly forty years ago, Australian band INXS took a major gamble. Their record label thought the new album 'Kick' was too lightweight for rock radio and offered the band 1 million dollars to scrap the album and start over. INXS refused and stuck with their own sound, a mix of rock, funk and pop. That decision proved golden: 'Kick' sold...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/inxs-refused-million-dollar-deal-and-wrote-rock-history-with-kick-17977259776367iserip2z.html"
-    },
-    {
-     "id": "17976827372041et0ugq7r",
-     "titel": "Sistine Chapel of the Andes reopens after years of restoration",
-     "teaser": "The Church of Curahuara de Carangas in Bolivia, known as the 'Sistine Chapel of the Andes', has reopened following extensive restoration work. The 17th-century church is renowned for its murals depicting biblical scenes blended with indigenous Andean imagery, including a Last Supper featuring a guinea pig at the table. The reopening was celebrated with a mass and traditional Andean flute...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/sistine-chapel-of-the-andes-reopens-after-years-of-restoration-17976827372041et0ugq7r.html"
-    },
-    {
-     "id": "1797682707365z0kz93vgn",
-     "titel": "Thomas Paine publishes Common Sense",
-     "teaser": "On December 19, BrightNews looks back on positive news from history. Exactly 250 years ago, Thomas Paine published his essay The American Crisis under the pseudonym Common Sense, which was meant to convince American colonists to support the Revolutionary War. It was read aloud to the Continental Army shortly before the Battle of Trenton. Singer Edith Piaf was also born...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/thomas-paine-publishes-common-sense-1797682707365z0kz93vgn.html"
     }
    ],
    "dagoverzichten": [
@@ -127,18 +120,35 @@
      "categorie": null,
      "dag": "2026-12-19",
      "url": "https://brightnews.online/articles/en/recovery-new-chances-and-a-miracle-in-the-river-dg-20261219-dag.html"
-    },
-    {
-     "id": "dg-20261218-dag",
-     "titel": "Nature finds space and people find each other",
-     "categorie": null,
-     "dag": "2026-12-18",
-     "url": "https://brightnews.online/articles/en/nature-finds-space-and-people-find-each-other-dg-20261218-dag.html"
     }
    ]
   },
   "de": {
    "top": [
+    {
+     "id": "1797855502188yrj82lss7",
+     "titel": "Autistischer Mann recycelt 1 Million Dosen und Flaschen für gemeinnützigen Zweck",
+     "teaser": "Ein autistischer Bewohner der australischen Hauptstadt Canberra hat mehr als 1 Million Glasflaschen und Metalldosen recycelt, um Geld für einen gemeinnützigen Zweck zu sammeln. Über sein Sozialunternehmen RecycleAbilities beweist Ryan Gilligan, dass jeder einen wertvollen Beitrag zur Gemeinschaft leisten kann. Gilligan wird als autistisch, nicht-verbal und geistig behindert beschrieben. Seine Mutter Carinna gründete RecycleAbilities 2021 mit Unterstützung des australischen Versicherungsprogramms...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/autistischer-mann-recycelt-1-million-dosen-und-flaschen-fur-gemeinnutzigen-zweck-1797855502188yrj82lss7.html"
+    },
+    {
+     "id": "1797855578547jgu9pvek2",
+     "titel": "Künstliche Intelligenz spürt gestohlene Kunstwerke auf",
+     "teaser": "Ermittlungsbehörden setzen zunehmend künstliche Intelligenz ein, um gestohlene Kunstwerke wiederzufinden. In Italien entdeckte Software ein 1972 gestohlenes Gemälde von Filippo Palizzi bei einem Auktionshaus; es kehrte im April 2026 ins Museum in Feltre zurück. Die italienischen Carabinieri fanden mit dem System S.W.O.A.D.S. 2024 auf diese Weise 63 gestohlene Kunstwerke. In der Türkei half das System TraceArt bei der Rückführung gestohlener...",
+     "score": 9,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/de/kunstliche-intelligenz-spurt-gestohlene-kunstwerke-auf-1797855578547jgu9pvek2.html"
+    },
+    {
+     "id": "1797855553872enxkz4lu0",
+     "titel": "Abenteurer paddelt 480 Kilometer über gefährliche Meere für Demenzforschung",
+     "teaser": "Der britische Abenteurer Louis Alexander, der bereits drei Guinness World Records sein Eigen nennt, wird 2027 sieben der gefährlichsten Meeresüberquerungen der Welt mit dem Kajak bewältigen. Er paddelt mehr als 480 Kilometer offenes Wasser, darunter den Ärmelkanal, die Straße von Gibraltar und die Cookstraße bei Neuseeland. Mit dieser Herausforderung möchte er Geld für die Wohltätigkeitsorganisation Race Against Dementia sammeln, zum...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/abenteurer-paddelt-480-kilometer-uber-gefahrliche-meere-fur-demenzforschung-1797855553872enxkz4lu0.html"
+    },
     {
      "id": "1797812340945nzqyorsr7",
      "titel": "Studenten schenken Dozent Fasano Buch mit 152 Seiten seiner weisen Aussagen",
@@ -154,30 +164,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/de/so-rettest-du-einen-erfrorenen-gartenvogel-diesen-winter-179772600796152kof10ki.html"
-    },
-    {
-     "id": "17977259776367iserip2z",
-     "titel": "INXS lehnte Millionendeal ab und schrieb Rockgeschichte mit »Kick«",
-     "teaser": "Vor knapp vierzig Jahren wagte die australische Band INXS einen großen Schritt. Ihr Plattenlabel hielt das neue Album »Kick« für zu leicht für Rockradio und bot der Band 1 Million Dollar an, um das Album zu verwerfen und neu anzufangen. INXS lehnte ab und vertraute auf ihren eigenen Sound, eine Mischung aus Rock, Funk und Pop. Diese Entscheidung sollte sich...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/inxs-lehnte-millionendeal-ab-und-schrieb-rockgeschichte-mit-kick-17977259776367iserip2z.html"
-    },
-    {
-     "id": "17976827372041et0ugq7r",
-     "titel": "Sixtinische Kapelle der Anden wiedereröffnet nach jahrelanger Restaurierung",
-     "teaser": "Die Kirche von Curahuara de Carangas in Bolivien, bekannt als die „Sistine Chapel of the Andes\", ist nach einer umfassenden Restaurierung wiedereröffnet worden. Die Kirche aus dem 17. Jahrhundert ist berühmt für ihre Wandmalereien mit biblischen Szenen, vermischt mit indigenen Anden-Motiven, darunter ein Letztes Abendmahl mit einem Meerschweinchen auf dem Tisch. Die Wiedereröffnung wurde mit einer Messe und traditioneller Anden-Flötenmusik...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/sixtinische-kapelle-der-anden-wiedereroffnet-nach-jahrelanger-restaurierung-17976827372041et0ugq7r.html"
-    },
-    {
-     "id": "1797682707365z0kz93vgn",
-     "titel": "Thomas Paine veröffentlicht Common Sense",
-     "teaser": "Am 19. Dezember blickt BrightNews auf positive Nachrichten aus der Geschichte zurück. Vor genau 250 Jahren veröffentlichte Thomas Paine unter dem Pseudonym Common Sense sein Essay The American Crisis, das amerikanische Kolonisten zum Unterstützen des Unabhängigkeitskriegs bewegen sollte. Es wurde der Continental Army kurz vor der Schlacht von Trenton vorgelesen. Auch vor 110 Jahren wurde Sängerin Edith Piaf in Paris...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/thomas-paine-veroffentlicht-common-sense-1797682707365z0kz93vgn.html"
     }
    ],
    "dagoverzichten": [
@@ -194,18 +180,35 @@
      "categorie": null,
      "dag": "2026-12-19",
      "url": "https://brightnews.online/articles/de/wiederherstellung-neue-chancen-und-ein-wunder-im-fluss-dg-20261219-dag.html"
-    },
-    {
-     "id": "dg-20261218-dag",
-     "titel": "Natur bekommt Raum und Menschen finden zueinander",
-     "categorie": null,
-     "dag": "2026-12-18",
-     "url": "https://brightnews.online/articles/de/natur-bekommt-raum-und-menschen-finden-zueinander-dg-20261218-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
+    {
+     "id": "1797855502188yrj82lss7",
+     "titel": "Un homme autiste recycle 1 million de canettes et bouteilles pour une cause",
+     "teaser": "Un habitant autiste de la capitale australienne Canberra a recyclé plus d'un million de bouteilles en verre et de canettes métalliques pour collecter des fonds destinés à une cause. Par le biais de son entreprise sociale « RecycleAbilities », Ryan Gilligan prouve que chacun peut apporter une contribution précieuse à la communauté. Gilligan est décrit comme autiste, non-verbal et présentant...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/un-homme-autiste-recycle-1-million-de-canettes-et-bouteilles-pour-une-cause-1797855502188yrj82lss7.html"
+    },
+    {
+     "id": "1797855578547jgu9pvek2",
+     "titel": "L'intelligence artificielle retrouve les œuvres d'art volées",
+     "teaser": "Les services d'enquête utilisent de plus en plus l'intelligence artificielle pour retrouver les œuvres d'art volées. En Italie, un logiciel a découvert un tableau de Filippo Palizzi volé en 1972 chez une maison de ventes aux enchères ; il a été restitué au musée de Feltre en avril 2026. Les Carabinieri italiens ont ainsi retrouvé 63 œuvres d'art volées en...",
+     "score": 9,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/fr/l-intelligence-artificielle-retrouve-les-uvres-d-art-volees-1797855578547jgu9pvek2.html"
+    },
+    {
+     "id": "1797855553872enxkz4lu0",
+     "titel": "L'aventurier pagaie 480 kilomètres sur des mers dangereuses pour la recherche sur la démence",
+     "teaser": "L'aventurier britannique Louis Alexander, qui détient déjà trois Guinness World Records, va pagayer en 2027 sept des traversées maritimes les plus dangereuses du monde. Il pagaiera plus de 480 kilomètres en eaux libres, notamment la Manche, le détroit de Gibraltar et le détroit de Cook près de la Nouvelle-Zélande. Par ce défi, il souhaite lever des fonds pour l'organisme caritatif...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/l-aventurier-pagaie-480-kilometres-sur-des-mers-dangereuses-pour-la-recherche-su-1797855553872enxkz4lu0.html"
+    },
     {
      "id": "1797812340945nzqyorsr7",
      "titel": "Des étudiants offrent au professeur Fasano un livre de 152 pages rempli de ses paroles sages",
@@ -221,30 +224,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/fr/comment-sauver-un-oiseau-de-jardin-gele-cet-hiver-179772600796152kof10ki.html"
-    },
-    {
-     "id": "17977259776367iserip2z",
-     "titel": "INXS a refusé un contrat de plusieurs millions et a écrit l'histoire du rock avec « Kick »",
-     "teaser": "Il y a près de quarante ans, le groupe australien INXS a pris un grand risque. Leur maison de disques trouvait le nouvel album « Kick » trop léger pour les radios rock et a offert au groupe 1 million de dollars pour abandonner l'album et recommencer. INXS a refusé et a continué à faire confiance à son propre son,...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/inxs-a-refuse-un-contrat-de-plusieurs-millions-et-a-ecrit-l-histoire-du-rock-ave-17977259776367iserip2z.html"
-    },
-    {
-     "id": "17976827372041et0ugq7r",
-     "titel": "La Chapelle Sixtine des Andes rouvre après des années de restauration",
-     "teaser": "L'Église de Curahuara de Carangas en Bolivie, connue sous le nom de « Chapelle Sixtine des Andes », a rouverte après une restauration complète. Cette église du XVIIe siècle est célèbre pour ses fresques murales représentant des scènes bibliques mêlées à des images indigènes des Andes, notamment une Cène avec un cobaye sur la table. La réouverture a été célébrée...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/la-chapelle-sixtine-des-andes-rouvre-apres-des-annees-de-restauration-17976827372041et0ugq7r.html"
-    },
-    {
-     "id": "1797682707365z0kz93vgn",
-     "titel": "Thomas Paine publie Common Sense",
-     "teaser": "Le 19 décembre, BrightNews revient sur une bonne nouvelle de l'histoire. Il y a exactement 250 ans, Thomas Paine publiait sous le pseudonyme Common Sense son essai The American Crisis, destiné à convaincre les colons américains de soutenir la Guerre de l'indépendance. Il a été lu devant la Continental Army juste avant la bataille de Trenton. Il y a aussi...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/thomas-paine-publie-common-sense-1797682707365z0kz93vgn.html"
     }
    ],
    "dagoverzichten": [
@@ -261,18 +240,35 @@
      "categorie": null,
      "dag": "2026-12-19",
      "url": "https://brightnews.online/articles/fr/restauration-nouvelles-opportunites-et-un-miracle-dans-le-fleuve-dg-20261219-dag.html"
-    },
-    {
-     "id": "dg-20261218-dag",
-     "titel": "La nature reprend de l'espace et les gens se retrouvent",
-     "categorie": null,
-     "dag": "2026-12-18",
-     "url": "https://brightnews.online/articles/fr/la-nature-reprend-de-l-espace-et-les-gens-se-retrouvent-dg-20261218-dag.html"
     }
    ]
   },
   "es": {
    "top": [
+    {
+     "id": "1797855502188yrj82lss7",
+     "titel": "Hombre autista recicla 1 millón de latas y botellas para una causa benéfica",
+     "teaser": "Un residente autista de la capital australiana Canberra ha reciclado más de 1 millón de botellas de vidrio y latas de metal para recaudar dinero para una causa benéfica. A través de su empresa social «RecycleAbilities», Ryan Gilligan demuestra que todos pueden hacer una contribución valiosa a la comunidad. Gilligan se describe como autista, no verbal y con discapacidad intelectual....",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/hombre-autista-recicla-1-millon-de-latas-y-botellas-para-una-causa-benefica-1797855502188yrj82lss7.html"
+    },
+    {
+     "id": "1797855578547jgu9pvek2",
+     "titel": "La inteligencia artificial localiza obras de arte robadas",
+     "teaser": "Los servicios de seguridad utilizan cada vez más la inteligencia artificial para recuperar obras de arte robadas. En Italia, un software descubrió un cuadro de Filippo Palizzi robado en 1972 en una casa de subastas; regresó al museo de Feltre en abril de 2026. Los Carabinieri italianos encontraron con el sistema S.W.O.A.D.S. 63 obras de arte robadas en 2024. En...",
+     "score": 9,
+     "categorie": "Tech",
+     "url": "https://brightnews.online/articles/es/la-inteligencia-artificial-localiza-obras-de-arte-robadas-1797855578547jgu9pvek2.html"
+    },
+    {
+     "id": "1797855553872enxkz4lu0",
+     "titel": "Aventurero rema en kayak 300 millas por mares peligrosos para investigación del alzhéimer",
+     "teaser": "El aventurero británico Louis Alexander, que ya tiene tres Récords Guinness World en su haber, remará en kayak en 2027 siete de los cruces marítimos más peligrosos del mundo. Recorrerá más de 300 millas de agua abierta, incluyendo el Canal de la Mancha, el Estrecho de Gibraltar y el Estrecho de Cook cerca de Nueva Zelanda. Con este desafío pretende...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/aventurero-rema-en-kayak-300-millas-por-mares-peligrosos-para-investigacion-del-1797855553872enxkz4lu0.html"
+    },
     {
      "id": "1797812340945nzqyorsr7",
      "titel": "Estudiantes regalan a su profesor Joseph Fasano un libro de 152 páginas con sus sabias frases",
@@ -288,30 +284,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/es/como-salvar-un-pajaro-de-jardin-congelado-este-invierno-179772600796152kof10ki.html"
-    },
-    {
-     "id": "17977259776367iserip2z",
-     "titel": "INXS rechazó un acuerdo millonario y escribió historia del rock con 'Kick'",
-     "teaser": "Hace casi cuarenta años, la banda australiana INXS se atrevió a tomar una gran apuesta. Su discográfica consideró que el nuevo álbum 'Kick' era demasiado ligero para la radio de rock y ofreció a la banda 1 millón de dólares para que lo descartara y comenzara de nuevo. INXS rechazó y confió en su propio sonido, una mezcla de rock,...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/inxs-rechazo-un-acuerdo-millonario-y-escribio-historia-del-rock-con-kick-17977259776367iserip2z.html"
-    },
-    {
-     "id": "17976827372041et0ugq7r",
-     "titel": "La Capilla Sixtina de los Andes reabre tras años de restauración",
-     "teaser": "La Iglesia de Curahuara de Carangas en Bolivia, conocida como la «Capilla Sixtina de los Andes», ha reabierto sus puertas tras una exhaustiva restauración. El templo del siglo XVII es célebre por sus murales que representan escenas bíblicas fusionadas con iconografía indígena andina, incluyendo una Última Cena con un conejillo de Indias sobre la mesa. La reapertura fue celebrada con...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/la-capilla-sixtina-de-los-andes-reabre-tras-anos-de-restauracion-17976827372041et0ugq7r.html"
-    },
-    {
-     "id": "1797682707365z0kz93vgn",
-     "titel": "Thomas Paine publica Common Sense",
-     "teaser": "El 19 de diciembre, BrightNews repasa noticias positivas de la historia. Hace exactamente 250 años, Thomas Paine publicó bajo el seudónimo Common Sense su ensayo The American Crisis, que buscaba convencer a los colonos estadounidenses de apoyar la Guerra Revolucionaria. Fue leído ante el Continental Army poco antes de la Batalla de Trenton. También hace 110 años nació en París...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/thomas-paine-publica-common-sense-1797682707365z0kz93vgn.html"
     }
    ],
    "dagoverzichten": [
@@ -328,13 +300,6 @@
      "categorie": null,
      "dag": "2026-12-19",
      "url": "https://brightnews.online/articles/es/recuperacion-nuevas-oportunidades-y-un-milagro-en-el-rio-dg-20261219-dag.html"
-    },
-    {
-     "id": "dg-20261218-dag",
-     "titel": "La naturaleza gana espacio y las personas se encuentran",
-     "categorie": null,
-     "dag": "2026-12-18",
-     "url": "https://brightnews.online/articles/es/la-naturaleza-gana-espacio-y-las-personas-se-encuentran-dg-20261218-dag.html"
     }
    ]
   }
