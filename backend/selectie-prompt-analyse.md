@@ -2489,3 +2489,57 @@ Niet bright-waardig: 2. Twijfel: 3.
 - **Waarom ik twijfel:** Het is een inspirerend verhaal over artistieke integriteit, maar het is in de kern celebrity- en muziekindustrienieuws met beperkte maatschappelijke relevantie, en leunt dicht tegen de uitgesloten categorie roddel-/celebritynieuws aan zonder er precies in te vallen. Ik zou het voorlopig laten staan vanwege het ontbreken van een hard afwijscriterium, maar de relevantiescore is mager.
 
 **Patroon:** Twee van de drie Upworthy-artikelen vannacht (Generatie X, INXS) zijn achtergrondverhalen of trendbeschrijvingen zonder een concreet, actueel nieuwsfeit of eenduidige hoofdpersoon die geholpen of gered wordt — dat maakt ze lastiger te toetsen aan de kernregel dan de klassieke BrightNews-casus. Het is geen harde overtreding, maar wel een terugkerend type twijfelgeval bij deze bron dat het signaleren waard is.
+
+### 2026-12-21, 09:20 Europe/Amsterdam
+
+Dit is de wekelijkse volledige controle: alle 138 artikelen in de feed zijn beoordeeld, niet alleen het nieuwe deel sinds de vorige ronde.
+
+Beoordeeld: 138 artikelen, gepubliceerd tussen 2026-12-08 23:51 en 2026-12-21 00:19.
+Niet bright-waardig: 4. Twijfel: 4.
+
+#### Illume-fotowedstrijd verruilt Red Bull voor Leica en natuurbehoud
+- **Gepubliceerd:** 2026-12-13 12:19 · Environment · Adventure-Journal.com
+- **Waar het over gaat:** De fotowedstrijd Illume krijgt een nieuwe hoofdsponsor: cameramerk Leica vervangt Red Bull, met een iets andere focus op natuurbehoud.
+- **Waarom dit niet goed genoeg is:** De kern van dit stuk is een sponsorwissel tussen twee merken, geen mensenverhaal en geen maatschappelijke doorbraak. Dat maakt het bedrijfs- en productnieuws zonder bredere betekenis, wat expliciet in de afwijslijst staat.
+- **Link:** (zie artikel-id 1797164386782t5se401xy)
+
+#### Zo red je een bevroren tuinvogel deze winter
+- **Gepubliceerd:** 2026-12-20 00:20 · Environment · Positivr.fr
+- **Waar het over gaat:** Praktische stappenuitleg over wat je moet doen als je een verstijfde of bevroren vogel in de tuin aantreft.
+- **Waarom dit niet goed genoeg is:** De titel en opzet ("zo doe je...") zijn een zelfhulp-/tipsformat, precies het ijkvoorbeeld van de listicle-uitsluiting uit de selectieprompt, hoe nuttig het advies verder ook is.
+- **Link:** (zie artikel-id 179772600796152kof10ki)
+
+#### Thomas Paine publiceert Common Sense
+- **Gepubliceerd:** 2026-12-19 12:18 · Lifestyle · GoodNewsNetwork.org
+- **Waar het over gaat:** Een terugblik "op deze dag in de geschiedenis" die meerdere losse gebeurtenissen aanstipt: de publicatie van Thomas Paines essay 250 jaar geleden, én de geboorte van Edith Piaf 110 jaar geleden.
+- **Waarom dit niet goed genoeg is:** Dit bundelt twee geheel losstaande onderwerpen in één artikel zonder onderling verband, wat precies de omschrijving van een verzameleditie is, ook al is de losse titel maar één onderwerp noemt.
+- **Link:** (zie artikel-id 1797682707365z0kz93vgn)
+
+#### Groepsidentiteit als sleutel tot beter beleid
+- **Gepubliceerd:** 2026-12-18 12:19 · Science · Openaccessgovernment.org
+- **Waar het over gaat:** Een hoogleraar bespreekt in abstracte termen hoe gedeelde groepsidentiteit overheidsbeleid effectiever kan maken.
+- **Waarom dit niet goed genoeg is:** Er zit geen concreet verhaal, geen mens en geen waarneembaar positief resultaat in; het blijft bij een theoretische observatie. Daarmee geeft het te weinig inhoud om op gevoel of herkenbaarheid te scoren, en voelt het eerder als beleidsjargon dan als BrightNews-materiaal.
+- **Link:** (zie artikel-id 1797596393880qljchjn2o)
+
+#### Twijfelgeval: Braziliaans hondje Pituco wordt dierenwelzijnsheld van Marília
+- **Gepubliceerd:** 2026-12-11 00:20 · Lifestyle · GoodGoodGood.co
+- **Waar het over gaat:** Een straathond die een stripheld werd en een stad inspireerde, overleed in 2024 na een aanrijding; zijn eigenaar hield zijn nagedachtenis levend met gratis bumperstickers.
+- **Waarom ik twijfel:** De dood van het hondje is nadrukkelijk aanwezig in de samenvatting, wat dicht bij de "overlijden"-uitsluiting komt. Tegelijk is de kern van het stuk de blijvende positieve impact en nagedachtenis, niet het ongeluk zelf — dat pleit voor de kernregel. Ik zou het laten staan, maar met twijfel.
+
+#### Twijfelgeval: Vrouw schrijft eigen grappige overlijdensbericht voor overlijden aan ALS
+- **Gepubliceerd:** 2026-12-14 00:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een vrouw met ALS schreef voor haar dood een humoristisch eigen overlijdensbericht.
+- **Waarom ik twijfel:** Overlijden is hier niet alleen aanleiding maar ook onderwerp van het bericht zelf, wat tegen de afwijslijst aanleunt. Toch is de toon en de kern duidelijk veerkracht en humor, geen rouw of ramp-framing — ik zou hem laten staan, maar hij zit op de rand.
+
+#### Twijfelgeval: Rugbyers overleefden vliegtuigcrash in de Andes
+- **Gepubliceerd:** 2026-12-16 12:20 · Lifestyle · BBC.com/culture
+- **Waar het over gaat:** Het bekende verhaal van de Uruguayaanse rugbyploeg die in 1972 neerstortte in de Andes en waarvan een deel overleefde.
+- **Waarom ik twijfel:** De samenvatting legt relatief veel nadruk op de ramp, de kou, honger en verwondingen, en weinig op de redding zelf. De kernregel zou dit als overlevingsverhaal kunnen vrijpleiten, maar de balans in de tekst leunt zwaar naar het rampaspect. Oordeel van Erik gewenst.
+
+#### Twijfelgeval: EU trekt 50 miljoen euro uit voor slimme duurzame steden
+- **Gepubliceerd:** 2026-12-15 12:19 · Environment · Openaccessgovernment.org
+- **Waar het over gaat:** De EU lanceert een financieringsprogramma van 50 miljoen euro voor start-ups die klimaatneutrale, slimme steden mogelijk maken.
+- **Waarom ik twijfel:** Het stuk is extreem kort (twee zinnen), zonder mensenverhaal of concreet resultaat, en voelt daardoor dicht bij "te weinig inhoud". Het onderwerp is op zich relevant genoeg om niet hard af te keuren; ik leg het voor.
+
+#### Patroon
+Twee keer dook vrijwel dezelfde "elektrische auto's verslaan benzineauto's in de EU"-berichtgeving van dezelfde bron op (OptimistDaily, 11 en 16 december), en ook het onderwerp "Generatie X herdefinieert pensioen" verscheen tweemaal vanuit Upworthy (12 en 20 december) met nagenoeg dezelfde invalshoek. Dit is geen afkeuringsfout maar wel contentduplicatie die de moeite van het signaleren waard is: dezelfde bronnen lijken onderwerpen met geringe tussenpoos opnieuw te verkopen als nieuws.

@@ -695,3 +695,10 @@ De vertaling volgt het Nederlands nauwkeurig: eigennamen (Chauvet-Pont-d'Arc-Hö
 - **Mogelijk toegevoegd feit:** de Spaanse tekst zegt dat Edith Piaf "en París" geboren werd, maar het Nederlandse origineel breekt af vóór die zin ("Ook 110 jaar geleden werd zangeres Edith Piaf…"), waardoor ik niet kan nagaan of "in Parijs" daadwerkelijk in de brontekst stond. Dit is geen harde fout, maar wel een punt om te checken zodra de volledige Nederlandse tekst beschikbaar is.
 
 Voor het overige dekt de vertaling het stuk tekst dat vergelijkbaar is één op één, loopt de zin natuurlijk en komt er geen geslachts- of productnaamprobleem in voor.
+
+### 2026-12-21, Engels
+
+**Artikel:** Wasdroogpluis blijkt mogelijke bron voor batterijgrafiet
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands nauwkeurig, inclusief de temperaturen en het proces (hydrothermale carbonisatie/hydrothermal carbonization), en voegt geen feiten toe. De kop dekt het verhaal en de tekst loopt natuurlijk.
