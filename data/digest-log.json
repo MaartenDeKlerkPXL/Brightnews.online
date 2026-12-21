@@ -1,5 +1,27 @@
 [
   {
+    "datum": "2026-12-21T00:20:18.822Z",
+    "dag": "2026-12-20",
+    "categorie": null,
+    "ids": [
+      "179772600796152kof10ki",
+      "17977259776367iserip2z",
+      "1797769119821a51refi8n",
+      "17977690922403vgxd1l0n",
+      "1797725954439su61zh05q"
+    ],
+    "prompthash": "79a025e22e8b",
+    "model": "moeder+vertaal (anthropic)",
+    "tokens": 14801,
+    "woorden": {
+      "nl": 412,
+      "en": 418,
+      "de": 407,
+      "fr": 482,
+      "es": 438
+    }
+  },
+  {
     "datum": "2026-12-20T00:20:58.498Z",
     "dag": "2026-12-19",
     "categorie": null,
@@ -1318,27 +1340,6 @@
       "de": 343,
       "fr": 411,
       "es": 408
-    }
-  },
-  {
-    "datum": "2026-10-01T18:17:11.468Z",
-    "dag": "2026-09-30",
-    "categorie": "Lifestyle",
-    "ids": [
-      "1790829805595tcerjpnfc",
-      "1790878357707kh42aq9k0",
-      "1790878309480irxn5zl52",
-      "17908782525302uz6mdrsj"
-    ],
-    "prompthash": "fd561df11314",
-    "model": "moeder+vertaal (anthropic)",
-    "tokens": 12685,
-    "woorden": {
-      "nl": 404,
-      "en": 412,
-      "de": 416,
-      "fr": 489,
-      "es": 463
     }
   }
 ]

@@ -1,5 +1,73 @@
 [
   {
+    "id": "dg-20261220-dag",
+    "type": "digest",
+    "digest_date": "2026-12-20",
+    "title": "Prendre soin des animaux, du jardin et des souvenirs",
+    "summary": "Cette journée tourne autour du soin : celui d'un oiseau transi de froid dans le jardin, celui des chats errants qui trouvent un foyer, et celui de la terre dans laquelle nous planterons bientôt. Il y a aussi de la place pour la musique du passé et une touche de nostalgie des années 80. Celui qui trouve un oiseau raide pendant cet hiver n'a pas besoin de paniquer immédiatement. Un oiseau peut perdre jusqu'à 10 % de son poids lors d'une nuit froide pour rester au chaud. S'il se cogne contre une vitre, il est généralement juste étourdi et n'a...",
+    "image_alt": "Prendre soin des animaux, du jardin et des souvenirs",
+    "meta_description": "Sauver des oiseaux du froid, un village de chats qui grandit, des questions de compost sur les feuilles de noyer et des histoires sur INXS et la nostalgie ",
+    "meta_keywords": "Environment, Lifestyle",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-21T00:20:18.822Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "179772600796152kof10ki",
+        "title": "Comment sauver un oiseau de jardin gelé cet hiver"
+      },
+      {
+        "id": "17977259776367iserip2z",
+        "title": "INXS a refusé un contrat de plusieurs millions et a écrit l'histoire du rock avec « Kick »"
+      },
+      {
+        "id": "1797769119821a51refi8n",
+        "title": "Les feuilles de noyer s'avèrent précieuses pour le compost"
+      },
+      {
+        "id": "17977690922403vgxd1l0n",
+        "title": "Une mère de la Gen X revit son retour de l'école dans les années 80"
+      },
+      {
+        "id": "1797725954439su61zh05q",
+        "title": "La petite maison pour chats de Barna se transforme en un véritable village félin"
+      }
+    ],
+    "slug": "prendre-soin-des-animaux-du-jardin-et-des-souvenirs"
+  },
+  {
+    "id": "1797812340945nzqyorsr7",
+    "title": "Des étudiants offrent au professeur Fasano un livre de 152 pages rempli de ses paroles sages",
+    "summary": "Le poète et écrivain Joseph Fasano a enseigné il y a plusieurs années un cours d'introduction à la composition, l'écriture et la pensée critique. Il a remarqué que ses étudiants écrivaient beaucoup pendant les cours et a cru qu'ils prenaient des notes pour un examen. En réalité, ils notaient tout ce qu'il disait, selon ses propres termes, « un peu...",
+    "image_alt": "Pages manuscrites du livre que les étudiants ont offert à leur professeur",
+    "meta_description": "Des étudiants surprennent le professeur Joseph Fasano avec un livre de 152 pages rempli de paroles sages du cours, devenu viral.",
+    "meta_keywords": "Joseph Fasano, professeur, étudiants, sagesse, Instagram, poésie, enseignement, viral",
+    "link": "https://www.upworthy.com/students-gave-professor-152-pages-of-wisdom-they-learned-from-him-ex1/",
+    "source": "Upworthy.com",
+    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/05/fasano_152.png?w=1200&quality=82",
+    "date": "2026-12-21T00:19:02.969Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "des-etudiants-offrent-au-professeur-fasano-un-livre-de-152-pages-rempli-de-ses-p"
+  },
+  {
+    "id": "1797812315163mrlh3n9z3",
+    "title": "La NASA dévoile un ange de neige, un renne et un sapin d'étoiles",
+    "summary": "La NASA a publié mercredi une collection festive de constellations, composée à partir de données du télescope Chandra et d'autres observatoires. Quatre régions de formation d'étoiles rappellent des images de Noël bien connues : un ange de neige, un renne au nez rouge et un sapin de Noël. Sharpless 2-106 a reçu le surnom « Snow Angel » en raison...",
+    "image_alt": "Constellations de la NASA formant un ange de neige, un renne et un sapin de Noël, composées à partir de données en rayons X, optiques et infrarouges.",
+    "meta_description": "La NASA présente des constellations festives : un ange de neige, un renne et un sapin, capturés par Chandra et d'autres télescopes.",
+    "meta_keywords": "NASA, télescope Chandra, constellations, Sharpless 2-106, Sharpless 2-190, NGC 2264, nébuleuse du sapin de Noël, ange de neige, nébuleuse du renne, astronomie en rayons X",
+    "link": "https://www.goodnewsnetwork.org/nasa-unveils-reindeer-angel-and-christmas-tree-made-of-stars/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Snow-angel-and-xmas-tree-in-the-stars-NASA-CXC-SAO-SWNS.jpg",
+    "date": "2026-12-21T00:18:37.850Z",
+    "category": "Science",
+    "score": 8,
+    "slug": "la-nasa-devoile-un-ange-de-neige-un-renne-et-un-sapin-d-etoiles"
+  },
+  {
     "id": "1797769119821a51refi8n",
     "title": "Les feuilles de noyer s'avèrent précieuses pour le compost",
     "summary": "Chaque automne, les jardiniers se demandent si les feuilles de noyer ont leur place au compost. L'arbre est connu depuis des siècles comme toxique : l'écrivain grec Plutarque mettait déjà en garde contre son odeur acre, et un dicton bien connu déconseille de dormir sous un noyer. La cause en est la juglone, une substance présente dans toutes les parties...",
@@ -2552,50 +2620,5 @@
     "category": "Environment",
     "score": 8,
     "slug": "la-charpie-de-seche-linge-source-potentielle-de-graphite-pour-batteries"
-  },
-  {
-    "id": "17967738424370xba3a7nl",
-    "title": "Le golden retriever Weasel remarche grâce au Pilates",
-    "summary": "En mai, Jillian Loustaunau a remarqué que quelque chose n'allait pas avec son golden retriever Weasel, âgé de 16 ans : il était instable sur ses pattes et ne marchait pas droit. Un diagnostic précis s'avéra difficile à établir, jusqu'à ce qu'une cliente de son studio Pilates à Kailua, Hawaï, qui est chirurgienne vétérinaire, soupçonne un problème neurologique et recommande...",
-    "image_alt": "Le senior golden retriever Weasel fait des exercices Pilates sur l'équipement du studio",
-    "meta_description": "Le golden retriever Weasel (16 ans) remarche grâce aux exercices Pilates de sa propriétaire Jillian Loustaunau à Hawaï.",
-    "meta_keywords": "golden retriever, Pilates, physiothérapie animale, Weasel, Jillian Loustaunau, Pawlates",
-    "link": "https://www.upworthy.com/pn-senior-golden-retriever-pilates-mobility/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/golden-retriever-pilates.png?w=1200&quality=82",
-    "date": "2026-12-08T23:50:44.450Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "le-golden-retriever-weasel-remarche-grace-au-pilates"
-  },
-  {
-    "id": "1796773810940jasjlb792",
-    "title": "Le cacatoès Snowball maîtrise 14 mouvements de danse",
-    "summary": "Snowball, un cacatoès à crête, est devenu célèbre mondialement grâce à une vidéo virale le montrant danser sur les Backstreet Boys. Des scientifiques ont étudié ses mouvements en détail et découvert qu'il utilisait 14 mouvements de danse différents, plus deux combinaisons de ceux-ci. Les résultats ont été publiés en 2019 dans Current Biology. Les chercheurs ont filmé Snowball, alors âgé...",
-    "image_alt": "Le cacatoès Snowball danse sur de la musique lors d'une étude scientifique",
-    "meta_description": "Le cacatoès Snowball maîtrise 14 mouvements de danse uniques, découvrent les scientifiques dans une étude sur le comportement musical.",
-    "meta_keywords": "Snowball, cacatoès, oiseau danseur, Current Biology, Guinness World Records, musique et animaux",
-    "link": "https://www.upworthy.com/a-cockatoo-named-snowball-danced-to-the-backstreet-boys-scientists-counted-his-moves/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/12/snowball-cockatoo.jpg?w=1200&quality=82",
-    "date": "2026-12-08T23:50:12.715Z",
-    "category": "Science",
-    "score": 8,
-    "slug": "le-cacatoes-snowball-maitrise-14-mouvements-de-danse"
-  },
-  {
-    "id": "1796773779080w5fe6h00p",
-    "title": "La professeure du MIT Winston a donné le même cours pendant 40 ans sur la prise de parole en public",
-    "summary": "Patrick Winston a été associé au Massachusetts Institute of Technology pendant près de 50 ans, où il s'est concentré sur l'intelligence artificielle et la compréhension narrative humaine. Il a commencé à travailler en 1970 et a enseigné jusqu'à son décès en 2019. Pendant plus de 40 ans, il a donné chaque année le même cours, « How to Speak »,...",
-    "image_alt": "Une professeure fait cours devant un amphithéâtre",
-    "meta_description": "La professeure du MIT Patrick Winston a donné le même cours pendant 40 ans sur la prise de parole en public. Voici ses cinq leçons.",
-    "meta_keywords": "Patrick Winston, MIT, How to Speak, prise de parole en public, cours, présentation, intelligence artificielle",
-    "link": "https://www.upworthy.com/mit-professor-gave-the-same-how-to-speak-lecture-for-40-years-here-are-his-5-pearls-of-wisdom-ex1/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2026/08/Lecture.jpg?w=1024",
-    "date": "2026-12-08T23:49:41.070Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "la-professeure-du-mit-winston-a-donne-le-meme-cours-pendant-40-ans-sur-la-prise"
   }
 ]

@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-20T12:18:48.221Z",
+ "gegenereerd": "2026-12-21T00:20:23.605Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1797812340945nzqyorsr7",
+     "titel": "Studenten geven docent Fasano boek van 152 pagina's met zijn wijze uitspraken",
+     "teaser": "Dichter en schrijver Joseph Fasano gaf jaren geleden een inleidende cursus compositie, schrijven en kritisch denken. Hij merkte dat zijn studenten tijdens colleges druk aan het schrijven waren en dacht dat ze aantekeningen maakten voor een tentamen. In werkelijkheid noteerden ze alles wat hij, in zijn eigen woorden, 'enigszins onhinged' zei. Na afloop van de cursus overhandigden ze hem een...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/studenten-geven-docent-fasano-boek-van-152-pagina-s-met-zijn-wijze-uitspraken-1797812340945nzqyorsr7.html"
+    },
     {
      "id": "179772600796152kof10ki",
      "titel": "Zo red je een bevroren tuinvogel deze winter",
@@ -36,17 +44,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/thomas-paine-publiceert-common-sense-1797682707365z0kz93vgn.html"
-    },
-    {
-     "id": "17976397485694ltq88oo1",
-     "titel": "Bullis Charter School leert kinderen via projectweken",
-     "teaser": "Op Bullis Charter School in Los Altos, Californië, stopt twee weken per trimester het reguliere lesprogramma voor middelbare scholieren. In die periode werken leerlingen vijf uur per dag aan een project rond onderwerpen als koken, houtbewerking, ondernemerschap of bouwkunde, samen met klasgenoten waarmee ze normaal niet samenwerken. Dit 'intersession' heet volgens directeur Maureen Israel te zorgen voor blijvende, betekenisvolle leerervaringen....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/bullis-charter-school-leert-kinderen-via-projectweken-17976397485694ltq88oo1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261220-dag",
+     "titel": "Zorg voor dier, tuin en herinnering",
+     "categorie": null,
+     "dag": "2026-12-20",
+     "url": "https://brightnews.online/articles/nl/zorg-voor-dier-tuin-en-herinnering-dg-20261220-dag.html"
+    },
     {
      "id": "dg-20261219-dag",
      "titel": "Herstel, nieuwe kansen en een wonder in de rivier",
@@ -65,6 +72,14 @@
   },
   "en": {
    "top": [
+    {
+     "id": "1797812340945nzqyorsr7",
+     "titel": "Students give professor Joseph Fasano a 152-page book of his wise remarks",
+     "teaser": "Poet and writer Joseph Fasano taught an introductory course in composition, writing, and critical thinking years ago. He noticed his students were writing furiously during lectures and assumed they were taking notes for an exam. In reality, they were recording everything he said that was, in his own words, „somewhat unhinged.\" After the course ended, they handed him a 152-page...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/students-give-professor-joseph-fasano-a-152-page-book-of-his-wise-remarks-1797812340945nzqyorsr7.html"
+    },
     {
      "id": "179772600796152kof10ki",
      "titel": "How to save a frozen garden bird this winter",
@@ -96,17 +111,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/thomas-paine-publishes-common-sense-1797682707365z0kz93vgn.html"
-    },
-    {
-     "id": "17976397485694ltq88oo1",
-     "titel": "Bullis Charter School teaches children through project weeks",
-     "teaser": "At Bullis Charter School in Los Altos, California, the regular curriculum for middle school students comes to a halt for two weeks each trimester. During this period, students spend five hours a day working on projects centered on topics such as cooking, woodworking, entrepreneurship, or construction, collaborating with classmates they don't normally work with. This „intersession,\" according to director Maureen...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/bullis-charter-school-teaches-children-through-project-weeks-17976397485694ltq88oo1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261220-dag",
+     "titel": "Care for animal, garden and memory",
+     "categorie": null,
+     "dag": "2026-12-20",
+     "url": "https://brightnews.online/articles/en/care-for-animal-garden-and-memory-dg-20261220-dag.html"
+    },
     {
      "id": "dg-20261219-dag",
      "titel": "Recovery, new chances and a miracle in the river",
@@ -125,6 +139,14 @@
   },
   "de": {
    "top": [
+    {
+     "id": "1797812340945nzqyorsr7",
+     "titel": "Studenten schenken Dozent Fasano Buch mit 152 Seiten seiner weisen Aussagen",
+     "teaser": "Der Dichter und Schriftsteller Joseph Fasano unterrichtete vor Jahren einen Einführungskurs in Komposition, Schreiben und kritisches Denken. Er bemerkte, dass seine Studierenden während der Vorlesungen eifrig mitschrieben, und dachte, sie machten sich Notizen für eine Klausur. In Wirklichkeit notierten sie alles, was er, in seinen eigenen Worten, „einigermaßen ungehemmt\" sagte. Nach Ende des Kurses überreichten sie ihm ein Buch mit...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/studenten-schenken-dozent-fasano-buch-mit-152-seiten-seiner-weisen-aussagen-1797812340945nzqyorsr7.html"
+    },
     {
      "id": "179772600796152kof10ki",
      "titel": "So rettest du einen erfrorenen Gartenvogel diesen Winter",
@@ -156,17 +178,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/thomas-paine-veroffentlicht-common-sense-1797682707365z0kz93vgn.html"
-    },
-    {
-     "id": "17976397485694ltq88oo1",
-     "titel": "Bullis Charter School lehrt Kinder durch Projektwochen",
-     "teaser": "An der Bullis Charter School in Los Altos, Kalifornien, wird das reguläre Unterrichtsprogramm für Schüler der Mittelstufe zweimal pro Trimester für zwei Wochen unterbrochen. In dieser Zeit arbeiten die Schüler fünf Stunden täglich an einem Projekt zu Themen wie Kochen, Holzbearbeitung, Unternehmertum oder Bauwesen – zusammen mit Klassenkameraden, mit denen sie normalerweise nicht zusammenarbeiten. Diese „Intersession\" soll laut Schulleiterin Maureen...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/bullis-charter-school-lehrt-kinder-durch-projektwochen-17976397485694ltq88oo1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261220-dag",
+     "titel": "Sorge für Tier, Garten und Erinnerung",
+     "categorie": null,
+     "dag": "2026-12-20",
+     "url": "https://brightnews.online/articles/de/sorge-fur-tier-garten-und-erinnerung-dg-20261220-dag.html"
+    },
     {
      "id": "dg-20261219-dag",
      "titel": "Wiederherstellung, neue Chancen und ein Wunder im Fluss",
@@ -185,6 +206,14 @@
   },
   "fr": {
    "top": [
+    {
+     "id": "1797812340945nzqyorsr7",
+     "titel": "Des étudiants offrent au professeur Fasano un livre de 152 pages rempli de ses paroles sages",
+     "teaser": "Le poète et écrivain Joseph Fasano a enseigné il y a plusieurs années un cours d'introduction à la composition, l'écriture et la pensée critique. Il a remarqué que ses étudiants écrivaient beaucoup pendant les cours et a cru qu'ils prenaient des notes pour un examen. En réalité, ils notaient tout ce qu'il disait, selon ses propres termes, « un peu...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/des-etudiants-offrent-au-professeur-fasano-un-livre-de-152-pages-rempli-de-ses-p-1797812340945nzqyorsr7.html"
+    },
     {
      "id": "179772600796152kof10ki",
      "titel": "Comment sauver un oiseau de jardin gelé cet hiver",
@@ -216,17 +245,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/thomas-paine-publie-common-sense-1797682707365z0kz93vgn.html"
-    },
-    {
-     "id": "17976397485694ltq88oo1",
-     "titel": "Bullis Charter School enseigne aux enfants par des semaines de projets",
-     "teaser": "À Bullis Charter School à Los Altos, en Californie, le programme scolaire régulier s'interrompt deux semaines par trimestre pour les collégiens et lycéens. Durant cette période, les élèves travaillent cinq heures par jour sur un projet portant sur des sujets comme la cuisine, la menuiserie, l'entrepreneuriat ou l'architecture, aux côtés de camarades avec lesquels ils ne collaborent habituellement pas. Cette...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/bullis-charter-school-enseigne-aux-enfants-par-des-semaines-de-projets-17976397485694ltq88oo1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261220-dag",
+     "titel": "Prendre soin des animaux, du jardin et des souvenirs",
+     "categorie": null,
+     "dag": "2026-12-20",
+     "url": "https://brightnews.online/articles/fr/prendre-soin-des-animaux-du-jardin-et-des-souvenirs-dg-20261220-dag.html"
+    },
     {
      "id": "dg-20261219-dag",
      "titel": "Restauration, nouvelles opportunités et un miracle dans le fleuve",
@@ -245,6 +273,14 @@
   },
   "es": {
    "top": [
+    {
+     "id": "1797812340945nzqyorsr7",
+     "titel": "Estudiantes regalan a su profesor Joseph Fasano un libro de 152 páginas con sus sabias frases",
+     "teaser": "El poeta y escritor Joseph Fasano impartió hace años un curso introductorio de composición, escritura y pensamiento crítico. Notó que sus estudiantes escribían constantemente durante las clases y pensó que tomaban apuntes para un examen. En realidad, estaban anotando todo lo que él, en sus propias palabras, decía «algo desquiciado». Al finalizar el curso, le entregaron un libro de 152...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/estudiantes-regalan-a-su-profesor-joseph-fasano-un-libro-de-152-paginas-con-sus-1797812340945nzqyorsr7.html"
+    },
     {
      "id": "179772600796152kof10ki",
      "titel": "Cómo salvar un pájaro de jardín congelado este invierno",
@@ -276,17 +312,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/thomas-paine-publica-common-sense-1797682707365z0kz93vgn.html"
-    },
-    {
-     "id": "17976397485694ltq88oo1",
-     "titel": "Bullis Charter School enseña a los estudiantes mediante semanas de proyectos",
-     "teaser": "En Bullis Charter School en Los Altos, California, el programa de clases regular se detiene dos semanas por trimestre para los estudiantes de secundaria. Durante este período, los alumnos trabajan cinco horas diarias en un proyecto sobre temas como cocina, carpintería, emprendimiento o ingeniería civil, junto con compañeros con los que normalmente no colaboran. Esta «intersession» sirve para generar experiencias...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/bullis-charter-school-ensena-a-los-estudiantes-mediante-semanas-de-proyectos-17976397485694ltq88oo1.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261220-dag",
+     "titel": "Cuidado por los animales, el jardín y los recuerdos",
+     "categorie": null,
+     "dag": "2026-12-20",
+     "url": "https://brightnews.online/articles/es/cuidado-por-los-animales-el-jardin-y-los-recuerdos-dg-20261220-dag.html"
+    },
     {
      "id": "dg-20261219-dag",
      "titel": "Recuperación, nuevas oportunidades y un milagro en el río",
