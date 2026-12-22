@@ -1,28 +1,29 @@
 {
-  "start": "2026-12-21T12:17:36.940Z",
+  "start": "2026-12-22T00:17:39.647Z",
   "kandidaten": 303,
-  "alGezien": 292,
-  "tekstOpgehaald": 7,
+  "alGezien": 280,
+  "tekstOpgehaald": 9,
   "tekstTeKort": 0,
   "koopjeGeweigerd": 0,
-  "sentimentGeweigerd": 4,
-  "selectieAfgewezen": 3,
+  "sentimentGeweigerd": 5,
+  "selectieAfgewezen": 10,
   "selectieHerkansing": 0,
-  "aiCalls": 21,
-  "aiTokens": 31776,
+  "aiCalls": 40,
+  "aiTokens": 63704,
   "perProvider": {
-    "anthropic": 21
+    "anthropic": 40
   },
-  "incompleet": 0,
-  "geaccepteerd": 4,
+  "incompleet": 2,
+  "geaccepteerd": 6,
   "opslaanMislukt": 0,
   "feedFouten": 0,
   "selectieFouten": 0,
   "selectieOvergeslagen": 0,
-  "selectieMismatch": 0,
+  "selectieMismatch": 2,
   "perUitsluiting": {
     "listicle": 1,
-    "verzameleditie": 1
+    "te-weinig-inhoud": 2,
+    "productnieuws": 1
   },
-  "einde": "2026-12-21T12:19:39.653Z"
+  "einde": "2026-12-22T00:21:38.203Z"
 }
