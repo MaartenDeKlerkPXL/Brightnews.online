@@ -3178,7 +3178,15 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
      nieuws dat nergens anders staat, en wie erin staat deelt het.
   2. *Lokaler.* De Nederlandse versie toont nu vooral internationaal nieuws.
      Meer goed nieuws uit Nederland en Vlaanderen maakt die versie
-     herkenbaarder. Dat begint bij bronnen (zie PR #69, Erik).
+     herkenbaarder. Dat begint bij bronnen.
+     **Gemeten 2026-12-22:** van de 138 artikelen in `news_nl.json` (10 t/m
+     22 december) gaat er geen enkel over Nederland of België, en `FEEDS`
+     heeft geen enkele Nederlandstalige bron. PR #69 verandert dat niet (The
+     Better India en Sunny Skyz). 25 NL/BE-sites getest; deze feeds werken
+     en zijn actief: Nature Today (`naturetoday.com/intl/nl/rss`, meerdere per
+     dag, beste eerste proef), NU.nl Goed nieuws (`nu.nl/rss/goed-nieuws`,
+     1 tot 3 per maand), Natuurmonumenten (`natuurmonumenten.nl/rss.xml`) en
+     VRT NWS (veel ruis). Eerst nagaan of de voorwaarden dit gebruik toestaan.
   3. *Lezers sturen goed nieuws in.* Het voorbeeld uit het gesprek: lokaal
      nieuws van verenigingen scoort in de krant, omdat mensen zichzelf
      erin zien en het doorsturen. Voor ons: een formulier, wij of de AI
@@ -3189,9 +3197,9 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
      `backend/processor.js`, dus via een PR met Erik.
   5. *De naam.* Er bestaan meer sites die BrightNews heten. Omdopen is nu
      te duur, maar Google moet wel snappen welke BrightNews wij zijn. De
-     homepage heeft nog geen gestructureerde gegevens (JSON-LD) met de naam,
-     het logo en de links naar Instagram en LinkedIn. Dat is een klein
-     klusje voor Maarten.
+     homepage had nog geen gestructureerde gegevens (JSON-LD) met de naam,
+     het logo en de links naar Instagram en LinkedIn. **Af (2026-12-22):**
+     staat in de `<head>` van `index.html`.
 
   **Niet overnemen, of niet nu**
   - *Advertenties via Google.* Met de huidige bezoekersaantallen levert dat
