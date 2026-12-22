@@ -19,6 +19,36 @@
     <link rel="alternate" type="application/rss+xml" title="BrightNews (Deutsch)" href="/feed-de.xml">
     <link rel="alternate" type="application/rss+xml" title="BrightNews (Français)" href="/feed-fr.xml">
     <link rel="alternate" type="application/rss+xml" title="BrightNews (Español)" href="/feed-es.xml">
+    <!-- Voor Google: welke BrightNews dit is (punt 90.5, er zijn er meer). -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://brightnews.online/#website",
+                "url": "https://brightnews.online/",
+                "name": "BrightNews",
+                "alternateName": "brightnews.online",
+                "inLanguage": ["nl", "en", "de", "fr", "es"],
+                "publisher": { "@id": "https://brightnews.online/#organisatie" }
+            },
+            {
+                "@type": "NewsMediaOrganization",
+                "@id": "https://brightnews.online/#organisatie",
+                "url": "https://brightnews.online/",
+                "name": "BrightNews",
+                "alternateName": "brightnews.online",
+                "logo": "https://brightnews.online/assets/brightnews-logo-vierkant.png",
+                "sameAs": [
+                    "https://www.instagram.com/brightnews.online",
+                    "https://www.linkedin.com/company/brightnewsonline/",
+                    "https://www.facebook.com/people/BrightNews/61594888799297/"
+                ]
+            }
+        ]
+    }
+    </script>
     <!-- schil:v5-thema -->
 <script>
     /* Weergave vóór de eerste weergave toepassen (redesign v5). Staat inline
