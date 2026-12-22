@@ -2543,3 +2543,20 @@ Niet bright-waardig: 4. Twijfel: 4.
 
 #### Patroon
 Twee keer dook vrijwel dezelfde "elektrische auto's verslaan benzineauto's in de EU"-berichtgeving van dezelfde bron op (OptimistDaily, 11 en 16 december), en ook het onderwerp "Generatie X herdefinieert pensioen" verscheen tweemaal vanuit Upworthy (12 en 20 december) met nagenoeg dezelfde invalshoek. Dit is geen afkeuringsfout maar wel contentduplicatie die de moeite van het signaleren waard is: dezelfde bronnen lijken onderwerpen met geringe tussenpoos opnieuw te verkopen als nieuws.
+
+### 2026-12-22, 09:25 Europe/Amsterdam
+
+Beoordeeld: 10 artikelen, gepubliceerd tussen 2026-12-21 12:18 en 2026-12-22 00:21.
+Niet bright-waardig: 0. Twijfel: 2.
+
+#### Twijfelgeval: Spaanse startup laat chirurgen oefenen op 3D-geprinte lichaamsdelen
+- **Gepubliceerd:** 2026-12-21 12:18 · Health · OptimistDaily.com
+- **Waar het over gaat:** Het Spaanse bedrijf Additive 3D maakt met 3D-printen en hydrogel anatomische oefenmodellen op basis van echte patiëntscans, te beginnen met modellen voor neuscorrectie en prostaatchirurgie.
+- **Waarom ik twijfel:** De kern is een trainingsmiddel dat chirurgen beter maakt, wat een oprecht maatschappelijk voordeel kan zijn. Maar de opbouw van het stuk — één bedrijf, specifieke producten, nog geen concreet verhaal van een geholpen patiënt — leest sterk als productnieuws van een startup. Ik zou hem niet zomaar laten staan; oordeel van Erik gewenst.
+
+#### Twijfelgeval: Familie-erfstukken geven rijkdom een nieuwe betekenis
+- **Gepubliceerd:** 2026-12-22 00:21 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Mensen delen online de verhalen achter geërfde sieraden, met één voorbeeld van een broche die herinnert aan een vrouw die vroeger weinig kansen had, aangevuld met cijfers uit een enquête van Jewelers Mutual.
+- **Waarom ik twijfel:** Het voelt meer als een verzameling van losse anekdotes rond één thema dan als één doorlopend verhaal, aangevuld met een enquête-statistiek — dat raakt aan de verzameleditie-categorie. Tegelijk is er een herkenbare, warme menselijke kern (het broche-verhaal). Ik leg hem voor in plaats van zelf af te wijzen.
+
+De overige acht artikelen voldoen aan de maatstaf: oprechte menselijke verhalen (recycling voor een goed doel, een kajak-uitdaging voor dementie-onderzoek, een zingende bezorger, kerstverlichting met kindertekeningen, een kleindochter die haar grootouders Uber Eats leert, de Longest Table-potlucks) en twee items waarbij de kernregel van toepassing is: het AI-systeem dat gestolen kunst terugvindt (herstel als kern, niet de diefstal) en de drijvende zonnepanelen die een waterzuivering in Ohio voeden (milieu-innovatie met maatschappelijke relevantie).

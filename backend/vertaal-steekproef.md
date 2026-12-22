@@ -702,3 +702,12 @@ Voor het overige dekt de vertaling het stuk tekst dat vergelijkbaar is één op 
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands nauwkeurig, inclusief de temperaturen en het proces (hydrothermale carbonisatie/hydrothermal carbonization), en voegt geen feiten toe. De kop dekt het verhaal en de tekst loopt natuurlijk.
+
+### 2026-12-22, Duits
+
+**Artikel:** Autistischer Mann recycelt 1 Million Dosen und Flaschen für gemeinnützigen Zweck
+**Oordeel:** één toegevoegd feit.
+
+- **Toegevoegd feit:** de Duitse tekst noemt dat Carinna RecycleAbilities "2021" oprichtte, met steun van een Australisch verzekeringsprogramma. In het Nederlandse fragment staat alleen dat zijn moeder Carinna RecycleAbilities oprichtte, zonder jaartal of vermelding van een verzekeringsprogramma. Mogelijk stond dit verderop in het Nederlandse origineel (de tekst is afgekapt), dus dit verdient een check tegen de volledige bron voordat het als fout geldt.
+
+Verder is de titelstijl correct voor het Duits (hoofdletters op zelfstandige naamwoorden horen daar normaal te zijn), blijven eigennamen als RecycleAbilities en Ryan Gilligan onvertaald, en dekt de kop het verhaal.
