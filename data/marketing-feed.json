@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-22T00:22:34.032Z",
+ "gegenereerd": "2026-12-22T12:20:38.401Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1797941934093p6je7o2qu",
+     "titel": "Purple Heart en moederbrief keren terug naar familie gesneuvelde marinier",
+     "teaser": "Een shopper bij een Goodwill-winkel in Cadillac, Michigan, vond een Purple Heart en een brief die Norma Gooderham in december 1943 aan haar zoon Eugene schreef. Eugene, marinier bij de 8th Marines, sneuvelde op 17 juni 1944 bij Saipan en werd op zee begraven. De vondst werd gebracht naar de Duane E. Dewey VA Clinic, waar Marc Robinson en Ron...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/purple-heart-en-moederbrief-keren-terug-naar-familie-gesneuvelde-marinier-1797941934093p6je7o2qu.html"
+    },
     {
      "id": "179789889711960hgbucs5",
      "titel": "Potluck in Chelsea groeit uit tot 'Longest Table' in dertig steden",
@@ -22,28 +30,20 @@
      "url": "https://brightnews.online/articles/nl/autistische-man-recyclet-1-miljoen-blikjes-en-flessen-voor-goed-doel-1797855502188yrj82lss7.html"
     },
     {
+     "id": "1797942010431ybxdiav04",
+     "titel": "Hawaiiaanse hula-meester legt diepere betekenis van aloha uit",
+     "teaser": "Roselle Keli'ihonipua Bailey, een gerenommeerde hula-instructeur die haar leven wijdt aan het behoud van de Hawaiiaanse cultuur, legt in een online verspreide clip uit wat 'aloha' werkelijk betekent. Het woord wordt vaak gezien als simpelweg 'hallo' of 'tot ziens', maar volgens Bailey draait het om het waarnemen van iemands 'aura'. Taalkundige bronnen bevestigen dat aloha ook liefde, mededogen en genade...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/hawaiiaanse-hula-meester-legt-diepere-betekenis-van-aloha-uit-1797942010431ybxdiav04.html"
+    },
+    {
      "id": "179789879890032jyk69mx",
      "titel": "Praag verlicht straten met tekeningen van kleuters",
      "teaser": "In het derde district van Praag hangt kerstverlichting die exacte reproducties zijn van tekeningen van kleuters. Dit jaar kwamen er zeven nieuwe ontwerpen bij de vijf installaties van vorig jaar, waardoor het totaal op twaalf komt. Elk ontwerp is afkomstig van een andere lokale kleuterschool en werd zo getrouw mogelijk nagemaakt. De afbeeldingen tonen onder meer een rendier, een sneeuwpop,...",
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/praag-verlicht-straten-met-tekeningen-van-kleuters-179789879890032jyk69mx.html"
-    },
-    {
-     "id": "1797898713510bd5m2jhvg",
-     "titel": "Drijvende zonnepanelen voeden waterzuivering in Ohio",
-     "teaser": "De Amerikaanse stad Lima in Ohio heeft het energieverbruik van haar waterzuiveringsbedrijf teruggebracht met een drijvend zonnepanelenveld op het drinkwaterreservoir. Het 2 megawatt-array van bouwer D3Energy wekt evenveel stroom op als een gewoon zonnepark, maar gebruikt daarbij half zoveel land, waardoor 3,5 acres grond vrijkomt voor andere projecten. De panelen verminderen bovendien verdamping en houden de watertemperatuur in de zomer...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/drijvende-zonnepanelen-voeden-waterzuivering-in-ohio-1797898713510bd5m2jhvg.html"
-    },
-    {
-     "id": "1797855578547jgu9pvek2",
-     "titel": "Kunstmatige intelligentie spoort gestolen kunstwerken op",
-     "teaser": "Opsporingsdiensten zetten steeds vaker kunstmatige intelligentie in om gestolen kunstwerken terug te vinden. In Italië ontdekte software een in 1972 gestolen schilderij van Filippo Palizzi bij een veilinghuis; het keerde in april 2026 terug naar het museum in Feltre. De Italiaanse Carabinieri vonden met het systeem S.W.O.A.D.S. in 2024 zo 63 gestolen kunstwerken. In Turkije hielp het systeem TraceArt bij...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/nl/kunstmatige-intelligentie-spoort-gestolen-kunstwerken-op-1797855578547jgu9pvek2.html"
     }
    ],
    "dagoverzichten": [
@@ -66,6 +66,14 @@
   "en": {
    "top": [
     {
+     "id": "1797941934093p6je7o2qu",
+     "titel": "Purple Heart and mother's letter return to family of fallen Marine",
+     "teaser": "A shopper at a Goodwill store in Cadillac, Michigan, found a Purple Heart and a letter that Norma Gooderham wrote to her son Eugene in December 1943. Eugene, a Marine with the 8th Marines, was killed on June 17, 1944, at Saipan and was buried at sea. The discovery was brought to the Duane E. Dewey VA Clinic, where Marc...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/purple-heart-and-mother-s-letter-return-to-family-of-fallen-marine-1797941934093p6je7o2qu.html"
+    },
+    {
      "id": "179789889711960hgbucs5",
      "titel": "Potluck in Chelsea grows into 'Longest Table' in thirty cities",
      "teaser": "In 2022, Maryam Banikarim and her husband Andrew Lerner set up tables in the middle of 21st Street in Chelsea, Manhattan, because they barely knew their neighbors. Through Nextdoor, 500 people came to this first 'Longest Table' potluck. The initiative grew into a movement through the volunteer organization NYCNext, now with 210 tables in more than 30 cities and over...",
@@ -82,28 +90,20 @@
      "url": "https://brightnews.online/articles/en/autistic-man-recycles-1-million-cans-and-bottles-for-charity-1797855502188yrj82lss7.html"
     },
     {
+     "id": "1797942010431ybxdiav04",
+     "titel": "Hawaiian hula master explains the deeper meaning of aloha",
+     "teaser": "Roselle Keli'ihonipua Bailey, a renowned hula instructor dedicated to preserving Hawaiian culture, explains in an online video clip what „aloha\" truly means. The word is often seen as simply „hello\" or „goodbye,\" but according to Bailey, it revolves around perceiving someone's „aura.\" Linguistic sources confirm that aloha also encompasses love, compassion, and grace. The word consists of „alo\" (face/presence) and...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/hawaiian-hula-master-explains-the-deeper-meaning-of-aloha-1797942010431ybxdiav04.html"
+    },
+    {
      "id": "179789879890032jyk69mx",
      "titel": "Prague illuminates streets with children's drawings",
      "teaser": "In Prague's third district, Christmas lights feature exact reproductions of drawings by kindergarteners. This year, seven new designs were added to the five installations from last year, bringing the total to twelve. Each design comes from a different local kindergarten and was recreated as faithfully as possible. The images include a reindeer, a snowman, Father Christmas, a gift, a church,...",
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/prague-illuminates-streets-with-children-s-drawings-179789879890032jyk69mx.html"
-    },
-    {
-     "id": "1797898713510bd5m2jhvg",
-     "titel": "Floating solar panels power water treatment in Ohio",
-     "teaser": "The American city of Lima in Ohio has reduced its water treatment facility's energy consumption with a floating solar panel array on its drinking water reservoir. The 2 megawatt array built by D3Energy generates as much electricity as a conventional solar farm while using half the land, freeing up 3.5 acres for other projects. The panels also reduce evaporation and...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/floating-solar-panels-power-water-treatment-in-ohio-1797898713510bd5m2jhvg.html"
-    },
-    {
-     "id": "1797855578547jgu9pvek2",
-     "titel": "Artificial intelligence tracks down stolen artworks",
-     "teaser": "Law enforcement agencies are increasingly using artificial intelligence to recover stolen artworks. In Italy, software discovered a painting by Filippo Palizzi stolen in 1972 at an auction house; it returned to the museum in Feltre in April 2026. Italian Carabinieri found 63 stolen artworks using the S.W.O.A.D.S. system in 2024. In Turkey, the TraceArt system helped recover stolen İznik tiles...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/en/artificial-intelligence-tracks-down-stolen-artworks-1797855578547jgu9pvek2.html"
     }
    ],
    "dagoverzichten": [
@@ -126,6 +126,14 @@
   "de": {
    "top": [
     {
+     "id": "1797941934093p6je7o2qu",
+     "titel": "Purple Heart und Mutterbrief kehren zur Familie des gefallenen Marines zurück",
+     "teaser": "Eine Käuferin in einem Goodwill-Geschäft in Cadillac, Michigan, fand eine Purple Heart und einen Brief, den Norma Gooderham im Dezember 1943 an ihren Sohn Eugene schrieb. Eugene, Marine bei den 8th Marines, fiel am 17. Juni 1944 bei Saipan und wurde auf dem Meer beigesetzt. Der Fund wurde zur Duane E. Dewey VA Clinic gebracht, wo Marc Robinson und Ron...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/purple-heart-und-mutterbrief-kehren-zur-familie-des-gefallenen-marines-zuruck-1797941934093p6je7o2qu.html"
+    },
+    {
      "id": "179789889711960hgbucs5",
      "titel": "Potluck in Chelsea wächst zur „Longest Table\" in dreißig Städten",
      "teaser": "2022 stellten Maryam Banikarim und ihr Mann Andrew Lerner Tische mitten auf der 21st Street in Chelsea, Manhattan, auf, weil sie ihre Nachbarn kaum kannten. Über Nextdoor kamen 500 Menschen zu diesem ersten „Longest Table\"-Potluck. Die Initiative wuchs über die Freiwilligenorganisation NYCNext zu einer Bewegung heran und umfasst inzwischen 210 Tische in mehr als 30 Städten mit über 80.000 Teilnehmern....",
@@ -142,28 +150,20 @@
      "url": "https://brightnews.online/articles/de/autistischer-mann-recycelt-1-million-dosen-und-flaschen-fur-gemeinnutzigen-zweck-1797855502188yrj82lss7.html"
     },
     {
+     "id": "1797942010431ybxdiav04",
+     "titel": "Hawaiianische Hula-Meisterin erklärt tiefere Bedeutung von aloha",
+     "teaser": "Roselle Keli'ihonipua Bailey, eine renommierte Hula-Instruktorin, die ihr Leben dem Erhalt der hawaiianischen Kultur widmet, erklärt in einem online verbreiteten Video, was „aloha\" wirklich bedeutet. Das Wort wird oft einfach als „Hallo\" oder „Auf Wiedersehen\" verstanden, doch nach Baileys Verständnis geht es um die Wahrnehmung der „Aura\" eines Menschen. Sprachwissenschaftliche Quellen bestätigen, dass aloha auch Liebe, Mitgefühl und Gnade umfasst....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/hawaiianische-hula-meisterin-erklart-tiefere-bedeutung-von-aloha-1797942010431ybxdiav04.html"
+    },
+    {
      "id": "179789879890032jyk69mx",
      "titel": "Prag beleuchtet Straßen mit Zeichnungen von Kleinkindern",
      "teaser": "Im dritten Bezirk von Prag hängt Weihnachtsbeleuchtung, die exakte Reproduktionen von Zeichnungen von Kleinkindern sind. Dieses Jahr kamen sieben neue Entwürfe zu den fünf Installationen des Vorjahres hinzu, wodurch die Gesamtzahl auf zwölf anwächst. Jeder Entwurf stammt von einem anderen lokalen Kindergarten und wurde so getreu wie möglich nachgebildet. Die Abbildungen zeigen unter anderem ein Rentier, einen Schneemann, den Weihnachtsmann,...",
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/prag-beleuchtet-stra-en-mit-zeichnungen-von-kleinkindern-179789879890032jyk69mx.html"
-    },
-    {
-     "id": "1797898713510bd5m2jhvg",
-     "titel": "Schwimmende Solaranlagen versorgen Wasseraufbereitung in Ohio",
-     "teaser": "Die amerikanische Stadt Lima in Ohio hat den Energieverbrauch ihres Wasseraufbereitungsbetriebs durch ein Feld schwimmender Solaranlagen auf dem Trinkwasserreservoir gesenkt. Das 2-Megawatt-Array des Erbauers D3Energy erzeugt genauso viel Strom wie ein gewöhnlicher Solarpark, benötigt dabei aber nur halb so viel Land, wodurch 3,5 Acres Fläche für andere Projekte freigegeben werden. Die Paneele verringern zudem die Verdunstung und halten die Wassertemperatur...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/schwimmende-solaranlagen-versorgen-wasseraufbereitung-in-ohio-1797898713510bd5m2jhvg.html"
-    },
-    {
-     "id": "1797855578547jgu9pvek2",
-     "titel": "Künstliche Intelligenz spürt gestohlene Kunstwerke auf",
-     "teaser": "Ermittlungsbehörden setzen zunehmend künstliche Intelligenz ein, um gestohlene Kunstwerke wiederzufinden. In Italien entdeckte Software ein 1972 gestohlenes Gemälde von Filippo Palizzi bei einem Auktionshaus; es kehrte im April 2026 ins Museum in Feltre zurück. Die italienischen Carabinieri fanden mit dem System S.W.O.A.D.S. 2024 auf diese Weise 63 gestohlene Kunstwerke. In der Türkei half das System TraceArt bei der Rückführung gestohlener...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/de/kunstliche-intelligenz-spurt-gestohlene-kunstwerke-auf-1797855578547jgu9pvek2.html"
     }
    ],
    "dagoverzichten": [
@@ -186,6 +186,14 @@
   "fr": {
    "top": [
     {
+     "id": "1797941934093p6je7o2qu",
+     "titel": "Purple Heart et lettre maternelle retrouvent la famille d'un marine tombé au combat",
+     "teaser": "Une cliente d'un magasin Goodwill à Cadillac, au Michigan, a découvert une Purple Heart et une lettre que Norma Gooderham avait écrite à son fils Eugene en décembre 1943. Eugene, marine au sein du 8th Marines, a été tué le 17 juin 1944 à Saipan et a été inhumé en mer. La découverte a été apportée à la Duane E....",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/purple-heart-et-lettre-maternelle-retrouvent-la-famille-d-un-marine-tombe-au-com-1797941934093p6je7o2qu.html"
+    },
+    {
      "id": "179789889711960hgbucs5",
      "titel": "Un potluck à Chelsea devient « The Longest Table » dans trente villes",
      "teaser": "En 2022, Maryam Banikarim et son mari Andrew Lerner ont installé des tables au milieu de la 21st Street à Chelsea, Manhattan, parce qu'ils connaissaient à peine leurs voisins. Via Nextdoor, 500 personnes se sont présentées à ce premier potluck « The Longest Table ». L'initiative s'est transformée en mouvement par le biais de l'organisation de bénévoles NYCNext, avec désormais...",
@@ -202,28 +210,20 @@
      "url": "https://brightnews.online/articles/fr/un-homme-autiste-recycle-1-million-de-canettes-et-bouteilles-pour-une-cause-1797855502188yrj82lss7.html"
     },
     {
+     "id": "1797942010431ybxdiav04",
+     "titel": "Une maître de hula hawaïenne explique le sens profond d'aloha",
+     "teaser": "Roselle Keli'ihonipua Bailey, une instructrice de hula renommée qui consacre sa vie à la préservation de la culture hawaïenne, explique dans un clip diffusé en ligne ce que « aloha » signifie réellement. Le mot est souvent perçu simplement comme « bonjour » ou « au revoir », mais selon Bailey, il s'agit de percevoir l'« aura » de quelqu'un....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/une-maitre-de-hula-hawaienne-explique-le-sens-profond-d-aloha-1797942010431ybxdiav04.html"
+    },
+    {
      "id": "179789879890032jyk69mx",
      "titel": "Prague illumine les rues avec des dessins de maternelle",
      "teaser": "Dans le troisième arrondissement de Prague, des illuminations de Noël reproduisent fidèlement des dessins de maternelle. Cette année, sept nouveaux modèles s'ajoutent aux cinq installations de l'année précédente, portant le total à douze. Chaque création provient d'une école maternelle locale différente et a été reproduite aussi fidèlement que possible. Les images représentent notamment un renne, un bonhomme de neige, le...",
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/prague-illumine-les-rues-avec-des-dessins-de-maternelle-179789879890032jyk69mx.html"
-    },
-    {
-     "id": "1797898713510bd5m2jhvg",
-     "titel": "Des panneaux solaires flottants alimentent la purification de l'eau en Ohio",
-     "teaser": "La ville américaine de Lima en Ohio a réduit la consommation énergétique de son usine de traitement de l'eau grâce à un champ de panneaux solaires flottants installé sur son réservoir d'eau potable. Le dispositif de 2 mégawatts du constructeur D3Energy produit autant d'électricité qu'un parc solaire classique, mais en utilisant deux fois moins de terrain, libérant ainsi 3,5 acres...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/des-panneaux-solaires-flottants-alimentent-la-purification-de-l-eau-en-ohio-1797898713510bd5m2jhvg.html"
-    },
-    {
-     "id": "1797855578547jgu9pvek2",
-     "titel": "L'intelligence artificielle retrouve les œuvres d'art volées",
-     "teaser": "Les services d'enquête utilisent de plus en plus l'intelligence artificielle pour retrouver les œuvres d'art volées. En Italie, un logiciel a découvert un tableau de Filippo Palizzi volé en 1972 chez une maison de ventes aux enchères ; il a été restitué au musée de Feltre en avril 2026. Les Carabinieri italiens ont ainsi retrouvé 63 œuvres d'art volées en...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/fr/l-intelligence-artificielle-retrouve-les-uvres-d-art-volees-1797855578547jgu9pvek2.html"
     }
    ],
    "dagoverzichten": [
@@ -246,6 +246,14 @@
   "es": {
    "top": [
     {
+     "id": "1797941934093p6je7o2qu",
+     "titel": "Purple Heart y carta de madre regresan a la familia del marino caído",
+     "teaser": "Una compradora en una tienda Goodwill en Cadillac, Michigan, encontró una Purple Heart y una carta que Norma Gooderham escribió en diciembre de 1943 a su hijo Eugene. Eugene, marino en la 8th Marines, cayó el 17 de junio de 1944 en Saipan y fue enterrado en el mar. El hallazgo fue llevado a la Duane E. Dewey VA Clinic,...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/purple-heart-y-carta-de-madre-regresan-a-la-familia-del-marino-caido-1797941934093p6je7o2qu.html"
+    },
+    {
      "id": "179789889711960hgbucs5",
      "titel": "Una comida compartida en Chelsea se convierte en 'Longest Table' en treinta ciudades",
      "teaser": "En 2022, Maryam Banikarim y su marido Andrew Lerner colocaron mesas en medio de la calle 21 en Chelsea, Manhattan, porque apenas conocían a sus vecinos. A través de Nextdoor, 500 personas acudieron a este primer potluck de «Longest Table». La iniciativa creció hasta convertirse en un movimiento a través de la organización de voluntarios NYCNext, con actualmente 210 mesas...",
@@ -262,28 +270,20 @@
      "url": "https://brightnews.online/articles/es/hombre-autista-recicla-1-millon-de-latas-y-botellas-para-una-causa-benefica-1797855502188yrj82lss7.html"
     },
     {
+     "id": "1797942010431ybxdiav04",
+     "titel": "Maestra de hula hawaiana explica el significado profundo de aloha",
+     "teaser": "Roselle Keli'ihonipua Bailey, una reconocida instructora de hula dedicada a preservar la cultura hawaiana, explica en un video distribuido en línea qué significa realmente «aloha». La palabra suele interpretarse simplemente como «hola» o «adiós», pero según Bailey se trata de percibir el «aura» de una persona. Fuentes lingüísticas confirman que aloha también abarca amor, compasión y gracia. La palabra se...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/maestra-de-hula-hawaiana-explica-el-significado-profundo-de-aloha-1797942010431ybxdiav04.html"
+    },
+    {
      "id": "179789879890032jyk69mx",
      "titel": "Praga ilumina las calles con dibujos de niños de preescolar",
      "teaser": "En el tercer distrito de Praga cuelga iluminación navideña que son reproducciones exactas de dibujos de niños de preescolar. Este año se añadieron siete nuevos diseños a las cinco instalaciones del año pasado, lo que eleva el total a doce. Cada diseño proviene de una guardería local diferente y fue recreado con la mayor fidelidad posible. Las imágenes muestran, entre...",
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/praga-ilumina-las-calles-con-dibujos-de-ninos-de-preescolar-179789879890032jyk69mx.html"
-    },
-    {
-     "id": "1797898713510bd5m2jhvg",
-     "titel": "Paneles solares flotantes alimentan purificación de agua en Ohio",
-     "teaser": "La ciudad estadounidense de Lima en Ohio ha reducido el consumo energético de su planta de tratamiento de agua mediante un campo de paneles solares flotantes instalado en el embalse de agua potable. El array de 2 megavatios del constructor D3Energy genera tanta electricidad como un parque solar convencional, pero utiliza la mitad del terreno, liberando 3,5 acres de tierra...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/paneles-solares-flotantes-alimentan-purificacion-de-agua-en-ohio-1797898713510bd5m2jhvg.html"
-    },
-    {
-     "id": "1797855578547jgu9pvek2",
-     "titel": "La inteligencia artificial localiza obras de arte robadas",
-     "teaser": "Los servicios de seguridad utilizan cada vez más la inteligencia artificial para recuperar obras de arte robadas. En Italia, un software descubrió un cuadro de Filippo Palizzi robado en 1972 en una casa de subastas; regresó al museo de Feltre en abril de 2026. Los Carabinieri italianos encontraron con el sistema S.W.O.A.D.S. 63 obras de arte robadas en 2024. En...",
-     "score": 9,
-     "categorie": "Tech",
-     "url": "https://brightnews.online/articles/es/la-inteligencia-artificial-localiza-obras-de-arte-robadas-1797855578547jgu9pvek2.html"
     }
    ],
    "dagoverzichten": [
