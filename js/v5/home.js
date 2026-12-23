@@ -115,6 +115,80 @@
         }
     }
 
+    // ── Goed nieuws in beeld ─────────────────────────────────────────────
+    // Eén cijfer per dag, op volgorde. Zijn ze op, dan begint de lijst opnieuw.
+
+    let feiten;
+    async function tekenBeeld(dag0) {
+        const sectie = document.getElementById('beeld');
+        try {
+            feiten = feiten || await fetch('/data/goed-nieuws-in-beeld.json').then(res => {
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                return res.json();
+            });
+            const dagnummer = Math.floor(Date.parse(`${dag0}T00:00:00Z`) / 86400000);
+            const feit = feiten.find(f => f.id === B.param('beeld')) || feiten[dagnummer % feiten.length];
+            sectie.replaceChildren(beeldBlok(feit));
+            sectie.hidden = false;
+        } catch (fout) {
+            // Een extraatje: lukt het niet, dan blijft de rest van de home staan.
+            console.warn('BrightNews v5: goed nieuws in beeld laadt niet', fout);
+            sectie.hidden = true;
+        }
+    }
+
+    function beeldBlok(feit) {
+        const taal = B.taal();
+        const titel = feit.kop[taal].join(' ');
+        const png = `/assets/zonkaarten/${taal}-${feit.id}.png`;
+        const bestandsnaam = `brightnews-${feit.id}-${taal}.png`;
+
+        const blok = el('div', 'beeld-blok');
+        const kaart = el('div');
+        kaart.insertAdjacentHTML('beforeend', B.zonkaart(feit));
+        new IntersectionObserver((items, kijker) => {
+            if (!items.some(i => i.isIntersecting)) return;
+            kaart.classList.add('is-in-beeld');
+            kijker.disconnect();
+        }, { threshold: 0.5 }).observe(kaart);
+
+        const tekst = el('div', 'beeld-blok__tekst');
+        const kop = el('div', 'sectie__kop');
+        const h2 = el('h2', 'day-header__titel', t('v5_beeld_titel'));
+        h2.id = 'kop-beeld';
+        kop.append(h2, el('p', 'sectie__uitleg', t('v5_beeld_uitleg')));
+        tekst.append(kop, el('p', 'beeld-blok__uitleg', feit.uitleg[taal]));
+
+        const knoppen = el('div', 'knoppen-rij');
+        // Delen kan alleen waar het toestel afbeeldingen doorgeeft (vooral
+        // telefoons); bewaren kan overal.
+        if (navigator.canShare && navigator.canShare({ files: [new File([''], bestandsnaam, { type: 'image/png' })] })) {
+            const deel = el('button', 'btn btn--primary');
+            deel.type = 'button';
+            deel.append(B.icoon('share'), el('span', null, t('v5_beeld_deel')));
+            deel.addEventListener('click', async () => {
+                try {
+                    const res = await fetch(png);
+                    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                    const bestand = new File([await res.blob()], bestandsnaam, { type: 'image/png' });
+                    await navigator.share({ files: [bestand], text: `${titel}. https://brightnews.online` });
+                } catch (fout) {
+                    // AbortError: de lezer sloot het deelmenu zelf.
+                    if (fout.name !== 'AbortError') window.showNotification(t('v5_laadfout'), 'error');
+                }
+            });
+            knoppen.appendChild(deel);
+        }
+        const bewaar = el('a', 'btn btn--secondary', t('v5_beeld_bewaar'));
+        bewaar.href = png;
+        bewaar.download = bestandsnaam;
+        knoppen.appendChild(bewaar);
+        tekst.append(knoppen, B.origineelLink(feit.bronUrl, t('v5_beeld_cijfers', { naam: feit.bron[taal] }), 'original-link'));
+
+        blok.append(kaart, tekst);
+        return blok;
+    }
+
     // ── Eerder deze week ─────────────────────────────────────────────────
     // De dagen vóór gisteren die nog in de feed staan, nieuwste eerst, elk met
     // een kop die naar de editie van die dag linkt. Zelfde kaarten als Gisteren.
@@ -187,7 +261,7 @@
         blok.hidden = !aan;
         document.getElementById('home-kop').hidden = aan;
         NIEUWSBLOKKEN.forEach(id => { if (aan) document.getElementById(id).hidden = true; });
-        if (aan) document.getElementById('eerder').hidden = true;
+        if (aan) ['eerder', 'beeld'].forEach(id => { document.getElementById(id).hidden = true; });
         ['vandaag', 'gisteren', 'einde'].forEach(id => { if (!aan) document.getElementById(id).hidden = false; });
         if (aan) document.body.dataset.pagina = 'fout';
         else delete document.body.dataset.pagina;
@@ -228,6 +302,7 @@
             metVoortgang: false, digest,
             leegTitel: t('v5_geen_verhalen'), leegTekst: t('v5_geen_verhalen_tekst'),
         });
+        tekenBeeld(dag0);
         tekenEerder(dagen, dag0);
         onderwerpen();
         einde(vandaag.length === 0);

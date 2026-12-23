@@ -1,0 +1,317 @@
+[
+  {
+    "id": "stroom",
+    "landschap": "stad",
+    "begin": 1998,
+    "eind": 2024,
+    "toen": 73.2,
+    "nu": 91.93,
+    "bron": {
+      "nl": "Wereldbank",
+      "en": "World Bank",
+      "de": "Weltbank",
+      "fr": "Banque mondiale",
+      "es": "Banco Mundial"
+    },
+    "bronUrl": "https://data.worldbank.org/indicator/EG.ELC.ACCS.ZS?locations=1W",
+    "kop": {
+      "nl": [
+        "92 van de 100 mensen",
+        "hebben stroom"
+      ],
+      "en": [
+        "92 in 100 people",
+        "have electricity"
+      ],
+      "de": [
+        "92 von 100 Menschen",
+        "haben Strom"
+      ],
+      "fr": [
+        "92 personnes sur 100",
+        "ont l’électricité"
+      ],
+      "es": [
+        "92 de cada 100 personas",
+        "tienen electricidad"
+      ]
+    },
+    "uitleg": {
+      "nl": "Veel hoeft dat niet te zijn: genoeg voor licht en om een telefoon op te laden, vier uur per dag, telt al mee. In 1998 hadden 73 van de 100 mensen dat.",
+      "en": "It doesn’t have to be much: enough for light and to charge a phone, four hours a day, already counts. In 1998, 73 in 100 people had it.",
+      "de": "Viel muss das nicht sein: Schon genug für Licht und um ein Handy zu laden, vier Stunden am Tag, zählt mit. 1998 hatten das 73 von 100 Menschen.",
+      "fr": "Il en faut peu : de quoi s’éclairer et charger un téléphone, quatre heures par jour, suffit pour être compté. En 1998, 73 personnes sur 100 en disposaient.",
+      "es": "No hace falta mucho: basta con tener luz y poder cargar un teléfono cuatro horas al día. En 1998 lo tenían 73 de cada 100 personas."
+    }
+  },
+  {
+    "id": "water",
+    "landschap": "zee",
+    "begin": 2000,
+    "eind": 2024,
+    "toen": 61.25,
+    "nu": 73.67,
+    "bron": {
+      "nl": "Wereldbank",
+      "en": "World Bank",
+      "de": "Weltbank",
+      "fr": "Banque mondiale",
+      "es": "Banco Mundial"
+    },
+    "bronUrl": "https://data.worldbank.org/indicator/SH.H2O.SMDW.ZS?locations=1W",
+    "kop": {
+      "nl": [
+        "74 van de 100 mensen",
+        "hebben veilig water"
+      ],
+      "en": [
+        "74 in 100 people",
+        "have safe water"
+      ],
+      "de": [
+        "74 von 100 Menschen",
+        "haben sicheres Wasser"
+      ],
+      "fr": [
+        "74 personnes sur 100",
+        "ont une eau sûre"
+      ],
+      "es": [
+        "74 de cada 100 personas",
+        "tienen agua segura"
+      ]
+    },
+    "uitleg": {
+      "nl": "Het gaat om schoon drinkwater aan huis, dat er altijd is als je het nodig hebt. In 2000 hadden 61 van de 100 mensen dat.",
+      "en": "This means clean drinking water at home, there whenever you need it. In 2000, 61 in 100 people had it.",
+      "de": "Gemeint ist sauberes Trinkwasser zu Hause, das immer da ist, wenn man es braucht. Im Jahr 2000 hatten das 61 von 100 Menschen.",
+      "fr": "Il s’agit d’eau potable à domicile, disponible dès qu’on en a besoin. En 2000, 61 personnes sur 100 en avaient.",
+      "es": "Se trata de agua potable en casa, disponible siempre que se necesita. En el año 2000 la tenían 61 de cada 100 personas."
+    }
+  },
+  {
+    "id": "lezen",
+    "landschap": "boeken",
+    "begin": 1975,
+    "eind": 2025,
+    "toen": 65.7,
+    "nu": 87.89,
+    "bron": {
+      "nl": "Wereldbank",
+      "en": "World Bank",
+      "de": "Weltbank",
+      "fr": "Banque mondiale",
+      "es": "Banco Mundial"
+    },
+    "bronUrl": "https://data.worldbank.org/indicator/SE.ADT.LITR.ZS?locations=1W",
+    "kop": {
+      "nl": [
+        "Van de 100 volwassenen",
+        "kunnen er 88 lezen"
+      ],
+      "en": [
+        "88 in 100 adults",
+        "can read"
+      ],
+      "de": [
+        "88 von 100 Erwachsenen",
+        "können lesen"
+      ],
+      "fr": [
+        "88 adultes sur 100",
+        "savent lire"
+      ],
+      "es": [
+        "88 de cada 100 adultos",
+        "saben leer"
+      ]
+    },
+    "uitleg": {
+      "nl": "Geteld zijn mensen vanaf 15 jaar die een korte, eenvoudige zin over hun dag kunnen lezen en schrijven. In 1975 konden 66 van de 100 dat.",
+      "en": "This counts people aged 15 and over who can read and write a short, simple sentence about their day. In 1975, 66 in 100 could.",
+      "de": "Gezählt sind Menschen ab 15 Jahren, die einen kurzen, einfachen Satz über ihren Alltag lesen und schreiben können. 1975 waren es 66 von 100.",
+      "fr": "Sont comptées les personnes de 15 ans et plus capables de lire et d’écrire une phrase simple sur leur quotidien. En 1975, elles étaient 66 sur 100.",
+      "es": "Se cuentan las personas de 15 años o más que saben leer y escribir una frase sencilla sobre su día a día. En 1975 eran 66 de cada 100."
+    }
+  },
+  {
+    "id": "internet",
+    "landschap": "bergen",
+    "begin": 2005,
+    "eind": 2025,
+    "toen": 15.7,
+    "nu": 74.1,
+    "bron": {
+      "nl": "Wereldbank",
+      "en": "World Bank",
+      "de": "Weltbank",
+      "fr": "Banque mondiale",
+      "es": "Banco Mundial"
+    },
+    "bronUrl": "https://data.worldbank.org/indicator/IT.NET.USER.ZS?locations=1W",
+    "kop": {
+      "nl": [
+        "74 van de 100 mensen",
+        "zijn online"
+      ],
+      "en": [
+        "74 in 100 people",
+        "are online"
+      ],
+      "de": [
+        "74 von 100 Menschen",
+        "sind online"
+      ],
+      "fr": [
+        "74 personnes sur 100",
+        "sont en ligne"
+      ],
+      "es": [
+        "74 de cada 100 personas",
+        "usan internet"
+      ]
+    },
+    "uitleg": {
+      "nl": "Online betekent: de afgelopen drie maanden internet gebruikt, op een telefoon of computer. In 2005 deden 16 van de 100 mensen dat.",
+      "en": "Online means having used the internet in the last three months, on a phone or computer. In 2005, 16 in 100 people did.",
+      "de": "Online heißt: in den letzten drei Monaten im Internet gewesen, mit Handy oder Computer. 2005 waren es 16 von 100 Menschen.",
+      "fr": "Être en ligne, c’est avoir utilisé Internet au cours des trois derniers mois, sur un téléphone ou un ordinateur. En 2005, c’était le cas de 16 personnes sur 100.",
+      "es": "Cuenta quien ha usado internet en los últimos tres meses, con el móvil o el ordenador. En 2005 eran 16 de cada 100 personas."
+    }
+  },
+  {
+    "id": "groen",
+    "landschap": "molens",
+    "begin": 2000,
+    "eind": 2025,
+    "toen": 18.7,
+    "nu": 33.71,
+    "bron": {
+      "nl": "Ember",
+      "en": "Ember",
+      "de": "Ember",
+      "fr": "Ember",
+      "es": "Ember"
+    },
+    "bronUrl": "https://ember-energy.org/data/yearly-electricity-data/",
+    "kop": {
+      "nl": [
+        "Een derde van alle",
+        "stroom is nu groen"
+      ],
+      "en": [
+        "A third of all",
+        "electricity is green"
+      ],
+      "de": [
+        "Ein Drittel des",
+        "Stroms ist jetzt grün"
+      ],
+      "fr": [
+        "Un tiers de l’électricité",
+        "est désormais verte"
+      ],
+      "es": [
+        "Un tercio de la",
+        "electricidad ya es verde"
+      ]
+    },
+    "uitleg": {
+      "nl": "Van alle stroom in de wereld komt 34 van de 100 delen uit wind, zon, waterkracht en andere hernieuwbare bronnen. In 2000 was dat 19.",
+      "en": "Of all the electricity in the world, 34 parts in 100 come from wind, sun, hydropower and other renewables. In 2000 it was 19.",
+      "de": "Von allem Strom der Welt stammen 34 von 100 Teilen aus Wind, Sonne, Wasserkraft und anderen erneuerbaren Quellen. Im Jahr 2000 waren es 19.",
+      "fr": "Sur toute l’électricité produite dans le monde, 34 parts sur 100 viennent du vent, du soleil, de l’eau et d’autres sources renouvelables. En 2000, c’était 19.",
+      "es": "De toda la electricidad del mundo, 34 partes de cada 100 vienen del viento, el sol, el agua y otras fuentes renovables. En el año 2000 eran 19."
+    }
+  },
+  {
+    "id": "toilet",
+    "landschap": "dorp",
+    "begin": 2000,
+    "eind": 2024,
+    "toen": 54.77,
+    "nu": 82.16,
+    "bron": {
+      "nl": "Wereldbank",
+      "en": "World Bank",
+      "de": "Weltbank",
+      "fr": "Banque mondiale",
+      "es": "Banco Mundial"
+    },
+    "bronUrl": "https://data.worldbank.org/indicator/SH.STA.BASS.ZS?locations=1W",
+    "kop": {
+      "nl": [
+        "82 van de 100 mensen",
+        "hebben een eigen toilet"
+      ],
+      "en": [
+        "82 in 100 people",
+        "have their own toilet"
+      ],
+      "de": [
+        "82 von 100 Menschen",
+        "haben ein eigenes WC"
+      ],
+      "fr": [
+        "82 personnes sur 100",
+        "ont leurs toilettes"
+      ],
+      "es": [
+        "82 de cada 100 personas",
+        "tienen baño propio"
+      ]
+    },
+    "uitleg": {
+      "nl": "Eigen betekent: een degelijk toilet dat je niet met andere huishoudens deelt. In 2000 hadden 55 van de 100 mensen er een.",
+      "en": "Their own means a decent toilet that isn’t shared with other households. In 2000, 55 in 100 people had one.",
+      "de": "Eigen heißt: eine ordentliche Toilette, die man nicht mit anderen Haushalten teilt. Im Jahr 2000 hatten 55 von 100 Menschen eine.",
+      "fr": "Il s’agit de toilettes correctes, non partagées avec d’autres foyers. En 2000, 55 personnes sur 100 en avaient.",
+      "es": "Propio significa un baño digno que no se comparte con otros hogares. En el año 2000 lo tenían 55 de cada 100 personas."
+    }
+  },
+  {
+    "id": "koken",
+    "landschap": "keuken",
+    "begin": 2000,
+    "eind": 2024,
+    "toen": 47.76,
+    "nu": 75.43,
+    "bron": {
+      "nl": "Wereldbank",
+      "en": "World Bank",
+      "de": "Weltbank",
+      "fr": "Banque mondiale",
+      "es": "Banco Mundial"
+    },
+    "bronUrl": "https://data.worldbank.org/indicator/EG.CFT.ACCS.ZS?locations=1W",
+    "kop": {
+      "nl": [
+        "75 van de 100 mensen",
+        "koken schoon"
+      ],
+      "en": [
+        "75 in 100 people",
+        "cook with clean fuel"
+      ],
+      "de": [
+        "75 von 100 Menschen",
+        "kochen sauber"
+      ],
+      "fr": [
+        "75 personnes sur 100",
+        "ont une cuisson propre"
+      ],
+      "es": [
+        "75 de cada 100 personas",
+        "cocinan de forma limpia"
+      ]
+    },
+    "uitleg": {
+      "nl": "Zij koken vooral op bijvoorbeeld stroom of gas, en niet op hout, houtskool of kerosine. Dat scheelt rook in huis. In 2000 waren het er 48 van de 100.",
+      "en": "They mainly cook with electricity or gas, for example, not wood, charcoal or kerosene. That means less smoke at home. In 2000 it was 48 in 100.",
+      "de": "Sie kochen vor allem mit Strom oder Gas statt mit Holz, Holzkohle oder Kerosin. Das bedeutet weniger Rauch im Haus. Im Jahr 2000 waren es 48 von 100.",
+      "fr": "Elles cuisinent surtout à l’électricité ou au gaz, par exemple, et non au bois, au charbon de bois ou au kérosène. Il y a donc moins de fumée à la maison. En 2000, elles étaient 48 sur 100.",
+      "es": "Cocinan sobre todo con electricidad o gas, por ejemplo, y no con leña, carbón vegetal o queroseno. Así hay menos humo en casa. En el año 2000 eran 48 de cada 100."
+    }
+  }
+]

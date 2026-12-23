@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>De zon komt op: alle kaarten | BrightNews</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/css/fonts.css">
+<link rel="stylesheet" href="/css/tokens.css">
+<link rel="stylesheet" href="/css/v5/basis.css">
+<link rel="stylesheet" href="/css/v5/componenten.css">
+<style>
+    .alle { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: var(--spacing-2xl); padding-block: var(--section-xs); }
+    .export .zonkaart { width: 1080px; height: 1080px; border-radius: 0; }
+</style>
+</head>
+<body>
+<main id="inhoud" class="container">
+    <h1>De zon komt op: alle kaarten</h1>
+    <p>Versie 2, uitgewerkt uit ontwerp 2 van de <a href="./">playground</a>. In de taal die je op de site hebt gekozen.</p>
+    <div class="alle"></div>
+</main>
+<script src="/data/translations.js"></script>
+<script src="/js/v5/gedeeld.js"></script>
+<script src="/js/v5/zonkaart.js"></script>
+<script src="zon.js"></script>
+</body>
+</html>
