@@ -3003,6 +3003,11 @@ html:not([lang="nl"]) .nieuwsbrief-blok__limburg {
     .nieuwsbrief-blok__rij {
         flex-direction: column;
     }
+
+    /* In een kolom zou flex: 1 het veld platdrukken. */
+    .nieuwsbrief-blok__rij .invoer__veld {
+        flex: none;
+    }
 }
 
 .site-footer__onder {
