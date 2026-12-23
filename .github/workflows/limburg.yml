@@ -36,7 +36,7 @@ jobs:
       ACTIE: ${{ inputs.actie }}
       # Via de omgeving en niet los in het script, zodat het gewoon tekst blijft.
       WEGLATEN: ${{ inputs.weglaten }}
-      MELDING: ${{ runner.temp }}/melding.md
+      MELDING: melding.md
     steps:
       - name: 📂 Code ophalen
         uses: actions/checkout@v4

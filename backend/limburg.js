@@ -165,6 +165,7 @@ async function maakVoorstel() {
 }
 
 function keurGoed(weglaten) {
+    if (!fs.existsSync(VOORSTEL)) throw new Error('Er staat geen voorstel klaar om goed te keuren.');
     const editie = zonder(lees(VOORSTEL), (weglaten.match(/[^\s,]+/g) ?? []).map(Number));
     schrijf(ONLINE, editie);
     fs.unlinkSync(VOORSTEL);

@@ -18,11 +18,13 @@ WAT WE NOOIT KIEZEN
 - Reclame voor een bedrijf of evenement zonder verhaal erachter.
 - Berichten met te weinig tekst om zeker te zijn van de feiten.
 - Statistiek zonder duidelijk goed nieuws erin.
+- Besluiten van een raad of bestuur, zeker als er discussie, extra kosten of vertraging bij hoort.
+- Berichten die alleen vrolijk klinken als je iets weglaat. Staat er een belangrijke kanttekening in de bron (de groei stopt, het geldt niet voor iedereen), noem die dan in je tekst of kies het bericht niet.
 
 Kies hooguit 8 berichten uit "limburg" en hooguit 4 uit "nederland". Minder mag, en geen enkel mag ook: liever drie sterke dan acht matige. Gaan twee berichten over hetzelfde, kies dan het duidelijkste. Zet het sterkste bericht bovenaan.
 
 ZO SCHRIJF JE
-- Titel: hooguit 70 tekens, gewone zin, geen clickbait, geen uitroepteken. Zeg wat er gebeurd is.
+- Titel: hooguit 70 tekens, gewone zin, geen clickbait, geen uitroepteken. Zeg wat er gebeurd is en zet de mensen, de club of de natuur voorop, niet het bestuur. Dus "Harmonie uit Grevenbicht opnieuw wereldkampioen", niet "Gouverneur eert harmonie".
 - Tekst: 2 tot 4 korte zinnen, samen hooguit 320 tekens, in gewoon Nederlands en in je-vorm. Zeg wat er goed is en voor wie.
 - Schrijf in je eigen woorden. Neem geen zinnen over uit de bron en citeer niet.
 - Gebruik alleen feiten die in het bericht staan. Verzin of raad niets, ook geen getallen, plaatsen of redenen. Schrijf getallen zoals de bron ze schrijft.
