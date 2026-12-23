@@ -3183,6 +3183,31 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   - Engels, Duits, Frans en Spaans gaan op pauze **zodra Limburg start**, niet
     eerder. De bestaande pagina's blijven online; `articles/` en het manifest
     blijven staan.
+  - **De site blijft zoals hij is tot de Limburg-versie helemaal klaar is. Dan
+    gaat hij in één keer over.** Bouwen dus op een eigen branch, en pas mergen
+    bij de overstap.
+  - *Tipformulier vanaf dag één:* lezers sturen goed nieuws in en vinken aan
+    dat tekst en foto gebruikt mogen worden. Niets gaat online zonder
+    controle. Raakt persoonsgegevens, dus samen met Erik.
+  - *Een editie met een duidelijk einde* ("dit was het voor vandaag"), geen
+    eindeloze lijst.
+  - *Later contact met positief-nieuws.nl* (gratis, twee edities per week, heel
+    Nederland en de wereld) over naar elkaar verwijzen. Pas als er een
+    Limburg-pagina te laten zien is.
+
+  **De bronnenregel (besloten 2026-12-23).** De robot gebruikt alleen bronnen
+  waarvan vastligt waarom het mag. Elke bron in `FEEDS` krijgt een reden en een
+  datum; zonder reden wordt hij overgeslagen.
+
+  | Reden | Voorwaarde |
+  | --- | --- |
+  | Overheid | mag (Auteurswet art. 15b), **tenzij de site een voorbehoud maakt**; per gemeente nakijken |
+  | Toestemming | schriftelijk, ook voor herschrijven met AI en gebruik op een betaalde site |
+  | Ingestuurd of persbericht | de afzender geeft zelf akkoord |
+  | Eigen verhaal | akkoord van wie erin staat |
+
+  Foto's: alleen eigen foto's, foto's met toestemming of onze reservefoto's.
+  Nooit automatisch de foto van de bronsite.
 
   **Wat de lezer ziet**
 
@@ -3205,8 +3230,8 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
     Maas, natuur, carnaval, het Drielandenpunt).
   - *BE-Limburg pas tonen als er genoeg nieuws is.* Een sectie met twee oude
     berichten maakt een slechte eerste indruk.
-  - *Eerst een proef van zes weken*, met elke week één eigen verhaal, en
-    bezoekers, delen en aanmeldingen vergelijken met de rest van de site.
+  - *Elke week één eigen verhaal.* Zes weken na de overstap terugkijken:
+    bezoekers, delen en aanmeldingen vóór en na.
 
   **Bronnen, getest op 2026-12-23**
   - L1 (`l1nieuws.nl/rss/index.xml`): zo'n 8 van de laatste 40 berichten passen
@@ -3215,6 +3240,26 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
     (`weertdegekste.nl/feed/`) werken ook.
   - Het Limburgs Landschap (`limburgs-landschap.nl/feed/`): een paar per maand,
     past goed.
+  - **Gemeten 2026-12-23: 18 officiële feeds** (16 gemeenten, de provincie en
+    het waterschap) gaven samen 169 berichten in twee weken. Ruim de helft is
+    vuilnis, vuurwerk en openingstijden; zo'n 40 passen bij ons, waarvan 5 uit
+    Meerssen en Vaals, die een voorbehoud maken. Dat is **2 à 3 per dag vóór
+    de strenge selectie, dus reken op 1 à 2**.
+    - Feed: Beesel, Brunssum, Eijsden-Margraten, Gennep, Gulpen-Wittem, Horst
+      aan de Maas, Maastricht, Meerssen, Peel en Maas, Roermond, Stein, Vaals,
+      Valkenburg, Venray, Voerendaal, Weert, provincie
+      (`limburg.nl/actueel/nieuws/?rss=true`) en Waterschap Limburg. Landgraaf
+      heeft er ook een, nog niet gemeten. Heerlen, Venlo, Kerkrade en
+      Sittard-Geleen hebben een nieuwspagina, maar geen feed gevonden.
+    - Mag: Echt-Susteren (CC0) en Horst aan de Maas (met bron en datum).
+    - Eerst vragen: Meerssen en Leudal (niet commercieel), Roerdalen (spreekt
+      zichzelf tegen), Vaals, Gennep en Mook en Middelaar (copyright). Bij de
+      rest is nog geen tekst over auteursrecht gevonden.
+  - Visit Zuid-Limburg biedt evenementenfeeds aan om op je eigen site te
+    zetten. Goed voor een agenda, maar de voorwaarden van de site zelf vragen
+    toestemming: even bevestigen.
+  - Blik op Nieuws: mag niet, elk gebruik vraagt schriftelijke toestemming.
+  - Politie.nl weigert automatische toegang (403), dus niet te beoordelen.
   - Belgisch Limburg is nog niet gemeten. De feed van Het Belang van Limburg
     werkte niet.
   - **Een bron vermelden is niet genoeg (voorwaarden gelezen 2026-12-23).**
@@ -3250,14 +3295,18 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   (meer artikelen per dag).
 
   **Open vragen voor Maarten en Erik**
-  - Gaan jullie zes weken voor Nederlands Limburg, en wanneer begint dat?
+  - Wanneer moet de Limburg-versie klaar zijn voor de overstap?
+  - Hoe vaak komt er een editie? Met 1 à 2 verhalen per dag is drie keer per
+    week voller dan elke dag.
+  - Welke bronnen vullen "Rest van Nederland"? Daar is nog geen goede vrije
+    feed voor gevonden.
   - Wie zoekt elke week het eigen verhaal?
   - Wat ziet iemand die nu een andere taal gekozen heeft, zodra die op pauze
     staat?
 
   **Klaar als:** een lezer uit Nederlands Limburg zonder account zijn
-  provincie kan kiezen en dan elke dag nieuw Limburgs nieuws ziet, en de proef
-  is geëvalueerd.
+  provincie kan kiezen en dan in elke editie nieuw Limburgs nieuws ziet, elke
+  bron een vastgelegde reden heeft, en de overstap na zes weken is bekeken.
 
 - [ ] **90. Feedback van Student Startup: wat we overnemen en wat niet.**
   *(Maarten, gesprek 2026-12-15. BrightNews haalde de finale niet: 3 van de
