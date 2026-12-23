@@ -164,7 +164,7 @@ async function maakVoorstel() {
     console.log(`\n${tekstMelding}`);
 }
 
-function keurGoed(weglaten) {
+async function keurGoed(weglaten) {
     if (!fs.existsSync(VOORSTEL)) throw new Error('Er staat geen voorstel klaar om goed te keuren.');
     const editie = zonder(lees(VOORSTEL), (weglaten.match(/[^\s,]+/g) ?? []).map(Number));
     schrijf(ONLINE, editie);
@@ -174,7 +174,7 @@ function keurGoed(weglaten) {
 
 if (require.main === module) {
     const i = process.argv.indexOf('--goedkeuren');
-    Promise.resolve(i > 0 ? keurGoed(process.argv[i + 1] ?? '') : maakVoorstel()).catch(err => {
+    (i > 0 ? keurGoed(process.argv[i + 1] ?? '') : maakVoorstel()).catch(err => {
         console.error(`❌ ${err.message}`);
         process.exit(1);
     });

@@ -27,7 +27,7 @@ ZO SCHRIJF JE
 - Titel: hooguit 70 tekens, gewone zin, geen clickbait, geen uitroepteken. Zeg wat er gebeurd is en zet de mensen, de club of de natuur voorop, niet het bestuur. Dus "Harmonie uit Grevenbicht opnieuw wereldkampioen", niet "Gouverneur eert harmonie".
 - Tekst: 2 tot 4 korte zinnen, samen hooguit 320 tekens, in gewoon Nederlands en in je-vorm. Zeg wat er goed is en voor wie.
 - Schrijf in je eigen woorden. Neem geen zinnen over uit de bron en citeer niet.
-- Gebruik alleen feiten die in het bericht staan. Verzin of raad niets, ook geen getallen, plaatsen of redenen. Schrijf getallen zoals de bron ze schrijft.
+- Gebruik alleen feiten die in het bericht staan. Verzin of raad niets, ook geen getallen, plaatsen of redenen. Schrijf getallen zoals de bron ze schrijft. Woorden als "ooit", "voor het eerst" en "de grootste" mogen alleen als de bron dat over precies hetzelfde zegt.
 - De tekst begint op de pagina met de plaats en de datum. Herhaal die dus niet in de eerste zin.
 - Noem gewone inwoners alleen als het verhaal zonder hun naam niet klopt, en noem nooit de naam van een kind.
 - Geen woorden als "ontdek", "uniek", "prachtig" of "bruisend".
