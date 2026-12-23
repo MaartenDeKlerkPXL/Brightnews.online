@@ -1,5 +1,10 @@
 # TODO BrightNews
 
+> 🧭 **Nieuwe richting (2026-12-23): punt 91.** Eerst goed nieuws uit
+> Nederlands Limburg, met de rest van Nederland als aanvulling. De vier andere
+> talen gaan op pauze zodra dat start. Maarten en Erik bespreken het eerst;
+> er is nog niets gebouwd.
+
 > 🚨 **ZEER HOGE PRIORITEIT (2026-10-30): punt 67** — een skill "Is mijn
 > website goed beschermd" maken aan de hand van de pdf en een foto, en Oh My
 > Claude met al zijn agents over de site laten lopen om te zien of er nog
@@ -3156,6 +3161,94 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   video als concept gemaakt is, met de UTM-meting uit het marketingplan
   erbij.
 
+
+- [ ] **91. Nieuwe richting: goed nieuws per provincie, te beginnen met
+  Nederlands Limburg.** *(Maarten, 2026-12-23. Nog niets gebouwd: eerst met
+  Erik bespreken.)*
+
+  **Waarom.** De hardste kritiek van Student Startup (punt 90) was dat er geen
+  reden is om juist bij ons te komen. Lokaal nieuws is dat wel, en mensen
+  delen het als het over hun eigen dorp of club gaat. Nu gaat geen enkel
+  artikel in de Nederlandse feed over Nederland (gemeten bij punt 90).
+
+  **Besloten door Maarten**
+  - We beginnen klein: Nederlands Limburg, met heel Nederland als aanvulling.
+  - Nederlands en Belgisch Limburg blijven echt gescheiden.
+  - De lezer kiest een provincie. Later zijn er makkelijk provincies bij te
+    zetten.
+  - Grensnieuws (België en Duitsland) staat tussen het gewone Limburgse
+    nieuws. De rest van Nederland krijgt een eigen sectie.
+  - Wie nog niets koos, ziet alles, in secties, zodat duidelijk is wat niet in
+    de buurt is.
+  - Engels, Duits, Frans en Spaans gaan op pauze **zodra Limburg start**, niet
+    eerder. De bestaande pagina's blijven online; `articles/` en het manifest
+    blijven staan.
+
+  **Wat de lezer ziet**
+
+  | Keuze | Pagina |
+  | --- | --- |
+  | Limburg (NL) | Limburgs nieuws met grensnieuws ertussen, daaronder "Rest van Nederland" |
+  | Limburg (BE) | hetzelfde, met "Rest van België" |
+  | Nog niets gekozen | bovenaan "Waar woon je?", daaronder NL-Limburg, BE-Limburg en Rest van Nederland |
+  | Ergens anders | heel Nederland, en we vragen welke provincie: dat wijst waar we uitbreiden |
+
+  **Voorstellen van Claude, nog te bevestigen**
+  - *Provincie kiezen kan ook zonder account.* Net als de taal nu: bewaard in
+    de browser, en bij het account gezet zodra iemand inlogt (`js/v5/schil.js`,
+    `selectedLanguage` en `preferred_lang`). Bijna elke nieuwe bezoeker heeft
+    nog geen account.
+  - *Elk artikel toont een plaatsnaam*, en onder elk artikel staat "Meer uit
+    Limburg", voor wie via een gedeelde link binnenkomt.
+  - *Grensnieuws is hooguit 1 op de 5 verhalen*, en alleen als een Limburger er
+    makkelijk heen kan, er Limburgers aan meedoen, of het iets gedeelds is (de
+    Maas, natuur, carnaval, het Drielandenpunt).
+  - *BE-Limburg pas tonen als er genoeg nieuws is.* Een sectie met twee oude
+    berichten maakt een slechte eerste indruk.
+  - *Eerst een proef van zes weken*, met elke week één eigen verhaal, en
+    bezoekers, delen en aanmeldingen vergelijken met de rest van de site.
+
+  **Bronnen, getest op 2026-12-23**
+  - L1 (`l1nieuws.nl/rss/index.xml`): zo'n 8 van de laatste 40 berichten passen
+    bij ons, in ruim twee dagen en in de kerstweek. Reken op een paar per dag.
+  - De Limburger (`limburger.nl/rss`) en WeertdeGekste
+    (`weertdegekste.nl/feed/`) werken ook.
+  - Het Limburgs Landschap (`limburgs-landschap.nl/feed/`): een paar per maand,
+    past goed.
+  - Belgisch Limburg is nog niet gemeten. De feed van Het Belang van Limburg
+    werkte niet.
+  - L1 en De Limburger maken deze verhalen zelf. **Eerst toestemming vragen**,
+    en liever putten uit verenigingen, gemeenten en natuurorganisaties.
+
+  **Werk voor Maarten**
+  1. Ontwerpvarianten voor de homepage met provinciekeuze en secties.
+  2. De keuze in het instellingenpaneel en op de homepage.
+  3. L1 om toestemming vragen, en organisaties zoeken voor eigen verhalen.
+
+  **Werk voor Erik (via PR)**
+  1. De pipeline bepaalt per artikel de plaats, de provincie en of het
+     grensnieuws is (`backend/processor.js`).
+  2. De Limburgse bronnen in `FEEDS`, en beslissen welke internationale
+     bronnen blijven.
+  3. De vier talen pauzeren. Let op: `TALEN` staat los in zeker tien
+     bestanden in `backend/`, en de sitemap en `hreflang` van oude artikelen
+     moeten blijven kloppen.
+  4. De provincie bij het account, en in het privacybeleid: alleen de
+     provincie, geen adres of postcode.
+
+  **Raakt ook:** PR #69 (twee internationale bronnen: nog nodig?), PR #74 (de
+  nieuwsbrief kan gewoon door, maar verstuurt nu in vijf talen) en punt 85
+  (meer artikelen per dag).
+
+  **Open vragen voor Maarten en Erik**
+  - Gaan jullie zes weken voor Nederlands Limburg, en wanneer begint dat?
+  - Wie zoekt elke week het eigen verhaal?
+  - Wat ziet iemand die nu een andere taal gekozen heeft, zodra die op pauze
+    staat?
+
+  **Klaar als:** een lezer uit Nederlands Limburg zonder account zijn
+  provincie kan kiezen en dan elke dag nieuw Limburgs nieuws ziet, en de proef
+  is geëvalueerd.
 
 - [ ] **90. Feedback van Student Startup: wat we overnemen en wat niet.**
   *(Maarten, gesprek 2026-12-15. BrightNews haalde de finale niet: 3 van de
