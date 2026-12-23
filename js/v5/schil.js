@@ -433,20 +433,19 @@
     }
     window.bnSpamwacht = spamwacht;
 
-    // ── Nieuwsbrief (footer) ─────────────────────────────────────────────
+    // ── Nieuwsbrief (footer en limburg.html) ─────────────────────────────
     // Wekelijks (TODO 49). Inschrijven via de RPC nieuwsbrief_inschrijven,
     // die de bevestigingsmail stuurt (supabase/nieuwsbrief-2026-11-25.sql).
     // Het antwoord is altijd "kijk in je mail", ook als het adres al
     // ingeschreven is. De meldingen staan als vertaalde spans in de footer
-    // (data-nb-staat); dit script zet er één van aan.
+    // (data-nb-staat); dit script zet er één van aan. data-nieuwsbrief zegt
+    // welke nieuwsbrief het is; het vinkje in de footer neemt de Limburgse erbij.
     const VOLLEDIG = /^[^\s@]+@[^\s@.]+(\.[^\s@.]+)+$/;
 
-    function koppelNieuwsbrief() {
-        const formulier = document.getElementById('nb-formulier');
-        if (!formulier) return;
-        const veld = document.getElementById('nb-email');
+    function koppelNieuwsbrief(formulier) {
+        const veld = formulier.elements.email;
         const knop = formulier.querySelector('button[type="submit"]');
-        const spam = spamwacht(document.getElementById('nb-website'));
+        const spam = spamwacht(formulier.elements.website);
         const toon = staat => formulier.querySelectorAll('[data-nb-staat]').forEach(el => {
             el.hidden = el.dataset.nbStaat !== staat;
         });
@@ -470,9 +469,13 @@
             knop.setAttribute('aria-disabled', 'true');
             knop.setAttribute('aria-busy', 'true');
             try {
+                const lijst = formulier.dataset.nieuwsbrief;
+                const taal = lijst === 'limburg' ? 'nl' : document.documentElement.lang;
+                const ookLimburg = taal === 'nl' && formulier.elements.limburg?.checked;
                 const { error } = await client.rpc('nieuwsbrief_inschrijven', {
                     p_email: adres,
-                    p_taal: document.documentElement.lang,
+                    p_taal: taal,
+                    p_lijsten: ookLimburg ? [lijst, 'limburg'] : [lijst],
                 });
                 if (error) throw error;
                 spam.verstuurd();
@@ -504,7 +507,7 @@
         koppelPaneel();
         document.querySelectorAll('[role="radiogroup"][data-instelling]').forEach(koppelGroep);
         koppelCookiebalk();
-        koppelNieuwsbrief();
+        document.querySelectorAll('form[data-nieuwsbrief]').forEach(koppelNieuwsbrief);
         if (cookieKeuze() === 'accepted') statistieken(true);
         // De service worker (sw.js): offline terugval. Root-scope, dus ook
         // vanaf /articles/ en /categories/.

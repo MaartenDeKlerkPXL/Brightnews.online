@@ -10,7 +10,10 @@
 # 07:40 UTC = 08:40 Amsterdamse tijd in de winter, ná de welkomstreeks
 # (07:10), zodat die als eerste uit de daglimiet put.
 #
-# Zonder de secret RESEND_API_KEY doet de run niets en stopt hij groen.
+# De Limburgse nieuwsbrief (TODO 91) gaat hier ook mee: limburg.yml start deze
+# run zodra Maarten de week goedkeurt.
+#
+# Zonder de secret RESEND_API_KEY verstuurt de run niets en stopt hij groen.
 
 name: Nieuwsbrief
 

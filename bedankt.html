@@ -284,12 +284,18 @@
                 <h2 class="nieuwsbrief-blok__kop" id="nb-kop" data-i18n="v5_nb_kop">Elke zaterdag het mooiste nieuws in je mail</h2>
                 <p data-i18n="v5_nb_uitleg">De vijf beste verhalen van de week. Gratis, en afmelden kan altijd.</p>
             </div>
-            <form class="nieuwsbrief-blok__formulier" id="nb-formulier" novalidate>
+            <form class="nieuwsbrief-blok__formulier" data-nieuwsbrief="algemeen" novalidate>
                 <!-- Tegen spam: mensen zien dit veld niet en vullen het dus niet in. -->
                 <div class="visueel-verborgen" aria-hidden="true">
                     <label for="nb-website">Website</label>
                     <input type="text" id="nb-website" name="website" tabindex="-1" autocomplete="off">
                 </div>
+                <!-- Alleen in het Nederlands, net als de Limburgse nieuwsbrief zelf (TODO 91). -->
+                <label class="checkbox nieuwsbrief-blok__limburg">
+                    <input class="visueel-verborgen" type="checkbox" name="limburg">
+                    <span class="checkbox__vak"><svg class="icoon" aria-hidden="true"><use href="/assets/iconen.svg#check"/></svg></span>
+                    <span>Stuur me ook elke vrijdag het goede nieuws uit Limburg</span>
+                </label>
                 <label class="invoer__label" for="nb-email" data-i18n="v5_in_email">E-mailadres</label>
                 <div class="nieuwsbrief-blok__rij">
                     <input class="invoer__veld" type="email" id="nb-email" name="email" maxlength="254" autocomplete="email" required aria-describedby="nb-status">

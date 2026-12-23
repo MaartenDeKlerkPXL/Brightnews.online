@@ -157,6 +157,17 @@
     font-weight: 500;
 }
 
+.streek-kop__tekst a { color: inherit; }
+
+.streek-weken {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+/* limburg.html heeft een eigen nieuwsbriefblok. */
+main:has(.streek-kop) ~ .site-footer .nieuwsbrief-blok { display: none; }
+
 .streek-tip {
     display: flex;
     flex-wrap: wrap;

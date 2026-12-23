@@ -1,6 +1,7 @@
 # De Limburg-robot (TODO 91). Elke vrijdagochtend maakt hij een voorstel met
 # het goede nieuws van de week en opent hij een melding voor Maarten. Pas als
-# Maarten deze workflow start met "goedkeuren", komt de week op /limburg.
+# Maarten deze workflow start met "goedkeuren", komt de week op /limburg en gaat
+# hij als nieuwsbrief weg (nieuwsbrief.yml).
 name: "🦁 BrightNews: Limburg"
 
 on:
@@ -26,6 +27,7 @@ concurrency:
 permissions:
   contents: write
   issues: write
+  actions: write # om nieuwsbrief.yml te starten
 
 jobs:
   limburg:
@@ -75,6 +77,10 @@ jobs:
             git pull --rebase origin "$GITHUB_REF_NAME" || exit 1
           done
           exit 1
+
+      - name: 💌 Nieuwsbrief starten
+        if: env.ACTIE == 'goedkeuren'
+        run: gh workflow run nieuwsbrief.yml --ref "$GITHUB_REF_NAME" -f droog=false
 
       - name: 📨 Melding
         run: |

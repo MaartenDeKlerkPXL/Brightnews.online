@@ -57,4 +57,15 @@ const NIEUWSBRIEF = {
     },
 };
 
-module.exports = { NIEUWSBRIEF };
+// De Limburgse nieuwsbrief (TODO 91), alleen in het Nederlands.
+const LIMBURG = {
+    onderwerp: 'Goed nieuws uit Limburg: {titel}',
+    kop: 'Het goede nieuws uit Limburg',
+    intro: 'Dit ging er de afgelopen week goed in de provincie.',
+    knop: 'Bekijk de hele week',
+    reden: 'Je krijgt deze mail omdat je je hebt ingeschreven voor de Limburgse nieuwsbrief van BrightNews.',
+    afmeld: 'Liever geen Limburgse nieuwsbrief meer?',
+    afmeldLink: 'Afmelden',
+};
+
+module.exports = { NIEUWSBRIEF, LIMBURG };

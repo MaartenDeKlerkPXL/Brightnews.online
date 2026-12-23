@@ -1,7 +1,7 @@
 // Nieuwsbrief bevestigen of afmelden (TODO 49): de pagina achter de links
 // uit de mails.
 //   ?bevestig=<token>  uit de bevestigingsmail → nieuwsbrief_bevestig()
-//   ?afmelden=<token>  onder elke nieuwsbrief  → nieuwsbrief_afmelden()
+//   ?afmelden=<token>&lijst=<naam>  onder elke nieuwsbrief → nieuwsbrief_afmelden()
 // Geen formulier, niets te bevestigen: de link doet het meteen. Het token
 // gaat direct uit de adresbalk, zodat het niet als referrer meegaat.
 // Afmelden zegt niets terug (net als meld_af), dus zonder fout: afgemeld.
@@ -32,6 +32,7 @@
         const zoek = new URLSearchParams(window.location.search);
         const bevestig = zoek.get('bevestig');
         const afmelden = zoek.get('afmelden');
+        const lijst = zoek.get('lijst');
         const token = bevestig || afmelden;
         if (token) history.replaceState(null, '', window.location.pathname);
         const client = window.supabaseClient;
@@ -42,7 +43,7 @@
                 if (error) throw error;
                 return data === true ? 'bevestigd' : 'mislukt';
             }
-            const { error } = await client.rpc('nieuwsbrief_afmelden', { p_token: token });
+            const { error } = await client.rpc('nieuwsbrief_afmelden', { p_token: token, ...(lijst ? { p_lijst: lijst } : {}) });
             if (error) throw error;
             return 'afgemeld';
         } catch (fout) {

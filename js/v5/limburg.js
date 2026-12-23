@@ -11,7 +11,9 @@
 
     const B = window.BN5;
     const { el } = B;
-    const voorstel = new URLSearchParams(location.search).has('voorstel');
+    const zoek = new URLSearchParams(location.search);
+    const voorstel = zoek.has('voorstel');
+    const gekozen = /^\d{4}-\d\d-\d\d$/.test(zoek.get('week') || '') ? zoek.get('week') : null;
 
     const datum = (dag, opties) => new Intl.DateTimeFormat('nl-NL', { timeZone: 'UTC', ...opties }).format(new Date(`${dag}T00:00:00Z`));
 
@@ -30,24 +32,77 @@
         return li;
     }
 
-    let week;
+    const periode = (van, tot) => new Intl.DateTimeFormat('nl-NL', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' })
+        .formatRange(new Date(van), new Date(tot));
+    const plusDagen = (dag, n) => new Date(new Date(dag).getTime() + n * 86400000).toISOString().slice(0, 10);
+
+    async function haalNieuwste() {
+        const res = await fetch(voorstel ? '/data/limburg-voorstel.json' : '/data/limburg.json');
+        if (voorstel && res.status === 404) return null;
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        return res.json();
+    }
+
+    // Een eerdere week (?week=<vrijdag van de editie>). De database geeft hem
+    // alleen aan leden met Premium; anders blijft de nieuwste week staan.
+    async function haalOud(editie) {
+        await window.bnAccount;
+        const { data, error } = await window.supabaseClient.from('limburg_edities').select('inhoud').eq('editie', editie).maybeSingle();
+        if (error) throw error;
+        return data?.inhoud ?? null;
+    }
+
+    // De knoppen naar de eerdere weken. Lukt dat niet, dan blijft het blok weg.
+    async function tekenWeken(nieuwste, gevraagd) {
+        const [{ premium }, { data, error }] = await Promise.all([window.bnAccount, window.supabaseClient.rpc('limburg_weken')]);
+        if (error) throw error;
+        const weken = data.filter(dag => dag !== nieuwste);
+        if (!weken.length) return;
+        const uitleg = document.getElementById('li-weken-uitleg');
+        if (premium) {
+            uitleg.textContent = 'Met Premium lees je ze allemaal terug.';
+            document.getElementById('li-weken-lijst').replaceChildren(...weken.map(dag => {
+                const li = el('li');
+                const huidig = dag === gevraagd;
+                const link = B.link(`?week=${dag}`, `btn btn--${huidig ? 'primary' : 'secondary'}`, periode(plusDagen(dag, -7), plusDagen(dag, -1)));
+                if (huidig) link.setAttribute('aria-current', 'page');
+                li.append(link);
+                return li;
+            }));
+        } else {
+            uitleg.append(weken.length === 1 ? 'Er is 1 eerdere week. Die lees je terug met Premium. ' : `Er zijn ${weken.length} eerdere weken. Die lees je terug met Premium. `,
+                B.link(B.url.abonnementen(), 'tekstlink', 'Bekijk Premium'));
+        }
+        document.getElementById('li-weken').hidden = false;
+    }
+
     async function teken() {
         document.title = 'Goed nieuws uit Limburg · BrightNews';
-        week = week || await fetch(voorstel ? '/data/limburg-voorstel.json' : '/data/limburg.json').then(res => {
-            if (voorstel && res.status === 404) return null;
-            if (!res.ok) throw new Error(`HTTP ${res.status}`);
-            return res.json();
-        });
         const kop = document.getElementById('li-week');
-        if (!week) {
+        const nieuwste = await haalNieuwste();
+        if (!nieuwste) {
             kop.textContent = 'Er staat geen voorstel klaar.';
             return;
         }
-        kop.textContent = (voorstel ? 'Voorstel, nog niet online: ' : '') +
-            new Intl.DateTimeFormat('nl-NL', { timeZone: 'UTC', day: 'numeric', month: 'long', year: 'numeric' })
-                .formatRange(new Date(week.van), new Date(week.tot));
+        const dagNieuwste = plusDagen(nieuwste.tot, 1);
+        const gevraagd = gekozen !== dagNieuwste ? gekozen : null;
+        const oud = gevraagd && !voorstel ? await haalOud(gevraagd).catch(fout => { console.warn('BrightNews v5: eerdere week', fout); return null; }) : null;
+        const week = oud || nieuwste;
+        kop.textContent = (voorstel ? 'Voorstel, nog niet online: ' : '') + periode(week.van, week.tot);
         document.getElementById('li-limburg').replaceChildren(...week.limburg.map((b, i) => bericht(b, i + 1)));
         document.getElementById('li-nederland').replaceChildren(...week.nederland.map((b, i) => bericht(b, week.limburg.length + i + 1)));
+        document.getElementById('li-kop-nederland').closest('section').hidden = !week.nederland.length;
+        const terug = document.getElementById('li-terug');
+        if (oud) {
+            terug.append(B.link('/limburg', null, 'Naar de nieuwste week'));
+            document.getElementById('li-kop-limburg').textContent = 'Die week in Limburg';
+        } else if (gevraagd && (await window.bnAccount).premium) {
+            terug.textContent = 'De week die je zocht, konden we niet vinden. Dit is de nieuwste.';
+        } else if (gevraagd) {
+            terug.append('Dit is de nieuwste week. De week die je zocht, lees je terug met ', B.link(B.url.abonnementen(), null, 'Premium'), '.');
+        }
+        terug.hidden = !gevraagd;
+        if (!voorstel) tekenWeken(dagNieuwste, gevraagd).catch(fout => console.warn('BrightNews v5: eerdere weken', fout));
     }
 
     B.start(teken);

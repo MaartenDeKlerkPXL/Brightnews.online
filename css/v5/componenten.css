@@ -2980,6 +2980,10 @@ body[data-pagina="bedankt"] :is(.navbar, .mobiel-menu) .btn--primary {
     min-width: 0;
 }
 
+html:not([lang="nl"]) .nieuwsbrief-blok__limburg {
+    display: none;
+}
+
 .nieuwsbrief-blok__status:empty,
 .nieuwsbrief-blok__status:not(:has(span:not([hidden]))) {
     display: none;

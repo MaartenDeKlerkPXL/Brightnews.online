@@ -165,8 +165,9 @@
         <header class="streek-kop">
             <div class="streek-kop__tekst">
                 <h1 class="type-display-sm">Goed nieuws uit Limburg</h1>
-                <p class="streek-kop__lead">Wat er deze week goed ging, van Mook tot Eijsden.</p>
+                <p class="streek-kop__lead">Wat er in één week goed ging, van Mook tot Eijsden.</p>
                 <p id="li-week"></p>
+                <p id="li-terug" hidden></p>
             </div>
             <!-- Zelf getekend: heuvelland, kerk, vakwerkhuis, schachtbok en de Maas.
                  De vlag komt van Wikimedia Commons (publiek domein). -->
@@ -202,6 +203,44 @@
             <p class="sectie__uitleg">Goed nieuws van buiten de provincie.</p>
         </div>
         <ul class="streek-raster streek-raster--gelijk" id="li-nederland" role="list"></ul>
+    </section>
+
+    <!-- De Limburgse nieuwsbrief. Gedrag: js/v5/schil.js (koppelNieuwsbrief).
+         Het blok in de footer staat hier uit, anders staan er twee velden. -->
+    <section class="container sectie" aria-labelledby="li-kop-nieuwsbrief">
+        <div class="nieuwsbrief-blok">
+            <div class="nieuwsbrief-blok__tekst">
+                <h2 class="sectie__titel" id="li-kop-nieuwsbrief">Elke vrijdag het goede nieuws uit Limburg in je mail</h2>
+                <p>Drie tot vijf berichten van de afgelopen week. Gratis, en afmelden kan altijd.</p>
+            </div>
+            <form class="nieuwsbrief-blok__formulier" data-nieuwsbrief="limburg" novalidate>
+                <!-- Tegen spam: mensen zien dit veld niet en vullen het dus niet in. -->
+                <div class="visueel-verborgen" aria-hidden="true">
+                    <label for="li-nb-website">Website</label>
+                    <input type="text" id="li-nb-website" name="website" tabindex="-1" autocomplete="off">
+                </div>
+                <label class="invoer__label" for="li-nb-email">E-mailadres</label>
+                <div class="nieuwsbrief-blok__rij">
+                    <input class="invoer__veld" type="email" id="li-nb-email" name="email" maxlength="254" autocomplete="email" required aria-describedby="li-nb-status">
+                    <button class="btn btn--primary" type="submit">Inschrijven</button>
+                </div>
+                <p class="nieuwsbrief-blok__status" id="li-nb-status" role="status">
+                    <span data-nb-staat="gelukt" hidden>Kijk in je mail: klik op de link om je inschrijving te bevestigen.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="fout-email" hidden>Vul een volledig e-mailadres in.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="te-snel" hidden>Je hebt net al een bericht gestuurd. Wacht een halve minuut en probeer het dan opnieuw.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="te-vaak" hidden>Je hebt in korte tijd veel berichten gestuurd. Probeer het over een uur opnieuw.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="fout" hidden>Er ging iets mis. Controleer je verbinding en probeer het opnieuw.</span>
+                </p>
+            </form>
+        </div>
+    </section>
+
+    <section class="container sectie" aria-labelledby="li-kop-weken" id="li-weken" hidden>
+        <div class="sectie__kop">
+            <h2 class="sectie__titel" id="li-kop-weken">Eerdere weken</h2>
+            <p class="sectie__uitleg" id="li-weken-uitleg"></p>
+        </div>
+        <ul class="streek-weken" id="li-weken-lijst" role="list"></ul>
     </section>
 
     <section class="container sectie" aria-labelledby="li-kop-tip">
@@ -267,6 +306,40 @@
                 </ul>
             </nav>
         </div>
+
+        <!-- Nieuwsbrief (TODO 49): elke zaterdag, dubbele opt-in. Gedrag:
+             js/v5/schil.js (koppelNieuwsbrief). Geen pop-up, alleen hier. -->
+        <section class="nieuwsbrief-blok" aria-labelledby="nb-kop">
+            <div class="nieuwsbrief-blok__tekst">
+                <h2 class="nieuwsbrief-blok__kop" id="nb-kop" data-i18n="v5_nb_kop">Elke zaterdag het mooiste nieuws in je mail</h2>
+                <p data-i18n="v5_nb_uitleg">De vijf beste verhalen van de week. Gratis, en afmelden kan altijd.</p>
+            </div>
+            <form class="nieuwsbrief-blok__formulier" data-nieuwsbrief="algemeen" novalidate>
+                <!-- Tegen spam: mensen zien dit veld niet en vullen het dus niet in. -->
+                <div class="visueel-verborgen" aria-hidden="true">
+                    <label for="nb-website">Website</label>
+                    <input type="text" id="nb-website" name="website" tabindex="-1" autocomplete="off">
+                </div>
+                <!-- Alleen in het Nederlands, net als de Limburgse nieuwsbrief zelf (TODO 91). -->
+                <label class="checkbox nieuwsbrief-blok__limburg">
+                    <input class="visueel-verborgen" type="checkbox" name="limburg">
+                    <span class="checkbox__vak"><svg class="icoon" aria-hidden="true"><use href="/assets/iconen.svg#check"/></svg></span>
+                    <span>Stuur me ook elke vrijdag het goede nieuws uit Limburg</span>
+                </label>
+                <label class="invoer__label" for="nb-email" data-i18n="v5_in_email">E-mailadres</label>
+                <div class="nieuwsbrief-blok__rij">
+                    <input class="invoer__veld" type="email" id="nb-email" name="email" maxlength="254" autocomplete="email" required aria-describedby="nb-status">
+                    <button class="btn btn--primary" type="submit"><span data-i18n="v5_nb_knop">Inschrijven</span></button>
+                </div>
+                <p class="nieuwsbrief-blok__status" id="nb-status" role="status">
+                    <span data-nb-staat="gelukt" data-i18n="v5_nb_gelukt" hidden>Kijk in je mail: klik op de link om je inschrijving te bevestigen.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="fout-email" data-i18n="v5_nb_fout_email" hidden>Vul een volledig e-mailadres in.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="te-snel" data-i18n="v5_form_even_wachten" hidden>Je hebt net al een bericht gestuurd. Wacht een halve minuut en probeer het dan opnieuw.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="te-vaak" data-i18n="v5_form_te_vaak" hidden>Je hebt in korte tijd veel berichten gestuurd. Probeer het over een uur opnieuw.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="fout" data-i18n="v5_in_fout_algemeen" hidden>Er ging iets mis. Controleer je verbinding en probeer het opnieuw.</span>
+                </p>
+            </form>
+        </section>
 
         <div class="site-footer__onder">
             <p data-i18n="schil_copyright">© 2026 BrightNews. Samengevat met AI uit betrouwbare bronnen.</p>

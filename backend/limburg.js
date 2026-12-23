@@ -137,7 +137,7 @@ function melding(editie, seintjes, fouten, repo) {
         `## Rest van Nederland\n${editie.nederland.map((b, i) => regel(b, n + i + 1)).join('\n') || 'Deze week niets geschikts.'}`,
         seintjes.length ? `## Even nakijken\n${seintjes.map(s => `- ${s}`).join('\n')}` : '',
         fouten.length ? `Deze bronnen waren niet te lezen: ${fouten.join(', ')}.` : '',
-        `## Goedkeuren\n1. Open [de Limburg-robot](https://github.com/${repo}/actions/workflows/limburg.yml) en kies "Run workflow".\n2. Kies "goedkeuren". Wil je berichten weglaten, vul dan hun nummers in, bijvoorbeeld \`3 5\`.\n3. Klik op de groene knop. Deze melding sluit dan vanzelf.`,
+        `## Goedkeuren\n1. Open [de Limburg-robot](https://github.com/${repo}/actions/workflows/limburg.yml) en kies "Run workflow".\n2. Kies "goedkeuren". Wil je berichten weglaten, vul dan hun nummers in, bijvoorbeeld \`3 5\`.\n3. Klik op de groene knop. Deze melding sluit dan vanzelf.\n\nNa het goedkeuren gaan de bovenste 5 Limburgse berichten meteen als nieuwsbrief naar de abonnees. Dat kun je niet terugdraaien.`,
     ].filter(Boolean).join('\n\n');
 }
 
@@ -166,7 +166,8 @@ async function maakVoorstel() {
 
 async function keurGoed(weglaten) {
     if (!fs.existsSync(VOORSTEL)) throw new Error('Er staat geen voorstel klaar om goed te keuren.');
-    const editie = zonder(lees(VOORSTEL), (weglaten.match(/[^\s,]+/g) ?? []).map(Number));
+    // goedgekeurd is ook het sein voor de nieuwsbrief (stuur-nieuwsbrief.js).
+    const editie = { ...zonder(lees(VOORSTEL), (weglaten.match(/[^\s,]+/g) ?? []).map(Number)), goedgekeurd: new Date().toISOString() };
     schrijf(ONLINE, editie);
     fs.unlinkSync(VOORSTEL);
     console.log(`✅ Online: ${editie.limburg.length} Limburg, ${editie.nederland.length} Nederland.`);
