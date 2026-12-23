@@ -3183,7 +3183,8 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
 
 
 - [ ] **91. Een pagina per provincie, te beginnen met Limburg, plus een
-  Limburgse nieuwsbrief.** *(Maarten, 2026-12-23. Nog niets gebouwd.)*
+  Limburgse nieuwsbrief.** *(Maarten, 2026-12-23. Gebouwd op
+  branches, nog niets live.)*
 
   **De provinciepagina (besloten door Maarten, 2026-12-23)**
   - Elke provincie krijgt een eigen pagina. Nederlands Limburg is de eerste.
@@ -3243,6 +3244,27 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
     Getest in een lokale Postgres, nog niet in Supabase gezet.
   - Een tip komt niet vanzelf op de pagina. Dat blijft handwerk, zodat er
     altijd iemand naar kijkt.
+
+  **De Limburgse nieuwsbrief (gebouwd 2026-12-24, branch
+  `maarten/limburg-nieuwsbrief`).** Bouwt op PR #74 en PR #78, dus pas mergen
+  als die er allebei in zitten.
+  - Inschrijven kan op de Limburg-pagina of met een vinkje in de footer (alleen
+    als de site op Nederlands staat). Elke nieuwsbrief heeft een eigen
+    bevestiging en een eigen afmeldlink.
+  - Keurt Maarten de week goed, dan start `nieuwsbrief.yml` vanzelf. De bovenste
+    5 Limburgse berichten gaan mee. Zijn het er minder dan 3, dan vult de rest
+    van Nederland aan tot 3; lukt dat ook niet, dan gaat er die week geen mail.
+  - Alle nieuwsbrieven samen sturen hooguit 80 mails per dag (Resend: 100).
+  - Eerdere weken staan in de tabel `limburg_edities`. De database geeft ze
+    alleen aan leden met Premium; anderen zien hoeveel weken er zijn.
+    De repo is openbaar, dus in de geschiedenis van `data/limburg.json` blijven
+    oude weken wel te vinden voor wie daar zoekt.
+  - **Vóór de merge `supabase/limburg-nieuwsbrief-2026-12-24.sql` draaien**, en
+    `nieuwsbrief-2026-11-25.sql` daarna niet meer. Zonder die stap werkt geen
+    enkele nieuwsbriefaanmelding. Getest in een lokale Postgres, nog niet in
+    Supabase gezet.
+  - Nog te testen na de merge: een echte bevestigingsmail, een echte editie en
+    of het goedkeuren de nieuwsbrief start.
 
   **Voorwaarden gelezen op 2026-12-23**
   - Teksten mogen: provincie Limburg en Peel en Maas (alleen de beelden zijn
@@ -3363,17 +3385,12 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
 
   **Werk voor Maarten**
   1. L1, Nature Today en de gemeenten met een voorbehoud om toestemming vragen.
-  2. Het ontwerp van de provinciepagina, de mail en de editiepagina.
-  3. Het vinkje "Goed nieuws uit Limburg" bij de aanmelding.
-  4. Organisaties zoeken voor eigen verhalen.
+  2. Organisaties zoeken voor eigen verhalen.
 
-  **Techniek, ook door Maarten en Claude (via PR, na PR #74)**
-  1. Nederlands nieuws apart ophalen, met per verhaal de provincie en de
-     plaats, zodat het niet tussen het wereldnieuws op de homepage komt. Deze
-     stap en de provinciepagina hoeven niet op PR #74 te wachten.
-  2. De voorkeur per abonnee bewaren en de nieuwsbrief versturen, bovenop wat
-     PR #74 al bouwt.
-  3. Het privacybeleid aanvullen met de voorkeur en de ingestuurde tips.
+  **Techniek, nog te doen**
+  1. Het privacybeleid aanvullen met de voorkeur en de ingestuurde tips.
+  2. Alles samen testen (PR #74, #77, #78 en de Limburgse nieuwsbrief), en een
+     aparte eindcontrole voordat Erik kijkt.
 
   **Open vragen voor Maarten en Erik**
   - Zijn er in een week meer dan 5 goede verhalen: krijgen leden die extra, of
