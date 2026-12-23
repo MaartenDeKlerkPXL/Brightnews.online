@@ -2560,3 +2560,46 @@ Niet bright-waardig: 0. Twijfel: 2.
 - **Waarom ik twijfel:** Het voelt meer als een verzameling van losse anekdotes rond één thema dan als één doorlopend verhaal, aangevuld met een enquête-statistiek — dat raakt aan de verzameleditie-categorie. Tegelijk is er een herkenbare, warme menselijke kern (het broche-verhaal). Ik leg hem voor in plaats van zelf af te wijzen.
 
 De overige acht artikelen voldoen aan de maatstaf: oprechte menselijke verhalen (recycling voor een goed doel, een kajak-uitdaging voor dementie-onderzoek, een zingende bezorger, kerstverlichting met kindertekeningen, een kleindochter die haar grootouders Uber Eats leert, de Longest Table-potlucks) en twee items waarbij de kernregel van toepassing is: het AI-systeem dat gestolen kunst terugvindt (herstel als kern, niet de diefstal) en de drijvende zonnepanelen die een waterzuivering in Ohio voeden (milieu-innovatie met maatschappelijke relevantie).
+
+### 2026-12-23, 09:16 Europe/Amsterdam
+
+Beoordeeld: 17 artikelen, gepubliceerd tussen 2026-12-22 12:18 en 2026-12-23 00:24.
+Niet bright-waardig: 3. Twijfel: 3.
+
+#### Leraar Sam Pickering was inspiratie voor Dead Poets Society
+- **Gepubliceerd:** 2026-12-22 12:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een stuk achtergrondtrivia over welke echte leraar deels model stond voor het personage Mr. Keating in Dead Poets Society.
+- **Waarom dit niet goed genoeg is:** Er gebeurt niets, er wordt niemand geholpen en er is geen actueel moment — het is een losse culturele weetje over een film uit 1989. De relevantie is niche (filmtrivia) en het goede gevoel blijft vlak; op de criteria gevoel/formulering/relevantie komt dit niet boven de drempel uit.
+- **Link:** (zie item 17979419583378lgiirbgu)
+
+#### Freddie Mercury liet 72.000 mensen uniform zingen bij Live Aid
+- **Gepubliceerd:** 2026-12-22 12:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een nostalgisch terugblikverhaal over het beroemde "Ay-oh"-moment van Freddie Mercury tijdens Live Aid in 1985.
+- **Waarom dit niet goed genoeg is:** Opnieuw een stukje muziekgeschiedenis zonder actuele aanleiding of maatschappelijke lading — leuk om te lezen, maar puur celebrity-nostalgie met beperkte relevantie voor een breed publiek. De warmte van het verhaal haalt de drempel niet omdat de relevantiescore te laag blijft.
+- **Link:** (zie item 1797941984885xd9q3ivgm)
+
+#### John Denver schonk kerstlied dat grootste hit van Peter, Paul and Mary werd
+- **Gepubliceerd:** 2026-12-23 00:22 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** De ontstaansgeschiedenis van "Leaving on a Jet Plane", dat John Denver in 1967 als kerstcadeau weggaf en dat later een hit werd voor Peter, Paul and Mary.
+- **Waarom dit niet goed genoeg is:** Wederom losse muziektrivia zonder nieuwswaarde of maatschappelijke relevantie; het is aardig om te weten maar mist de kern van een echt goednieuwsverhaal — er wordt niemand geholpen, er verandert niets, en de relevantie is niche.
+- **Link:** (zie item 17979853553308aqc0gsp1)
+
+#### Twijfelgeval: Hawaiiaanse hula-meester legt diepere betekenis van aloha uit
+- **Gepubliceerd:** 2026-12-22 12:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een hula-instructeur legt uit dat 'aloha' meer betekent dan 'hallo', namelijk het waarnemen van iemands aura, liefde en mededogen.
+- **Waarom ik twijfel:** Het heeft een cultureel-educatieve waarde en een persoonlijke, warme toon, wat het onderscheidt van de pure trivia-stukken hierboven. Maar het mist net als die stukken een actuele aanleiding en blijft dicht tegen "interessant weetje" aan. Ik zou hem laten staan, oordeel van Erik gewenst.
+- **Link:** (zie item 1797942010431ybxdiav04)
+
+#### Twijfelgeval: Seattle-kunstenaar verwijdert deadnames van kerstsokken
+- **Gepubliceerd:** 2026-12-23 00:24 · Lifestyle · GoodGoodGood.co
+- **Waar het over gaat:** Een borduurkunstenaar uit Seattle biedt gratis aan om deadnames op kerstsokken van trans personen te vervangen door hun gekozen naam.
+- **Waarom ik twijfel:** De kern is persoonlijke vriendelijkheid en vakmanschap, wat op zich prima BrightNews-materiaal is. Maar het onderwerp (deadnames, transgenderidentiteit) is politiek beladen terrein waar niet iedere lezer hetzelfde "goede gevoel" bij zal hebben, wat precies de politiek-toets uit de selectieprompt raakt. Ik zou het voorlopig laten staan vanwege de persoonlijke, niet-polemische insteek, maar leg het bij Erik neer.
+- **Link:** (zie item 179798546521988zqurxyd)
+
+#### Twijfelgeval: Tatas for Toys haalt recordbedrag van 70.000 dollar op voor zieke kinderen
+- **Gepubliceerd:** 2026-12-23 00:24 · Lifestyle · GoodGoodGood.co
+- **Waar het over gaat:** Een jaarlijks liefdadigheidsevenement met burlesque-achtige entertainers in Portland haalt geld op voor speelgoed en therapiebenodigdheden voor een kinderziekenhuis.
+- **Waarom ik twijfel:** Het resultaat — geld voor zieke kinderen — is onmiskenbaar goed nieuws en gemeenschapszin. Maar de insteek en naam van het evenement leunen op volwassen entertainment, wat wringt met het "warme, voor iedereen prettige gevoel" dat BrightNews nastreeft. Ik zou toelaten vanwege het concrete, meetbare goede doel, maar vraag Eriks oordeel over de toonzetting.
+- **Link:** (zie item 1797985490905qoycxic0r)
+
+**Patroon:** Drie van de drie afgekeurde artikelen kwamen van Upworthy.com en waren alle drie losse historische/culturele trivia-stukjes zonder actuele aanleiding (Sam Pickering, Freddie Mercury, John Denver) — geen nieuwsgebeurtenis, geen hulp of verandering, puur "leuk weetje". Dat is een vast patroon bij deze bron deze nacht en verdient aandacht in de selectieprompt of bij de inkoopfilter voor Upworthy-content.

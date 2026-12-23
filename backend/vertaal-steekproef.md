@@ -711,3 +711,10 @@ De vertaling volgt het Nederlands nauwkeurig, inclusief de temperaturen en het p
 - **Toegevoegd feit:** de Duitse tekst noemt dat Carinna RecycleAbilities "2021" oprichtte, met steun van een Australisch verzekeringsprogramma. In het Nederlandse fragment staat alleen dat zijn moeder Carinna RecycleAbilities oprichtte, zonder jaartal of vermelding van een verzekeringsprogramma. Mogelijk stond dit verderop in het Nederlandse origineel (de tekst is afgekapt), dus dit verdient een check tegen de volledige bron voordat het als fout geldt.
 
 Verder is de titelstijl correct voor het Duits (hoofdletters op zelfstandige naamwoorden horen daar normaal te zijn), blijven eigennamen als RecycleAbilities en Ryan Gilligan onvertaald, en dekt de kop het verhaal.
+
+### 2026-12-23, Frans
+
+**Artikel:** Purple Heart et lettre maternelle retrouvent la famille d'un marine tombé au combat
+**Oordeel:** niets aangetroffen.
+
+De titelstijl is correcte Franse zinsstijl, eigennamen (Purple Heart, Goodwill, Cadillac, Michigan, Norma Gooderham, Eugene, 8th Marines, Saipan, Duane E. Dewey VA Clinic) blijven onvertaald, en er zijn geen toegevoegde feiten te zien ten opzichte van het Nederlands. De tekst loopt natuurlijk en de kop dekt het verhaal.
