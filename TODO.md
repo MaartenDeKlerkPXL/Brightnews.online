@@ -1,8 +1,8 @@
 # TODO BrightNews
 
-> 🧭 **Nieuw plan (2026-12-23): punt 91.** Een wekelijkse nieuwsbrief met goed
-> nieuws uit Nederlands Limburg, naast de gewone site. De site en de vijf talen
-> blijven zoals ze zijn. Bouwen kan pas als PR #74 gemerged is.
+> 🧭 **Nieuw plan (2026-12-23): punt 91.** Elke provincie krijgt een eigen
+> pagina, te beginnen met Nederlands Limburg, plus een wekelijkse Limburgse
+> nieuwsbrief. De gewone site en de vijf talen blijven zoals ze zijn.
 >
 > 👥 **Werkverdeling (Maarten, 2026-12-23):** punten met Eriks naam pakken
 > Maarten en Claude vanaf nu ook op.
@@ -3164,22 +3164,50 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   erbij.
 
 
-- [ ] **91. Goed nieuws uit Limburg als wekelijkse nieuwsbrief.** *(Maarten,
-  2026-12-23. Nog niets gebouwd.)*
+- [ ] **91. Een pagina per provincie, te beginnen met Limburg, plus een
+  Limburgse nieuwsbrief.** *(Maarten, 2026-12-23. Nog niets gebouwd.)*
+
+  **De provinciepagina (besloten door Maarten, 2026-12-23)**
+  - Elke provincie krijgt een eigen pagina. Nederlands Limburg is de eerste.
+  - Bovenaan staan alleen artikelen uit die provincie, daaronder een sectie
+    met de rest van Nederland.
+  - De gewone homepage blijft bestaan, met het wereldnieuws in vijf talen.
+
+  **Voorstellen van Claude, nog te bevestigen**
+  - Het adres wordt `brightnews.online/limburg`, geen subdomein. GitHub Pages
+    kan maar één domein per repo aan, dus elk subdomein vraagt een eigen repo
+    of andere hosting. Ook gelden inloggen en instellingen niet vanzelf op een
+    subdomein.
+  - De provinciepagina is alleen in het Nederlands.
+  - Een volgende provincie gaat pas open als er genoeg verhalen voor zijn.
+    Geen lege pagina's.
+  - De Limburgse nieuwsbrief hieronder blijft: de pagina is dan de plek waar
+    de verhalen staan, de nieuwsbrief brengt mensen er elke week naartoe.
+
+  **De rest van Nederland, bronnen getest op 2026-12-23**
+  - Er is nog te weinig dat zonder te vragen mag. Provincie Zuid-Holland
+    (`zuid-holland.nl/actueel/nieuws/?rss=true`), het RIVM
+    (`rivm.nl/nieuws/rss.xml`) en het CBS
+    (`cbs.nl/nl-nl/rss-feeds/alle-nieuwsberichten`, CC BY 4.0) geven samen een
+    handvol geschikte berichten per twee weken. De voorwaarden van
+    Zuid-Holland en het RIVM moeten nog worden nagekeken.
+  - Nature Today past het best (56 berichten in twee weken, veel natuurnieuws
+    uit heel Nederland), maar vraagt toestemming.
+  - Rijksoverheid.nl is grotendeels CC0, maar er is nog geen werkende feed
+    gevonden. Van de andere provincies en grote steden ook niet.
 
   **Waarom.** De hardste kritiek van Student Startup (punt 90) was dat er geen
   reden is om juist bij ons te komen. Lokaal nieuws is dat wel, en mensen
   delen het als het over hun eigen dorp of club gaat.
 
-  **Waarom geen eigen site.** Het eerste plan was dat Limburg de hele site
-  zou vervangen. Dat valt af: ook met L1 erbij komen er te weinig verhalen
-  voor een site waar mensen elke dag terugkomen. Voor één nieuwsbrief per week
-  is het ruim genoeg. Noord-Brabant toevoegen valt ook af, dan is het niet
-  meer lokaal.
+  **Waarom Limburg niet de hele site vervangt.** Dat was het eerste plan. Het
+  valt af: ook met L1 erbij komen er te weinig verhalen voor een site waar
+  mensen elke dag terugkomen. Een pagina naast de gewone site kan wel, met de
+  rest van Nederland als aanvulling. Noord-Brabant bij Limburg voegen valt ook
+  af, dan is het niet meer lokaal.
 
-  **Besloten door Maarten**
-  - De huidige site blijft de hoofdzaak. De vijf talen blijven aan, en de
-    provinciekeuze op de homepage vervalt.
+  **De nieuwsbrief, besloten door Maarten**
+  - De huidige site blijft de hoofdzaak. De vijf talen blijven aan.
   - Bezoekers kunnen de Limburgse nieuwsbrief aanvinken en krijgen dan elke
     week het goede nieuws van die week.
   - Dezelfde editie is ook op de site te lezen.
@@ -3264,14 +3292,15 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
     verenigingen, scholen en gemeenten ons zelf sturen.
 
   **Werk voor Maarten**
-  1. L1 en de gemeenten met een voorbehoud om toestemming vragen.
-  2. Het ontwerp van de mail en van de editiepagina.
+  1. L1, Nature Today en de gemeenten met een voorbehoud om toestemming vragen.
+  2. Het ontwerp van de provinciepagina, de mail en de editiepagina.
   3. Het vinkje "Goed nieuws uit Limburg" bij de aanmelding.
   4. Organisaties zoeken voor eigen verhalen.
 
   **Techniek, ook door Maarten en Claude (via PR, na PR #74)**
-  1. Limburgs nieuws apart ophalen, zodat het niet tussen het wereldnieuws op
-     de site komt.
+  1. Nederlands nieuws apart ophalen, met per verhaal de provincie en de
+     plaats, zodat het niet tussen het wereldnieuws op de homepage komt. Deze
+     stap en de provinciepagina hoeven niet op PR #74 te wachten.
   2. De voorkeur per abonnee bewaren en de nieuwsbrief versturen, bovenop wat
      PR #74 al bouwt.
   3. Het privacybeleid aanvullen met de voorkeur en de ingestuurde tips.
@@ -3282,7 +3311,8 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   - Op welke dag? De algemene nieuwsbrief uit PR #74 gaat op zaterdag.
   - Wie controleert de editie, en wie zoekt het eigen verhaal?
 
-  **Klaar als:** iemand zich voor de Limburgse nieuwsbrief kan aanmelden, er
+  **Klaar als:** `brightnews.online/limburg` elke week nieuwe Limburgse
+  verhalen toont met de rest van Nederland eronder, iemand zich voor de Limburgse nieuwsbrief kan aanmelden, er
   vier edities op rij verstuurd zijn, en van elke bron vastligt waarom we hem
   mogen gebruiken.
 
