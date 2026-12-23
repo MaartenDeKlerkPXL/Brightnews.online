@@ -3194,15 +3194,37 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
 
   **Eerste versie gebouwd (branch `maarten/limburg`, 2026-12-23).**
   `limburg.html`, `js/v5/limburg.js` en `data/limburg.json` met echt nieuws van
-  17 t/m 23 december. Een nieuwe week is nu nog handwerk: het bestand in
-  `data/` vervangen. De pagina staat op noindex en niet in het menu tot er
+  17 t/m 23 december. De pagina staat op noindex en niet in het menu tot er
   genoeg nieuws is.
+
+  **De Limburg-robot (gebouwd 2026-12-23, `backend/limburg.js`).** Hij draait
+  elke vrijdagochtend via `.github/workflows/limburg.yml`, leest de week van
+  vrijdag tot en met donderdag, kiest hooguit 8 Limburgse en 4 landelijke
+  berichten en opent een GitHub-melding voor Maarten met een voorbeeldpagina
+  (`/limburg?voorstel`). **Niets komt online tot Maarten het goedkeurt**
+  (besluit Maarten): workflow starten, "goedkeuren" kiezen en eventueel de
+  nummers invullen die weg moeten. De regels voor het kiezen en schrijven
+  staan in `backend/limburg-prompt.md`.
+  - Twee proefruns over 11 t/m 17 december: 68 berichten gelezen, 8 en 4
+    gekozen. De samenvattingen zijn naast de bron gelegd. Daarna aangepast:
+    kanttekeningen mogen niet wegvallen, mensen staan voorop, geen
+    raadsbesluiten.
+  - Bronnen staan met hun reden in `BRONNEN` in het script. Een bron erbij is
+    één regel. L1 en Nature Today komen erin zodra ze ja zeggen.
+  - Nog te testen na de merge: de echte vrijdagrun, de melding en het
+    goedkeuren op GitHub. Dat kan niet vanaf een branch.
 
   **Voorwaarden gelezen op 2026-12-23**
   - Teksten mogen: provincie Limburg en Peel en Maas (alleen de beelden zijn
     voorbehouden), Eijsden-Margraten (geen voorbehoud), CBS (CC BY 4.0).
+  - Ook goed: Beesel, Brunssum en Valkenburg (proclaimer zonder voorbehoud),
+    Weert (alleen de beelden zijn voorbehouden), Gulpen-Wittem en Zuid-Holland
+    (nergens voorwaarden of een voorbehoud gevonden).
   - Mag niet zonder afspraak: Stein en het RIVM.
-  - Zuid-Holland en Maastricht: geen voorwaarden gevonden.
+  - Eerst vragen: Maastricht en Waterschap Limburg. Er staat een © onder hun
+    site, dat kan een voorbehoud zijn.
+  - Horst aan de Maas, Echt-Susteren, Roermond en Venray weigeren automatische
+    toegang (403). Voerendaal heeft geen werkende feed.
 
   **De rest van Nederland, bronnen getest op 2026-12-23**
   - Er is nog te weinig dat zonder te vragen mag. Provincie Zuid-Holland
@@ -3326,8 +3348,8 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   **Open vragen voor Maarten en Erik**
   - Zijn er in een week meer dan 5 goede verhalen: krijgen leden die extra, of
     schuiven ze door naar de volgende week?
-  - Op welke dag? De algemene nieuwsbrief uit PR #74 gaat op zaterdag.
-  - Wie controleert de editie, en wie zoekt het eigen verhaal?
+  - Wie zoekt het eigen verhaal? (De dag is vrijdag en Maarten keurt goed:
+    besloten 2026-12-23.)
 
   **Klaar als:** `brightnews.online/limburg` elke week nieuwe Limburgse
   verhalen toont met de rest van Nederland eronder, iemand zich voor de Limburgse nieuwsbrief kan aanmelden, er
