@@ -39,9 +39,6 @@
                 .formatRange(new Date(week.van), new Date(week.tot));
         document.getElementById('li-limburg').replaceChildren(...week.limburg.map(bericht));
         document.getElementById('li-nederland').replaceChildren(...week.nederland.map(bericht));
-        // Voorbeeld voor Maarten: ?vlag=landschap (standaard), titel of band.
-        // shortcut: weg zodra de plek van de vlag gekozen is.
-        document.querySelector('.streek-kop').dataset.vlag = B.param('vlag') || 'landschap';
     }
 
     B.start(teken);

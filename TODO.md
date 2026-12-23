@@ -3186,7 +3186,9 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
 
   - De pagina toont het nieuws van één week. De plaats en de datum staan aan
     het begin van elk bericht.
-  - Dezelfde stijl als BrightNews nu, met iets van de Limburgse vlag.
+  - Dezelfde stijl als BrightNews nu. De Limburgse vlag met leeuw wappert in
+    het getekende landschap bovenaan. Afgevallen: de vlag bij de titel en een
+    band in de vlagkleuren.
   - Eerst bouwen, dan pas L1 en Nature Today om toestemming vragen, zodat ze
     kunnen zien waar hun nieuws terechtkomt. Maarten vraagt dat zelf.
 
