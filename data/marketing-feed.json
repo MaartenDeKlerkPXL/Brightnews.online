@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-23T00:25:46.459Z",
+ "gegenereerd": "2026-12-23T12:20:53.941Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "17980283372594dwjtb5o5",
+     "titel": "Braziliaanse kapper geeft kinderen met brandwonden hun haar en zelfvertrouwen terug",
+     "teaser": "In São Paulo maakt kapper Francisco Oliveira al sinds 2018 op maat gemaakte haarprothesen voor kinderen die door brandwonden, alopecia of andere aandoeningen hun haar verloren. Hij doet dit gratis, betaald uit de inkomsten van zijn eigen kapperszaak, en bedacht elk stuk zorgvuldig volgens de exacte maten van het kind. Zijn werk begon vier jaar geleden met de kleine João,...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/braziliaanse-kapper-geeft-kinderen-met-brandwonden-hun-haar-en-zelfvertrouwen-te-17980283372594dwjtb5o5.html"
+    },
     {
      "id": "1797941934093p6je7o2qu",
      "titel": "Purple Heart en moederbrief keren terug naar familie gesneuvelde marinier",
@@ -22,12 +30,12 @@
      "url": "https://brightnews.online/articles/nl/potluck-in-chelsea-groeit-uit-tot-longest-table-in-dertig-steden-179789889711960hgbucs5.html"
     },
     {
-     "id": "1797855502188yrj82lss7",
-     "titel": "Autistische man recyclet 1 miljoen blikjes en flessen voor goed doel",
-     "teaser": "Een autistische inwoner van de Australische hoofdstad Canberra heeft meer dan 1 miljoen glazen flessen en metalen blikjes gerecycled om geld in te zamelen voor een goed doel. Via zijn sociale onderneming 'RecycleAbilities' bewijst Ryan Gilligan dat iedereen een waardevolle bijdrage aan de gemeenschap kan leveren. Gilligan wordt omschreven als autistisch, non-verbaal en verstandelijk beperkt. Zijn moeder Carinna richtte RecycleAbilities...",
-     "score": 10,
+     "id": "1798028423137642cubdeu",
+     "titel": "Verdwaalde wandelaar breekt in bij hut op Mount Elbert",
+     "teaser": "Aidan Albidrez raakte verdwaald op Mount Elbert in Colorado nadat zijn telefoon, zijn enige kaart, uitviel. Hij liep bijna 26 uur door sneeuw en ijskoud water, viel zo'n 20 keer in een rivier en overnachtte bij temperaturen van 7 graden onder nul onder takken. De volgende ochtend zag hij een huis, brak een raam in toen niemand opendeed, en belde...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/autistische-man-recyclet-1-miljoen-blikjes-en-flessen-voor-goed-doel-1797855502188yrj82lss7.html"
+     "url": "https://brightnews.online/articles/nl/verdwaalde-wandelaar-breekt-in-bij-hut-op-mount-elbert-1798028423137642cubdeu.html"
     },
     {
      "id": "1797985490905qoycxic0r",
@@ -36,14 +44,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/tatas-for-toys-haalt-recordbedrag-van-70-000-dollar-op-voor-zieke-kinderen-1797985490905qoycxic0r.html"
-    },
-    {
-     "id": "179798546521988zqurxyd",
-     "titel": "Seattle-kunstenaar verwijdert deadnames van kerstsokken",
-     "teaser": "Molly Hottle, oprichter van Seattle Chainstitch Massacre, borduurt al jaren met een eeuwenoude kettingsteekmachine uit de jaren dertig. Nadat een moeder haar vroeg om de deadname van haar kind op een kerstsok te verwijderen en te vervangen door de gekozen naam, besloot Hottle dit gratis aan te bieden aan trans personen. Op Instagram kondigde ze aan: wie een deadname op...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/seattle-kunstenaar-verwijdert-deadnames-van-kerstsokken-179798546521988zqurxyd.html"
     }
    ],
    "dagoverzichten": [
@@ -66,6 +66,14 @@
   "en": {
    "top": [
     {
+     "id": "17980283372594dwjtb5o5",
+     "titel": "Brazilian barber gives hair and confidence back to children with burns",
+     "teaser": "In São Paulo, barber Francisco Oliveira has been creating custom-made hair prosthetics for children who have lost their hair due to burns, alopecia or other conditions since 2018. He does this free of charge, funded by the income from his own barbershop, and carefully crafts each piece according to the child's exact measurements. His work began four years ago with...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/brazilian-barber-gives-hair-and-confidence-back-to-children-with-burns-17980283372594dwjtb5o5.html"
+    },
+    {
      "id": "1797941934093p6je7o2qu",
      "titel": "Purple Heart and mother's letter return to family of fallen Marine",
      "teaser": "A shopper at a Goodwill store in Cadillac, Michigan, found a Purple Heart and a letter that Norma Gooderham wrote to her son Eugene in December 1943. Eugene, a Marine with the 8th Marines, was killed on June 17, 1944, at Saipan and was buried at sea. The discovery was brought to the Duane E. Dewey VA Clinic, where Marc...",
@@ -82,12 +90,12 @@
      "url": "https://brightnews.online/articles/en/potluck-in-chelsea-grows-into-longest-table-in-thirty-cities-179789889711960hgbucs5.html"
     },
     {
-     "id": "1797855502188yrj82lss7",
-     "titel": "Autistic man recycles 1 million cans and bottles for charity",
-     "teaser": "An autistic resident of the Australian capital Canberra has recycled more than 1 million glass bottles and metal cans to raise money for charity. Through his social enterprise 'RecycleAbilities', Ryan Gilligan proves that everyone can make a valuable contribution to the community. Gilligan is described as autistic, non-verbal and intellectually disabled. His mother Carinna founded RecycleAbilities in 2021 with support...",
-     "score": 10,
+     "id": "1798028423137642cubdeu",
+     "titel": "Lost hiker breaks into cabin on Mount Elbert",
+     "teaser": "Aidan Albidrez became lost on Mount Elbert in Colorado after his phone, his only map, died. He hiked for nearly 26 hours through snow and freezing water, fell into a river some 20 times, and spent the night under branches at temperatures of 7 degrees below zero. The next morning he spotted a house, broke a window when no one...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/autistic-man-recycles-1-million-cans-and-bottles-for-charity-1797855502188yrj82lss7.html"
+     "url": "https://brightnews.online/articles/en/lost-hiker-breaks-into-cabin-on-mount-elbert-1798028423137642cubdeu.html"
     },
     {
      "id": "1797985490905qoycxic0r",
@@ -96,14 +104,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/tatas-for-toys-raises-record-70-000-for-sick-children-1797985490905qoycxic0r.html"
-    },
-    {
-     "id": "179798546521988zqurxyd",
-     "titel": "Seattle artist removes deadnames from Christmas stockings",
-     "teaser": "Molly Hottle, founder of Seattle Chainstitch Massacre, has been embroidering for years using a vintage chain stitch machine from the 1930s. After a mother asked her to remove her child's deadname from a Christmas stocking and replace it with their chosen name, Hottle decided to offer this service for free to trans people. She announced on Instagram: anyone with a...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/seattle-artist-removes-deadnames-from-christmas-stockings-179798546521988zqurxyd.html"
     }
    ],
    "dagoverzichten": [
@@ -126,6 +126,14 @@
   "de": {
    "top": [
     {
+     "id": "17980283372594dwjtb5o5",
+     "titel": "Brasilianischer Friseur gibt Kindern mit Brandwunden Haare und Selbstvertrauen zurück",
+     "teaser": "In São Paulo stellt Friseur Francisco Oliveira seit 2018 maßgefertigte Haarprothesen für Kinder her, die durch Brandwunden, Alopezie oder andere Erkrankungen ihr Haar verloren haben. Er tut dies kostenlos, finanziert aus den Einnahmen seines eigenen Friseursalons, und fertigt jedes Stück sorgfältig nach den genauen Maßen des Kindes an. Seine Arbeit begann vor vier Jahren mit dem kleinen João, der bei...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/brasilianischer-friseur-gibt-kindern-mit-brandwunden-haare-und-selbstvertrauen-z-17980283372594dwjtb5o5.html"
+    },
+    {
      "id": "1797941934093p6je7o2qu",
      "titel": "Purple Heart und Mutterbrief kehren zur Familie des gefallenen Marines zurück",
      "teaser": "Eine Käuferin in einem Goodwill-Geschäft in Cadillac, Michigan, fand eine Purple Heart und einen Brief, den Norma Gooderham im Dezember 1943 an ihren Sohn Eugene schrieb. Eugene, Marine bei den 8th Marines, fiel am 17. Juni 1944 bei Saipan und wurde auf dem Meer beigesetzt. Der Fund wurde zur Duane E. Dewey VA Clinic gebracht, wo Marc Robinson und Ron...",
@@ -142,12 +150,12 @@
      "url": "https://brightnews.online/articles/de/potluck-in-chelsea-wachst-zur-longest-table-in-drei-ig-stadten-179789889711960hgbucs5.html"
     },
     {
-     "id": "1797855502188yrj82lss7",
-     "titel": "Autistischer Mann recycelt 1 Million Dosen und Flaschen für gemeinnützigen Zweck",
-     "teaser": "Ein autistischer Bewohner der australischen Hauptstadt Canberra hat mehr als 1 Million Glasflaschen und Metalldosen recycelt, um Geld für einen gemeinnützigen Zweck zu sammeln. Über sein Sozialunternehmen RecycleAbilities beweist Ryan Gilligan, dass jeder einen wertvollen Beitrag zur Gemeinschaft leisten kann. Gilligan wird als autistisch, nicht-verbal und geistig behindert beschrieben. Seine Mutter Carinna gründete RecycleAbilities 2021 mit Unterstützung des australischen Versicherungsprogramms...",
-     "score": 10,
+     "id": "1798028423137642cubdeu",
+     "titel": "Verirrter Wanderer bricht in Hütte am Mount Elbert ein",
+     "teaser": "Aidan Albidrez verirrte sich am Mount Elbert in Colorado, nachdem sein Telefon – seine einzige Karte – ausfiel. Er wanderte fast 26 Stunden lang durch Schnee und eiskaltes Wasser, fiel etwa 20 Mal in einen Fluss und übernachtete bei Temperaturen von 7 Grad unter Null unter Ästen. Am nächsten Morgen sah er ein Haus, brach ein Fenster ein, als niemand...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/autistischer-mann-recycelt-1-million-dosen-und-flaschen-fur-gemeinnutzigen-zweck-1797855502188yrj82lss7.html"
+     "url": "https://brightnews.online/articles/de/verirrter-wanderer-bricht-in-hutte-am-mount-elbert-ein-1798028423137642cubdeu.html"
     },
     {
      "id": "1797985490905qoycxic0r",
@@ -156,14 +164,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/tatas-for-toys-sammelt-rekordbetrag-von-70-000-dollar-fur-kranke-kinder-1797985490905qoycxic0r.html"
-    },
-    {
-     "id": "179798546521988zqurxyd",
-     "titel": "Seattle-Künstlerin entfernt Deadnames von Weihnachtssocken",
-     "teaser": "Molly Hottle, Gründerin von Seattle Chainstitch Massacre, stickt seit Jahren mit einer antiken Kettenstichmaschine aus den 1930er Jahren. Nachdem eine Mutter sie bat, den Deadname ihres Kindes auf einer Weihnachtssocke zu entfernen und durch den gewählten Namen zu ersetzen, beschloss Hottle, dies kostenlos für trans Personen anzubieten. Auf Instagram kündigte sie an: Wer einen Deadname auf seiner Socke hat, darf...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/seattle-kunstlerin-entfernt-deadnames-von-weihnachtssocken-179798546521988zqurxyd.html"
     }
    ],
    "dagoverzichten": [
@@ -186,6 +186,14 @@
   "fr": {
    "top": [
     {
+     "id": "17980283372594dwjtb5o5",
+     "titel": "Un coiffeur brésilien redonne cheveux et confiance aux enfants brûlés",
+     "teaser": "À São Paulo, le coiffeur Francisco Oliveira fabrique depuis 2018 des prothèses capillaires sur mesure pour les enfants ayant perdu leurs cheveux à cause de brûlures, d'alopécie ou d'autres affections. Il le fait gratuitement, financé par les revenus de son propre salon de coiffure, et conçoit chaque pièce avec soin selon les mesures exactes de l'enfant. Son projet a commencé...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/un-coiffeur-bresilien-redonne-cheveux-et-confiance-aux-enfants-brules-17980283372594dwjtb5o5.html"
+    },
+    {
      "id": "1797941934093p6je7o2qu",
      "titel": "Purple Heart et lettre maternelle retrouvent la famille d'un marine tombé au combat",
      "teaser": "Une cliente d'un magasin Goodwill à Cadillac, au Michigan, a découvert une Purple Heart et une lettre que Norma Gooderham avait écrite à son fils Eugene en décembre 1943. Eugene, marine au sein du 8th Marines, a été tué le 17 juin 1944 à Saipan et a été inhumé en mer. La découverte a été apportée à la Duane E....",
@@ -202,12 +210,12 @@
      "url": "https://brightnews.online/articles/fr/un-potluck-a-chelsea-devient-the-longest-table-dans-trente-villes-179789889711960hgbucs5.html"
     },
     {
-     "id": "1797855502188yrj82lss7",
-     "titel": "Un homme autiste recycle 1 million de canettes et bouteilles pour une cause",
-     "teaser": "Un habitant autiste de la capitale australienne Canberra a recyclé plus d'un million de bouteilles en verre et de canettes métalliques pour collecter des fonds destinés à une cause. Par le biais de son entreprise sociale « RecycleAbilities », Ryan Gilligan prouve que chacun peut apporter une contribution précieuse à la communauté. Gilligan est décrit comme autiste, non-verbal et présentant...",
-     "score": 10,
+     "id": "1798028423137642cubdeu",
+     "titel": "Randonneur égaré s'introduit dans une cabane sur Mount Elbert",
+     "teaser": "Aidan Albidrez s'est égaré sur Mount Elbert au Colorado après que son téléphone, sa seule carte, ait cessé de fonctionner. Il a marché pendant près de 26 heures dans la neige et l'eau glaciale, tombant environ 20 fois dans une rivière et passant la nuit à des températures de 7 degrés sous zéro sous des branches. Le lendemain matin, il...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/un-homme-autiste-recycle-1-million-de-canettes-et-bouteilles-pour-une-cause-1797855502188yrj82lss7.html"
+     "url": "https://brightnews.online/articles/fr/randonneur-egare-s-introduit-dans-une-cabane-sur-mount-elbert-1798028423137642cubdeu.html"
     },
     {
      "id": "1797985490905qoycxic0r",
@@ -216,14 +224,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/tatas-for-toys-recolte-un-montant-record-de-70-000-dollars-pour-les-enfants-mala-1797985490905qoycxic0r.html"
-    },
-    {
-     "id": "179798546521988zqurxyd",
-     "titel": "Une artiste de Seattle efface les deadnames des bas de Noël",
-     "teaser": "Molly Hottle, fondatrice de Seattle Chainstitch Massacre, brode depuis des années avec une machine à chaînette vintage des années trente. Après qu'une mère lui ait demandé d'effacer le deadname de son enfant sur un bas de Noël et de le remplacer par le nom choisi, Hottle a décidé de proposer ce service gratuitement aux personnes trans. Sur Instagram, elle a...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/une-artiste-de-seattle-efface-les-deadnames-des-bas-de-noel-179798546521988zqurxyd.html"
     }
    ],
    "dagoverzichten": [
@@ -246,6 +246,14 @@
   "es": {
    "top": [
     {
+     "id": "17980283372594dwjtb5o5",
+     "titel": "Peluquero brasileño devuelve cabello y confianza a niños con quemaduras",
+     "teaser": "En São Paulo, el peluquero Francisco Oliveira ha estado creando prótesis capilares personalizadas desde 2018 para niños que perdieron su cabello por quemaduras, alopecia u otras afecciones. Lo hace de forma gratuita, financiado con los ingresos de su propia peluquería, y elabora cada pieza cuidadosamente según las medidas exactas del niño. Su trabajo comenzó hace cuatro años con el pequeño...",
+     "score": 10,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/peluquero-brasileno-devuelve-cabello-y-confianza-a-ninos-con-quemaduras-17980283372594dwjtb5o5.html"
+    },
+    {
      "id": "1797941934093p6je7o2qu",
      "titel": "Purple Heart y carta de madre regresan a la familia del marino caído",
      "teaser": "Una compradora en una tienda Goodwill en Cadillac, Michigan, encontró una Purple Heart y una carta que Norma Gooderham escribió en diciembre de 1943 a su hijo Eugene. Eugene, marino en la 8th Marines, cayó el 17 de junio de 1944 en Saipan y fue enterrado en el mar. El hallazgo fue llevado a la Duane E. Dewey VA Clinic,...",
@@ -262,12 +270,12 @@
      "url": "https://brightnews.online/articles/es/una-comida-compartida-en-chelsea-se-convierte-en-longest-table-en-treinta-ciudad-179789889711960hgbucs5.html"
     },
     {
-     "id": "1797855502188yrj82lss7",
-     "titel": "Hombre autista recicla 1 millón de latas y botellas para una causa benéfica",
-     "teaser": "Un residente autista de la capital australiana Canberra ha reciclado más de 1 millón de botellas de vidrio y latas de metal para recaudar dinero para una causa benéfica. A través de su empresa social «RecycleAbilities», Ryan Gilligan demuestra que todos pueden hacer una contribución valiosa a la comunidad. Gilligan se describe como autista, no verbal y con discapacidad intelectual....",
-     "score": 10,
+     "id": "1798028423137642cubdeu",
+     "titel": "Excursionista perdido irrumpe en una cabaña en Mount Elbert",
+     "teaser": "Aidan Albidrez se perdió en Mount Elbert en Colorado después de que su teléfono, su único mapa, se apagara. Caminó casi 26 horas a través de nieve y agua helada, cayó aproximadamente 20 veces en un río y pasó la noche bajo ramas a temperaturas de 7 grados bajo cero. A la mañana siguiente vio una casa, rompió una ventana...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/hombre-autista-recicla-1-millon-de-latas-y-botellas-para-una-causa-benefica-1797855502188yrj82lss7.html"
+     "url": "https://brightnews.online/articles/es/excursionista-perdido-irrumpe-en-una-cabana-en-mount-elbert-1798028423137642cubdeu.html"
     },
     {
      "id": "1797985490905qoycxic0r",
@@ -276,14 +284,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/tatas-for-toys-recauda-cantidad-record-de-70-000-dolares-para-ninos-enfermos-1797985490905qoycxic0r.html"
-    },
-    {
-     "id": "179798546521988zqurxyd",
-     "titel": "Artista de Seattle elimina deadnames de calcetines navideños",
-     "teaser": "Molly Hottle, fundadora de Seattle Chainstitch Massacre, borda desde hace años con una máquina de puntada de cadena vintage de los años treinta. Después de que una madre le pidiera que eliminara el deadname de su hijo en un calcetín navideño y lo reemplazara por el nombre elegido, Hottle decidió ofrecer este servicio de forma gratuita a personas trans. En...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/artista-de-seattle-elimina-deadnames-de-calcetines-navidenos-179798546521988zqurxyd.html"
     }
    ],
    "dagoverzichten": [
