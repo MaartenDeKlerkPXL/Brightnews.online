@@ -87,7 +87,7 @@ module.exports = [
         rules: { 'no-unused-vars': 'warn' },
     },
     {
-        files: ['js/**/*.js', 'data/translations.js'],
+        files: ['js/**/*.js', 'data/translations.js', 'playground/**/*.js'],
         languageOptions: {
             ecmaVersion: 2022,
             sourceType: 'script',
