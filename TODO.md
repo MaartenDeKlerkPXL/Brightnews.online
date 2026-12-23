@@ -3217,8 +3217,17 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
     past goed.
   - Belgisch Limburg is nog niet gemeten. De feed van Het Belang van Limburg
     werkte niet.
-  - L1 en De Limburger maken deze verhalen zelf. **Eerst toestemming vragen**,
-    en liever putten uit verenigingen, gemeenten en natuurorganisaties.
+  - **Een bron vermelden is niet genoeg (voorwaarden gelezen 2026-12-23).**
+    L1 staat zijn feed alleen toe zonder commercieel doel of betaalde dienst,
+    en zonder de inhoud te bewerken. De Limburger behoudt alle rechten voor en
+    sluit AI-verwerking uit. WeertdeGekste en Het Limburgs Landschap vragen
+    schriftelijke toestemming. Nature Today: titel en inleiding mogen met bron
+    en link, regelmatig overnemen en foto's alleen met toestemming.
+    De persexceptie (Auteurswet art. 15) geldt niet als de rechten
+    uitdrukkelijk zijn voorbehouden.
+  - Dus: **eerst schriftelijke toestemming, dan pas in `FEEDS`.** Zonder
+    toestemming wel: persberichten, eigen verhalen, en nieuws dat
+    verenigingen, scholen en gemeenten ons zelf sturen.
 
   **Werk voor Maarten**
   1. Ontwerpvarianten voor de homepage met provinciekeuze en secties.
@@ -3279,7 +3288,7 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
      en zijn actief: Nature Today (`naturetoday.com/intl/nl/rss`, meerdere per
      dag, beste eerste proef), NU.nl Goed nieuws (`nu.nl/rss/goed-nieuws`,
      1 tot 3 per maand), Natuurmonumenten (`natuurmonumenten.nl/rss.xml`) en
-     VRT NWS (veel ruis). Eerst nagaan of de voorwaarden dit gebruik toestaan.
+     VRT NWS (veel ruis). Voorwaarden: zie punt 91, eerst toestemming vragen.
   3. *Lezers sturen goed nieuws in.* Het voorbeeld uit het gesprek: lokaal
      nieuws van verenigingen scoort in de krant, omdat mensen zichzelf
      erin zien en het doorsturen. Voor ons: een formulier, wij of de AI
