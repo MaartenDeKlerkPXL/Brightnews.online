@@ -3214,6 +3214,18 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   - Nog te testen na de merge: de echte vrijdagrun, de melding en het
     goedkeuren op GitHub. Dat kan niet vanaf een branch.
 
+  **Goed nieuws insturen (gebouwd 2026-12-23).** De knop op de pagina opent het
+  contactformulier met het onderwerp "Goed nieuws insturen". Daarbij hoort een
+  verplicht vinkje: we mogen de tekst inkorten en herschrijven, ook met AI, en
+  met de foto's plaatsen op de site en in de nieuwsbrief. De tip komt als mail
+  binnen op info@. Foto's sturen mensen per mail na, een uploadveld is er
+  bewust niet.
+  - **Vóór de merge `supabase/tips-2026-12-23.sql` draaien.** Zonder die stap
+    geeft alleen een tip een foutmelding, gewone berichten blijven werken.
+    Getest in een lokale Postgres, nog niet in Supabase gezet.
+  - Een tip komt niet vanzelf op de pagina. Dat blijft handwerk, zodat er
+    altijd iemand naar kijkt.
+
   **Voorwaarden gelezen op 2026-12-23**
   - Teksten mogen: provincie Limburg en Peel en Maas (alleen de beelden zijn
     voorbehouden), Eijsden-Margraten (geen voorbehoud), CBS (CC BY 4.0).
