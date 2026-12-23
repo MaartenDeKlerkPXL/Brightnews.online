@@ -3184,13 +3184,29 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   - De Limburgse nieuwsbrief hieronder blijft: de pagina is dan de plek waar
     de verhalen staan, de nieuwsbrief brengt mensen er elke week naartoe.
 
+  - De pagina toont het nieuws van één week. De plaats en de datum staan aan
+    het begin van elk bericht.
+  - Dezelfde stijl als BrightNews nu, met iets van de Limburgse vlag.
+  - Eerst bouwen, dan pas L1 en Nature Today om toestemming vragen, zodat ze
+    kunnen zien waar hun nieuws terechtkomt. Maarten vraagt dat zelf.
+
+  **Eerste versie gebouwd (branch `maarten/limburg`, 2026-12-23).**
+  `limburg.html`, `js/v5/limburg.js` en `data/limburg.json` met echt nieuws van
+  17 t/m 23 december. Een nieuwe week is nu nog handwerk: het bestand in
+  `data/` vervangen. De pagina staat op noindex en niet in het menu tot er
+  genoeg nieuws is.
+
+  **Voorwaarden gelezen op 2026-12-23**
+  - Teksten mogen: provincie Limburg en Peel en Maas (alleen de beelden zijn
+    voorbehouden), Eijsden-Margraten (geen voorbehoud), CBS (CC BY 4.0).
+  - Mag niet zonder afspraak: Stein en het RIVM.
+  - Zuid-Holland en Maastricht: geen voorwaarden gevonden.
+
   **De rest van Nederland, bronnen getest op 2026-12-23**
   - Er is nog te weinig dat zonder te vragen mag. Provincie Zuid-Holland
-    (`zuid-holland.nl/actueel/nieuws/?rss=true`), het RIVM
-    (`rivm.nl/nieuws/rss.xml`) en het CBS
+    (`zuid-holland.nl/actueel/nieuws/?rss=true`) en het CBS
     (`cbs.nl/nl-nl/rss-feeds/alle-nieuwsberichten`, CC BY 4.0) geven samen een
-    handvol geschikte berichten per twee weken. De voorwaarden van
-    Zuid-Holland en het RIVM moeten nog worden nagekeken.
+    paar geschikte berichten per twee weken.
   - Nature Today past het best (56 berichten in twee weken, veel natuurnieuws
     uit heel Nederland), maar vraagt toestemming.
   - Rijksoverheid.nl is grotendeels CC0, maar er is nog geen werkende feed
