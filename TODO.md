@@ -3,6 +3,9 @@
 > 🧭 **Nieuw plan (2026-12-23): punt 91.** Een wekelijkse nieuwsbrief met goed
 > nieuws uit Nederlands Limburg, naast de gewone site. De site en de vijf talen
 > blijven zoals ze zijn. Bouwen kan pas als PR #74 gemerged is.
+>
+> 👥 **Werkverdeling (Maarten, 2026-12-23):** punten met Eriks naam pakken
+> Maarten en Claude vanaf nu ook op.
 
 > 🚨 **ZEER HOGE PRIORITEIT (2026-10-30): punt 67** — een skill "Is mijn
 > website goed beschermd" maken aan de hand van de pdf en een foto, en Oh My
@@ -3190,20 +3193,18 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   - Later contact met positief-nieuws.nl over naar elkaar verwijzen, zodra er
     iets te laten zien is.
 
-  **Nog beslissen: gratis of alleen voor betalende leden?** Maarten wilde hem
-  alleen voor leden. Claude raadt aan de nieuwsbrief gratis te maken: een
-  Limburgs verhaal werkt omdat mensen het doorsturen, en dan moet iedereen het
-  kunnen openen. Leden krijgen dan iets extra's, bijvoorbeeld alle oude edities
-  op de site. Betaald gebruik maakt toestemming van bronnen ook lastiger.
+  - **De nieuwsbrief is gratis en heeft 3 tot 5 verhalen per week.** Betalende
+    leden kunnen daarnaast alle oude edities op de site lezen.
+  - Het werk dat voor Erik op de lijst stond, doen Maarten en Claude ook.
 
   **Voorstellen van Claude, nog te bevestigen**
-  - 5 tot 8 verhalen per editie, met de plaatsnaam erbij.
+  - Bij elk verhaal staat de plaatsnaam.
   - Hooguit 1 op de 5 verhalen is grensnieuws, en alleen als een Limburger er
     makkelijk heen kan, er Limburgers aan meedoen, of het iets gedeelds is (de
     Maas, natuur, carnaval, het Drielandenpunt).
   - Elke week één eigen verhaal.
   - Eerst twee weken de geschikte verhalen verzamelen zonder iets te
-    versturen, na de kerstvakantie. Lukken 5 goede verhalen per week, dan
+    versturen, na de kerstvakantie. Lukken 3 goede verhalen per week, dan
     bouwen we.
 
   **De bronnenregel (besloten 2026-12-23).** De Limburgse nieuwsbrief
@@ -3268,7 +3269,7 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   3. Het vinkje "Goed nieuws uit Limburg" bij de aanmelding.
   4. Organisaties zoeken voor eigen verhalen.
 
-  **Werk voor Erik (via PR, na PR #74)**
+  **Techniek, ook door Maarten en Claude (via PR, na PR #74)**
   1. Limburgs nieuws apart ophalen, zodat het niet tussen het wereldnieuws op
      de site komt.
   2. De voorkeur per abonnee bewaren en de nieuwsbrief versturen, bovenop wat
@@ -3276,7 +3277,8 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   3. Het privacybeleid aanvullen met de voorkeur en de ingestuurde tips.
 
   **Open vragen voor Maarten en Erik**
-  - Gratis of betaald (zie hierboven)?
+  - Zijn er in een week meer dan 5 goede verhalen: krijgen leden die extra, of
+    schuiven ze door naar de volgende week?
   - Op welke dag? De algemene nieuwsbrief uit PR #74 gaat op zaterdag.
   - Wie controleert de editie, en wie zoekt het eigen verhaal?
 
