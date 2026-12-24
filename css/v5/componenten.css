@@ -2980,9 +2980,10 @@ body[data-pagina="bedankt"] :is(.navbar, .mobiel-menu) .btn--primary {
     min-width: 0;
 }
 
-.nieuwsbrief-blok__status:empty,
+/* Leeg: geen ruimte innemen, maar wel bestaan. Een schermlezer meldt de tekst
+   alleen als dit blok er al was. */
 .nieuwsbrief-blok__status:not(:has(span:not([hidden]))) {
-    display: none;
+    position: absolute;
 }
 
 .nieuwsbrief-blok__fout {

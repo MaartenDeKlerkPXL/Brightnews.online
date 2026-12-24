@@ -65,14 +65,15 @@
                 </div>
                 <label class="invoer__label" for="nb-email" data-i18n="v5_in_email">E-mailadres</label>
                 <div class="nieuwsbrief-blok__rij">
-                    <input class="invoer__veld" type="email" id="nb-email" name="email" maxlength="254" autocomplete="email" required aria-describedby="nb-status">
+                    <input class="invoer__veld" type="email" id="nb-email" name="email" maxlength="254" autocomplete="email" required>
                     <button class="btn btn--primary" type="submit"><span data-i18n="v5_nb_knop">Inschrijven</span></button>
                 </div>
                 <p class="nieuwsbrief-blok__status" id="nb-status" role="status">
                     <span data-nb-staat="gelukt" data-i18n="v5_nb_gelukt" hidden>Kijk in je mail: klik op de link om je inschrijving te bevestigen.</span>
                     <span class="nieuwsbrief-blok__fout" data-nb-staat="fout-email" data-i18n="v5_nb_fout_email" hidden>Vul een volledig e-mailadres in.</span>
-                    <span class="nieuwsbrief-blok__fout" data-nb-staat="te-snel" data-i18n="v5_form_even_wachten" hidden>Je hebt net al een bericht gestuurd. Wacht een halve minuut en probeer het dan opnieuw.</span>
-                    <span class="nieuwsbrief-blok__fout" data-nb-staat="te-vaak" data-i18n="v5_form_te_vaak" hidden>Je hebt in korte tijd veel berichten gestuurd. Probeer het over een uur opnieuw.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="te-snel" data-i18n="v5_nb_te_snel" hidden>Je hebt net al iets verstuurd. Wacht een halve minuut en probeer het dan opnieuw.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="te-vaak" data-i18n="v5_nb_te_vaak" hidden>Je hebt het in korte tijd vaak geprobeerd. Probeer het over een uur opnieuw.</span>
+                    <span class="nieuwsbrief-blok__fout" data-nb-staat="te-druk" data-i18n="v5_nb_te_druk" hidden>Er schrijven zich nu heel veel mensen tegelijk in. Probeer het over een uur opnieuw.</span>
                     <span class="nieuwsbrief-blok__fout" data-nb-staat="fout" data-i18n="v5_in_fout_algemeen" hidden>Er ging iets mis. Controleer je verbinding en probeer het opnieuw.</span>
                 </p>
             </form>
