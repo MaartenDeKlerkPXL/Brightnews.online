@@ -2603,3 +2603,27 @@ Niet bright-waardig: 3. Twijfel: 3.
 - **Link:** (zie item 1797985490905qoycxic0r)
 
 **Patroon:** Drie van de drie afgekeurde artikelen kwamen van Upworthy.com en waren alle drie losse historische/culturele trivia-stukjes zonder actuele aanleiding (Sam Pickering, Freddie Mercury, John Denver) — geen nieuwsgebeurtenis, geen hulp of verandering, puur "leuk weetje". Dat is een vast patroon bij deze bron deze nacht en verdient aandacht in de selectieprompt of bij de inkoopfilter voor Upworthy-content.
+
+### 2026-12-24, 09:15 Europe/Amsterdam
+
+Beoordeeld: 12 artikelen, gepubliceerd tussen 2026-12-23 12:18 en 2026-12-24 00:20.
+Niet bright-waardig: 0. Twijfel: 3.
+
+#### Twijfelgeval: Voyager vliegt veertig jaar geleden non-stop rond de wereld
+- **Gepubliceerd:** 2026-12-23 12:18 · Tech · GoodNewsNetwork.org
+- **Waar het over gaat:** Een terugblik op het vliegtuig Voyager, dat in 1986 als eerste non-stop en zonder bijtanken de wereld rondvloog, met achtergrond over het ontwerp door de broers Rutan.
+- **Waarom ik twijfel:** Er zit geen mens in nood, geen hulp en geen actuele ontwikkeling in — het is een historisch weetje. Dat maakt "goed gevoel" en "relevantie" volgens de maatstaf eerder laag (afstandelijk, niche voor luchtvaartliefhebbers), maar het is ook geen productpromotie of iets uit de afwijslijst. Ik zou het laten staan, maar met twijfel of het de score haalt.
+
+#### Twijfelgeval: Beatles verrassen fans met geheime kerstplaat
+- **Gepubliceerd:** 2026-12-23 12:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Terugblik op een exclusieve flexi-disc die The Beatles in 1963 naar hun fanclubleden stuurden, met details over de opnamesessie in Abbey Road.
+- **Waarom ik twijfel:** Leuk en warm kerstverhaal, maar puur muziekgeschiedenis-trivia zonder een actueel mensen-verhaal, redding of hulp. Relevantie en gevoel voelen mild aan in plaats van "oprecht blij of hoopvol". Geen afwijscategorie van toepassing, dus ik keur niet hard af, maar ik twijfel of dit de drempel haalt.
+
+#### Twijfelgeval: Judy Garland weigerde droevige tekst van kerstlied
+- **Gepubliceerd:** 2026-12-24 00:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Achtergrondverhaal over hoe Judy Garland de oorspronkelijke, sombere tekst van "Have Yourself a Merry Little Christmas" liet aanpassen omdat ze bang was dat kijkers haar personage te hardvochtig zouden vinden.
+- **Waarom ik twijfel:** Net als bij de twee bovenstaande: aardig weetje, geen actuele kern van hulp of herstel, vooral entertainmentgeschiedenis. Niet duidelijk uit te sluiten volgens de afwijslijst, maar relevantie en "goed gevoel" lijken me laag. Ik laat het staan met twijfel.
+
+#### Patroon
+
+Drie van de twaalf artikelen (Voyager, de Beatles-kerstplaat en Judy Garland) zijn in de kern nostalgische geschiedenis- of muziektrivia zonder een actueel mensen-verhaal, redding of hulp — twee daarvan van Upworthy.com. Geen van drieën valt onder een harde afwijscategorie, maar ze lijken me zwak op "goed gevoel" en "relevantie" zoals de selectieprompt die omschrijft. Het is het overwegen waard of dit soort kersttrivia bewust bedoeld is als lichte lifestyle-content, of dat de selectie hier te soepel is.

@@ -718,3 +718,10 @@ Verder is de titelstijl correct voor het Duits (hoofdletters op zelfstandige naa
 **Oordeel:** niets aangetroffen.
 
 De titelstijl is correcte Franse zinsstijl, eigennamen (Purple Heart, Goodwill, Cadillac, Michigan, Norma Gooderham, Eugene, 8th Marines, Saipan, Duane E. Dewey VA Clinic) blijven onvertaald, en er zijn geen toegevoegde feiten te zien ten opzichte van het Nederlands. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-24, Spaans
+
+**Artikel:** Voyager vliegt veertig jaar geleden non-stop rond de wereld
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands op de voet, eigennamen (Voyager, Dick en Burt Rutan, Rutan Aircraft Factory/Rutan Aircraft) blijven onvertaald, er zijn geen toegevoegde feiten, de titelstijl is correcte Spaanse zinsstijl zonder hoofdletters op elk woord, en de tekst loopt natuurlijk.
