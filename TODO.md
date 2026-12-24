@@ -3388,7 +3388,12 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   2. Organisaties zoeken voor eigen verhalen.
 
   **Techniek, nog te doen**
-  1. Het privacybeleid aanvullen met de voorkeur en de ingestuurde tips.
+  1. ~~Het privacybeleid aanvullen met de voorkeur en de ingestuurde tips.~~
+     ✅ 2026-12-24, versie 1.2, in vijf talen. Ook toegevoegd: de grondslag van
+     de nieuwsbrief (toestemming), Anthropic als ontvanger en Strato als
+     beheerder van de mailbox. Zet de datum in `js/v5/juridisch.js` op de dag
+     van livegang. **Let op:** de database wist berichten na twee jaar, de
+     mailbox info@ niet. Dat moet met de hand of met een regel bij Strato.
   2. Alles samen testen (PR #74, #77, #78 en de Limburgse nieuwsbrief), en een
      aparte eindcontrole voordat Erik kijkt.
 
