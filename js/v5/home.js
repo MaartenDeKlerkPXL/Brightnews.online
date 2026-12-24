@@ -183,7 +183,8 @@
         bewaar.href = png;
         bewaar.download = bestandsnaam;
         knoppen.appendChild(bewaar);
-        tekst.append(knoppen, B.origineelLink(feit.bronUrl, t('v5_beeld_cijfers', { naam: feit.bron[taal] }), 'original-link'));
+        tekst.append(knoppen, B.origineelLink(feit.bronUrl, t('v5_beeld_cijfers', { naam: feit.bron[taal] }), 'original-link'),
+            B.origineelLink('https://creativecommons.org/licenses/by/4.0/', 'CC BY 4.0', 'original-link'));
 
         blok.append(kaart, tekst);
         return blok;
