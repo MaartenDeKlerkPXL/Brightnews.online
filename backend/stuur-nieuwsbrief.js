@@ -108,11 +108,12 @@ async function verstuur({ naar, onderwerp, html, afmeldUrl }) {
         body: JSON.stringify({ from: AFZENDER, to: [naar], subject: onderwerp, html, headers: { 'List-Unsubscribe': `<${afmeldUrl}>` } }),
     });
     if (!res.ok) {
-        const fout = new Error(`Resend ${res.status}: ${(await res.text()).slice(0, 200)}`);
-        fout.status = res.status;
+        // Alleen de status: het antwoord van Resend kan het adres herhalen, en
+        // dit log is openbaar. 429 is ook "te snel achter elkaar"; dan niet stoppen.
+        const fout = new Error(`Resend ${res.status}`);
+        fout.vol = res.status === 429 && !(await res.text()).includes('rate_limit_exceeded');
         throw fout;
     }
-    return (await res.json()).id ?? null;
 }
 
 function voorbeeld(editie) {
@@ -168,16 +169,21 @@ async function main() {
         const afmeldUrl = `${SITE}/nieuwsbrief.html?afmelden=${a.token}`;
         const { onderwerp, html } = bouwMail(taal, lijst, editieDag, afmeldUrl);
         if (DROOG) { verstuurd++; continue; }
+        // Eerst in het log, dan pas versturen: valt de run ertussen uit, dan
+        // mist iemand hooguit één editie in plaats van hem dubbel te krijgen.
+        const { error: insFout } = await db.from('nieuwsbrief_log').insert({ email: a.email, editie: editieDag });
+        if (insFout) throw new Error(`log schrijven mislukt (${insFout.code}), gestopt`);
         try {
-            const id = await verstuur({ naar: a.email, onderwerp, html, afmeldUrl });
-            const { error: insFout } = await db.from('nieuwsbrief_log').insert({ email: a.email, editie: editieDag, provider_id: id });
-            if (insFout) console.warn(`⚠️  verstuurd maar niet gelogd: ${insFout.message}`);
+            await verstuur({ naar: a.email, onderwerp, html, afmeldUrl });
             verstuurd++;
         } catch (fout) {
             mislukt++;
             console.warn(`⚠️  ${fout.message}`);
+            // Niet verstuurd, dus uit het log: dan gaat hij morgen alsnog.
+            const { error: delFout } = await db.from('nieuwsbrief_log').delete().eq('email', a.email).eq('editie', editieDag);
+            if (delFout) console.warn(`⚠️  log terugdraaien mislukt (${delFout.code})`);
             // Daglimiet van Resend: morgen verder.
-            if (fout.status === 429) break;
+            if (fout.vol) break;
         }
         await wacht(600); // Resend: 2 verzoeken per seconde
     }
