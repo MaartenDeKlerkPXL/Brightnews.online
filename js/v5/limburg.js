@@ -27,6 +27,8 @@
         if (b.grens) kaart.prepend(el('span', 'badge streek-bericht__label', 'Over de grens'));
         if (voorstel) kaart.prepend(el('span', 'badge streek-bericht__label', `Nr. ${nr}`));
         kaart.append(B.origineelLink(b.url, `Bron: ${b.bron}`, 'original-link'));
+        // CC BY vraagt om een link naar de licentie en de vermelding dat de tekst is aangepast.
+        if (b.bron.includes('CC BY 4.0')) kaart.append(B.origineelLink('https://creativecommons.org/licenses/by/4.0/deed.nl', 'Licentie, tekst door ons samengevat', 'original-link'));
         const li = el('li');
         li.append(kaart);
         return li;
