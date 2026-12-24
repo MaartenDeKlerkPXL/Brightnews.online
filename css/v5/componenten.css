@@ -2984,9 +2984,10 @@ html:not([lang="nl"]) .nieuwsbrief-blok__limburg {
     display: none;
 }
 
-.nieuwsbrief-blok__status:empty,
+/* Leeg: geen ruimte innemen, maar wel bestaan. Een schermlezer meldt de tekst
+   alleen als dit blok er al was. */
 .nieuwsbrief-blok__status:not(:has(span:not([hidden]))) {
-    display: none;
+    position: absolute;
 }
 
 .nieuwsbrief-blok__fout {

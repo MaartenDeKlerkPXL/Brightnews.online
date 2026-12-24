@@ -96,10 +96,14 @@
         if (oud) {
             terug.append(B.link('/limburg', null, 'Naar de nieuwste week'));
             document.getElementById('li-kop-limburg').textContent = 'Die week in Limburg';
-        } else if (gevraagd && (await window.bnAccount).premium) {
-            terug.textContent = 'De week die je zocht, konden we niet vinden. Dit is de nieuwste.';
         } else if (gevraagd) {
-            terug.append('Dit is de nieuwste week. De week die je zocht, lees je terug met ', B.link(B.url.abonnementen(), null, 'Premium'), '.');
+            const [{ premium }, { data: weken }] = await Promise.all([window.bnAccount, window.supabaseClient.rpc('limburg_weken')]);
+            if (!premium && gevraagd < dagNieuwste && weken?.includes(gevraagd)) {
+                terug.append('Dit is de nieuwste week. De week die je zocht, lees je terug met ', B.link(B.url.abonnementen(), null, 'Premium'), '.');
+            } else {
+                // Ook vlak na het versturen: GitHub Pages loopt een paar minuten achter op de mail.
+                terug.textContent = 'Die week vinden we niet. Klikte je net op de link in je mail? Kijk dan over een paar minuten nog eens. Dit is de week die er nu staat.';
+            }
         }
         terug.hidden = !gevraagd;
         if (!voorstel) tekenWeken(dagNieuwste, gevraagd).catch(fout => console.warn('BrightNews v5: eerdere weken', fout));

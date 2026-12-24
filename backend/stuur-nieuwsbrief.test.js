@@ -60,8 +60,9 @@ function nepDb(tabellen) {
             lt(k, w) { f.push(r => r[k] != null && new Date(r[k]) < new Date(w)); return vraag; },
             gte(k, w) { f.push(r => new Date(r[k]) >= new Date(w)); return vraag; },
             insert(r) { tabellen[naam].push({ verzonden: new Date().toISOString(), ...r }); return Promise.resolve({}); },
+            delete() { vraag.wis = true; return vraag; },
             upsert(r) { tabellen[naam] = tabellen[naam].filter(o => o.editie !== r.editie).concat(r); return Promise.resolve({}); },
-            then(ok) { ok(vraag.tel ? { count: rijen().length } : { data: rijen() }); },
+            then(ok) { if (vraag.wis) { const weg = rijen(); tabellen[naam] = tabellen[naam].filter(r => !weg.includes(r)); return ok({}); } ok(vraag.tel ? { count: rijen().length } : { data: rijen() }); },
         };
         return vraag;
     } };
@@ -102,6 +103,23 @@ test('versturen: alleen wie Limburg koos en bevestigde, nooit dubbel, binnen de 
     db.tabellen.nieuwsbrief_log = Array.from({ length: 80 }, (_, i) => ({ email: `e${i}`, lijst: 'algemeen', editie: '2026-01-01', verzonden: iso(0) }));
     await draai(db, oudeZaterdag, verse);
     assert.strictEqual(post.length, 1, 'daglimiet geldt voor alle nieuwsbrieven samen');
+
+    // Mislukt: geen adres in het openbare log, en morgen opnieuw. Alleen een
+    // volle daglimiet stopt de run; te snel achter elkaar niet.
+    db.tabellen.nieuwsbrief_log = [];
+    db.tabellen.nieuwsbrief_abonnees.push(a('tweede'));
+    db.tabellen.nieuwsbrief_lijsten.push({ email: 'tweede', lijst: 'limburg', sinds: iso(-30) });
+    const gezegd = [];
+    console.warn.mock.mockImplementation(tekst => gezegd.push(tekst));
+    for (const [reden, pogingen] of [['rate_limit_exceeded', 2], ['daily_quota_exceeded', 1]]) {
+        let n = 0;
+        globalThis.fetch.mock.mockImplementation(async () => { n++; return { ok: false, status: 429, text: async () => `{"name":"${reden}","message":"beide"}` }; });
+        await draai(db, oudeZaterdag, verse);
+        assert.strictEqual(n, pogingen, reden);
+        assert.strictEqual(db.tabellen.nieuwsbrief_log.length, 0);
+    }
+    assert.ok(gezegd.length && gezegd.every(tekst => !tekst.includes('beide')), gezegd.join());
+    process.exitCode = 0;
 
     db.tabellen.nieuwsbrief_log = [];
     await draai(db, oudeZaterdag, { ...verse, goedgekeurd: undefined });

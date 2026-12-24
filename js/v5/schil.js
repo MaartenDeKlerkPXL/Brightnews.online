@@ -450,8 +450,14 @@
             el.hidden = el.dataset.nbStaat !== staat;
         });
         const veldFout = aan => {
-            if (aan) veld.setAttribute('aria-invalid', 'true');
-            else veld.removeAttribute('aria-invalid');
+            if (aan) {
+                veld.setAttribute('aria-invalid', 'true');
+                // Pas nu: verborgen meldingen worden anders alle vijf voorgelezen.
+                veld.setAttribute('aria-describedby', formulier.querySelector('[role="status"]').id);
+            } else {
+                veld.removeAttribute('aria-invalid');
+                veld.removeAttribute('aria-describedby');
+            }
         };
 
         formulier.addEventListener('submit', async e => {
@@ -484,6 +490,7 @@
             } catch (fout) {
                 const tekst = fout?.message || '';
                 if (tekst.includes('ongeldig_adres')) { veldFout(true); toon('fout-email'); }
+                else if (tekst.includes('te_vaak_totaal')) toon('te-druk');
                 else toon(tekst.includes('te_vaak') ? 'te-vaak' : 'fout');
             } finally {
                 knop.removeAttribute('aria-disabled');
