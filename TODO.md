@@ -3394,8 +3394,14 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
      beheerder van de mailbox. Zet de datum in `js/v5/juridisch.js` op de dag
      van livegang. **Let op:** de database wist berichten na twee jaar, de
      mailbox info@ niet. Dat moet met de hand of met een regel bij Strato.
-  2. Alles samen testen (PR #74, #77, #78 en de Limburgse nieuwsbrief), en een
-     aparte eindcontrole voordat Erik kijkt.
+  2. ~~Alles samen testen (PR #74, #77, #78 en #79).~~ ✅ 2026-12-24, op een
+     lokale samenvoeging met master: geen conflicten, alle pagina's op mobiel,
+     tablet en desktop in licht en donker, de formulieren met een nagebootste
+     verbinding, alle SQL op volgorde en de bewaartermijnen in een lokale
+     Postgres. Pas na livegang te testen: echte mails en de goedkeurknop.
+  3. Een aparte eindcontrole voordat Erik kijkt.
+  4. Na het mergen: de nieuwsrun maakt de artikel-, categorie- en
+     themapagina's opnieuw, pas dan staat het inschrijfveld ook daar.
 
   **Open vragen voor Maarten en Erik**
   - Zijn er in een week meer dan 5 goede verhalen: krijgen leden die extra, of
