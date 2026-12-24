@@ -3399,7 +3399,20 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
      tablet en desktop in licht en donker, de formulieren met een nagebootste
      verbinding, alle SQL op volgorde en de bewaartermijnen in een lokale
      Postgres. Pas na livegang te testen: echte mails en de goedkeurknop.
-  3. Een aparte eindcontrole voordat Erik kijkt.
+  3. ~~Een aparte eindcontrole voordat Erik kijkt.~~ ✅ 2026-12-24, door een
+     agent die niet had meegebouwd. Niets blokkerends. Hersteld: een mailadres
+     kon in het openbare log komen, een mail kon dubbel weggaan als het loggen
+     mislukte, een schermlezer las verborgen meldingen voor en het beleid
+     noemde de code tegen spam niet bij de nieuwsbrief. Bewust zo gelaten:
+     - Bij Resend gratis gaan er hooguit 80 nieuwsbrieven per dag weg. Boven
+       zo'n 560 verzendingen per week krijgt een deel de editie niet. Neem vóór
+       die tijd een betaald plan.
+     - Op een drukke verzenddag kan Resend een bevestigingsmail weigeren,
+       terwijl de site "kijk in je mail" zegt. Lost hetzelfde plan op.
+     - Keur je een week pas na zeven dagen goed, dan komt hij online, maar gaat
+       er geen mail weg en komt hij niet bij de oude weken.
+     - Het voorstel is vóór de goedkeuring te openen voor wie het adres kent
+       (`/limburg?voorstel`). Google neemt het niet op.
   4. Na het mergen: de nieuwsrun maakt de artikel-, categorie- en
      themapagina's opnieuw, pas dan staat het inschrijfveld ook daar.
 
