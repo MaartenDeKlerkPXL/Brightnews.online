@@ -139,7 +139,7 @@
 
 .streek-bericht__tekst { color: var(--text-secondary); }
 .streek-bericht__tekst strong { color: var(--text-primary); font-weight: 600; }
-.streek-bericht .original-link { margin-top: auto; }
+.streek-bericht__tekst + .original-link { margin-top: auto; }
 
 /* Het eerste bericht van Limburg is het grootste. */
 @media (min-width: 768px) {
