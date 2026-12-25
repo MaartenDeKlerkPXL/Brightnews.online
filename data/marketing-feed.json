@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T00:21:13.551Z",
+ "gegenereerd": "2026-12-25T12:19:25.047Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -12,14 +12,6 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/magic-potty-zamelt-12-468-pond-voedsel-in-voor-gezinnen-17981147747582rb8xymra.html"
-    },
-    {
-     "id": "17980283372594dwjtb5o5",
-     "titel": "Braziliaanse kapper geeft kinderen met brandwonden hun haar en zelfvertrouwen terug",
-     "teaser": "In São Paulo maakt kapper Francisco Oliveira al sinds 2018 op maat gemaakte haarprothesen voor kinderen die door brandwonden, alopecia of andere aandoeningen hun haar verloren. Hij doet dit gratis, betaald uit de inkomsten van zijn eigen kapperszaak, en bedacht elk stuk zorgvuldig volgens de exacte maten van het kind. Zijn werk begon vier jaar geleden met de kleine João,...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/braziliaanse-kapper-geeft-kinderen-met-brandwonden-hun-haar-en-zelfvertrouwen-te-17980283372594dwjtb5o5.html"
     },
     {
      "id": "1798158021510uhf8mg2oj",
@@ -44,22 +36,30 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/nl/tijgermoeders-babysitten-elkaars-welpen-in-nepal-1798157981596p65szwawb.html"
+    },
+    {
+     "id": "17981579560999uxjk4nc9",
+     "titel": "Tweeling Case en Cooper Brown samen thuis voor eerste kerst na lange NICU-tijd",
+     "teaser": "De tweeling Case en Cooper Brown uit Katy, Texas, werd op 27 december 2024 na 23 weken en 4 dagen zwangerschap geboren via spoed-keizersnede, elk met een gewicht van 1 pond en 9 ounces. Case verbleef zeven maanden in de neonatale intensive care en kwam in juli 2025 thuis. Cooper onderging 26 operaties en meerdere reanimaties, en werd na 16...",
+     "score": 9,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/nl/tweeling-case-en-cooper-brown-samen-thuis-voor-eerste-kerst-na-lange-nicu-tijd-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261224-dag",
+     "titel": "Een toilet, een vin en een foto van de aarde: het goede nieuws van deze dag",
+     "categorie": null,
+     "dag": "2026-12-24",
+     "url": "https://brightnews.online/articles/nl/een-toilet-een-vin-en-een-foto-van-de-aarde-het-goede-nieuws-van-deze-dag-dg-20261224-dag.html"
+    },
     {
      "id": "dg-20261223-dag",
      "titel": "Zorgzame mensen, warme vondsten en twee ontsnappingen aan de kou",
      "categorie": null,
      "dag": "2026-12-23",
      "url": "https://brightnews.online/articles/nl/zorgzame-mensen-warme-vondsten-en-twee-ontsnappingen-aan-de-kou-dg-20261223-dag.html"
-    },
-    {
-     "id": "dg-20261222-dag",
-     "titel": "Van een verloren medaille tot tafels vol buren: verbinding staat centraal",
-     "categorie": null,
-     "dag": "2026-12-22",
-     "url": "https://brightnews.online/articles/nl/van-een-verloren-medaille-tot-tafels-vol-buren-verbinding-staat-centraal-dg-20261222-dag.html"
     }
    ]
   },
@@ -72,14 +72,6 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/magic-potty-collects-12-468-pounds-of-food-for-families-17981147747582rb8xymra.html"
-    },
-    {
-     "id": "17980283372594dwjtb5o5",
-     "titel": "Brazilian barber gives hair and confidence back to children with burns",
-     "teaser": "In São Paulo, barber Francisco Oliveira has been creating custom-made hair prosthetics for children who have lost their hair due to burns, alopecia or other conditions since 2018. He does this free of charge, funded by the income from his own barbershop, and carefully crafts each piece according to the child's exact measurements. His work began four years ago with...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/brazilian-barber-gives-hair-and-confidence-back-to-children-with-burns-17980283372594dwjtb5o5.html"
     },
     {
      "id": "1798158021510uhf8mg2oj",
@@ -104,22 +96,30 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/en/tiger-mothers-babysit-each-other-s-cubs-in-nepal-1798157981596p65szwawb.html"
+    },
+    {
+     "id": "17981579560999uxjk4nc9",
+     "titel": "Twins Case and Cooper Brown home together for first Christmas after long NICU stay",
+     "teaser": "Twins Case and Cooper Brown from Katy, Texas, were born on December 27, 2024, after 23 weeks and 4 days of pregnancy via emergency cesarean section, each weighing 1 pound and 9 ounces. Case spent seven months in neonatal intensive care and came home in July 2025. Cooper underwent 26 surgeries and multiple resuscitations, and was discharged after 16 months...",
+     "score": 9,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/en/twins-case-and-cooper-brown-home-together-for-first-christmas-after-long-nicu-st-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261224-dag",
+     "titel": "A toilet, a fin and a photo of Earth: the good news of this day",
+     "categorie": null,
+     "dag": "2026-12-24",
+     "url": "https://brightnews.online/articles/en/a-toilet-a-fin-and-a-photo-of-earth-the-good-news-of-this-day-dg-20261224-dag.html"
+    },
     {
      "id": "dg-20261223-dag",
      "titel": "Caring people, heartwarming discoveries and two escapes from the cold",
      "categorie": null,
      "dag": "2026-12-23",
      "url": "https://brightnews.online/articles/en/caring-people-heartwarming-discoveries-and-two-escapes-from-the-cold-dg-20261223-dag.html"
-    },
-    {
-     "id": "dg-20261222-dag",
-     "titel": "From a lost medal to tables full of neighbors: connection takes center stage",
-     "categorie": null,
-     "dag": "2026-12-22",
-     "url": "https://brightnews.online/articles/en/from-a-lost-medal-to-tables-full-of-neighbors-connection-takes-center-stage-dg-20261222-dag.html"
     }
    ]
   },
@@ -132,14 +132,6 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/magic-potty-sammelt-12-468-pfund-lebensmittel-fur-familien-17981147747582rb8xymra.html"
-    },
-    {
-     "id": "17980283372594dwjtb5o5",
-     "titel": "Brasilianischer Friseur gibt Kindern mit Brandwunden Haare und Selbstvertrauen zurück",
-     "teaser": "In São Paulo stellt Friseur Francisco Oliveira seit 2018 maßgefertigte Haarprothesen für Kinder her, die durch Brandwunden, Alopezie oder andere Erkrankungen ihr Haar verloren haben. Er tut dies kostenlos, finanziert aus den Einnahmen seines eigenen Friseursalons, und fertigt jedes Stück sorgfältig nach den genauen Maßen des Kindes an. Seine Arbeit begann vor vier Jahren mit dem kleinen João, der bei...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/brasilianischer-friseur-gibt-kindern-mit-brandwunden-haare-und-selbstvertrauen-z-17980283372594dwjtb5o5.html"
     },
     {
      "id": "1798158021510uhf8mg2oj",
@@ -164,22 +156,30 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/de/tigermutter-passen-gegenseitig-auf-ihre-jungen-auf-in-nepal-1798157981596p65szwawb.html"
+    },
+    {
+     "id": "17981579560999uxjk4nc9",
+     "titel": "Zwillinge Case und Cooper Brown verbringen erste Weihnacht zusammen zu Hause nach langer NICU-Zeit",
+     "teaser": "Die Zwillinge Case und Cooper Brown aus Katy, Texas, wurden am 27. Dezember 2024 nach 23 Wochen und 4 Tagen Schwangerschaft per Notfall-Kaiserschnitt geboren, jeder mit einem Gewicht von 1 Pfund und 9 Unzen. Case verbrachte sieben Monate auf der neonatalen Intensivstation und kam im Juli 2025 nach Hause. Cooper unterzog sich 26 Operationen und mehreren Reanimationen und wurde nach...",
+     "score": 9,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/de/zwillinge-case-und-cooper-brown-verbringen-erste-weihnacht-zusammen-zu-hause-nac-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261224-dag",
+     "titel": "Eine Toilette, eine Flosse und ein Foto der Erde: die guten Nachrichten dieses Tages",
+     "categorie": null,
+     "dag": "2026-12-24",
+     "url": "https://brightnews.online/articles/de/eine-toilette-eine-flosse-und-ein-foto-der-erde-die-guten-nachrichten-dieses-tag-dg-20261224-dag.html"
+    },
     {
      "id": "dg-20261223-dag",
      "titel": "Fürsorgliche Menschen, herzerwärmende Funde und zwei Fluchtgeschichten vor der Kälte",
      "categorie": null,
      "dag": "2026-12-23",
      "url": "https://brightnews.online/articles/de/fursorgliche-menschen-herzerwarmende-funde-und-zwei-fluchtgeschichten-vor-der-ka-dg-20261223-dag.html"
-    },
-    {
-     "id": "dg-20261222-dag",
-     "titel": "Von einer verlorenen Medaille bis zu Nachbarschaftstischen: Verbindung steht im Mittelpunkt",
-     "categorie": null,
-     "dag": "2026-12-22",
-     "url": "https://brightnews.online/articles/de/von-einer-verlorenen-medaille-bis-zu-nachbarschaftstischen-verbindung-steht-im-m-dg-20261222-dag.html"
     }
    ]
   },
@@ -192,14 +192,6 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/magic-potty-collecte-12-468-livres-de-nourriture-pour-les-familles-17981147747582rb8xymra.html"
-    },
-    {
-     "id": "17980283372594dwjtb5o5",
-     "titel": "Un coiffeur brésilien redonne cheveux et confiance aux enfants brûlés",
-     "teaser": "À São Paulo, le coiffeur Francisco Oliveira fabrique depuis 2018 des prothèses capillaires sur mesure pour les enfants ayant perdu leurs cheveux à cause de brûlures, d'alopécie ou d'autres affections. Il le fait gratuitement, financé par les revenus de son propre salon de coiffure, et conçoit chaque pièce avec soin selon les mesures exactes de l'enfant. Son projet a commencé...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/un-coiffeur-bresilien-redonne-cheveux-et-confiance-aux-enfants-brules-17980283372594dwjtb5o5.html"
     },
     {
      "id": "1798158021510uhf8mg2oj",
@@ -224,22 +216,30 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/fr/des-meres-tigres-gardent-les-petits-les-unes-des-autres-au-nepal-1798157981596p65szwawb.html"
+    },
+    {
+     "id": "17981579560999uxjk4nc9",
+     "titel": "Les jumeaux Case et Cooper Brown à la maison pour leur premier Noël après un long séjour en soins intensifs",
+     "teaser": "Les jumeaux Case et Cooper Brown de Katy, Texas, sont nés le 27 décembre 2024 après 23 semaines et 4 jours de grossesse par césarienne d'urgence, chacun pesant 1 livre et 9 onces. Case a passé sept mois en soins intensifs néonatals et est rentré à la maison en juillet 2025. Cooper a subi 26 opérations et plusieurs réanimations, et...",
+     "score": 9,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/fr/les-jumeaux-case-et-cooper-brown-a-la-maison-pour-leur-premier-noel-apres-un-lon-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261224-dag",
+     "titel": "Un toilette, une nageoire et une photo de la Terre : les bonnes nouvelles du jour",
+     "categorie": null,
+     "dag": "2026-12-24",
+     "url": "https://brightnews.online/articles/fr/un-toilette-une-nageoire-et-une-photo-de-la-terre-les-bonnes-nouvelles-du-jour-dg-20261224-dag.html"
+    },
     {
      "id": "dg-20261223-dag",
      "titel": "Des gens attentionnés, des découvertes touchantes et deux échappées au froid",
      "categorie": null,
      "dag": "2026-12-23",
      "url": "https://brightnews.online/articles/fr/des-gens-attentionnes-des-decouvertes-touchantes-et-deux-echappees-au-froid-dg-20261223-dag.html"
-    },
-    {
-     "id": "dg-20261222-dag",
-     "titel": "D'une médaille perdue à des tables pleines de voisins : la connexion est au cœur du sujet",
-     "categorie": null,
-     "dag": "2026-12-22",
-     "url": "https://brightnews.online/articles/fr/d-une-medaille-perdue-a-des-tables-pleines-de-voisins-la-connexion-est-au-c-ur-d-dg-20261222-dag.html"
     }
    ]
   },
@@ -252,14 +252,6 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/magic-potty-recauda-12-468-libras-de-alimentos-para-familias-17981147747582rb8xymra.html"
-    },
-    {
-     "id": "17980283372594dwjtb5o5",
-     "titel": "Peluquero brasileño devuelve cabello y confianza a niños con quemaduras",
-     "teaser": "En São Paulo, el peluquero Francisco Oliveira ha estado creando prótesis capilares personalizadas desde 2018 para niños que perdieron su cabello por quemaduras, alopecia u otras afecciones. Lo hace de forma gratuita, financiado con los ingresos de su propia peluquería, y elabora cada pieza cuidadosamente según las medidas exactas del niño. Su trabajo comenzó hace cuatro años con el pequeño...",
-     "score": 10,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/peluquero-brasileno-devuelve-cabello-y-confianza-a-ninos-con-quemaduras-17980283372594dwjtb5o5.html"
     },
     {
      "id": "1798158021510uhf8mg2oj",
@@ -284,22 +276,30 @@
      "score": 9,
      "categorie": "Science",
      "url": "https://brightnews.online/articles/es/madres-tigre-cuidan-a-los-cachorros-ajenos-en-nepal-1798157981596p65szwawb.html"
+    },
+    {
+     "id": "17981579560999uxjk4nc9",
+     "titel": "Los gemelos Case y Cooper Brown juntos en casa para su primera Navidad tras larga estancia en NICU",
+     "teaser": "Los gemelos Case y Cooper Brown de Katy, Texas, nacieron el 27 de diciembre de 2024 tras 23 semanas y 4 días de gestación mediante cesárea de emergencia, cada uno con un peso de 1 libra y 9 onzas. Case pasó siete meses en la unidad de cuidados intensivos neonatales y llegó a casa en julio de 2025. Cooper se...",
+     "score": 9,
+     "categorie": "Health",
+     "url": "https://brightnews.online/articles/es/los-gemelos-case-y-cooper-brown-juntos-en-casa-para-su-primera-navidad-tras-larg-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261224-dag",
+     "titel": "Un inodoro, una aleta y una foto de la tierra: las buenas noticias de este día",
+     "categorie": null,
+     "dag": "2026-12-24",
+     "url": "https://brightnews.online/articles/es/un-inodoro-una-aleta-y-una-foto-de-la-tierra-las-buenas-noticias-de-este-dia-dg-20261224-dag.html"
+    },
     {
      "id": "dg-20261223-dag",
      "titel": "Personas solidarias, hallazgos reconfortantes y dos escapes del frío",
      "categorie": null,
      "dag": "2026-12-23",
      "url": "https://brightnews.online/articles/es/personas-solidarias-hallazgos-reconfortantes-y-dos-escapes-del-frio-dg-20261223-dag.html"
-    },
-    {
-     "id": "dg-20261222-dag",
-     "titel": "De una medalla perdida a mesas llenas de vecinos: la conexión es lo central",
-     "categorie": null,
-     "dag": "2026-12-22",
-     "url": "https://brightnews.online/articles/es/de-una-medalla-perdida-a-mesas-llenas-de-vecinos-la-conexion-es-lo-central-dg-20261222-dag.html"
     }
    ]
   }

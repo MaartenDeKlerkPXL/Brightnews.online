@@ -6,13 +6,20 @@
         <atom:link href="https://brightnews.online/feed-de.xml" rel="self" type="application/rss+xml"/>
         <description>Jeden Tag eine frische Auswahl guter Nachrichten aus aller Welt. Viel Spaß beim Lesen!</description>
         <language>de-de</language>
-        <lastBuildDate>Fri, 25 Dec 2026 00:20:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 12:19:20 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Deine tägliche Dosis Positivität</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Eine Toilette, eine Flosse und ein Foto der Erde: die guten Nachrichten dieses Tages</title>
+            <link>https://brightnews.online/articles/de/eine-toilette-eine-flosse-und-ein-foto-der-erde-die-guten-nachrichten-dieses-tag-dg-20261224-dag.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/de/eine-toilette-eine-flosse-und-ein-foto-der-erde-die-guten-nachrichten-dieses-tag-dg-20261224-dag.html</guid>
+            <pubDate>Fri, 25 Dec 2026 12:19:20 GMT</pubDate>
+            <description>Manchmal beginnt etwas klein und wächst zu etwas Großem heran. Dieser Tag ist voller Beispiele dafür: eine verirrte Toilette, ein entfernter Damm, eine winzige Flosse in einem Zeichentrickfilm. Sie zeigen, wie eine kleine Idee oder ein kleiner Eingriff manchmal überraschend viel bewirkt. In Lee&apos;s Summit, Missouri, ließen Straßenarbeiter 2017 eine Toilettenkabine zurück. Weil die Weihnachtsbeleucht</description>
+        </item>
         <item>
             <title>Bauchspeicheldrüsenkrebs-Forschung macht 2026 großen Fortschritt</title>
             <link>https://brightnews.online/articles/de/bauchspeicheldrusenkrebs-forschung-macht-2026-gro-en-fortschritt-1798158021510uhf8mg2oj.html</link>
@@ -241,14 +248,6 @@
             <pubDate>Wed, 23 Dec 2026 00:24:27 GMT</pubDate>
             <description>Molly Hottle, Gründerin von Seattle Chainstitch Massacre, stickt seit Jahren mit einer antiken Kettenstichmaschine aus den 1930er Jahren. Nachdem eine Mutter sie bat, den Deadname ihres Kindes auf einer Weihnachtssocke zu entfernen und durch den gewählten Namen zu ersetzen, beschloss Hottle, dies kostenlos für trans Personen anzubieten. Auf Instagram kündigte sie an: Wer einen Deadname auf seiner </description>
             <enclosure url="https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2af1d0cb1f2ccafd34eca6_6b2af1cfee1bd46e937fbe47_deadnames-christmas-stocking-embroidery-featured.webp" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Schnurrtherapie lindert Stress durch das Schnurren der Katze</title>
-            <link>https://brightnews.online/articles/de/schnurrtherapie-lindert-stress-durch-das-schnurren-der-katze-17979854385829oae2bg3y.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/de/schnurrtherapie-lindert-stress-durch-das-schnurren-der-katze-17979854385829oae2bg3y.html</guid>
-            <pubDate>Wed, 23 Dec 2026 00:24:00 GMT</pubDate>
-            <description>Das Schnurren einer Katze ist mehr als nur ein Zeichen von Zufriedenheit: Es wirkt therapeutisch. Der Tierarzt Jean-Yves Gauchet aus Toulouse, Begründer der sogenannten Schnurrtherapie, wies nach, dass Katzen beim Schnurren Schallvibration zwischen 25 und 50 Hertz erzeugen. Diese niedrigen Frequenzen sorgen durch Resonanz mit dem menschlichen Körper für Entspannung und helfen, Stress abzubauen, er</description>
-            <enclosure url="https://positivr.fr/wp-content/uploads/2026/11/Normal-2026-11-26T074929.796-768x403.jpg" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

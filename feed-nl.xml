@@ -6,13 +6,20 @@
         <atom:link href="https://brightnews.online/feed-nl.xml" rel="self" type="application/rss+xml"/>
         <description>Elke dag een verse selectie goed nieuws uit de hele wereld, veel leesplezier!</description>
         <language>nl-nl</language>
-        <lastBuildDate>Fri, 25 Dec 2026 00:20:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 12:19:20 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Jouw Dagelijkse Dosis Positiviteit</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Een toilet, een vin en een foto van de aarde: het goede nieuws van deze dag</title>
+            <link>https://brightnews.online/articles/nl/een-toilet-een-vin-en-een-foto-van-de-aarde-het-goede-nieuws-van-deze-dag-dg-20261224-dag.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/nl/een-toilet-een-vin-en-een-foto-van-de-aarde-het-goede-nieuws-van-deze-dag-dg-20261224-dag.html</guid>
+            <pubDate>Fri, 25 Dec 2026 12:19:20 GMT</pubDate>
+            <description>Soms begint iets klein en groeit het uit tot iets groots. Deze dag staat vol voorbeelden daarvan: een verdwaald toilet, een verwijderde dam, een piepklein vinnetje in een tekenfilm. Ze laten zien hoe een klein idee of een kleine ingreep soms verrassend veel oplevert. In Lee&apos;s Summit, Missouri, lieten wegwerkers in 2017 een portatoilet achter. Omdat de kerstverlichting van Troy Jackson het niet dee</description>
+        </item>
         <item>
             <title>Alvleesklierkankeronderzoek boekt grote vooruitgang in 2026</title>
             <link>https://brightnews.online/articles/nl/alvleesklierkankeronderzoek-boekt-grote-vooruitgang-in-2026-1798158021510uhf8mg2oj.html</link>
@@ -241,14 +248,6 @@
             <pubDate>Wed, 23 Dec 2026 00:24:27 GMT</pubDate>
             <description>Molly Hottle, oprichter van Seattle Chainstitch Massacre, borduurt al jaren met een eeuwenoude kettingsteekmachine uit de jaren dertig. Nadat een moeder haar vroeg om de deadname van haar kind op een kerstsok te verwijderen en te vervangen door de gekozen naam, besloot Hottle dit gratis aan te bieden aan trans personen. Op Instagram kondigde ze aan: wie een deadname op...</description>
             <enclosure url="https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2af1d0cb1f2ccafd34eca6_6b2af1cfee1bd46e937fbe47_deadnames-christmas-stocking-embroidery-featured.webp" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Ronronthérapie verlicht stress dankzij gespin van kat</title>
-            <link>https://brightnews.online/articles/nl/ronrontherapie-verlicht-stress-dankzij-gespin-van-kat-17979854385829oae2bg3y.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/nl/ronrontherapie-verlicht-stress-dankzij-gespin-van-kat-17979854385829oae2bg3y.html</guid>
-            <pubDate>Wed, 23 Dec 2026 00:24:00 GMT</pubDate>
-            <description>Het gespin van een kat blijkt meer dan een teken van tevredenheid: het werkt therapeutisch. Dierenarts Jean-Yves Gauchet uit Toulouse, grondlegger van de zogeheten ronronthérapie, toonde aan dat katten tijdens het spinnen geluidstrillingen produceren tussen de 25 en 50 hertz. Deze lage frequenties zorgen via resonantie met het menselijk lichaam voor ontspanning en helpen stress los te laten, legt </description>
-            <enclosure url="https://positivr.fr/wp-content/uploads/2026/11/Normal-2026-11-26T074929.796-768x403.jpg" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

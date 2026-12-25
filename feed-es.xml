@@ -6,13 +6,20 @@
         <atom:link href="https://brightnews.online/feed-es.xml" rel="self" type="application/rss+xml"/>
         <description>Cada día una selección fresca de buenas noticias de todo el mundo. ¡Feliz lectura!</description>
         <language>es-es</language>
-        <lastBuildDate>Fri, 25 Dec 2026 00:20:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 12:19:20 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Tu dosis diaria de positividad</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Un inodoro, una aleta y una foto de la tierra: las buenas noticias de este día</title>
+            <link>https://brightnews.online/articles/es/un-inodoro-una-aleta-y-una-foto-de-la-tierra-las-buenas-noticias-de-este-dia-dg-20261224-dag.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/es/un-inodoro-una-aleta-y-una-foto-de-la-tierra-las-buenas-noticias-de-este-dia-dg-20261224-dag.html</guid>
+            <pubDate>Fri, 25 Dec 2026 12:19:20 GMT</pubDate>
+            <description>A veces algo comienza siendo pequeño y crece hasta convertirse en algo grande. Este día está lleno de ejemplos de ello: un inodoro extraviado, una presa demolida, una pequeña aleta en una película de animación. Muestran cómo una idea pequeña o una intervención modesta a veces produce resultados sorprendentemente grandes. En Lee&apos;s Summit, Missouri, trabajadores de carreteras dejaron atrás un inodor</description>
+        </item>
         <item>
             <title>La investigación del cáncer de páncreas logra grandes avances en 2026</title>
             <link>https://brightnews.online/articles/es/la-investigacion-del-cancer-de-pancreas-logra-grandes-avances-en-2026-1798158021510uhf8mg2oj.html</link>
@@ -241,14 +248,6 @@
             <pubDate>Wed, 23 Dec 2026 00:24:27 GMT</pubDate>
             <description>Molly Hottle, fundadora de Seattle Chainstitch Massacre, borda desde hace años con una máquina de puntada de cadena vintage de los años treinta. Después de que una madre le pidiera que eliminara el deadname de su hijo en un calcetín navideño y lo reemplazara por el nombre elegido, Hottle decidió ofrecer este servicio de forma gratuita a personas trans. En...</description>
             <enclosure url="https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2af1d0cb1f2ccafd34eca6_6b2af1cfee1bd46e937fbe47_deadnames-christmas-stocking-embroidery-featured.webp" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>La ronronterapia alivia el estrés gracias al ronroneo del gato</title>
-            <link>https://brightnews.online/articles/es/la-ronronterapia-alivia-el-estres-gracias-al-ronroneo-del-gato-17979854385829oae2bg3y.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/es/la-ronronterapia-alivia-el-estres-gracias-al-ronroneo-del-gato-17979854385829oae2bg3y.html</guid>
-            <pubDate>Wed, 23 Dec 2026 00:24:00 GMT</pubDate>
-            <description>El ronroneo de un gato es mucho más que una señal de satisfacción: tiene efectos terapéuticos. El veterinario Jean-Yves Gauchet de Toulouse, fundador de la llamada ronronterapia, demostró que los gatos producen vibraciones sonoras entre 25 y 50 hertz mientras ronronean. Estas bajas frecuencias generan relajación a través de la resonancia con el cuerpo humano y ayudan a liberar el...</description>
-            <enclosure url="https://positivr.fr/wp-content/uploads/2026/11/Normal-2026-11-26T074929.796-768x403.jpg" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

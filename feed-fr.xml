@@ -6,13 +6,20 @@
         <atom:link href="https://brightnews.online/feed-fr.xml" rel="self" type="application/rss+xml"/>
         <description>Chaque jour une sélection fraîche de bonnes nouvelles du monde entier. Bonne lecture !</description>
         <language>fr-fr</language>
-        <lastBuildDate>Fri, 25 Dec 2026 00:20:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 12:19:20 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Votre dose quotidienne de positivité</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Un toilette, une nageoire et une photo de la Terre : les bonnes nouvelles du jour</title>
+            <link>https://brightnews.online/articles/fr/un-toilette-une-nageoire-et-une-photo-de-la-terre-les-bonnes-nouvelles-du-jour-dg-20261224-dag.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/fr/un-toilette-une-nageoire-et-une-photo-de-la-terre-les-bonnes-nouvelles-du-jour-dg-20261224-dag.html</guid>
+            <pubDate>Fri, 25 Dec 2026 12:19:20 GMT</pubDate>
+            <description>Parfois, quelque chose commence petit et se transforme en quelque chose de grand. Cette journée en est remplie d&apos;exemples : un toilette égaré, un barrage supprimé, une minuscule nageoire dans un dessin animé. Ils montrent comment une petite idée ou une petite intervention produit parfois des résultats surprenants. À Lee&apos;s Summit, Missouri, des ouvriers ont laissé un toilette portable en 2017. Comm</description>
+        </item>
         <item>
             <title>La recherche sur le cancer du pancréas fait un grand pas en 2026</title>
             <link>https://brightnews.online/articles/fr/la-recherche-sur-le-cancer-du-pancreas-fait-un-grand-pas-en-2026-1798158021510uhf8mg2oj.html</link>
@@ -241,14 +248,6 @@
             <pubDate>Wed, 23 Dec 2026 00:24:27 GMT</pubDate>
             <description>Molly Hottle, fondatrice de Seattle Chainstitch Massacre, brode depuis des années avec une machine à chaînette vintage des années trente. Après qu&apos;une mère lui ait demandé d&apos;effacer le deadname de son enfant sur un bas de Noël et de le remplacer par le nom choisi, Hottle a décidé de proposer ce service gratuitement aux personnes trans. Sur Instagram, elle a...</description>
             <enclosure url="https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2af1d0cb1f2ccafd34eca6_6b2af1cfee1bd46e937fbe47_deadnames-christmas-stocking-embroidery-featured.webp" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>La ronronthérapie soulage le stress grâce au ronronnement du chat</title>
-            <link>https://brightnews.online/articles/fr/la-ronrontherapie-soulage-le-stress-grace-au-ronronnement-du-chat-17979854385829oae2bg3y.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/fr/la-ronrontherapie-soulage-le-stress-grace-au-ronronnement-du-chat-17979854385829oae2bg3y.html</guid>
-            <pubDate>Wed, 23 Dec 2026 00:24:00 GMT</pubDate>
-            <description>Le ronronnement d&apos;un chat s&apos;avère être bien plus qu&apos;un signe de contentement : il possède des vertus thérapeutiques. Le vétérinaire Jean-Yves Gauchet de Toulouse, fondateur de la ronronthérapie, a démontré que les chats produisent lors du ronronnement des vibrations sonores entre 25 et 50 hertz. Ces basses fréquences créent une résonance avec le corps humain qui favorise la détente et...</description>
-            <enclosure url="https://positivr.fr/wp-content/uploads/2026/11/Normal-2026-11-26T074929.796-768x403.jpg" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

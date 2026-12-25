@@ -1,5 +1,41 @@
 [
  {
+  "datum": "2026-12-25T12:18:01.396Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Good News in History, December 25",
+  "uitsluiting": "verzameleditie",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Dit is een weekoverzicht ('Good News in History, December 25') dat meerdere losse historische onderwerpen bundelt; BrightNews maakt eigen dagoverzichten, niet andermans verzamelitems."
+ },
+ {
+  "datum": "2026-12-25T12:18:01.396Z",
+  "bron": "Positivr.fr",
+  "titel": "Cri de la marmotte : découvrez le vrai nom de ce son perçant qui résonne en montagne !",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 3,
+  "relevantie": 2,
+  "totaal": 7,
+  "besluit": "nee",
+  "reden": "Een leerzaam, positief geformuleerd verhaal over een natuurverschijnsel dat veel wandelaars herkennen; mild positief gevoel en matig relevant voor een breed publiek."
+ },
+ {
+  "datum": "2026-12-25T12:18:01.396Z",
+  "bron": "Positivr.fr",
+  "titel": "Poêle à bois ou poêle à granulés : lequel choisir pour votre logement ?",
+  "uitsluiting": "productnieuws",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Dit is een vergelijkende producttest/review van twee verwarmingssystemen zonder maatschappelijke doorbraak of persoonlijk verhaal; zuivere consumententech-content."
+ },
+ {
   "datum": "2026-12-25T00:18:00.084Z",
   "bron": "GoodNewsNetwork.org",
   "titel": "Green-Thumbed Coder Builds App for Locating Nearby Ancient Trees That Are ‘Worth a Detour’",
@@ -3562,41 +3598,5 @@
   "totaal": 7,
   "besluit": "nee",
   "reden": "Inspirerend verhaal over kunstenaar die geschiedenis toegankelijk maakt; positief geformuleerd, vooral voor geschiedenis- en kunstgeïnteresseerden."
- },
- {
-  "datum": "2026-12-16T00:17:51.349Z",
-  "bron": "Upworthy.com",
-  "titel": "Professional baby namer lists the most popular 80s girls’ names that ‘did not age well’",
-  "uitsluiting": "listicle",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 0,
-  "totaal": 0,
-  "besluit": "nee",
-  "reden": "Listicle-format ('most popular names that did not age well') zonder verhaal of betekenis; puur trivia."
- },
- {
-  "datum": "2026-12-16T00:17:51.349Z",
-  "bron": "Upworthy.com",
-  "titel": "Queen’s Brian May turned 157 acres of private land into a 100,000-tree reserve and animal rescue",
-  "uitsluiting": "geen",
-  "gevoel": 3,
-  "formulering": 3,
-  "relevantie": 3,
-  "totaal": 9,
-  "besluit": "ja",
-  "reden": "Inspirerend verhaal over iemand die macht gebruikt voor natuurbehoud; maatschappelijk relevant en hartverwarmend."
- },
- {
-  "datum": "2026-12-16T00:17:51.349Z",
-  "bron": "Upworthy.com",
-  "titel": "Man passionately explains the meaning of staircases in movies and now people can’t unsee it",
-  "uitsluiting": "geen",
-  "gevoel": 2,
-  "formulering": 3,
-  "relevantie": 1,
-  "totaal": 6,
-  "besluit": "nee",
-  "reden": "Leuk verhaal over filmpassie, maar niche-interesse zonder maatschappelijke relevantie; som onder 8."
  }
 ]

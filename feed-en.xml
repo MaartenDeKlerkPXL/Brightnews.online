@@ -6,13 +6,20 @@
         <atom:link href="https://brightnews.online/feed-en.xml" rel="self" type="application/rss+xml"/>
         <description>A fresh pick of good news from around the world, every day. Enjoy the read!</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 25 Dec 2026 00:20:23 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 25 Dec 2026 12:19:20 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Your Daily Dose of Positivity</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>A toilet, a fin and a photo of Earth: the good news of this day</title>
+            <link>https://brightnews.online/articles/en/a-toilet-a-fin-and-a-photo-of-earth-the-good-news-of-this-day-dg-20261224-dag.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/en/a-toilet-a-fin-and-a-photo-of-earth-the-good-news-of-this-day-dg-20261224-dag.html</guid>
+            <pubDate>Fri, 25 Dec 2026 12:19:20 GMT</pubDate>
+            <description>Sometimes something starts small and grows into something big. This day is full of examples: a lost toilet, a removed dam, a tiny little fin in an animated film. They show how a small idea or a small intervention sometimes yields surprisingly much. In Lee&apos;s Summit, Missouri, road workers left behind a portable toilet in 2017. Because Troy Jackson&apos;s Christmas lights weren&apos;t working, he decorated th</description>
+        </item>
         <item>
             <title>Pancreatic cancer research makes major progress in 2026</title>
             <link>https://brightnews.online/articles/en/pancreatic-cancer-research-makes-major-progress-in-2026-1798158021510uhf8mg2oj.html</link>
@@ -241,14 +248,6 @@
             <pubDate>Wed, 23 Dec 2026 00:24:27 GMT</pubDate>
             <description>Molly Hottle, founder of Seattle Chainstitch Massacre, has been embroidering for years using a vintage chain stitch machine from the 1930s. After a mother asked her to remove her child&apos;s deadname from a Christmas stocking and replace it with their chosen name, Hottle decided to offer this service for free to trans people. She announced on Instagram: anyone with a...</description>
             <enclosure url="https://cdn.prod.website-files.com/6ac7f2e22eaacd2873850a17/6b2af1d0cb1f2ccafd34eca6_6b2af1cfee1bd46e937fbe47_deadnames-christmas-stocking-embroidery-featured.webp" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Cat purring therapy relieves stress through feline vibrations</title>
-            <link>https://brightnews.online/articles/en/cat-purring-therapy-relieves-stress-through-feline-vibrations-17979854385829oae2bg3y.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/en/cat-purring-therapy-relieves-stress-through-feline-vibrations-17979854385829oae2bg3y.html</guid>
-            <pubDate>Wed, 23 Dec 2026 00:24:00 GMT</pubDate>
-            <description>A cat&apos;s purr is more than just a sign of contentment—it has therapeutic effects. Veterinarian Jean-Yves Gauchet from Toulouse, founder of so-called purring therapy, demonstrated that cats produce sound vibrations between 25 and 50 hertz while purring. These low frequencies create resonance with the human body, promoting relaxation and helping to relieve stress, as he explains in his book &apos;Ronronth</description>
-            <enclosure url="https://positivr.fr/wp-content/uploads/2026/11/Normal-2026-11-26T074929.796-768x403.jpg" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>
