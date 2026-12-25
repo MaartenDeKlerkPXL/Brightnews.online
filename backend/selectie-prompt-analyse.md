@@ -2627,3 +2627,32 @@ Niet bright-waardig: 0. Twijfel: 3.
 #### Patroon
 
 Drie van de twaalf artikelen (Voyager, de Beatles-kerstplaat en Judy Garland) zijn in de kern nostalgische geschiedenis- of muziektrivia zonder een actueel mensen-verhaal, redding of hulp — twee daarvan van Upworthy.com. Geen van drieën valt onder een harde afwijscategorie, maar ze lijken me zwak op "goed gevoel" en "relevantie" zoals de selectieprompt die omschrijft. Het is het overwegen waard of dit soort kersttrivia bewust bedoeld is als lichte lifestyle-content, of dat de selectie hier te soepel is.
+
+### 2026-12-25, 09:31 Europe/Amsterdam
+
+Beoordeeld: 13 artikelen, gepubliceerd tussen 2026-12-24 12:18 en 2026-12-25 00:20.
+Niet bright-waardig: 2. Twijfel: 2.
+
+#### Ethan Hawke prijst honden om hun levenswijsheid
+- **Gepubliceerd:** 2026-12-24 12:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Acteur Ethan Hawke vertelt in een interview hoe zijn (overleden en huidige) honden hem leren in het moment te leven, los van recensies op zijn werk.
+- **Waarom dit niet goed genoeg is:** Dit is in de kern een celebrity-interviewstukje zonder maatschappelijke lading of herkenbaar verhaal buiten de persoon van de acteur zelf. Het voelt mild aardig aan, maar er gebeurt niets — niemand wordt geholpen, er is geen doorbraak, geen gemeenschap. Dat is precies het soort vlakke, afstandelijke content dat op gevoel en relevantie laag scoort en bij roddel-/celebritynieuws hoort, ook al is de toon vriendelijk.
+- **Link:** /articles/nl/ethan-hawke-prijst-honden-om-hun-levenswijsheid-1798114748692h14scnp5o.html
+
+#### Nemo's kleine vin heeft persoonlijke betekenis voor regisseur
+- **Gepubliceerd:** 2026-12-24 12:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Pixar-regisseur Andrew Stanton legt in een oude dvd-commentaar uit dat Nemo's vinnetje verwijst naar zijn eigen angst om zijn zoon los te laten.
+- **Waarom dit niet goed genoeg is:** Dit is filmtrivia over een achttien jaar oude animatiefilm, verpakt als nieuws. Er is geen actueel verhaal, geen bredere relevantie en geen herkenbare situatie voor een breed publiek buiten "leuk weetje over een bekende film" — het leunt tegen productpromotie van een Pixar-titel aan en mist de maatschappelijke of persoonlijke kern die de criteria vragen.
+- **Link:** /articles/nl/nemo-s-kleine-vin-heeft-persoonlijke-betekenis-voor-regisseur-179811483455865q2pckpq.html
+
+#### Twijfelgeval: Frankfurter keuken gaf elk voorwerp zijn eigen plek
+- **Gepubliceerd:** 2026-12-24 12:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Geschiedenis van de Frankfurter Keuken uit 1926, ontworpen om de huishoudelijke last van vrouwen te verlichten.
+- **Waarom ik twijfel:** Het is een puur historisch weetje zonder actuele aanleiding en zonder mensen die nu geholpen worden — gevoel en relevantie zijn vlak volgens de criteria. Tegelijk heeft het wel een oprecht maatschappelijk thema (ontwerp dat vrouwenemancipatie diende), dus helemaal "te weinig inhoud" is het niet. Mijn voorzichtige advies is afkeuren, maar ik leg het aan Erik voor.
+
+#### Twijfelgeval: Jonge moeder Sage Pasch wint harten met haar viral verhaal over haar tienerzoon
+- **Gepubliceerd:** 2026-12-25 00:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een jonge moeder deelt een viral video waarin een arts op de SEH twijfelt of zij werkelijk de moeder is van haar (geadopteerde) tienerzoon.
+- **Waarom ik twijfel:** De kern is warm — een gezin dat ondanks wantrouwen van buitenaf bij elkaar hoort — en dat past bij de kernregel die zulke verhalen juist toelaat. Maar de aanleiding (een arts die haar moederschap in twijfel trekt, mogelijk om afkomst of leeftijd) heeft een gevoelige, haast maatschappijkritische ondertoon die dicht tegen "politiek gekleurd" aan kan liggen. Ik zou het laten staan omdat de kern herstel/erkenning is, maar wil dat Erik mee weegt.
+
+**Patroon:** drie van de vier besproken items komen van Upworthy.com en zijn stuk voor stuk lichte entertainment- of trivia-content (celebrity-interview, filmtrivia, historisch weetje) zonder echte actualiteit of brede maatschappelijke relevantie. Dat is geen incident meer maar een terugkerend patroon bij deze bron en verdient aandacht in de selectieprompt of bij de inkoop van Upworthy-items.

@@ -725,3 +725,17 @@ De titelstijl is correcte Franse zinsstijl, eigennamen (Purple Heart, Goodwill, 
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands op de voet, eigennamen (Voyager, Dick en Burt Rutan, Rutan Aircraft Factory/Rutan Aircraft) blijven onvertaald, er zijn geen toegevoegde feiten, de titelstijl is correcte Spaanse zinsstijl zonder hoofdletters op elk woord, en de tekst loopt natuurlijk.
+
+### 2026-12-25, Engels
+
+**Artikel:** Apollo 8 reaches lunar orbit
+**Oordeel:** één klein ding.
+
+- **Interpunctie:** de aanhalingstekens rond "far side" zijn de Duitse/Nederlandse
+  stijl („...") gebruikt in plaats van Engelse aanhalingstekens ("..."). Geen
+  feitelijke fout, maar wel een typografisch slordigheidje dat in een Engelse
+  tekst opvalt.
+
+Verder dekt de kop het verhaal, zijn de eigennamen (Apollo 8, Frank Borman, Jim
+Lovell, William Anders, Earthrise, Genesis) ongewijzigd overgenomen en zijn er
+geen feiten toegevoegd of weggelaten. De tekst loopt natuurlijk.
