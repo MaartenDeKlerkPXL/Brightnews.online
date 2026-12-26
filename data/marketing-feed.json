@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-25T12:19:25.047Z",
+ "gegenereerd": "2026-12-26T00:20:26.454Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -12,6 +12,22 @@
      "score": 10,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/magic-potty-zamelt-12-468-pond-voedsel-in-voor-gezinnen-17981147747582rb8xymra.html"
+    },
+    {
+     "id": "1798244363814uvdmxfzha",
+     "titel": "Viral video helpt Paul McCarthy (81) eindelijk met pensioen",
+     "teaser": "De 81-jarige Australiër Paul McCarthy maaide meer dan vijftig jaar lang gazons, vaak voor amper 19 dollar of gratis, om zijn vrouw te onderhouden sinds haar hartaanval in 2002. Content creator Samuel Weidenhofer en tuinman Nathan Stafford maakten een video over zijn verhaal en startten een GoFundMe-actie. Die haalde ongeveer 669.000 dollar op via meer dan 27.000 donaties. Vijf dagen...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/viral-video-helpt-paul-mccarthy-81-eindelijk-met-pensioen-1798244363814uvdmxfzha.html"
+    },
+    {
+     "id": "1798244338738w80qf8w86",
+     "titel": "Sock Kid uit Kentucky sluit tiende en laatste kledinginzameling af",
+     "teaser": "Aiden Silverton uit Fort Thomas, Kentucky, was zeven jaar toen hij een gat in de sok van een dakloze man zag en besloot sokken te doneren. Tien jaar later rondt de inmiddels 17-jarige, bekend als 'The Sock Kid', zijn tiende en laatste inzamelingsactie af, nadat hij in totaal meer dan 20.000 winterkledingstukken verzamelde. Wat begon met 40 dollar spaargeld en...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/sock-kid-uit-kentucky-sluit-tiende-en-laatste-kledinginzameling-af-1798244338738w80qf8w86.html"
     },
     {
      "id": "1798158021510uhf8mg2oj",
@@ -28,25 +44,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/jonge-moeder-sage-pasch-wint-harten-met-haar-viral-verhaal-over-haar-tienerzoon-1798158006083uu4gk8uyf.html"
-    },
-    {
-     "id": "1798157981596p65szwawb",
-     "titel": "Tijgermoeders babysitten elkaars welpen in Nepal",
-     "teaser": "Onderzoekers die filmden voor de BBC-documentaire Tiger Island in Nepals Bardia National Park, legden iets opmerkelijks vast: twee tijgermoeders, Goma en Jugini, bleken elkaars welpen te verzorgen. Dronebeelden toonden hoe Goma met haar twee welpen rustte, waarna drie welpen van Jugini zich bij hen voegden, terwijl Jugini zelf op krachten kwam. Tijgers worden gezien als solitaire dieren die elkaar normaal...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/nl/tijgermoeders-babysitten-elkaars-welpen-in-nepal-1798157981596p65szwawb.html"
-    },
-    {
-     "id": "17981579560999uxjk4nc9",
-     "titel": "Tweeling Case en Cooper Brown samen thuis voor eerste kerst na lange NICU-tijd",
-     "teaser": "De tweeling Case en Cooper Brown uit Katy, Texas, werd op 27 december 2024 na 23 weken en 4 dagen zwangerschap geboren via spoed-keizersnede, elk met een gewicht van 1 pond en 9 ounces. Case verbleef zeven maanden in de neonatale intensive care en kwam in juli 2025 thuis. Cooper onderging 26 operaties en meerdere reanimaties, en werd na 16...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/tweeling-case-en-cooper-brown-samen-thuis-voor-eerste-kerst-na-lange-nicu-tijd-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261225-dag",
+     "titel": "Zorg en herstel kleuren het nieuws van deze dag",
+     "categorie": null,
+     "dag": "2026-12-25",
+     "url": "https://brightnews.online/articles/nl/zorg-en-herstel-kleuren-het-nieuws-van-deze-dag-dg-20261225-dag.html"
+    },
     {
      "id": "dg-20261224-dag",
      "titel": "Een toilet, een vin en een foto van de aarde: het goede nieuws van deze dag",
@@ -74,6 +81,22 @@
      "url": "https://brightnews.online/articles/en/magic-potty-collects-12-468-pounds-of-food-for-families-17981147747582rb8xymra.html"
     },
     {
+     "id": "1798244363814uvdmxfzha",
+     "titel": "Viral video helps Paul McCarthy (81) finally retire",
+     "teaser": "The 81-year-old Australian Paul McCarthy mowed lawns for more than fifty years, often for barely 19 dollars or free, to support his wife since her heart attack in 2002. Content creator Samuel Weidenhofer and gardener Nathan Stafford made a video about his story and launched a GoFundMe campaign. It raised approximately 669,000 dollars through more than 27,000 donations. Five days...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/viral-video-helps-paul-mccarthy-81-finally-retire-1798244363814uvdmxfzha.html"
+    },
+    {
+     "id": "1798244338738w80qf8w86",
+     "titel": "Sock Kid from Kentucky wraps up tenth and final clothing drive",
+     "teaser": "Aiden Silverton from Fort Thomas, Kentucky, was seven years old when he spotted a hole in a homeless man's sock and decided to donate socks. Ten years later, the now 17-year-old, known as 'The Sock Kid', has completed his tenth and final collection drive, having gathered more than 20,000 winter clothing items in total. What started with 40 dollars in...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/sock-kid-from-kentucky-wraps-up-tenth-and-final-clothing-drive-1798244338738w80qf8w86.html"
+    },
+    {
      "id": "1798158021510uhf8mg2oj",
      "titel": "Pancreatic cancer research makes major progress in 2026",
      "teaser": "Pancreatic cancer research has taken a major step forward in 2026. The new drug daraxonrasib has been approved, and progress has also been made in vaccine development against the disease. Together, these developments represent important breakthroughs in pancreatic cancer research in 2026.",
@@ -88,25 +111,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/young-mother-sage-pasch-wins-hearts-with-her-viral-story-about-her-teenage-son-1798158006083uu4gk8uyf.html"
-    },
-    {
-     "id": "1798157981596p65szwawb",
-     "titel": "Tiger mothers babysit each other's cubs in Nepal",
-     "teaser": "Researchers filming for the BBC documentary Tiger Island in Nepal's Bardia National Park captured something remarkable: two tiger mothers, Goma and Jugini, were caring for each other's cubs. Drone footage showed Goma resting with her two cubs, after which three of Jugini's cubs joined them, while Jugini herself recovered her strength. Tigers are regarded as solitary animals that normally avoid...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/en/tiger-mothers-babysit-each-other-s-cubs-in-nepal-1798157981596p65szwawb.html"
-    },
-    {
-     "id": "17981579560999uxjk4nc9",
-     "titel": "Twins Case and Cooper Brown home together for first Christmas after long NICU stay",
-     "teaser": "Twins Case and Cooper Brown from Katy, Texas, were born on December 27, 2024, after 23 weeks and 4 days of pregnancy via emergency cesarean section, each weighing 1 pound and 9 ounces. Case spent seven months in neonatal intensive care and came home in July 2025. Cooper underwent 26 surgeries and multiple resuscitations, and was discharged after 16 months...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/twins-case-and-cooper-brown-home-together-for-first-christmas-after-long-nicu-st-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261225-dag",
+     "titel": "Care and recovery color today's news",
+     "categorie": null,
+     "dag": "2026-12-25",
+     "url": "https://brightnews.online/articles/en/care-and-recovery-color-today-s-news-dg-20261225-dag.html"
+    },
     {
      "id": "dg-20261224-dag",
      "titel": "A toilet, a fin and a photo of Earth: the good news of this day",
@@ -134,6 +148,22 @@
      "url": "https://brightnews.online/articles/de/magic-potty-sammelt-12-468-pfund-lebensmittel-fur-familien-17981147747582rb8xymra.html"
     },
     {
+     "id": "1798244363814uvdmxfzha",
+     "titel": "Viralvideo hilft Paul McCarthy (81) endlich in den Ruhestand",
+     "teaser": "Der 81-jährige Australier Paul McCarthy mähte mehr als fünfzig Jahre lang Rasen, oft für kaum 19 Dollar oder kostenlos, um seine Frau zu versorgen, seit sie 2002 einen Herzinfarkt erlitt. Content Creator Samuel Weidenhofer und Gärtner Nathan Stafford erstellten ein Video über seine Geschichte und starteten eine GoFundMe-Aktion. Diese brachte etwa 669.000 Dollar durch mehr als 27.000 Spenden ein. Fünf...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/viralvideo-hilft-paul-mccarthy-81-endlich-in-den-ruhestand-1798244363814uvdmxfzha.html"
+    },
+    {
+     "id": "1798244338738w80qf8w86",
+     "titel": "Sock Kid aus Kentucky beendet zehnte und letzte Kleidersammlung",
+     "teaser": "Aiden Silverton aus Fort Thomas, Kentucky, war sieben Jahre alt, als er ein Loch in der Socke eines obdachlosen Mannes sah und beschloss, Socken zu spenden. Zehn Jahre später beendet der inzwischen 17-jährige, bekannt als „The Sock Kid\", seine zehnte und letzte Sammelaktion, nachdem er insgesamt mehr als 20.000 Winterkleidungsstücke gesammelt hat. Was mit 40 Dollar Ersparnissen und 396 Paar...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/sock-kid-aus-kentucky-beendet-zehnte-und-letzte-kleidersammlung-1798244338738w80qf8w86.html"
+    },
+    {
      "id": "1798158021510uhf8mg2oj",
      "titel": "Bauchspeicheldrüsenkrebs-Forschung macht 2026 großen Fortschritt",
      "teaser": "Die Forschung zu Bauchspeicheldrüsenkrebs hat 2026 einen großen Schritt nach vorne gemacht. Das neue Medikament daraxonrasib wurde zugelassen, und auch bei der Entwicklung von Impfstoffen gegen diese Krankheit wurden Fortschritte erzielt. Zusammen bilden diese Entwicklungen wichtige Durchbrüche in der Bauchspeicheldrüsenkrebs-Forschung im Jahr 2026.",
@@ -148,25 +178,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/junge-mutter-sage-pasch-gewinnt-herzen-mit-ihrer-viralen-geschichte-uber-ihren-t-1798158006083uu4gk8uyf.html"
-    },
-    {
-     "id": "1798157981596p65szwawb",
-     "titel": "Tigermütter passen gegenseitig auf ihre Jungen auf in Nepal",
-     "teaser": "Forscher, die für die BBC-Dokumentation Tiger Island im Bardia National Park in Nepal drehten, hielten etwas Bemerkenswertes fest: zwei Tigermütter, Goma und Jugini, kümmerten sich gegenseitig um ihre Jungen. Drohnenaufnahmen zeigten, wie Goma mit ihren zwei Jungen ruhte, woraufhin sich drei Junge von Jugini zu ihnen gesellten, während Jugini selbst wieder zu Kräften kam. Tiger gelten als Einzelgänger, die sich...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/de/tigermutter-passen-gegenseitig-auf-ihre-jungen-auf-in-nepal-1798157981596p65szwawb.html"
-    },
-    {
-     "id": "17981579560999uxjk4nc9",
-     "titel": "Zwillinge Case und Cooper Brown verbringen erste Weihnacht zusammen zu Hause nach langer NICU-Zeit",
-     "teaser": "Die Zwillinge Case und Cooper Brown aus Katy, Texas, wurden am 27. Dezember 2024 nach 23 Wochen und 4 Tagen Schwangerschaft per Notfall-Kaiserschnitt geboren, jeder mit einem Gewicht von 1 Pfund und 9 Unzen. Case verbrachte sieben Monate auf der neonatalen Intensivstation und kam im Juli 2025 nach Hause. Cooper unterzog sich 26 Operationen und mehreren Reanimationen und wurde nach...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/zwillinge-case-und-cooper-brown-verbringen-erste-weihnacht-zusammen-zu-hause-nac-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261225-dag",
+     "titel": "Fürsorge und Genesung prägen die Nachrichten dieses Tages",
+     "categorie": null,
+     "dag": "2026-12-25",
+     "url": "https://brightnews.online/articles/de/fursorge-und-genesung-pragen-die-nachrichten-dieses-tages-dg-20261225-dag.html"
+    },
     {
      "id": "dg-20261224-dag",
      "titel": "Eine Toilette, eine Flosse und ein Foto der Erde: die guten Nachrichten dieses Tages",
@@ -194,6 +215,22 @@
      "url": "https://brightnews.online/articles/fr/magic-potty-collecte-12-468-livres-de-nourriture-pour-les-familles-17981147747582rb8xymra.html"
     },
     {
+     "id": "1798244363814uvdmxfzha",
+     "titel": "Une vidéo virale permet à Paul McCarthy (81 ans) de prendre enfin sa retraite",
+     "teaser": "Pendant plus de cinquante ans, l'Australien Paul McCarthy, 81 ans, a tondu des pelouses, souvent pour à peine 19 dollars ou gratuitement, pour subvenir aux besoins de sa femme depuis sa crise cardiaque en 2002. Le créateur de contenu Samuel Weidenhofer et le jardinier Nathan Stafford ont réalisé une vidéo sur son histoire et lancé une campagne GoFundMe. Celle-ci a...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/une-video-virale-permet-a-paul-mccarthy-81-ans-de-prendre-enfin-sa-retraite-1798244363814uvdmxfzha.html"
+    },
+    {
+     "id": "1798244338738w80qf8w86",
+     "titel": "Le Sock Kid du Kentucky termine sa dixième et dernière collecte de vêtements",
+     "teaser": "Aiden Silverton de Fort Thomas, Kentucky, avait sept ans quand il a vu un trou dans la chaussette d'un homme sans abri et a décidé de faire des dons de chaussettes. Dix ans plus tard, le jeune homme de 17 ans, connu sous le nom de « The Sock Kid », termine sa dixième et dernière action de collecte, après...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/le-sock-kid-du-kentucky-termine-sa-dixieme-et-derniere-collecte-de-vetements-1798244338738w80qf8w86.html"
+    },
+    {
      "id": "1798158021510uhf8mg2oj",
      "titel": "La recherche sur le cancer du pancréas fait un grand pas en 2026",
      "teaser": "La recherche sur le cancer du pancréas a franchi une étape majeure en 2026. Le nouveau médicament daraxonrasib a été approuvé, et des progrès ont également été réalisés dans le développement de vaccins contre cette maladie. Ensemble, ces avancées constituent des percées importantes dans la recherche sur le cancer du pancréas en 2026.",
@@ -208,25 +245,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/jeune-mere-sage-pasch-conquiert-les-c-urs-avec-son-histoire-virale-sur-son-fils-1798158006083uu4gk8uyf.html"
-    },
-    {
-     "id": "1798157981596p65szwawb",
-     "titel": "Des mères tigres gardent les petits les unes des autres au Népal",
-     "teaser": "Des chercheurs filmant pour le documentaire BBC Tiger Island dans le parc national de Bardia au Népal ont capturé quelque chose de remarquable : deux mères tigres, Goma et Jugini, se sont avérées s'occuper mutuellement de leurs petits. Des images de drone ont montré Goma se reposant avec ses deux petits, puis trois petits de Jugini les rejoignant, tandis que...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/fr/des-meres-tigres-gardent-les-petits-les-unes-des-autres-au-nepal-1798157981596p65szwawb.html"
-    },
-    {
-     "id": "17981579560999uxjk4nc9",
-     "titel": "Les jumeaux Case et Cooper Brown à la maison pour leur premier Noël après un long séjour en soins intensifs",
-     "teaser": "Les jumeaux Case et Cooper Brown de Katy, Texas, sont nés le 27 décembre 2024 après 23 semaines et 4 jours de grossesse par césarienne d'urgence, chacun pesant 1 livre et 9 onces. Case a passé sept mois en soins intensifs néonatals et est rentré à la maison en juillet 2025. Cooper a subi 26 opérations et plusieurs réanimations, et...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/les-jumeaux-case-et-cooper-brown-a-la-maison-pour-leur-premier-noel-apres-un-lon-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261225-dag",
+     "titel": "Les soins et la guérison colorent l'actualité de ce jour",
+     "categorie": null,
+     "dag": "2026-12-25",
+     "url": "https://brightnews.online/articles/fr/les-soins-et-la-guerison-colorent-l-actualite-de-ce-jour-dg-20261225-dag.html"
+    },
     {
      "id": "dg-20261224-dag",
      "titel": "Un toilette, une nageoire et une photo de la Terre : les bonnes nouvelles du jour",
@@ -254,6 +282,22 @@
      "url": "https://brightnews.online/articles/es/magic-potty-recauda-12-468-libras-de-alimentos-para-familias-17981147747582rb8xymra.html"
     },
     {
+     "id": "1798244363814uvdmxfzha",
+     "titel": "Un video viral ayuda a Paul McCarthy (81) a jubilarse finalmente",
+     "teaser": "El australiano de 81 años Paul McCarthy cortó césped durante más de cincuenta años, a menudo por apenas 19 dólares o gratis, para mantener a su esposa desde su infarto en 2002. El creador de contenido Samuel Weidenhofer y el jardinero Nathan Stafford hicieron un video sobre su historia e iniciaron una campaña en GoFundMe. Recaudó aproximadamente 669.000 dólares a...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/un-video-viral-ayuda-a-paul-mccarthy-81-a-jubilarse-finalmente-1798244363814uvdmxfzha.html"
+    },
+    {
+     "id": "1798244338738w80qf8w86",
+     "titel": "Sock Kid de Kentucky cierra su décima y última recolecta de ropa",
+     "teaser": "Aiden Silverton de Fort Thomas, Kentucky, tenía siete años cuando vio un agujero en el calcetín de un hombre sin hogar y decidió donar calcetines. Diez años después, el ahora joven de 17 años, conocido como «The Sock Kid», cierra su décima y última campaña de recolecta, habiendo reunido más de 20.000 prendas de invierno en total. Lo que comenzó...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/sock-kid-de-kentucky-cierra-su-decima-y-ultima-recolecta-de-ropa-1798244338738w80qf8w86.html"
+    },
+    {
      "id": "1798158021510uhf8mg2oj",
      "titel": "La investigación del cáncer de páncreas logra grandes avances en 2026",
      "teaser": "La investigación del cáncer de páncreas ha dado un paso importante en 2026. Se ha aprobado el nuevo medicamento daraxonrasib, y también se han registrado avances en el desarrollo de vacunas contra esta enfermedad. En conjunto, estos desarrollos representan hitos importantes en la investigación del cáncer de páncreas en 2026.",
@@ -268,25 +312,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/joven-madre-sage-pasch-conquista-corazones-con-su-historia-viral-sobre-su-hijo-a-1798158006083uu4gk8uyf.html"
-    },
-    {
-     "id": "1798157981596p65szwawb",
-     "titel": "Madres tigre cuidan a los cachorros ajenos en Nepal",
-     "teaser": "Investigadores que filmaban para el documental de la BBC Tiger Island en el Parque Nacional de Bardia en Nepal capturaron algo extraordinario: dos madres tigre, Goma y Jugini, resultaron estar cuidando a las crías la una de la otra. Las imágenes de drones mostraron a Goma descansando con sus dos cachorros, después de lo cual tres crías de Jugini se...",
-     "score": 9,
-     "categorie": "Science",
-     "url": "https://brightnews.online/articles/es/madres-tigre-cuidan-a-los-cachorros-ajenos-en-nepal-1798157981596p65szwawb.html"
-    },
-    {
-     "id": "17981579560999uxjk4nc9",
-     "titel": "Los gemelos Case y Cooper Brown juntos en casa para su primera Navidad tras larga estancia en NICU",
-     "teaser": "Los gemelos Case y Cooper Brown de Katy, Texas, nacieron el 27 de diciembre de 2024 tras 23 semanas y 4 días de gestación mediante cesárea de emergencia, cada uno con un peso de 1 libra y 9 onzas. Case pasó siete meses en la unidad de cuidados intensivos neonatales y llegó a casa en julio de 2025. Cooper se...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/los-gemelos-case-y-cooper-brown-juntos-en-casa-para-su-primera-navidad-tras-larg-17981579560999uxjk4nc9.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261225-dag",
+     "titel": "La atención y la recuperación tiñen las noticias de este día",
+     "categorie": null,
+     "dag": "2026-12-25",
+     "url": "https://brightnews.online/articles/es/la-atencion-y-la-recuperacion-tinen-las-noticias-de-este-dia-dg-20261225-dag.html"
+    },
     {
      "id": "dg-20261224-dag",
      "titel": "Un inodoro, una aleta y una foto de la tierra: las buenas noticias de este día",
