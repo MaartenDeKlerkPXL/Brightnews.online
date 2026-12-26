@@ -1,6 +1,6 @@
 {
-  "laatsteRun": "2026-12-25T08:31:21.761Z",
-  "laatsteArtikelDatum": "2026-12-25T00:20:23.299Z",
-  "aantalBeoordeeld": 13,
-  "reservefotosTabel": "| Categorie | Beschikbaar | Nodig | Tekort |\n|---|---|---|---|\n| Environment | 10 | 0 | — |\n| Finance | 4 | 0 | — |\n| Health | 5 | 0 | — |\n| Lifestyle | 9 | 0 | — |\n| Science | 11 | 0 | — |\n| Tech | 4 | 0 | — |\n| onbekend | 0 | 11 | 11 |\n\nTotaal: 11 nodig, 43 beschikbaar.\nGeleend uit een andere categorie: 11 foto's. Knelt bij onbekend (11).\nAanvullen in `assets/fallback/` als `<categorie>-<nummer>.jpg`, en daarna het getal in `RESERVE_PER_CATEGORIE` in `index.js` mee ophogen."
+  "laatsteRun": "2026-12-26T08:06:30.334Z",
+  "laatsteArtikelDatum": "2026-12-26T00:19:25.353Z",
+  "aantalBeoordeeld": 3,
+  "reservefotosTabel": "| Categorie | Beschikbaar | Nodig | Tekort |\n|---|---|---|---|\n| Environment | 10 | 0 | — |\n| Finance | 4 | 0 | — |\n| Health | 5 | 0 | — |\n| Lifestyle | 9 | 0 | — |\n| Science | 11 | 0 | — |\n| Tech | 4 | 0 | — |\n| onbekend | 0 | 12 | 12 |\n\nTotaal: 12 nodig, 43 beschikbaar.\nGeleend uit een andere categorie: 12 foto's. Knelt bij onbekend (12).\nAanvullen in `assets/fallback/` als `<categorie>-<nummer>.jpg`, en daarna het getal in `RESERVE_PER_CATEGORIE` in `index.js` mee ophogen."
 }

@@ -2656,3 +2656,15 @@ Niet bright-waardig: 2. Twijfel: 2.
 - **Waarom ik twijfel:** De kern is warm — een gezin dat ondanks wantrouwen van buitenaf bij elkaar hoort — en dat past bij de kernregel die zulke verhalen juist toelaat. Maar de aanleiding (een arts die haar moederschap in twijfel trekt, mogelijk om afkomst of leeftijd) heeft een gevoelige, haast maatschappijkritische ondertoon die dicht tegen "politiek gekleurd" aan kan liggen. Ik zou het laten staan omdat de kern herstel/erkenning is, maar wil dat Erik mee weegt.
 
 **Patroon:** drie van de vier besproken items komen van Upworthy.com en zijn stuk voor stuk lichte entertainment- of trivia-content (celebrity-interview, filmtrivia, historisch weetje) zonder echte actualiteit of brede maatschappelijke relevantie. Dat is geen incident meer maar een terugkerend patroon bij deze bron en verdient aandacht in de selectieprompt of bij de inkoop van Upworthy-items.
+
+### 2026-12-26, 09:06 Europe/Amsterdam
+
+Beoordeeld: 3 artikelen, gepubliceerd tussen 2026-12-26 00:18 en 2026-12-26 00:19.
+Niet bright-waardig: 0. Twijfel: 1.
+
+#### Twijfelgeval: Techbedrijf bouwt oude Ford-ambulance om tot kerstslee voor speelgoedactie
+- **Gepubliceerd:** 2026-12-26 00:18 · Lifestyle · GoodNewsNetwork.org
+- **Waar het over gaat:** Het bedrijf Lease End bouwt een oude Ford-ambulance om tot een kerstslee voor een speelgoedactie, geïnspireerd op Top Gear.
+- **Waarom ik twijfel:** De kern is een leuke, warme actie rond een goed doel (speelgoedinzameling), maar de samenvatting besteedt veel aandacht aan het bedrijf zelf en de technische verbouwing van het voertuig, wat het richting productnieuws/merkverhaal trekt. Het goede-doel-element en de gemeenschapszin overheersen volgens mij net, dus ik zou het laten staan, maar met twijfel over de commerciële ondertoon.
+
+Verder niets aan te merken: de inzameling van Aiden Silverton ("Sock Kid") en het verhaal over Paul McCarthy zijn allebei duidelijk persoonlijke, hartverwarmende verhalen met gemeenschapszin en herstel als kern, zonder uitsluitingsgronden.

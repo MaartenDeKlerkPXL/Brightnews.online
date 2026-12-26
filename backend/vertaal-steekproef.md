@@ -739,3 +739,10 @@ De vertaling volgt het Nederlands op de voet, eigennamen (Voyager, Dick en Burt 
 Verder dekt de kop het verhaal, zijn de eigennamen (Apollo 8, Frank Borman, Jim
 Lovell, William Anders, Earthrise, Genesis) ongewijzigd overgenomen en zijn er
 geen feiten toegevoegd of weggelaten. De tekst loopt natuurlijk.
+
+### 2026-12-26, Duits
+
+**Artikel:** Techbedrijf bouwt oude Ford-ambulance om tot kerstslee voor speelgoedactie
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands nauwkeurig: eigennamen (Lease End, Ford F-350, Top Gear) blijven onvertaald, er zijn geen feiten toegevoegd of weggelaten, en de titel capitaliseert zelfstandige naamwoorden zoals in het Duits gebruikelijk is. De tekst loopt natuurlijk en de kop dekt het verhaal.
