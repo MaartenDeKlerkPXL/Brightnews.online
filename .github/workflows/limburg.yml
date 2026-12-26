@@ -1,0 +1,92 @@
+# De Limburg-robot (TODO 91). Elke vrijdagochtend maakt hij een voorstel met
+# het goede nieuws van de week en opent hij een melding voor Maarten. Pas als
+# Maarten deze workflow start met "goedkeuren", komt de week op /limburg en gaat
+# hij als nieuwsbrief weg (nieuwsbrief.yml).
+name: "🦁 BrightNews: Limburg"
+
+on:
+  schedule:
+    # Vrijdag 04:17 UTC = 05:17 in de winter, 06:17 in de zomer.
+    - cron: '17 4 * * 5'
+  workflow_dispatch:
+    inputs:
+      actie:
+        description: "Wat wil je doen?"
+        type: choice
+        options: [goedkeuren, nieuw voorstel maken]
+        default: goedkeuren
+      weglaten:
+        description: "Nummers die je wilt weglaten, bijvoorbeeld 3 5"
+        type: string
+        default: ""
+
+concurrency:
+  group: limburg
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  issues: write
+  actions: write # om nieuwsbrief.yml te starten
+
+jobs:
+  limburg:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ACTIE: ${{ inputs.actie }}
+      # Via de omgeving en niet los in het script, zodat het gewoon tekst blijft.
+      WEGLATEN: ${{ inputs.weglaten }}
+      MELDING: melding.md
+    steps:
+      - name: 📂 Code ophalen
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: 🟢 Node.js instellen
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: 📦 Dependencies installeren
+        run: npm ci
+
+      - name: ✅ Goedkeuren
+        if: env.ACTIE == 'goedkeuren'
+        run: node backend/limburg.js --goedkeuren "$WEGLATEN"
+
+      - name: ✍️ Voorstel maken
+        if: env.ACTIE != 'goedkeuren'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: node backend/limburg.js
+
+      - name: 💾 Opslaan
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "BrightNews Bot ✨"
+          git add -A data/limburg.json data/limburg-voorstel.json
+          if git diff --staged --quiet; then echo "Niets veranderd."; exit 0; fi
+          if [ "$ACTIE" = goedkeuren ]; then git commit -m "Zet het Limburgse nieuws van deze week online"
+          else git commit -m "Zet het Limburgse voorstel van deze week klaar"; fi
+          for poging in 1 2 3; do
+            if git push origin "HEAD:$GITHUB_REF_NAME"; then exit 0; fi
+            git pull --rebase origin "$GITHUB_REF_NAME" || exit 1
+          done
+          exit 1
+
+      - name: 💌 Nieuwsbrief starten
+        if: env.ACTIE == 'goedkeuren'
+        run: gh workflow run nieuwsbrief.yml --ref "$GITHUB_REF_NAME" -f droog=false
+
+      - name: 📨 Melding
+        run: |
+          # De vorige melding sluit altijd: die is goedgekeurd of ingehaald.
+          gh issue list --state open --author "app/github-actions" --search "Limburg nakijken in:title" --json number -q '.[].number' |
+            while read -r nr; do gh issue close "$nr"; done
+          if [ "$ACTIE" != goedkeuren ]; then
+            gh issue create --title "Limburg nakijken: $(date +%-d-%-m-%Y)" --body-file "$MELDING" --assignee "$GITHUB_REPOSITORY_OWNER"
+          fi

@@ -1766,6 +1766,24 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   (punt 2). Bouwen mag eerder, rekenen erop niet.
   *(Erik: het raakt Supabase en een externe dienst. Ik doe de front-end.)*
 
+  **Stand 25 november (Maarten en Claude): gebouwd, wacht op Erik.**
+  Besluit Maarten: **wekelijks**, op zaterdag. De PR bevat alles:
+  - `supabase/nieuwsbrief-2026-11-25.sql`: tabellen, dubbele opt-in (de
+    bevestigingsmail gaat via pg_net en de Vault-sleutel, zoals de
+    contactmails), bevestigen en afmelden met een token, de limiet per IP,
+    en opruimen na 30 dagen. Lokaal getest op Postgres 17 met nagebootste
+    Vault, pg_net en pg_cron: twee keer draaien kan, en de limieten werken
+    (3 mails per adres, 40 per uur, 5 pogingen per IP per uur).
+  - `backend/stuur-nieuwsbrief.js` + `.github/workflows/nieuwsbrief.yml`:
+    elke ochtend 07:40 UTC, hooguit 80 per run (Resend: 100 per dag gratis),
+    de vijf best scorende verhalen van de week per taal.
+  - Het inschrijfveld in de footer (dus op elke pagina), `nieuwsbrief.html`
+    voor de links uit de mails, en het privacybeleid (versie 1.1).
+  Nog niet: een veld onder elk artikel en een vinkje bij registratie. Eerst
+  kijken of de footer iets oplevert.
+  **Volgorde:** Erik draait de SQL, daarna mergen. Andersom toont het
+  footerveld een foutmelding, omdat de functies dan nog niet bestaan.
+
 - [x] **50. IndexNow aangezet.** ✅ **2026-09-27** — `backend/indexnow.js`
   draait mee in de Action, ná de sitemap. Hij leest `news-sitemap.xml` uit
   (dat is precies "alles van de afgelopen 48 uur") en meldt die URL's plus de
@@ -3165,7 +3183,8 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
 
 
 - [ ] **91. Een pagina per provincie, te beginnen met Limburg, plus een
-  Limburgse nieuwsbrief.** *(Maarten, 2026-12-23. Nog niets gebouwd.)*
+  Limburgse nieuwsbrief.** *(Maarten, 2026-12-23. Gebouwd op
+  branches, nog niets live.)*
 
   **De provinciepagina (besloten door Maarten, 2026-12-23)**
   - Elke provincie krijgt een eigen pagina. Nederlands Limburg is de eerste.
@@ -3184,13 +3203,86 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   - De Limburgse nieuwsbrief hieronder blijft: de pagina is dan de plek waar
     de verhalen staan, de nieuwsbrief brengt mensen er elke week naartoe.
 
+  - De pagina toont het nieuws van één week. De plaats en de datum staan aan
+    het begin van elk bericht.
+  - Dezelfde stijl als BrightNews nu. De Limburgse vlag met leeuw wappert in
+    het getekende landschap bovenaan. Afgevallen: de vlag bij de titel en een
+    band in de vlagkleuren.
+  - Eerst bouwen, dan pas L1 en Nature Today om toestemming vragen, zodat ze
+    kunnen zien waar hun nieuws terechtkomt. Maarten vraagt dat zelf.
+
+  **Eerste versie gebouwd (branch `maarten/limburg`, 2026-12-23).**
+  `limburg.html`, `js/v5/limburg.js` en `data/limburg.json` met echt nieuws van
+  17 t/m 23 december. De pagina staat op noindex en niet in het menu tot er
+  genoeg nieuws is.
+
+  **De Limburg-robot (gebouwd 2026-12-23, `backend/limburg.js`).** Hij draait
+  elke vrijdagochtend via `.github/workflows/limburg.yml`, leest de week van
+  vrijdag tot en met donderdag, kiest hooguit 8 Limburgse en 4 landelijke
+  berichten en opent een GitHub-melding voor Maarten met een voorbeeldpagina
+  (`/limburg?voorstel`). **Niets komt online tot Maarten het goedkeurt**
+  (besluit Maarten): workflow starten, "goedkeuren" kiezen en eventueel de
+  nummers invullen die weg moeten. De regels voor het kiezen en schrijven
+  staan in `backend/limburg-prompt.md`.
+  - Twee proefruns over 11 t/m 17 december: 68 berichten gelezen, 8 en 4
+    gekozen. De samenvattingen zijn naast de bron gelegd. Daarna aangepast:
+    kanttekeningen mogen niet wegvallen, mensen staan voorop, geen
+    raadsbesluiten.
+  - Bronnen staan met hun reden in `BRONNEN` in het script. Een bron erbij is
+    één regel. L1 en Nature Today komen erin zodra ze ja zeggen.
+  - Nog te testen na de merge: de echte vrijdagrun, de melding en het
+    goedkeuren op GitHub. Dat kan niet vanaf een branch.
+
+  **Goed nieuws insturen (gebouwd 2026-12-23).** De knop op de pagina opent het
+  contactformulier met het onderwerp "Goed nieuws insturen". Daarbij hoort een
+  verplicht vinkje: we mogen de tekst inkorten en herschrijven, ook met AI, en
+  met de foto's plaatsen op de site en in de nieuwsbrief. De tip komt als mail
+  binnen op info@. Foto's sturen mensen per mail na, een uploadveld is er
+  bewust niet.
+  - **Vóór de merge `supabase/tips-2026-12-23.sql` draaien.** Zonder die stap
+    geeft alleen een tip een foutmelding, gewone berichten blijven werken.
+    Getest in een lokale Postgres, nog niet in Supabase gezet.
+  - Een tip komt niet vanzelf op de pagina. Dat blijft handwerk, zodat er
+    altijd iemand naar kijkt.
+
+  **De Limburgse nieuwsbrief (gebouwd 2026-12-24, branch
+  `maarten/limburg-nieuwsbrief`).** Bouwt op PR #74 en PR #78, dus pas mergen
+  als die er allebei in zitten.
+  - Inschrijven kan op de Limburg-pagina of met een vinkje in de footer (alleen
+    als de site op Nederlands staat). Elke nieuwsbrief heeft een eigen
+    bevestiging en een eigen afmeldlink.
+  - Keurt Maarten de week goed, dan start `nieuwsbrief.yml` vanzelf. De bovenste
+    5 Limburgse berichten gaan mee. Zijn het er minder dan 3, dan vult de rest
+    van Nederland aan tot 3; lukt dat ook niet, dan gaat er die week geen mail.
+  - Alle nieuwsbrieven samen sturen hooguit 80 mails per dag (Resend: 100).
+  - Eerdere weken staan in de tabel `limburg_edities`. De database geeft ze
+    alleen aan leden met Premium; anderen zien hoeveel weken er zijn.
+    De repo is openbaar, dus in de geschiedenis van `data/limburg.json` blijven
+    oude weken wel te vinden voor wie daar zoekt.
+  - **Vóór de merge `supabase/limburg-nieuwsbrief-2026-12-24.sql` draaien**, en
+    `nieuwsbrief-2026-11-25.sql` daarna niet meer. Zonder die stap werkt geen
+    enkele nieuwsbriefaanmelding. Getest in een lokale Postgres, nog niet in
+    Supabase gezet.
+  - Nog te testen na de merge: een echte bevestigingsmail, een echte editie en
+    of het goedkeuren de nieuwsbrief start.
+
+  **Voorwaarden gelezen op 2026-12-23**
+  - Teksten mogen: provincie Limburg en Peel en Maas (alleen de beelden zijn
+    voorbehouden), Eijsden-Margraten (geen voorbehoud), CBS (CC BY 4.0).
+  - Ook goed: Beesel, Brunssum en Valkenburg (proclaimer zonder voorbehoud),
+    Weert (alleen de beelden zijn voorbehouden), Gulpen-Wittem en Zuid-Holland
+    (nergens voorwaarden of een voorbehoud gevonden).
+  - Mag niet zonder afspraak: Stein en het RIVM.
+  - Eerst vragen: Maastricht en Waterschap Limburg. Er staat een © onder hun
+    site, dat kan een voorbehoud zijn.
+  - Horst aan de Maas, Echt-Susteren, Roermond en Venray weigeren automatische
+    toegang (403). Voerendaal heeft geen werkende feed.
+
   **De rest van Nederland, bronnen getest op 2026-12-23**
   - Er is nog te weinig dat zonder te vragen mag. Provincie Zuid-Holland
-    (`zuid-holland.nl/actueel/nieuws/?rss=true`), het RIVM
-    (`rivm.nl/nieuws/rss.xml`) en het CBS
+    (`zuid-holland.nl/actueel/nieuws/?rss=true`) en het CBS
     (`cbs.nl/nl-nl/rss-feeds/alle-nieuwsberichten`, CC BY 4.0) geven samen een
-    handvol geschikte berichten per twee weken. De voorwaarden van
-    Zuid-Holland en het RIVM moeten nog worden nagekeken.
+    paar geschikte berichten per twee weken.
   - Nature Today past het best (56 berichten in twee weken, veel natuurnieuws
     uit heel Nederland), maar vraagt toestemming.
   - Rijksoverheid.nl is grotendeels CC0, maar er is nog geen werkende feed
@@ -3293,23 +3385,42 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
 
   **Werk voor Maarten**
   1. L1, Nature Today en de gemeenten met een voorbehoud om toestemming vragen.
-  2. Het ontwerp van de provinciepagina, de mail en de editiepagina.
-  3. Het vinkje "Goed nieuws uit Limburg" bij de aanmelding.
-  4. Organisaties zoeken voor eigen verhalen.
+  2. Organisaties zoeken voor eigen verhalen.
 
-  **Techniek, ook door Maarten en Claude (via PR, na PR #74)**
-  1. Nederlands nieuws apart ophalen, met per verhaal de provincie en de
-     plaats, zodat het niet tussen het wereldnieuws op de homepage komt. Deze
-     stap en de provinciepagina hoeven niet op PR #74 te wachten.
-  2. De voorkeur per abonnee bewaren en de nieuwsbrief versturen, bovenop wat
-     PR #74 al bouwt.
-  3. Het privacybeleid aanvullen met de voorkeur en de ingestuurde tips.
+  **Techniek, nog te doen**
+  1. ~~Het privacybeleid aanvullen met de voorkeur en de ingestuurde tips.~~
+     ✅ 2026-12-24, versie 1.2, in vijf talen. Ook toegevoegd: de grondslag van
+     de nieuwsbrief (toestemming), Anthropic als ontvanger en Strato als
+     beheerder van de mailbox. Zet de datum in `js/v5/juridisch.js` op de dag
+     van livegang. **Let op:** de database wist berichten na twee jaar, de
+     mailbox info@ niet. Dat moet met de hand of met een regel bij Strato.
+  2. ~~Alles samen testen (PR #74, #77, #78 en #79).~~ ✅ 2026-12-24, op een
+     lokale samenvoeging met master: geen conflicten, alle pagina's op mobiel,
+     tablet en desktop in licht en donker, de formulieren met een nagebootste
+     verbinding, alle SQL op volgorde en de bewaartermijnen in een lokale
+     Postgres. Pas na livegang te testen: echte mails en de goedkeurknop.
+  3. ~~Een aparte eindcontrole voordat Erik kijkt.~~ ✅ 2026-12-24, door een
+     agent die niet had meegebouwd. Niets blokkerends. Hersteld: een mailadres
+     kon in het openbare log komen, een mail kon dubbel weggaan als het loggen
+     mislukte, een schermlezer las verborgen meldingen voor en het beleid
+     noemde de code tegen spam niet bij de nieuwsbrief. Bewust zo gelaten:
+     - Bij Resend gratis gaan er hooguit 80 nieuwsbrieven per dag weg. Boven
+       zo'n 560 verzendingen per week krijgt een deel de editie niet. Neem vóór
+       die tijd een betaald plan.
+     - Op een drukke verzenddag kan Resend een bevestigingsmail weigeren,
+       terwijl de site "kijk in je mail" zegt. Lost hetzelfde plan op.
+     - Keur je een week pas na zeven dagen goed, dan komt hij online, maar gaat
+       er geen mail weg en komt hij niet bij de oude weken.
+     - Het voorstel is vóór de goedkeuring te openen voor wie het adres kent
+       (`/limburg?voorstel`). Google neemt het niet op.
+  4. Na het mergen: de nieuwsrun maakt de artikel-, categorie- en
+     themapagina's opnieuw, pas dan staat het inschrijfveld ook daar.
 
   **Open vragen voor Maarten en Erik**
   - Zijn er in een week meer dan 5 goede verhalen: krijgen leden die extra, of
     schuiven ze door naar de volgende week?
-  - Op welke dag? De algemene nieuwsbrief uit PR #74 gaat op zaterdag.
-  - Wie controleert de editie, en wie zoekt het eigen verhaal?
+  - Wie zoekt het eigen verhaal? (De dag is vrijdag en Maarten keurt goed:
+    besloten 2026-12-23.)
 
   **Klaar als:** `brightnews.online/limburg` elke week nieuwe Limburgse
   verhalen toont met de rest van Nederland eronder, iemand zich voor de Limburgse nieuwsbrief kan aanmelden, er
