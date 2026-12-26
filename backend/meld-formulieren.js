@@ -27,7 +27,7 @@ const KEUZE = {
 };
 const ONDERWERP = {
     abonnement: 'Vraag over abonnement', account: 'Account of gegevens verwijderen', fout: 'Fout in een artikel',
-    idee: 'Idee of suggestie', pers: 'Pers of samenwerking', anders: 'Iets anders',
+    idee: 'Idee of suggestie', tip: 'Goed nieuws ingestuurd (mag geplaatst worden)', pers: 'Pers of samenwerking', anders: 'Iets anders',
 };
 
 const tijd = iso => new Date(iso).toLocaleString('nl-NL', { timeZone: 'Europe/Amsterdam', dateStyle: 'short', timeStyle: 'short' });

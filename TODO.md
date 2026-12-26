@@ -3184,13 +3184,65 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   - De Limburgse nieuwsbrief hieronder blijft: de pagina is dan de plek waar
     de verhalen staan, de nieuwsbrief brengt mensen er elke week naartoe.
 
+  - De pagina toont het nieuws van één week. De plaats en de datum staan aan
+    het begin van elk bericht.
+  - Dezelfde stijl als BrightNews nu. De Limburgse vlag met leeuw wappert in
+    het getekende landschap bovenaan. Afgevallen: de vlag bij de titel en een
+    band in de vlagkleuren.
+  - Eerst bouwen, dan pas L1 en Nature Today om toestemming vragen, zodat ze
+    kunnen zien waar hun nieuws terechtkomt. Maarten vraagt dat zelf.
+
+  **Eerste versie gebouwd (branch `maarten/limburg`, 2026-12-23).**
+  `limburg.html`, `js/v5/limburg.js` en `data/limburg.json` met echt nieuws van
+  17 t/m 23 december. De pagina staat op noindex en niet in het menu tot er
+  genoeg nieuws is.
+
+  **De Limburg-robot (gebouwd 2026-12-23, `backend/limburg.js`).** Hij draait
+  elke vrijdagochtend via `.github/workflows/limburg.yml`, leest de week van
+  vrijdag tot en met donderdag, kiest hooguit 8 Limburgse en 4 landelijke
+  berichten en opent een GitHub-melding voor Maarten met een voorbeeldpagina
+  (`/limburg?voorstel`). **Niets komt online tot Maarten het goedkeurt**
+  (besluit Maarten): workflow starten, "goedkeuren" kiezen en eventueel de
+  nummers invullen die weg moeten. De regels voor het kiezen en schrijven
+  staan in `backend/limburg-prompt.md`.
+  - Twee proefruns over 11 t/m 17 december: 68 berichten gelezen, 8 en 4
+    gekozen. De samenvattingen zijn naast de bron gelegd. Daarna aangepast:
+    kanttekeningen mogen niet wegvallen, mensen staan voorop, geen
+    raadsbesluiten.
+  - Bronnen staan met hun reden in `BRONNEN` in het script. Een bron erbij is
+    één regel. L1 en Nature Today komen erin zodra ze ja zeggen.
+  - Nog te testen na de merge: de echte vrijdagrun, de melding en het
+    goedkeuren op GitHub. Dat kan niet vanaf een branch.
+
+  **Goed nieuws insturen (gebouwd 2026-12-23).** De knop op de pagina opent het
+  contactformulier met het onderwerp "Goed nieuws insturen". Daarbij hoort een
+  verplicht vinkje: we mogen de tekst inkorten en herschrijven, ook met AI, en
+  met de foto's plaatsen op de site en in de nieuwsbrief. De tip komt als mail
+  binnen op info@. Foto's sturen mensen per mail na, een uploadveld is er
+  bewust niet.
+  - **Vóór de merge `supabase/tips-2026-12-23.sql` draaien.** Zonder die stap
+    geeft alleen een tip een foutmelding, gewone berichten blijven werken.
+    Getest in een lokale Postgres, nog niet in Supabase gezet.
+  - Een tip komt niet vanzelf op de pagina. Dat blijft handwerk, zodat er
+    altijd iemand naar kijkt.
+
+  **Voorwaarden gelezen op 2026-12-23**
+  - Teksten mogen: provincie Limburg en Peel en Maas (alleen de beelden zijn
+    voorbehouden), Eijsden-Margraten (geen voorbehoud), CBS (CC BY 4.0).
+  - Ook goed: Beesel, Brunssum en Valkenburg (proclaimer zonder voorbehoud),
+    Weert (alleen de beelden zijn voorbehouden), Gulpen-Wittem en Zuid-Holland
+    (nergens voorwaarden of een voorbehoud gevonden).
+  - Mag niet zonder afspraak: Stein en het RIVM.
+  - Eerst vragen: Maastricht en Waterschap Limburg. Er staat een © onder hun
+    site, dat kan een voorbehoud zijn.
+  - Horst aan de Maas, Echt-Susteren, Roermond en Venray weigeren automatische
+    toegang (403). Voerendaal heeft geen werkende feed.
+
   **De rest van Nederland, bronnen getest op 2026-12-23**
   - Er is nog te weinig dat zonder te vragen mag. Provincie Zuid-Holland
-    (`zuid-holland.nl/actueel/nieuws/?rss=true`), het RIVM
-    (`rivm.nl/nieuws/rss.xml`) en het CBS
+    (`zuid-holland.nl/actueel/nieuws/?rss=true`) en het CBS
     (`cbs.nl/nl-nl/rss-feeds/alle-nieuwsberichten`, CC BY 4.0) geven samen een
-    handvol geschikte berichten per twee weken. De voorwaarden van
-    Zuid-Holland en het RIVM moeten nog worden nagekeken.
+    paar geschikte berichten per twee weken.
   - Nature Today past het best (56 berichten in twee weken, veel natuurnieuws
     uit heel Nederland), maar vraagt toestemming.
   - Rijksoverheid.nl is grotendeels CC0, maar er is nog geen werkende feed
@@ -3308,8 +3360,8 @@ op `brightnews.online` in de EU-regio; de DNS staat bij Strato.
   **Open vragen voor Maarten en Erik**
   - Zijn er in een week meer dan 5 goede verhalen: krijgen leden die extra, of
     schuiven ze door naar de volgende week?
-  - Op welke dag? De algemene nieuwsbrief uit PR #74 gaat op zaterdag.
-  - Wie controleert de editie, en wie zoekt het eigen verhaal?
+  - Wie zoekt het eigen verhaal? (De dag is vrijdag en Maarten keurt goed:
+    besloten 2026-12-23.)
 
   **Klaar als:** `brightnews.online/limburg` elke week nieuwe Limburgse
   verhalen toont met de rest van Nederland eronder, iemand zich voor de Limburgse nieuwsbrief kan aanmelden, er
