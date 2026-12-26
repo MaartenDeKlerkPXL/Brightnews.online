@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-26T00:20:26.454Z",
+ "gegenereerd": "2026-12-26T12:18:04.333Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -60,13 +60,6 @@
      "categorie": null,
      "dag": "2026-12-24",
      "url": "https://brightnews.online/articles/nl/een-toilet-een-vin-en-een-foto-van-de-aarde-het-goede-nieuws-van-deze-dag-dg-20261224-dag.html"
-    },
-    {
-     "id": "dg-20261223-dag",
-     "titel": "Zorgzame mensen, warme vondsten en twee ontsnappingen aan de kou",
-     "categorie": null,
-     "dag": "2026-12-23",
-     "url": "https://brightnews.online/articles/nl/zorgzame-mensen-warme-vondsten-en-twee-ontsnappingen-aan-de-kou-dg-20261223-dag.html"
     }
    ]
   },
@@ -127,13 +120,6 @@
      "categorie": null,
      "dag": "2026-12-24",
      "url": "https://brightnews.online/articles/en/a-toilet-a-fin-and-a-photo-of-earth-the-good-news-of-this-day-dg-20261224-dag.html"
-    },
-    {
-     "id": "dg-20261223-dag",
-     "titel": "Caring people, heartwarming discoveries and two escapes from the cold",
-     "categorie": null,
-     "dag": "2026-12-23",
-     "url": "https://brightnews.online/articles/en/caring-people-heartwarming-discoveries-and-two-escapes-from-the-cold-dg-20261223-dag.html"
     }
    ]
   },
@@ -194,13 +180,6 @@
      "categorie": null,
      "dag": "2026-12-24",
      "url": "https://brightnews.online/articles/de/eine-toilette-eine-flosse-und-ein-foto-der-erde-die-guten-nachrichten-dieses-tag-dg-20261224-dag.html"
-    },
-    {
-     "id": "dg-20261223-dag",
-     "titel": "Fürsorgliche Menschen, herzerwärmende Funde und zwei Fluchtgeschichten vor der Kälte",
-     "categorie": null,
-     "dag": "2026-12-23",
-     "url": "https://brightnews.online/articles/de/fursorgliche-menschen-herzerwarmende-funde-und-zwei-fluchtgeschichten-vor-der-ka-dg-20261223-dag.html"
     }
    ]
   },
@@ -261,13 +240,6 @@
      "categorie": null,
      "dag": "2026-12-24",
      "url": "https://brightnews.online/articles/fr/un-toilette-une-nageoire-et-une-photo-de-la-terre-les-bonnes-nouvelles-du-jour-dg-20261224-dag.html"
-    },
-    {
-     "id": "dg-20261223-dag",
-     "titel": "Des gens attentionnés, des découvertes touchantes et deux échappées au froid",
-     "categorie": null,
-     "dag": "2026-12-23",
-     "url": "https://brightnews.online/articles/fr/des-gens-attentionnes-des-decouvertes-touchantes-et-deux-echappees-au-froid-dg-20261223-dag.html"
     }
    ]
   },
@@ -328,13 +300,6 @@
      "categorie": null,
      "dag": "2026-12-24",
      "url": "https://brightnews.online/articles/es/un-inodoro-una-aleta-y-una-foto-de-la-tierra-las-buenas-noticias-de-este-dia-dg-20261224-dag.html"
-    },
-    {
-     "id": "dg-20261223-dag",
-     "titel": "Personas solidarias, hallazgos reconfortantes y dos escapes del frío",
-     "categorie": null,
-     "dag": "2026-12-23",
-     "url": "https://brightnews.online/articles/es/personas-solidarias-hallazgos-reconfortantes-y-dos-escapes-del-frio-dg-20261223-dag.html"
     }
    ]
   }
