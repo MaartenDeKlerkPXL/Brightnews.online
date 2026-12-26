@@ -3125,3 +3125,43 @@ body[data-pagina="bedankt"] :is(.navbar, .mobiel-menu) .btn--primary {
     color: var(--text-primary);
     text-decoration: underline;
 }
+
+/* ── Zonkaart ("Goed nieuws in beeld") ─────────────────────────────────
+   Een beeld van 1080 x 1080 (js/v5/zonkaart.js). In licht en donker gelijk,
+   want hetzelfde beeld wordt als PNG gedeeld; daarom vaste kleuren. */
+
+.zonkaart {
+    --zonkaart-grond: #fff1c7;
+    --zonkaart-voet: #4e574d;
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-lg);
+    font-family: var(--font-family-display);
+    font-weight: 600;
+}
+
+.zonkaart__lucht,
+.zonkaart__uitsparing { fill: var(--color-leaf-600); }
+.zonkaart__op-lucht { fill: var(--text-on-image); }
+.zonkaart__lijn { stroke: var(--text-on-image); stroke-width: 3; }
+.zonkaart__logostraal { fill: none; stroke: var(--text-on-image); stroke-width: 3.2; stroke-linecap: round; }
+.zonkaart__zon { fill: var(--color-sun-400); }
+.zonkaart__zon text,
+.zonkaart__kop { fill: var(--text-on-brand-strong); }
+.zonkaart__stralen { stroke: var(--color-sun-400); stroke-width: 22; stroke-linecap: round; }
+.zonkaart__grond { fill: var(--zonkaart-grond); color: var(--zonkaart-grond); }
+.zonkaart__voet { fill: var(--zonkaart-voet); font-family: var(--font-family-base); font-weight: 500; }
+
+/* De zon komt één keer op, van het oude cijfer naar het nieuwe, zodra de
+   kaart in beeld is (.is-in-beeld, js/v5/home.js). Langer dan de 200 tot 400
+   ms van de bediening: dit vertelt het verhaal. */
+@media (prefers-reduced-motion: no-preference) {
+    .zonkaart__zon { animation: zon-op 1400ms var(--motion-easing) 200ms backwards paused; }
+    .zonkaart__eindjaar { animation: zonkaart-verschijn 400ms var(--motion-easing) 1400ms backwards paused; }
+    .is-in-beeld .zonkaart__zon,
+    .is-in-beeld .zonkaart__eindjaar { animation-play-state: running; }
+}
+
+@keyframes zon-op { from { transform: translateY(var(--van)); } }
+@keyframes zonkaart-verschijn { from { opacity: 0; } }
