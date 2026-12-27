@@ -1,5 +1,41 @@
 [
  {
+  "datum": "2026-12-27T12:17:48.314Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Good News in History, December 27",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 2,
+  "relevantie": 2,
+  "totaal": 6,
+  "besluit": "nee",
+  "reden": "Positief muziekhistorisch moment (albumrelease en succes) met persoonlijke herkenning voor muziekliefhebbers, hoewel de verwijzing naar Lennons dood de toon enigszins verzwakt."
+ },
+ {
+  "datum": "2026-12-27T12:17:48.314Z",
+  "bron": "Positivr.fr",
+  "titel": "Plantes d’intérieur increvables : ces 6 espèces survivent même aux pires oublis",
+  "uitsluiting": "listicle",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Dit is een zelfhulp-listicle ('6 soorten planten') zonder echt verhaal, ondanks de praktische bruikbaarheid."
+ },
+ {
+  "datum": "2026-12-27T12:17:48.314Z",
+  "bron": "Positivr.fr",
+  "titel": "Oreillers jaunis : ces 3 ingrédients de votre cuisine permettent de les blanchir plutôt que de les jeter !",
+  "uitsluiting": "listicle",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 0,
+  "totaal": 0,
+  "besluit": "nee",
+  "reden": "Dit is een zelfhulp-listicle ('3 ingrediënten') zonder echt verhaal, ondanks de praktische bruikbaarheid en positieve framing."
+ },
+ {
   "datum": "2026-12-27T00:17:52.317Z",
   "bron": "GoodNewsNetwork.org",
   "titel": "Wisconsin Families Earning $100k or Less Can Send Students to University in Madison Tuition-Free",
@@ -3562,41 +3598,5 @@
   "totaal": 2,
   "besluit": "nee",
   "reden": "De kern is een conflict en teleurstelling; hoewel herkenbaar, ontbreekt elke positieve wending of oplossing."
- },
- {
-  "datum": "2026-12-17T00:18:13.086Z",
-  "bron": "AnthropoceneMagazine.org",
-  "titel": "Biodiversity has an overlooked partner: Chemodiversity",
-  "uitsluiting": "geen",
-  "gevoel": 2,
-  "formulering": 3,
-  "relevantie": 3,
-  "totaal": 8,
-  "besluit": "ja",
-  "reden": "Maatschappelijk relevant wetenschappelijk inzicht dat ecosystemen helpt herstellen, positief geformuleerd."
- },
- {
-  "datum": "2026-12-17T00:18:13.086Z",
-  "bron": "Positivr.fr",
-  "titel": "Araignées dans la maison : ce que leur présence révèle vraiment de votre logement",
-  "uitsluiting": "geen",
-  "gevoel": 1,
-  "formulering": 2,
-  "relevantie": 2,
-  "totaal": 5,
-  "besluit": "nee",
-  "reden": "Hoewel praktisch nuttig, is de toon alarmistisch ('invasie', 'ruine') en mist het een positieve kern."
- },
- {
-  "datum": "2026-12-17T00:18:13.086Z",
-  "bron": "Positivr.fr",
-  "titel": "Poêle à bois : cette erreur de nettoyage que vous faites ruine votre chauffage cet hiver",
-  "uitsluiting": "geen",
-  "gevoel": 1,
-  "formulering": 1,
-  "relevantie": 2,
-  "totaal": 4,
-  "besluit": "nee",
-  "reden": "Praktisch advies, maar geframed als waarschuwing tegen fouten; geen positieve kern of inspiratie."
  }
 ]
