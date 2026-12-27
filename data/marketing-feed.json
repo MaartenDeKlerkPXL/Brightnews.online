@@ -1,17 +1,33 @@
 {
- "gegenereerd": "2026-12-26T12:18:04.333Z",
+ "gegenereerd": "2026-12-27T00:21:34.035Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
     {
-     "id": "17981147747582rb8xymra",
-     "titel": "Magic Potty zamelt 12.468 pond voedsel in voor gezinnen",
-     "teaser": "In 2017 lieten wegwerkers een portatoilet achter in Lee's Summit, Missouri. Omdat hun eigen kerstverlichting niet werkte, versierden Troy Jackson en zijn dochter Parker het toilet in plaats daarvan. Het werd lokaal bekend als de 'Magic Potty' en trok honderden mensen die er selfies kwamen maken. Jackson besloot hier iets goeds mee te doen door bezoekers te vragen pindakaas te...",
+     "id": "1798330696536cecrjgv7o",
+     "titel": "Universiteit van Wisconsin biedt gratis collegegeld aan meer gezinnen",
+     "teaser": "De University of Wisconsin–Madison breidt zijn financiële steunprogramma Bucky's Tuition Promise uit naar gezinnen met een jaarinkomen tot 100.000 dollar. Sinds de start in 2018 kregen al 8.462 studenten uit Wisconsin hiermee collegegeld en kosten volledig vergoed. Na eerdere uitbreiding naar gezinnen met het mediane inkomen van 65.000 dollar, geldt vanaf komend najaar de nieuwe grens van 100.000 dollar. Het...",
      "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/nl/universiteit-van-wisconsin-biedt-gratis-collegegeld-aan-meer-gezinnen-1798330696536cecrjgv7o.html"
+    },
+    {
+     "id": "1798330817346qy1j7018t",
+     "titel": "Fotografe Brooke Light laat meisjes lachen weglaten",
+     "teaser": "Fotografe Brooke Light uit North Carolina dwingt jonge meisjes niet om te glimlachen tijdens fotoshoots. Haar aanpak: laat kinderen zichzelf zijn, zonder druk om een vrolijk gezicht op te zetten. In mei 2023 deelde ze zwart-witportretten op TikTok die de unieke persoonlijkheid van de meisjes tonen. De reacties waren overweldigend positief: kijkers prezen hoe authentiek en krachtig de foto's overkomen....",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/magic-potty-zamelt-12-468-pond-voedsel-in-voor-gezinnen-17981147747582rb8xymra.html"
+     "url": "https://brightnews.online/articles/nl/fotografe-brooke-light-laat-meisjes-lachen-weglaten-1798330817346qy1j7018t.html"
+    },
+    {
+     "id": "179833079362902675h10n",
+     "titel": "Hele eindexamenklas verrast oud-kleuterjuf Pearson",
+     "teaser": "Een gepensioneerde kleuterjuf genaamd Mrs. Pearson zat op haar veranda toen haar oud-leerlingen, inmiddels afgestudeerde middelbare scholieren in toga, één voor één haar tuinhek binnenliepen. De verrassing werd vastgelegd door haar dochter Kim Hamilton en gedeeld op TikTok. Pearson wist niets van de verrassing en reageerde geëmotioneerd en blij, terwijl ze elk kind omhelsde. De leerlingen waren haar laatste kleutergroep...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/hele-eindexamenklas-verrast-oud-kleuterjuf-pearson-179833079362902675h10n.html"
     },
     {
      "id": "1798244363814uvdmxfzha",
@@ -28,25 +44,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/sock-kid-uit-kentucky-sluit-tiende-en-laatste-kledinginzameling-af-1798244338738w80qf8w86.html"
-    },
-    {
-     "id": "1798158021510uhf8mg2oj",
-     "titel": "Alvleesklierkankeronderzoek boekt grote vooruitgang in 2026",
-     "teaser": "Het onderzoek naar alvleesklierkanker heeft in 2026 een grote stap voorwaarts gemaakt. Het nieuwe medicijn daraxonrasib is goedgekeurd, en ook op het gebied van vaccinontwikkeling tegen deze ziekte is vooruitgang geboekt. Samen vormen deze ontwikkelingen belangrijke doorbraken in het onderzoek naar alvleesklierkanker in 2026.",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/alvleesklierkankeronderzoek-boekt-grote-vooruitgang-in-2026-1798158021510uhf8mg2oj.html"
-    },
-    {
-     "id": "1798158006083uu4gk8uyf",
-     "titel": "Jonge moeder Sage Pasch wint harten met haar viral verhaal over haar tienerzoon",
-     "teaser": "In het najaar van 2023 deelde de twintigjarige Sage Pasch een TikTok-video die inmiddels meer dan 48 miljoen keer bekeken is. Daarin is te zien hoe een arts op de spoedeisende hulp twijfelt of zij echt de moeder is van haar tienerzoon Nick, nadat hij zijn been had bezeerd op school. Pasch en haar verloofde Luke Faircloth adopteerden Nick in...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/jonge-moeder-sage-pasch-wint-harten-met-haar-viral-verhaal-over-haar-tienerzoon-1798158006083uu4gk8uyf.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261226-dag",
+     "titel": "Deze dag draait om helpen zonder iets terug te verwachten",
+     "categorie": null,
+     "dag": "2026-12-26",
+     "url": "https://brightnews.online/articles/nl/deze-dag-draait-om-helpen-zonder-iets-terug-te-verwachten-dg-20261226-dag.html"
+    },
     {
      "id": "dg-20261225-dag",
      "titel": "Zorg en herstel kleuren het nieuws van deze dag",
@@ -66,12 +73,28 @@
   "en": {
    "top": [
     {
-     "id": "17981147747582rb8xymra",
-     "titel": "Magic Potty collects 12,468 pounds of food for families",
-     "teaser": "In 2017, construction workers left a portable toilet behind in Lee's Summit, Missouri. When their own Christmas lights weren't working, Troy Jackson and his daughter Parker decorated the toilet instead. It became locally known as the 'Magic Potty' and attracted hundreds of people who came to take selfies with it. Jackson decided to use it for good by asking visitors...",
+     "id": "1798330696536cecrjgv7o",
+     "titel": "University of Wisconsin offers free tuition to more families",
+     "teaser": "The University of Wisconsin–Madison is expanding its financial aid program Bucky's Tuition Promise to families with annual incomes up to $100,000. Since its launch in 2018, 8,462 Wisconsin students have received full tuition and cost coverage through the program. Following an earlier expansion to families earning the median income of $65,000, the new threshold of $100,000 takes effect next fall....",
      "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/en/university-of-wisconsin-offers-free-tuition-to-more-families-1798330696536cecrjgv7o.html"
+    },
+    {
+     "id": "1798330817346qy1j7018t",
+     "titel": "Photographer Brooke Light lets girls skip the smile",
+     "teaser": "Photographer Brooke Light from North Carolina doesn't force young girls to smile during photo shoots. Her approach: let children be themselves, without pressure to put on a happy face. In May 2023, she shared black-and-white portraits on TikTok that showcase the unique personality of the girls. The response was overwhelmingly positive: viewers praised how authentic and powerful the photos feel....",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/magic-potty-collects-12-468-pounds-of-food-for-families-17981147747582rb8xymra.html"
+     "url": "https://brightnews.online/articles/en/photographer-brooke-light-lets-girls-skip-the-smile-1798330817346qy1j7018t.html"
+    },
+    {
+     "id": "179833079362902675h10n",
+     "titel": "Entire graduating class surprises former kindergarten teacher Pearson",
+     "teaser": "A retired kindergarten teacher named Mrs. Pearson was sitting on her porch when her former students, now high school graduates in caps and gowns, walked through her garden gate one by one. The surprise was captured by her daughter Kim Hamilton and shared on TikTok. Pearson had no idea about the surprise and reacted emotionally and joyfully, embracing each child....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/entire-graduating-class-surprises-former-kindergarten-teacher-pearson-179833079362902675h10n.html"
     },
     {
      "id": "1798244363814uvdmxfzha",
@@ -88,25 +111,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/sock-kid-from-kentucky-wraps-up-tenth-and-final-clothing-drive-1798244338738w80qf8w86.html"
-    },
-    {
-     "id": "1798158021510uhf8mg2oj",
-     "titel": "Pancreatic cancer research makes major progress in 2026",
-     "teaser": "Pancreatic cancer research has taken a major step forward in 2026. The new drug daraxonrasib has been approved, and progress has also been made in vaccine development against the disease. Together, these developments represent important breakthroughs in pancreatic cancer research in 2026.",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/pancreatic-cancer-research-makes-major-progress-in-2026-1798158021510uhf8mg2oj.html"
-    },
-    {
-     "id": "1798158006083uu4gk8uyf",
-     "titel": "Young mother Sage Pasch wins hearts with her viral story about her teenage son",
-     "teaser": "In autumn 2023, twenty-year-old Sage Pasch shared a TikTok video that has since been viewed more than 48 million times. It shows a doctor at the emergency room questioning whether she is really the mother of her teenage son Nick after he injured his leg at school. Pasch and her fiancé Luke Faircloth adopted Nick in 2022, after his parents...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/young-mother-sage-pasch-wins-hearts-with-her-viral-story-about-her-teenage-son-1798158006083uu4gk8uyf.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261226-dag",
+     "titel": "This day is about helping without expecting anything in return",
+     "categorie": null,
+     "dag": "2026-12-26",
+     "url": "https://brightnews.online/articles/en/this-day-is-about-helping-without-expecting-anything-in-return-dg-20261226-dag.html"
+    },
     {
      "id": "dg-20261225-dag",
      "titel": "Care and recovery color today's news",
@@ -126,12 +140,28 @@
   "de": {
    "top": [
     {
-     "id": "17981147747582rb8xymra",
-     "titel": "Magic Potty sammelt 12.468 Pfund Lebensmittel für Familien",
-     "teaser": "Im Jahr 2017 ließen Arbeiter eine Mobiltoilette in Lee's Summit, Missouri, zurück. Da ihre eigene Weihnachtsbeleuchtung nicht funktionierte, schmückten Troy Jackson und seine Tochter Parker stattdessen die Toilette. Sie wurde lokal als „Magic Potty\" bekannt und zog Hunderte von Menschen an, die dort Selfies machen wollten. Jackson beschloss, damit etwas Gutes zu tun, und bat Besucher, Erdnussbutter für Lebensmittelpakete der...",
+     "id": "1798330696536cecrjgv7o",
+     "titel": "Universität Wisconsin bietet mehr Familien kostenloses Studiengebühr an",
+     "teaser": "Die University of Wisconsin–Madison erweitert ihr Finanzierungsprogramm Bucky's Tuition Promise auf Familien mit einem Jahreseinkommen von bis zu 100.000 Dollar. Seit dem Start im Jahr 2018 haben bereits 8.462 Studenten aus Wisconsin durch das Programm ihre Studiengebühren und Kosten vollständig erstattet bekommen. Nach einer früheren Ausweitung auf Familien mit dem Medianeinkommen von 65.000 Dollar gilt ab dem kommenden Herbst die...",
      "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/de/universitat-wisconsin-bietet-mehr-familien-kostenloses-studiengebuhr-an-1798330696536cecrjgv7o.html"
+    },
+    {
+     "id": "1798330817346qy1j7018t",
+     "titel": "Fotografin Brooke Light lässt Mädchen das Lächeln weg",
+     "teaser": "Fotografin Brooke Light aus North Carolina zwingt junge Mädchen nicht dazu, während Fotoshootings zu lächeln. Ihr Ansatz: Kinder sollen sie selbst sein, ohne Druck, ein fröhliches Gesicht zu zeigen. Im Mai 2023 teilte sie Schwarzweiß-Porträts auf TikTok, die die einzigartige Persönlichkeit der Mädchen zeigen. Die Reaktionen waren überwältigend positiv: Zuschauer lobten, wie authentisch und kraftvoll die Fotos wirken. Viele Frauen...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/magic-potty-sammelt-12-468-pfund-lebensmittel-fur-familien-17981147747582rb8xymra.html"
+     "url": "https://brightnews.online/articles/de/fotografin-brooke-light-lasst-madchen-das-lacheln-weg-1798330817346qy1j7018t.html"
+    },
+    {
+     "id": "179833079362902675h10n",
+     "titel": "Ganze Abschlussklasse überrascht pensionierte Kindergärtnerin Pearson",
+     "teaser": "Die pensionierte Kindergärtnerin Mrs. Pearson saß auf ihrer Veranda, als ihre ehemaligen Schüler, inzwischen graduierte Gymnasiasten in Toga, einzeln nacheinander durch ihr Gartentor gingen. Die Überraschung wurde von ihrer Tochter Kim Hamilton festgehalten und auf TikTok geteilt. Pearson wusste nichts von der Überraschung und reagierte gerührt und glücklich, während sie jedes Kind umarmte. Die Schüler waren ihre letzte Kindergartengruppe, bevor...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/ganze-abschlussklasse-uberrascht-pensionierte-kindergartnerin-pearson-179833079362902675h10n.html"
     },
     {
      "id": "1798244363814uvdmxfzha",
@@ -148,25 +178,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/sock-kid-aus-kentucky-beendet-zehnte-und-letzte-kleidersammlung-1798244338738w80qf8w86.html"
-    },
-    {
-     "id": "1798158021510uhf8mg2oj",
-     "titel": "Bauchspeicheldrüsenkrebs-Forschung macht 2026 großen Fortschritt",
-     "teaser": "Die Forschung zu Bauchspeicheldrüsenkrebs hat 2026 einen großen Schritt nach vorne gemacht. Das neue Medikament daraxonrasib wurde zugelassen, und auch bei der Entwicklung von Impfstoffen gegen diese Krankheit wurden Fortschritte erzielt. Zusammen bilden diese Entwicklungen wichtige Durchbrüche in der Bauchspeicheldrüsenkrebs-Forschung im Jahr 2026.",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/bauchspeicheldrusenkrebs-forschung-macht-2026-gro-en-fortschritt-1798158021510uhf8mg2oj.html"
-    },
-    {
-     "id": "1798158006083uu4gk8uyf",
-     "titel": "Junge Mutter Sage Pasch gewinnt Herzen mit ihrer viralen Geschichte über ihren Teenager-Sohn",
-     "teaser": "Im Herbst 2023 teilte die zwanzigjährige Sage Pasch ein TikTok-Video, das inzwischen mehr als 48 Millionen Mal angesehen wurde. Darin ist zu sehen, wie eine Ärztin in der Notaufnahme zweifelt, ob sie wirklich die Mutter ihres Teenager-Sohnes Nick ist, nachdem er sich in der Schule das Bein verletzt hatte. Pasch und ihr Verlobter Luke Faircloth adoptierten Nick 2022, nachdem seine...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/junge-mutter-sage-pasch-gewinnt-herzen-mit-ihrer-viralen-geschichte-uber-ihren-t-1798158006083uu4gk8uyf.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261226-dag",
+     "titel": "Dieser Tag dreht sich um Helfen ohne etwas zurück zu erwarten",
+     "categorie": null,
+     "dag": "2026-12-26",
+     "url": "https://brightnews.online/articles/de/dieser-tag-dreht-sich-um-helfen-ohne-etwas-zuruck-zu-erwarten-dg-20261226-dag.html"
+    },
     {
      "id": "dg-20261225-dag",
      "titel": "Fürsorge und Genesung prägen die Nachrichten dieses Tages",
@@ -186,12 +207,28 @@
   "fr": {
    "top": [
     {
-     "id": "17981147747582rb8xymra",
-     "titel": "Magic Potty collecte 12 468 livres de nourriture pour les familles",
-     "teaser": "En 2017, des ouvriers ont laissé une toilette portable à Lee's Summit, au Missouri. Comme leurs propres illuminations de Noël ne fonctionnaient pas, Troy Jackson et sa fille Parker ont décoré la toilette à la place. Elle est devenue localement célèbre sous le nom de « Magic Potty » et a attiré des centaines de personnes venues y prendre des...",
+     "id": "1798330696536cecrjgv7o",
+     "titel": "L'Université du Wisconsin offre des frais de scolarité gratuits à plus de familles",
+     "teaser": "L'University of Wisconsin–Madison élargit son programme d'aide financière Bucky's Tuition Promise aux familles ayant un revenu annuel jusqu'à 100 000 dollars. Depuis son lancement en 2018, 8 462 étudiants du Wisconsin ont déjà bénéficié d'une couverture complète des frais de scolarité et des dépenses. Suite à un élargissement antérieur aux familles ayant le revenu médian de 65 000 dollars, la...",
      "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/fr/l-universite-du-wisconsin-offre-des-frais-de-scolarite-gratuits-a-plus-de-famill-1798330696536cecrjgv7o.html"
+    },
+    {
+     "id": "1798330817346qy1j7018t",
+     "titel": "La photographe Brooke Light laisse les filles sans sourire",
+     "teaser": "La photographe Brooke Light, originaire de Caroline du Nord, ne force pas les jeunes filles à sourire pendant les séances photo. Son approche : laisser les enfants être eux-mêmes, sans pression pour afficher un visage joyeux. En mai 2023, elle a partagé des portraits en noir et blanc sur TikTok qui mettent en avant la personnalité unique des filles. Les...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/magic-potty-collecte-12-468-livres-de-nourriture-pour-les-familles-17981147747582rb8xymra.html"
+     "url": "https://brightnews.online/articles/fr/la-photographe-brooke-light-laisse-les-filles-sans-sourire-1798330817346qy1j7018t.html"
+    },
+    {
+     "id": "179833079362902675h10n",
+     "titel": "Toute une classe de terminale surprend son ancienne maîtresse Pearson",
+     "teaser": "Une maîtresse de maternelle à la retraite nommée Mrs. Pearson était assise sur sa véranda quand ses anciens élèves, désormais des lycéens diplômés en toge, ont franchi un à un le portail de son jardin. La surprise a été capturée par sa fille Kim Hamilton et partagée sur TikTok. Pearson ne savait rien de cette surprise et a réagi avec...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/toute-une-classe-de-terminale-surprend-son-ancienne-maitresse-pearson-179833079362902675h10n.html"
     },
     {
      "id": "1798244363814uvdmxfzha",
@@ -208,25 +245,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/le-sock-kid-du-kentucky-termine-sa-dixieme-et-derniere-collecte-de-vetements-1798244338738w80qf8w86.html"
-    },
-    {
-     "id": "1798158021510uhf8mg2oj",
-     "titel": "La recherche sur le cancer du pancréas fait un grand pas en 2026",
-     "teaser": "La recherche sur le cancer du pancréas a franchi une étape majeure en 2026. Le nouveau médicament daraxonrasib a été approuvé, et des progrès ont également été réalisés dans le développement de vaccins contre cette maladie. Ensemble, ces avancées constituent des percées importantes dans la recherche sur le cancer du pancréas en 2026.",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/la-recherche-sur-le-cancer-du-pancreas-fait-un-grand-pas-en-2026-1798158021510uhf8mg2oj.html"
-    },
-    {
-     "id": "1798158006083uu4gk8uyf",
-     "titel": "Jeune mère Sage Pasch conquiert les cœurs avec son histoire virale sur son fils adolescent",
-     "teaser": "À l'automne 2023, Sage Pasch, âgée de vingt ans, a partagé une vidéo TikTok qui a depuis été visionnée plus de 48 millions de fois. On y voit un médecin aux urgences douter qu'elle soit vraiment la mère de son fils adolescent Nick, après qu'il se soit blessé à la jambe à l'école. Pasch et son fiancé Luke Faircloth ont...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/jeune-mere-sage-pasch-conquiert-les-c-urs-avec-son-histoire-virale-sur-son-fils-1798158006083uu4gk8uyf.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261226-dag",
+     "titel": "Cette journée tourne autour de l'aide sans rien attendre en retour",
+     "categorie": null,
+     "dag": "2026-12-26",
+     "url": "https://brightnews.online/articles/fr/cette-journee-tourne-autour-de-l-aide-sans-rien-attendre-en-retour-dg-20261226-dag.html"
+    },
     {
      "id": "dg-20261225-dag",
      "titel": "Les soins et la guérison colorent l'actualité de ce jour",
@@ -246,12 +274,28 @@
   "es": {
    "top": [
     {
-     "id": "17981147747582rb8xymra",
-     "titel": "Magic Potty recauda 12.468 libras de alimentos para familias",
-     "teaser": "En 2017, trabajadores dejaron un inodoro portátil olvidado en Lee's Summit, Missouri. Como sus propias luces navideñas no funcionaban, Troy Jackson y su hija Parker decoraron el inodoro en su lugar. Se hizo conocido localmente como la «Magic Potty» y atrajo a cientos de personas que venían a hacerse selfis. Jackson decidió hacer algo bueno pidiendo a los visitantes que...",
+     "id": "1798330696536cecrjgv7o",
+     "titel": "Universidad de Wisconsin ofrece matrícula gratis a más familias",
+     "teaser": "La University of Wisconsin–Madison amplía su programa de apoyo financiero Bucky's Tuition Promise hacia familias con ingresos anuales de hasta 100.000 dólares. Desde su inicio en 2018, ya 8.462 estudiantes de Wisconsin han recibido cobertura completa de matrícula y gastos a través de este programa. Tras una expansión anterior hacia familias con el ingreso mediano de 65.000 dólares, a partir...",
      "score": 10,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/es/universidad-de-wisconsin-ofrece-matricula-gratis-a-mas-familias-1798330696536cecrjgv7o.html"
+    },
+    {
+     "id": "1798330817346qy1j7018t",
+     "titel": "La fotógrafa Brooke Light deja que las niñas no sonrían",
+     "teaser": "La fotógrafa Brooke Light de Carolina del Norte no obliga a las niñas jóvenes a sonreír durante las sesiones fotográficas. Su enfoque: dejar que los niños sean ellos mismos, sin presión para poner una cara alegre. En mayo de 2023, compartió retratos en blanco y negro en TikTok que muestran la personalidad única de las niñas. Las reacciones fueron abrumadoramente...",
+     "score": 9,
      "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/magic-potty-recauda-12-468-libras-de-alimentos-para-familias-17981147747582rb8xymra.html"
+     "url": "https://brightnews.online/articles/es/la-fotografa-brooke-light-deja-que-las-ninas-no-sonrian-1798330817346qy1j7018t.html"
+    },
+    {
+     "id": "179833079362902675h10n",
+     "titel": "Toda la clase de graduación sorprende a su antigua maestra de preescolar Pearson",
+     "teaser": "Una maestra de preescolar jubilada llamada Mrs. Pearson estaba sentada en su veranda cuando sus antiguos alumnos, ahora estudiantes de secundaria graduados en toga, entraron uno por uno por la puerta de su jardín. La sorpresa fue capturada por su hija Kim Hamilton y compartida en TikTok. Pearson no sabía nada de la sorpresa y reaccionó emocionada y feliz, abrazando...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/toda-la-clase-de-graduacion-sorprende-a-su-antigua-maestra-de-preescolar-pearson-179833079362902675h10n.html"
     },
     {
      "id": "1798244363814uvdmxfzha",
@@ -268,25 +312,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/sock-kid-de-kentucky-cierra-su-decima-y-ultima-recolecta-de-ropa-1798244338738w80qf8w86.html"
-    },
-    {
-     "id": "1798158021510uhf8mg2oj",
-     "titel": "La investigación del cáncer de páncreas logra grandes avances en 2026",
-     "teaser": "La investigación del cáncer de páncreas ha dado un paso importante en 2026. Se ha aprobado el nuevo medicamento daraxonrasib, y también se han registrado avances en el desarrollo de vacunas contra esta enfermedad. En conjunto, estos desarrollos representan hitos importantes en la investigación del cáncer de páncreas en 2026.",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/la-investigacion-del-cancer-de-pancreas-logra-grandes-avances-en-2026-1798158021510uhf8mg2oj.html"
-    },
-    {
-     "id": "1798158006083uu4gk8uyf",
-     "titel": "Joven madre Sage Pasch conquista corazones con su historia viral sobre su hijo adolescente",
-     "teaser": "En el otoño de 2023, Sage Pasch, de veinte años, compartió un video en TikTok que ha sido visto más de 48 millones de veces. En él se ve cómo un médico en la sala de emergencias duda de que sea realmente la madre de su hijo adolescente Nick, después de que este se lesionara la pierna en la escuela....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/joven-madre-sage-pasch-conquista-corazones-con-su-historia-viral-sobre-su-hijo-a-1798158006083uu4gk8uyf.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261226-dag",
+     "titel": "Este día trata sobre ayudar sin esperar nada a cambio",
+     "categorie": null,
+     "dag": "2026-12-26",
+     "url": "https://brightnews.online/articles/es/este-dia-trata-sobre-ayudar-sin-esperar-nada-a-cambio-dg-20261226-dag.html"
+    },
     {
      "id": "dg-20261225-dag",
      "titel": "La atención y la recuperación tiñen las noticias de este día",
