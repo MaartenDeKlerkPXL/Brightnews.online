@@ -746,3 +746,10 @@ geen feiten toegevoegd of weggelaten. De tekst loopt natuurlijk.
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands nauwkeurig: eigennamen (Lease End, Ford F-350, Top Gear) blijven onvertaald, er zijn geen feiten toegevoegd of weggelaten, en de titel capitaliseert zelfstandige naamwoorden zoals in het Duits gebruikelijk is. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-27, Spaans
+
+**Artikel:** Universidad de Wisconsin ofrece matrícula gratis a más familias
+**Oordeel:** niets aangetroffen.
+
+De titel gebruikt correct gewone zinsstijl (geen hoofdletter op elk woord), de eigennamen "University of Wisconsin–Madison" en "Bucky's Tuition Promise" blijven onvertaald, de cijfers (8.462 studenten, 2018, 65.000 en 100.000 dollar) komen overeen met het Nederlands, en er zijn geen toegevoegde feiten of weggelaten details te zien in het beschikbare fragment. De tekst loopt natuurlijk en de kop dekt het verhaal.

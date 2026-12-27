@@ -2668,3 +2668,17 @@ Niet bright-waardig: 0. Twijfel: 1.
 - **Waarom ik twijfel:** De kern is een leuke, warme actie rond een goed doel (speelgoedinzameling), maar de samenvatting besteedt veel aandacht aan het bedrijf zelf en de technische verbouwing van het voertuig, wat het richting productnieuws/merkverhaal trekt. Het goede-doel-element en de gemeenschapszin overheersen volgens mij net, dus ik zou het laten staan, maar met twijfel over de commerciële ondertoon.
 
 Verder niets aan te merken: de inzameling van Aiden Silverton ("Sock Kid") en het verhaal over Paul McCarthy zijn allebei duidelijk persoonlijke, hartverwarmende verhalen met gemeenschapszin en herstel als kern, zonder uitsluitingsgronden.
+
+### 2026-12-27, 09:07 Europe/Amsterdam
+
+Beoordeeld: 7 artikelen, gepubliceerd tussen 2026-12-27 00:18 en 2026-12-27 00:20.
+Niet bright-waardig: 0. Twijfel: 1.
+
+#### Twijfelgeval: Lottowinnaar Neil wordt wereldkampioen poolbiljart
+- **Gepubliceerd:** 2026-12-27 00:18 · Lifestyle · GoodNewsNetwork.org
+- **Waar het over gaat:** Iemand die zestien jaar geleden de loterij won, kocht een poolbiljarttafel, ging daarna serieus oefenen en werd uiteindelijk wereldkampioen met het Engelse team.
+- **Waarom ik twijfel:** De lotto-winst is puur de aanleiding, geen kern, dus dat sluit het niet uit op "te-weinig-inhoud" of iets dergelijks. De kern is een persoonlijk succesverhaal door doorzetten, wat op zich prima bij relevantie/gevoel scoort. Mijn twijfel zit vooral bij de vraag of dit niet te dicht tegen sportprestatienieuws/celebrity-achtig aanleunt zonder bredere maatschappelijke lading — het is vooral leuk, niet per se betekenisvol. Ik zou het laten staan, met gevoel 2, formulering 3, relevantie 2, maar leg het voor aan Erik.
+
+De overige zes artikelen (gratis collegegeld UW-Madison, de vaderrecensie van het speelgoedrestaurant, de kleuter bij de talentenjacht, de verrassing voor juf Pearson, de fotografe die meisjes niet dwingt te glimlachen, en de buren die hond Stevie mogen lenen) voldoen allemaal duidelijk aan de criteria: geen van de afwijscategorieën is van toepassing, de kern is overal warm, persoonlijk en positief geformuleerd, en ze scoren ruim boven de drempel.
+
+Geen Patroon te signaleren vannacht — geen enkel artikel viel af en er is geen opvallende herhaling van een probleem of bron.
