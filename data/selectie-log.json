@@ -1,5 +1,65 @@
 [
  {
+  "datum": "2026-12-28T00:18:02.210Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Real-life Scenes of Love Actually: Families Reunite in Airport, Coming Home for Christmas",
+  "uitsluiting": "geen",
+  "gevoel": 3,
+  "formulering": 3,
+  "relevantie": 2,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Hartverwarmend verhaal over families die elkaar terugvinden voor de feestdagen, volledig positief geformuleerd en persoonlijk herkenbaar."
+ },
+ {
+  "datum": "2026-12-28T00:18:02.210Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "L.A. Collects 3.3Bil Gallons of Water During Recent Storms–Equal to 5,000 Olympic-sized Pools",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Positief milieunieuws over wateropvang dat maatschappelijk relevant is en hoopvol stemt, zonder alarmering."
+ },
+ {
+  "datum": "2026-12-28T00:18:02.210Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Greeks Uncover Ancient Mosaic Floor in Hall Where Aristotle Taught, Made of Thousands of Pebbles",
+  "uitsluiting": "geen",
+  "gevoel": 2,
+  "formulering": 3,
+  "relevantie": 3,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Fascinerende archeologische ontdekking met historische betekenis, positief geformuleerd en maatschappelijk relevant."
+ },
+ {
+  "datum": "2026-12-28T00:18:02.210Z",
+  "bron": "GoodNewsNetwork.org",
+  "titel": "Couple’s Back-Road Whim Leads Them to Save Motorists Crashed in a Frozen Lake",
+  "uitsluiting": "geen",
+  "gevoel": 3,
+  "formulering": 3,
+  "relevantie": 2,
+  "totaal": 8,
+  "besluit": "ja",
+  "reden": "Hartverwarmend reddingsverhaal waar intuïtie levens redde, volledig positief geformuleerd en persoonlijk herkenbaar."
+ },
+ {
+  "datum": "2026-12-28T00:18:02.210Z",
+  "bron": "Positivr.fr",
+  "titel": "Bambou au jardin : pourquoi cette plante « zen » risque de dévaster votre terrain !",
+  "uitsluiting": "geen",
+  "gevoel": 0,
+  "formulering": 0,
+  "relevantie": 1,
+  "totaal": 1,
+  "besluit": "nee",
+  "reden": "Waarschuwend artikel over bamboe als plaag, negatief geformuleerd met alarmerende toon ('dévaster', 'champ de bataille'); kern is het probleem, niet de oplossing."
+ },
+ {
   "datum": "2026-12-27T12:17:48.314Z",
   "bron": "GoodNewsNetwork.org",
   "titel": "Good News in History, December 27",
@@ -3538,65 +3598,5 @@
   "totaal": 7,
   "besluit": "nee",
   "reden": "Humoristisch verhaal over generatiekloof dat lezers aan het lachen maakt en herkenbaar is."
- },
- {
-  "datum": "2026-12-17T00:18:02.860Z",
-  "bron": "Upworthy.com",
-  "titel": "Andie MacDowell was asked how it felt to ‘lose her beauty.’ Her pity for the interviewer spoke volumes.",
-  "uitsluiting": "geen",
-  "gevoel": 3,
-  "formulering": 3,
-  "relevantie": 2,
-  "totaal": 8,
-  "besluit": "ja",
-  "reden": "Inspirerend verhaal over zelfacceptatie en het doorbreken van schoonheidsnormen."
- },
- {
-  "datum": "2026-12-17T00:18:13.086Z",
-  "bron": "Upworthy.com",
-  "titel": "The inventor of the wireless TV remote gave it a space-age name. The first one didn’t even need batteries.",
-  "uitsluiting": "geen",
-  "gevoel": 2,
-  "formulering": 3,
-  "relevantie": 2,
-  "totaal": 7,
-  "besluit": "nee",
-  "reden": "Fascinerende technische geschiedenis die leerzaam en aangenaam is, zonder negatieve framing."
- },
- {
-  "datum": "2026-12-17T00:18:13.086Z",
-  "bron": "Upworthy.com",
-  "titel": "I’ve traveled all over the world. A solo trip to Boise, Idaho, is still one of my best vacations ever.",
-  "uitsluiting": "geen",
-  "gevoel": 3,
-  "formulering": 3,
-  "relevantie": 2,
-  "totaal": 8,
-  "besluit": "ja",
-  "reden": "Warm, herkenbaar verhaal over zelfzorg en het belang van solitude dat veel lezers zal aanspreken."
- },
- {
-  "datum": "2026-12-17T00:18:13.086Z",
-  "bron": "Upworthy.com",
-  "titel": "Boomer psychologist explains why her generation doesn’t ask adult kids questions about their lives",
-  "uitsluiting": "geen",
-  "gevoel": 1,
-  "formulering": 1,
-  "relevantie": 2,
-  "totaal": 4,
-  "besluit": "nee",
-  "reden": "Hoewel relevant, is de framing probleem-gericht (wat gaat fout tussen generaties) en mist het een positieve kern of oplossing."
- },
- {
-  "datum": "2026-12-17T00:18:13.086Z",
-  "bron": "Upworthy.com",
-  "titel": "Woman thought her best friend’s $350 Venmo request was a mistake. It was her ‘wedding fee.’",
-  "uitsluiting": "geen",
-  "gevoel": 0,
-  "formulering": 0,
-  "relevantie": 2,
-  "totaal": 2,
-  "besluit": "nee",
-  "reden": "De kern is een conflict en teleurstelling; hoewel herkenbaar, ontbreekt elke positieve wending of oplossing."
  }
 ]

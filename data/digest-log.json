@@ -1,5 +1,27 @@
 [
   {
+    "datum": "2026-12-28T00:20:51.822Z",
+    "dag": "2026-12-27",
+    "categorie": null,
+    "ids": [
+      "1798330696536cecrjgv7o",
+      "1798330817346qy1j7018t",
+      "179833079362902675h10n",
+      "1798330840644836rlrbf3",
+      "17983307692601y4f3tt6x"
+    ],
+    "prompthash": "79a025e22e8b",
+    "model": "moeder+vertaal (anthropic)",
+    "tokens": 13347,
+    "woorden": {
+      "nl": 390,
+      "en": 382,
+      "de": 392,
+      "fr": 454,
+      "es": 443
+    }
+  },
+  {
     "datum": "2026-12-27T00:21:27.847Z",
     "dag": "2026-12-26",
     "categorie": null,
@@ -1316,27 +1338,6 @@
       "de": 335,
       "fr": 401,
       "es": 401
-    }
-  },
-  {
-    "datum": "2026-10-31T04:39:30.052Z",
-    "dag": "2026-10-30",
-    "categorie": "Science",
-    "ids": [
-      "179338418713800p31bsxr",
-      "17933841386518zl65dsi6",
-      "1793384087936ocqxnkzxe",
-      "17933835623285zzxfvhr8"
-    ],
-    "prompthash": "fd561df11314",
-    "model": "moeder+vertaal (anthropic)",
-    "tokens": 14730,
-    "woorden": {
-      "nl": 389,
-      "en": 404,
-      "de": 375,
-      "fr": 467,
-      "es": 469
     }
   }
 ]
