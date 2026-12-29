@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-es.xml" rel="self" type="application/rss+xml"/>
         <description>Cada día una selección fresca de buenas noticias de todo el mundo. ¡Feliz lectura!</description>
         <language>es-es</language>
-        <lastBuildDate>Tue, 29 Dec 2026 00:22:32 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 12:18:11 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Tu dosis diaria de positividad</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Fred P. Newton nada como el primero toda la extensión del Misisipí</title>
+            <link>https://brightnews.online/articles/es/fred-p-newton-nada-como-el-primero-toda-la-extension-del-misisipi-1798546688347q1duozt06.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/es/fred-p-newton-nada-como-el-primero-toda-la-extension-del-misisipi-1798546688347q1duozt06.html</guid>
+            <pubDate>Tue, 29 Dec 2026 12:18:11 GMT</pubDate>
+            <description>Hace 96 años, el 29 de diciembre, Fred P. Newton completó como primera persona una travesía a nado por toda la longitud del poderoso río Misisipí. El viaje de 1.826 millas le otorgó un récord por la travesía a nado más larga jamás realizada. Newton tardó aproximadamente seis meses en nadar desde Ford Dam, cerca de Minneapolis, Minnesota, hasta Nueva...</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2019/12/Fred-Newton-swimmer-fair-use.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Del lago congelado al piso de una escuela antigua: un día lleno de calidez</title>
             <link>https://brightnews.online/articles/es/del-lago-congelado-al-piso-de-una-escuela-antigua-un-dia-lleno-de-calidez-dg-20261228-dag.html</link>
@@ -239,14 +247,6 @@
             <pubDate>Fri, 25 Dec 2026 00:20:23 GMT</pubDate>
             <description>La investigación del cáncer de páncreas ha dado un paso importante en 2026. Se ha aprobado el nuevo medicamento daraxonrasib, y también se han registrado avances en el desarrollo de vacunas contra esta enfermedad. En conjunto, estos desarrollos representan hitos importantes en la investigación del cáncer de páncreas en 2026.</description>
             <enclosure url="https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_MR_pancreatic-cancer-med_main.jpg?w=800" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Joven madre Sage Pasch conquista corazones con su historia viral sobre su hijo adolescente</title>
-            <link>https://brightnews.online/articles/es/joven-madre-sage-pasch-conquista-corazones-con-su-historia-viral-sobre-su-hijo-a-1798158006083uu4gk8uyf.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/es/joven-madre-sage-pasch-conquista-corazones-con-su-historia-viral-sobre-su-hijo-a-1798158006083uu4gk8uyf.html</guid>
-            <pubDate>Fri, 25 Dec 2026 00:20:07 GMT</pubDate>
-            <description>En el otoño de 2023, Sage Pasch, de veinte años, compartió un video en TikTok que ha sido visto más de 48 millones de veces. En él se ve cómo un médico en la sala de emergencias duda de que sea realmente la madre de su hijo adolescente Nick, después de que este se lesionara la pierna en la escuela....</description>
-            <enclosure url="https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2026-12-29T00:22:35.598Z",
+ "gegenereerd": "2026-12-29T12:18:15.480Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1798546688347q1duozt06",
+     "titel": "Fred P. Newton zwemt als eerste de volledige Mississippi",
+     "teaser": "96 jaar geleden, op 29 december, voltooide Fred P. Newton als eerste persoon een zwemtocht over de volledige lengte van de machtige Mississippi-rivier. De tocht van 1.826 mijl leverde hem een record op voor de langste zwemtocht ooit. Newton deed er ongeveer zes maanden over om van Ford Dam, bij Minneapolis, Minnesota, naar New Orleans te zwemmen. De verkoper uit...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/fred-p-newton-zwemt-als-eerste-de-volledige-mississippi-1798546688347q1duozt06.html"
+    },
     {
      "id": "1798503706574oe3psvldm",
      "titel": "Noedelhuis Mee Heng Low herboren als mahjongclub",
@@ -36,14 +44,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/vrijwilligerswerk-in-verenigde-staten-bereikt-recordniveau-1798503533868u3s2r2k1w.html"
-    },
-    {
-     "id": "17985035055119gglyr1d8",
-     "titel": "Nieuwe CT-scanner verlaagt stralingsblootstelling met 90%",
-     "teaser": "Chinese ziekenhuizen gebruiken sinds kort de NeuViz P10, 's lands eerste zelfontwikkelde photon-counting CT-scanner. Het apparaat, ontwikkeld door Neusoft Medical Systems na tien jaar onderzoek, vermindert de stralingsblootstelling van patiënten met tot wel 90%. In tegenstelling tot conventionele CT-scanners die röntgenenergie omzetten in licht en vervolgens elektrische signalen, registreert de nieuwe scanner individuele röntgenfotonen één voor één. Dit levert scherpere...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/nieuwe-ct-scanner-verlaagt-stralingsblootstelling-met-90-17985035055119gglyr1d8.html"
     }
    ],
    "dagoverzichten": [
@@ -65,6 +65,14 @@
   },
   "en": {
    "top": [
+    {
+     "id": "1798546688347q1duozt06",
+     "titel": "Fred P. Newton becomes first to swim entire Mississippi",
+     "teaser": "Ninety-six years ago, on December 29, Fred P. Newton became the first person to complete a swimming journey across the entire length of the mighty Mississippi River. The 1,826-mile journey earned him a record for the longest swim ever undertaken. Newton took approximately six months to swim from Ford Dam, near Minneapolis, Minnesota, to New Orleans. The Depression-era salesman from...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/fred-p-newton-becomes-first-to-swim-entire-mississippi-1798546688347q1duozt06.html"
+    },
     {
      "id": "1798503706574oe3psvldm",
      "titel": "Noodle house Mee Heng Low reborn as mahjong club",
@@ -96,14 +104,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/volunteer-work-in-united-states-reaches-record-level-1798503533868u3s2r2k1w.html"
-    },
-    {
-     "id": "17985035055119gglyr1d8",
-     "titel": "New CT scanner reduces radiation exposure by 90%",
-     "teaser": "Chinese hospitals have recently begun using the NeuViz P10, the country's first domestically developed photon-counting CT scanner. The device, developed by Neusoft Medical Systems after a decade of research, reduces patient radiation exposure by up to 90%. Unlike conventional CT scanners that convert X-ray energy into light and then electrical signals, the new scanner registers individual X-ray photons one by...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/new-ct-scanner-reduces-radiation-exposure-by-90-17985035055119gglyr1d8.html"
     }
    ],
    "dagoverzichten": [
@@ -125,6 +125,14 @@
   },
   "de": {
    "top": [
+    {
+     "id": "1798546688347q1duozt06",
+     "titel": "Fred P. Newton schwimmt als Erster den gesamten Mississippi",
+     "teaser": "Vor 96 Jahren, am 29. Dezember, vollendete Fred P. Newton als erste Person eine Schwimmstrecke über die gesamte Länge des mächtigen Mississippi-Flusses. Die Strecke von 1.826 Meilen bescherte ihm einen Rekord für die längste Schwimmstrecke überhaupt. Newton brauchte etwa sechs Monate, um vom Ford Dam bei Minneapolis, Minnesota, nach New Orleans zu schwimmen. Der Verkäufer aus der Depressionszeit, gebürtig aus...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/fred-p-newton-schwimmt-als-erster-den-gesamten-mississippi-1798546688347q1duozt06.html"
+    },
     {
      "id": "1798503706574oe3psvldm",
      "titel": "Nudelhaus Mee Heng Low wird zur Mahjong-Spielstätte wiedergeboren",
@@ -156,14 +164,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/freiwilligenarbeit-in-den-vereinigten-staaten-erreicht-rekordhohe-1798503533868u3s2r2k1w.html"
-    },
-    {
-     "id": "17985035055119gglyr1d8",
-     "titel": "Neue CT-Scanner reduziert Strahlenbelastung um 90%",
-     "teaser": "Chinesische Krankenhäuser nutzen seit kurzem die NeuViz P10, Chinas erste eigenständig entwickelte Photon-Counting-CT-Scanner. Das Gerät wurde von Neusoft Medical Systems nach zehn Jahren Forschung entwickelt und reduziert die Strahlenbelastung von Patienten um bis zu 90%. Im Gegensatz zu herkömmlichen CT-Scannern, die Röntgenenergie in Licht und anschließend in elektrische Signale umwandeln, erfasst der neue Scanner einzelne Röntgenphotonen einzeln nacheinander. Dies liefert...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/neue-ct-scanner-reduziert-strahlenbelastung-um-90-17985035055119gglyr1d8.html"
     }
    ],
    "dagoverzichten": [
@@ -185,6 +185,14 @@
   },
   "fr": {
    "top": [
+    {
+     "id": "1798546688347q1duozt06",
+     "titel": "Fred P. Newton nage en premier toute la longueur du Mississippi",
+     "teaser": "Il y a 96 ans, le 29 décembre, Fred P. Newton accomplissait le premier une traversée à la nage sur toute la longueur du puissant fleuve Mississippi. Cette expédition de 1 826 milles lui valut un record pour la plus longue nage jamais réalisée. Newton mit environ six mois pour nager de Ford Dam, près de Minneapolis, Minnesota, jusqu'à la...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/fred-p-newton-nage-en-premier-toute-la-longueur-du-mississippi-1798546688347q1duozt06.html"
+    },
     {
      "id": "1798503706574oe3psvldm",
      "titel": "Mee Heng Low renaît en tant que club de mahjong",
@@ -216,14 +224,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/le-benevolat-aux-etats-unis-atteint-un-niveau-record-1798503533868u3s2r2k1w.html"
-    },
-    {
-     "id": "17985035055119gglyr1d8",
-     "titel": "Nouveau scanner CT réduit l'exposition aux radiations de 90%",
-     "teaser": "Les hôpitaux chinois utilisent depuis peu le NeuViz P10, le premier scanner CT à comptage de photons développé par le pays. L'appareil, conçu par Neusoft Medical Systems après dix ans de recherche, réduit l'exposition aux radiations des patients de jusqu'à 90%. Contrairement aux scanners CT conventionnels qui convertissent l'énergie des rayons X en lumière puis en signaux électriques, le nouveau...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/nouveau-scanner-ct-reduit-l-exposition-aux-radiations-de-90-17985035055119gglyr1d8.html"
     }
    ],
    "dagoverzichten": [
@@ -245,6 +245,14 @@
   },
   "es": {
    "top": [
+    {
+     "id": "1798546688347q1duozt06",
+     "titel": "Fred P. Newton nada como el primero toda la extensión del Misisipí",
+     "teaser": "Hace 96 años, el 29 de diciembre, Fred P. Newton completó como primera persona una travesía a nado por toda la longitud del poderoso río Misisipí. El viaje de 1.826 millas le otorgó un récord por la travesía a nado más larga jamás realizada. Newton tardó aproximadamente seis meses en nadar desde Ford Dam, cerca de Minneapolis, Minnesota, hasta Nueva...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/fred-p-newton-nada-como-el-primero-toda-la-extension-del-misisipi-1798546688347q1duozt06.html"
+    },
     {
      "id": "1798503706574oe3psvldm",
      "titel": "La casa de fideos Mee Heng Low renace como club de mahjong",
@@ -276,14 +284,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/el-voluntariado-en-estados-unidos-alcanza-un-nivel-record-1798503533868u3s2r2k1w.html"
-    },
-    {
-     "id": "17985035055119gglyr1d8",
-     "titel": "Nuevo escáner CT reduce la exposición a radiación en un 90%",
-     "teaser": "Los hospitales chinos utilizan desde hace poco el NeuViz P10, el primer escáner CT de conteo de fotones desarrollado por el país. El dispositivo, creado por Neusoft Medical Systems tras diez años de investigación, reduce la exposición a radiación de los pacientes hasta en un 90%. A diferencia de los escáneres CT convencionales que convierten la energía de rayos X...",
-     "score": 9,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/nuevo-escaner-ct-reduce-la-exposicion-a-radiacion-en-un-90-17985035055119gglyr1d8.html"
     }
    ],
    "dagoverzichten": [

@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-en.xml" rel="self" type="application/rss+xml"/>
         <description>A fresh pick of good news from around the world, every day. Enjoy the read!</description>
         <language>en-us</language>
-        <lastBuildDate>Tue, 29 Dec 2026 00:22:32 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 12:18:11 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Your Daily Dose of Positivity</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Fred P. Newton becomes first to swim entire Mississippi</title>
+            <link>https://brightnews.online/articles/en/fred-p-newton-becomes-first-to-swim-entire-mississippi-1798546688347q1duozt06.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/en/fred-p-newton-becomes-first-to-swim-entire-mississippi-1798546688347q1duozt06.html</guid>
+            <pubDate>Tue, 29 Dec 2026 12:18:11 GMT</pubDate>
+            <description>Ninety-six years ago, on December 29, Fred P. Newton became the first person to complete a swimming journey across the entire length of the mighty Mississippi River. The 1,826-mile journey earned him a record for the longest swim ever undertaken. Newton took approximately six months to swim from Ford Dam, near Minneapolis, Minnesota, to New Orleans. The Depression-era salesman from...</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2019/12/Fred-Newton-swimmer-fair-use.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>From frozen lake to ancient schoolroom floor: a day full of warmth</title>
             <link>https://brightnews.online/articles/en/from-frozen-lake-to-ancient-schoolroom-floor-a-day-full-of-warmth-dg-20261228-dag.html</link>
@@ -239,14 +247,6 @@
             <pubDate>Fri, 25 Dec 2026 00:20:23 GMT</pubDate>
             <description>Pancreatic cancer research has taken a major step forward in 2026. The new drug daraxonrasib has been approved, and progress has also been made in vaccine development against the disease. Together, these developments represent important breakthroughs in pancreatic cancer research in 2026.</description>
             <enclosure url="https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_MR_pancreatic-cancer-med_main.jpg?w=800" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Young mother Sage Pasch wins hearts with her viral story about her teenage son</title>
-            <link>https://brightnews.online/articles/en/young-mother-sage-pasch-wins-hearts-with-her-viral-story-about-her-teenage-son-1798158006083uu4gk8uyf.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/en/young-mother-sage-pasch-wins-hearts-with-her-viral-story-about-her-teenage-son-1798158006083uu4gk8uyf.html</guid>
-            <pubDate>Fri, 25 Dec 2026 00:20:07 GMT</pubDate>
-            <description>In autumn 2023, twenty-year-old Sage Pasch shared a TikTok video that has since been viewed more than 48 million times. It shows a doctor at the emergency room questioning whether she is really the mother of her teenage son Nick after he injured his leg at school. Pasch and her fiancé Luke Faircloth adopted Nick in 2022, after his parents...</description>
-            <enclosure url="https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

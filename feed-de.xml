@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-de.xml" rel="self" type="application/rss+xml"/>
         <description>Jeden Tag eine frische Auswahl guter Nachrichten aus aller Welt. Viel Spaß beim Lesen!</description>
         <language>de-de</language>
-        <lastBuildDate>Tue, 29 Dec 2026 00:22:32 GMT</lastBuildDate>
+        <lastBuildDate>Tue, 29 Dec 2026 12:18:11 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Deine tägliche Dosis Positivität</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Fred P. Newton schwimmt als Erster den gesamten Mississippi</title>
+            <link>https://brightnews.online/articles/de/fred-p-newton-schwimmt-als-erster-den-gesamten-mississippi-1798546688347q1duozt06.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/de/fred-p-newton-schwimmt-als-erster-den-gesamten-mississippi-1798546688347q1duozt06.html</guid>
+            <pubDate>Tue, 29 Dec 2026 12:18:11 GMT</pubDate>
+            <description>Vor 96 Jahren, am 29. Dezember, vollendete Fred P. Newton als erste Person eine Schwimmstrecke über die gesamte Länge des mächtigen Mississippi-Flusses. Die Strecke von 1.826 Meilen bescherte ihm einen Rekord für die längste Schwimmstrecke überhaupt. Newton brauchte etwa sechs Monate, um vom Ford Dam bei Minneapolis, Minnesota, nach New Orleans zu schwimmen. Der Verkäufer aus der Depressionszeit, </description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2019/12/Fred-Newton-swimmer-fair-use.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Vom gefrorenen See bis zum alten Schulfußboden: ein Tag voller Wärme</title>
             <link>https://brightnews.online/articles/de/vom-gefrorenen-see-bis-zum-alten-schulfu-boden-ein-tag-voller-warme-dg-20261228-dag.html</link>
@@ -239,14 +247,6 @@
             <pubDate>Fri, 25 Dec 2026 00:20:23 GMT</pubDate>
             <description>Die Forschung zu Bauchspeicheldrüsenkrebs hat 2026 einen großen Schritt nach vorne gemacht. Das neue Medikament daraxonrasib wurde zugelassen, und auch bei der Entwicklung von Impfstoffen gegen diese Krankheit wurden Fortschritte erzielt. Zusammen bilden diese Entwicklungen wichtige Durchbrüche in der Bauchspeicheldrüsenkrebs-Forschung im Jahr 2026.</description>
             <enclosure url="https://media.sciencenews.org/wp-content/uploads/sites/2/2026/12/120926_MR_pancreatic-cancer-med_main.jpg?w=800" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Junge Mutter Sage Pasch gewinnt Herzen mit ihrer viralen Geschichte über ihren Teenager-Sohn</title>
-            <link>https://brightnews.online/articles/de/junge-mutter-sage-pasch-gewinnt-herzen-mit-ihrer-viralen-geschichte-uber-ihren-t-1798158006083uu4gk8uyf.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/de/junge-mutter-sage-pasch-gewinnt-herzen-mit-ihrer-viralen-geschichte-uber-ihren-t-1798158006083uu4gk8uyf.html</guid>
-            <pubDate>Fri, 25 Dec 2026 00:20:07 GMT</pubDate>
-            <description>Im Herbst 2023 teilte die zwanzigjährige Sage Pasch ein TikTok-Video, das inzwischen mehr als 48 Millionen Mal angesehen wurde. Darin ist zu sehen, wie eine Ärztin in der Notaufnahme zweifelt, ob sie wirklich die Mutter ihres Teenager-Sohnes Nick ist, nachdem er sich in der Schule das Bein verletzt hatte. Pasch und ihr Verlobter Luke Faircloth adoptierten Nick 2022, nachdem seine...</description>
-            <enclosure url="https://s.w.org/images/core/emoji/17.0.2/72x72/1f62d.png" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>
