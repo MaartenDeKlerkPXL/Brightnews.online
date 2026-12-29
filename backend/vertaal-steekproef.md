@@ -753,3 +753,10 @@ De vertaling volgt het Nederlands nauwkeurig: eigennamen (Lease End, Ford F-350,
 **Oordeel:** niets aangetroffen.
 
 De titel gebruikt correct gewone zinsstijl (geen hoofdletter op elk woord), de eigennamen "University of Wisconsin–Madison" en "Bucky's Tuition Promise" blijven onvertaald, de cijfers (8.462 studenten, 2018, 65.000 en 100.000 dollar) komen overeen met het Nederlands, en er zijn geen toegevoegde feiten of weggelaten details te zien in het beschikbare fragment. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-29, Duits
+
+**Artikel:** Familien am Heathrow zu Weihnachten wiedervereint
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands nauwkeurig: eigennamen (London Heathrow Airport, SWNS News, Love Actually) blijven onvertaald, het jaartal en de "kwart miljoen"/"eine Viertelmillion" kloppen, en er zijn geen toegevoegde feiten. De titel is terecht in Duitse hoofdletterstijl voor zelfstandige naamwoorden, dat is hier normaal. De tekst loopt natuurlijk.

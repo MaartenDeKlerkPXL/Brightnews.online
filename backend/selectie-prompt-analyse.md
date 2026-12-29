@@ -2682,3 +2682,33 @@ Niet bright-waardig: 0. Twijfel: 1.
 De overige zes artikelen (gratis collegegeld UW-Madison, de vaderrecensie van het speelgoedrestaurant, de kleuter bij de talentenjacht, de verrassing voor juf Pearson, de fotografe die meisjes niet dwingt te glimlachen, en de buren die hond Stevie mogen lenen) voldoen allemaal duidelijk aan de criteria: geen van de afwijscategorieën is van toepassing, de kern is overal warm, persoonlijk en positief geformuleerd, en ze scoren ruim boven de drempel.
 
 Geen Patroon te signaleren vannacht — geen enkel artikel viel af en er is geen opvallende herhaling van een probleem of bron.
+
+### 2026-12-29, 10:03 Europe/Amsterdam
+
+Beoordeeld: 13 artikelen, gepubliceerd tussen 2026-12-28 00:18 en 2026-12-29 00:22.
+Niet bright-waardig: 3. Twijfel: 1.
+
+#### Man raakt overweldigd door schattigheid van zijn nieuwe kitten
+- **Gepubliceerd:** 2026-12-29 00:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een viral TikTok-filmpje waarin een man overdreven enthousiast reageert op zijn nieuwe kitten, met wat quotes en geijsbeer.
+- **Waarom dit niet goed genoeg is:** Dit is een beschrijving van een leuk filmpje, geen verhaal. Er wordt niemand geholpen, er is geen ontwikkeling en geen maatschappelijke of persoonlijke herkenbaarheid die verder gaat dan "schattig kattenfilmpje". Te weinig inhoud om op de criteria te scoren — vergelijkbaar met de afwijscategorie "te-weinig-inhoud" uit de selectieprompt.
+- **Link:** /articles/nl/man-raakt-overweldigd-door-schattigheid-van-zijn-nieuwe-kitten-1798503633147.html
+
+#### Man wordt bekend om bijzondere namen voor kittens
+- **Gepubliceerd:** 2026-12-29 00:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een TikTokker die zijn kittens grappige namen geeft (Hersberry, Blackaroni and Cheese) en daardoor viral gaat.
+- **Waarom dit niet goed genoeg is:** Opnieuw een los TikTok-moment zonder verhaal met kern of ontwikkeling — leuk, maar geen nieuws met maatschappelijke relevantie of een persoonlijk verhaal waarin een lezer zich herkent. Dit valt onder "te-weinig-inhoud": er is niet genoeg om een oordeel aan op te hangen behalve "grappige namen".
+- **Link:** /articles/nl/man-wordt-bekend-om-bijzondere-namen-voor-kittens-1798503657250.html
+
+#### Bee Gees zingen 'How Deep Is Your Love' a capella in herontdekte beelden uit 1998
+- **Gepubliceerd:** 2026-12-29 00:21 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Herontdekte tv-beelden uit 1998 waarin Barry Gibb spontaan a capella begint te zingen tijdens een optreden ter promotie van een album.
+- **Waarom dit niet goed genoeg is:** Dit is nostalgische entertainmentberichtgeving over een beroemdheidsmoment, zonder bredere maatschappelijke lading of persoonlijk verhaal — het is leuk om te zien, maar mist de kern die BrightNews vraagt. Grenst aan celebritynieuws en heeft te weinig inhoud om de relevantiescore te halen.
+- **Link:** /articles/nl/bee-gees-zingen-how-deep-is-your-love-a-capella-in-herontdekte-beelden-uit-1998-1798503681360.html
+
+#### Twijfelgeval: Nieuwe CT-scanner verlaagt stralingsblootstelling met 90%
+- **Gepubliceerd:** 2026-12-29 00:18 · Health · GoodNewsNetwork.org
+- **Waar het over gaat:** Chinese ziekenhuizen gebruiken de NeuViz P10, een nieuw type CT-scanner van fabrikant Neusoft Medical Systems, die de stralingsblootstelling voor patiënten met 90% vermindert.
+- **Waarom ik twijfel:** Het is in de kern een productaankondiging van een specifiek apparaat van een specifiek bedrijf, met modelnaam en fabrikant — dat trekt richting "productnieuws". Tegelijk is het effect een concrete, meetbare verbetering voor patiëntveiligheid in de gezondheidszorg, wat de uitzondering "maatschappelijke doorbraak die levens verbetert" raakt. Ik zou het laten staan, maar met Eriks oordeel erbij, want de grens met productmarketing is dun.
+
+**Patroon:** alle drie de afgekeurde artikelen van vannacht komen van Upworthy.com en zijn beschrijvingen van losse, korte viral TikTok-momenten zonder verhaal met kern — geen nieuwsfeiten, geen ontwikkeling, geen maatschappelijke lading. Dat is drie op drie bij deze bron vannacht; het lijkt erop dat Upworthy structureel dit soort "kijk dit leuke filmpje"-items aanlevert die niet door de poort zouden moeten komen.
