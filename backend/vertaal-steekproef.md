@@ -760,3 +760,10 @@ De titel gebruikt correct gewone zinsstijl (geen hoofdletter op elk woord), de e
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands nauwkeurig: eigennamen (London Heathrow Airport, SWNS News, Love Actually) blijven onvertaald, het jaartal en de "kwart miljoen"/"eine Viertelmillion" kloppen, en er zijn geen toegevoegde feiten. De titel is terecht in Duitse hoofdletterstijl voor zelfstandige naamwoorden, dat is hier normaal. De tekst loopt natuurlijk.
+
+### 2026-12-30, Frans
+
+**Artikel:** Fred P. Newton zwemt als eerste de volledige Mississippi
+**Oordeel:** niets aangetroffen.
+
+De titel gebruikt correcte Franse zinsstijl, eigennamen (Fred P. Newton, Ford Dam, Minneapolis, Minnesota, Mississippi) blijven onvertaald, en er zijn geen toegevoegde feiten te zien in het beschikbare fragment. De tekst loopt natuurlijk en de kop dekt het verhaal.

@@ -2712,3 +2712,10 @@ Niet bright-waardig: 3. Twijfel: 1.
 - **Waarom ik twijfel:** Het is in de kern een productaankondiging van een specifiek apparaat van een specifiek bedrijf, met modelnaam en fabrikant — dat trekt richting "productnieuws". Tegelijk is het effect een concrete, meetbare verbetering voor patiëntveiligheid in de gezondheidszorg, wat de uitzondering "maatschappelijke doorbraak die levens verbetert" raakt. Ik zou het laten staan, maar met Eriks oordeel erbij, want de grens met productmarketing is dun.
 
 **Patroon:** alle drie de afgekeurde artikelen van vannacht komen van Upworthy.com en zijn beschrijvingen van losse, korte viral TikTok-momenten zonder verhaal met kern — geen nieuwsfeiten, geen ontwikkeling, geen maatschappelijke lading. Dat is drie op drie bij deze bron vannacht; het lijkt erop dat Upworthy structureel dit soort "kijk dit leuke filmpje"-items aanlevert die niet door de poort zouden moeten komen.
+
+### 2026-12-30, 09:57 Europe/Amsterdam
+
+Beoordeeld: 7 artikelen, gepubliceerd tussen 2026-12-29 12:18 en 2026-12-30 00:21.
+Niet bright-waardig: 0. Twijfel: 0.
+
+Alle zeven artikelen zijn in orde: historische prestaties, reddingen, filantropie en wetenschappelijk onderbouwd geluksonderzoek, allemaal met een duidelijke menselijke kern en positieve framing. Geen productnieuws, geen verzameleditie, geen politiek geladen onderwerpen en geen listicles aangetroffen. Het ferrydrama gaat over moedige reddingsacties van de kustwacht, niet over de ramp zelf, dus dat valt onder de kernregel en hoort hier terecht.
