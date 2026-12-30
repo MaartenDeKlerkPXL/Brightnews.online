@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-30T00:22:02.891Z",
+ "gegenereerd": "2026-12-30T12:19:27.049Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -12,6 +12,22 @@
      "score": 10,
      "categorie": "Health",
      "url": "https://brightnews.online/articles/nl/goedkope-couveuse-incunest-redt-duizenden-baby-s-in-37-landen-1798589943790e21wflzb5.html"
+    },
+    {
+     "id": "17986331591384otpzc0g1",
+     "titel": "Framboisiers planten in de winter geeft meer zomerfruit",
+     "teaser": "Wie in de winter framboisiers plant met kale wortels, legt een stevige basis voor een rijkere oogst in de zomer. Tijdens de koude rustperiode groeit er geen blad, waardoor de wortels rustig kunnen wennen aan hun nieuwe plek. Bij de eerste lenteregen kan de plant dan meteen krachtig doorgroeien. Belangrijk is dat het collet, het punt tussen stengel en wortels,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/framboisiers-planten-in-de-winter-geeft-meer-zomerfruit-17986331591384otpzc0g1.html"
+    },
+    {
+     "id": "1798633132717k47u3ss25",
+     "titel": "Yale schaft collegegeld af voor gezinnen onder 200.000 dollar",
+     "teaser": "Vanaf het academiejaar 2026-2027 hoeven gezinnen die minder dan 200.000 dollar per jaar verdienen geen collegegeld meer te betalen aan Yale. Voor gezinnen met een inkomen onder de 100.000 dollar dekt de universiteit ook huisvesting, maaltijden en andere essentiële kosten. Ongeveer 50 procent van de Amerikaanse huishoudens met schoolgaande kinderen komt hierdoor in aanmerking voor een gratis traject. Momenteel bedraagt...",
+     "score": 9,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/nl/yale-schaft-collegegeld-af-voor-gezinnen-onder-200-000-dollar-1798633132717k47u3ss25.html"
     },
     {
      "id": "1798590062164xldb9l6o5",
@@ -28,22 +44,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/trouwjurk-van-parachute-krijgt-plek-in-smithsonian-1798590038417ch3e1hgdz.html"
-    },
-    {
-     "id": "179858997330025i5esmac",
-     "titel": "Filipijnse kustwachters redden honderden bij ferrydrama",
-     "teaser": "Twee leden van de Filipijnse kustwacht, Nick-Nick Udasan en Ian Glenn Morfe, zijn door de Internationale Maritieme Organisatie (IMO) onderscheiden voor hun moed bij de evacuatie van de zinkende veerboot MV Trisha Kerstin 3. Het schip, met 332 passagiers en 27 bemanningsleden aan boord, kreeg in januari 2026 na middernacht technische problemen en zonk nabij Baluk-baluk in de zuidelijke Filipijnen....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/filipijnse-kustwachters-redden-honderden-bij-ferrydrama-179858997330025i5esmac.html"
-    },
-    {
-     "id": "1798589913291fc63n4jd3",
-     "titel": "Lee Jung-hoo zet honkbalhits om in steun voor kinderen met beperking",
-     "teaser": "San Francisco Giants-speler Jung Hoo Lee doneerde na zijn 149 hits in het afgelopen seizoen ongeveer 18.600 dollar aan de Purme Foundation Nexon Children's Rehabilitation Hospital in Seoul. Hij had per hit zo'n 75 dollar beloofd en voegde daar nog eens 7.500 dollar aan toe. Naver Happybean schonk daarnaast 750 dollar per homerun. Het ziekenhuis, dat dit jaar tien jaar...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/lee-jung-hoo-zet-honkbalhits-om-in-steun-voor-kinderen-met-beperking-1798589913291fc63n4jd3.html"
     }
    ],
    "dagoverzichten": [
@@ -74,6 +74,22 @@
      "url": "https://brightnews.online/articles/en/affordable-incunest-incubator-saves-thousands-of-babies-in-37-countries-1798589943790e21wflzb5.html"
     },
     {
+     "id": "17986331591384otpzc0g1",
+     "titel": "Planting raspberry canes in winter yields more summer fruit",
+     "teaser": "Planting bare-root raspberry canes in winter creates a solid foundation for a richer harvest in summer. During the cold dormant period, no leaves grow, allowing the roots to settle peacefully into their new location. When the first spring rains arrive, the plant can then grow vigorously. It is important that the collar, the point between stem and roots, is not...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/planting-raspberry-canes-in-winter-yields-more-summer-fruit-17986331591384otpzc0g1.html"
+    },
+    {
+     "id": "1798633132717k47u3ss25",
+     "titel": "Yale eliminates tuition for families earning under $200,000",
+     "teaser": "Starting in the 2026-2027 academic year, families earning less than $200,000 annually will no longer pay tuition at Yale. For families with incomes below $100,000, the university will also cover housing, meals, and other essential costs. Approximately 50 percent of American households with school-age children will qualify for a tuition-free education through this initiative. Yale's full tuition currently stands at...",
+     "score": 9,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/en/yale-eliminates-tuition-for-families-earning-under-200-000-1798633132717k47u3ss25.html"
+    },
+    {
      "id": "1798590062164xldb9l6o5",
      "titel": "Big JOY Project spreads happiness among 120,000 people",
      "teaser": "Since 2021, the Big JOY Project has encouraged people to find more joy in their lives through daily seven-minute sessions. The project, a collaboration between Harvard, UC Berkeley and 15 other universities, is considered the largest citizen science study on happiness ever conducted. More than 120,000 participants from 221 countries and territories perform so-called „micro-acts\" of joy, such as making...",
@@ -88,22 +104,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/wedding-dress-made-from-parachute-finds-home-in-smithsonian-1798590038417ch3e1hgdz.html"
-    },
-    {
-     "id": "179858997330025i5esmac",
-     "titel": "Philippine coast guard rescues hundreds in ferry disaster",
-     "teaser": "Two members of the Philippine coast guard, Nick-Nick Udasan and Ian Glenn Morfe, have been recognized by the International Maritime Organization (IMO) for their bravery during the evacuation of the sinking ferry MV Trisha Kerstin 3. The vessel, carrying 332 passengers and 27 crew members, experienced technical problems after midnight in January 2026 and sank near Baluk-baluk in the southern...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/philippine-coast-guard-rescues-hundreds-in-ferry-disaster-179858997330025i5esmac.html"
-    },
-    {
-     "id": "1798589913291fc63n4jd3",
-     "titel": "Lee Jung-hoo turns baseball hits into support for children with disabilities",
-     "teaser": "San Francisco Giants player Jung Hoo Lee donated approximately 18,600 dollars to the Purme Foundation Nexon Children's Rehabilitation Hospital in Seoul after recording 149 hits in the past season. He had pledged around 75 dollars per hit and added another 7,500 dollars on top. Naver Happybean also contributed 750 dollars per home run. The hospital, which celebrates its tenth anniversary...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/lee-jung-hoo-turns-baseball-hits-into-support-for-children-with-disabilities-1798589913291fc63n4jd3.html"
     }
    ],
    "dagoverzichten": [
@@ -134,6 +134,22 @@
      "url": "https://brightnews.online/articles/de/gunstige-incunest-inkubator-rettet-tausende-babys-in-37-landern-1798589943790e21wflzb5.html"
     },
     {
+     "id": "17986331591384otpzc0g1",
+     "titel": "Himbeeren im Winter pflanzen bringt mehr Sommerertrag",
+     "teaser": "Wer im Winter Himbeeren mit nackten Wurzeln pflanzt, schafft eine solide Grundlage für eine reichere Ernte im Sommer. Während der kalten Ruheperiode wächst kein Laub, sodass die Wurzeln in aller Ruhe an ihren neuen Standort gewöhnen können. Bei den ersten Frühjahrsregen kann die Pflanze dann sofort kräftig austreiben. Wichtig ist, dass das Collet, der Punkt zwischen Stengel und Wurzeln, nicht...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/himbeeren-im-winter-pflanzen-bringt-mehr-sommerertrag-17986331591384otpzc0g1.html"
+    },
+    {
+     "id": "1798633132717k47u3ss25",
+     "titel": "Yale schafft Studiengebühren für Familien unter 200.000 Dollar ab",
+     "teaser": "Ab dem Akademiejahr 2026–2027 müssen Familien, die weniger als 200.000 Dollar pro Jahr verdienen, keine Studiengebühren an Yale zahlen. Für Familien mit einem Einkommen unter 100.000 Dollar übernimmt die Universität auch Unterkunft, Mahlzeiten und andere wesentliche Kosten. Etwa 50 Prozent der amerikanischen Haushalte mit schulpflichtigen Kindern kommen dadurch für einen kostenlosen Studiengang in Frage. Derzeit betragen die vollständigen Studiengebühren von...",
+     "score": 9,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/de/yale-schafft-studiengebuhren-fur-familien-unter-200-000-dollar-ab-1798633132717k47u3ss25.html"
+    },
+    {
      "id": "1798590062164xldb9l6o5",
      "titel": "Big JOY Project verbreitet Glück unter 120.000 Menschen",
      "teaser": "Seit 2021 ermutigt das Big JOY Project Menschen, durch tägliche Sitzungen von sieben Minuten mehr Freude in ihr Leben zu bringen. Das Projekt, eine Zusammenarbeit von Harvard, UC Berkeley und 15 weiteren Universitäten, gilt als die größte Citizen-Science-Studie zum Thema Glück überhaupt. Mehr als 120.000 Teilnehmer aus 221 Ländern und Regionen führen sogenannte „Micro-Acts\" der Freude durch, wie das Erstellen...",
@@ -148,22 +164,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/hochzeitskleid-aus-fallschirm-erhalt-platz-im-smithsonian-1798590038417ch3e1hgdz.html"
-    },
-    {
-     "id": "179858997330025i5esmac",
-     "titel": "Philippinische Küstenwächter retten Hunderte bei Fährkatastrophe",
-     "teaser": "Zwei Mitglieder der Philippinischen Küstenwacht, Nick-Nick Udasan und Ian Glenn Morfe, wurden von der Internationalen Seeschifffahrtsorganisation (IMO) für ihren Mut bei der Evakuierung der sinkenden Fähre MV Trisha Kerstin 3 ausgezeichnet. Das Schiff mit 332 Passagieren und 27 Besatzungsmitgliedern an Bord bekam im Januar 2026 nach Mitternacht technische Probleme und sank in der Nähe von Baluk-baluk auf den südlichen Philippinen....",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/philippinische-kustenwachter-retten-hunderte-bei-fahrkatastrophe-179858997330025i5esmac.html"
-    },
-    {
-     "id": "1798589913291fc63n4jd3",
-     "titel": "Lee Jung-hoo wandelt Baseballhits in Unterstützung für Kinder mit Behinderung um",
-     "teaser": "San Francisco Giants-Spieler Jung Hoo Lee spendete nach seinen 149 Hits in der vergangenen Saison etwa 18.600 Dollar an das Purme Foundation Nexon Children's Rehabilitation Hospital in Seoul. Er hatte pro Hit etwa 75 Dollar versprochen und legte noch einmal 7.500 Dollar hinzu. Naver Happybean spendete darüber hinaus 750 Dollar pro Homerun. Das Krankenhaus, das dieses Jahr sein zehnjähriges Bestehen...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/lee-jung-hoo-wandelt-baseballhits-in-unterstutzung-fur-kinder-mit-behinderung-um-1798589913291fc63n4jd3.html"
     }
    ],
    "dagoverzichten": [
@@ -194,6 +194,22 @@
      "url": "https://brightnews.online/articles/fr/l-incunest-une-couveuse-bon-marche-qui-sauve-des-milliers-de-bebes-dans-37-pays-1798589943790e21wflzb5.html"
     },
     {
+     "id": "17986331591384otpzc0g1",
+     "titel": "Planter des framboisiers en hiver donne plus de fruits d'été",
+     "teaser": "Celui qui plante des framboisiers à racines nues en hiver pose une base solide pour une récolte plus abondante en été. Pendant la période de repos hivernal, aucune feuille ne pousse, ce qui permet aux racines de s'adapter tranquillement à leur nouvel emplacement. Aux premières pluies printanières, la plante peut alors croître vigoureusement. Il est important que le collet, le...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/planter-des-framboisiers-en-hiver-donne-plus-de-fruits-d-ete-17986331591384otpzc0g1.html"
+    },
+    {
+     "id": "1798633132717k47u3ss25",
+     "titel": "Yale supprime les frais de scolarité pour les familles gagnant moins de 200.000 dollars",
+     "teaser": "À partir de l'année académique 2026-2027, les familles gagnant moins de 200.000 dollars par an n'auront plus à payer les frais de scolarité à Yale. Pour les familles dont le revenu est inférieur à 100.000 dollars, l'université couvre également le logement, les repas et autres frais essentiels. Environ 50 pour cent des ménages américains ayant des enfants scolarisés seront désormais...",
+     "score": 9,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/fr/yale-supprime-les-frais-de-scolarite-pour-les-familles-gagnant-moins-de-200-000-1798633132717k47u3ss25.html"
+    },
+    {
      "id": "1798590062164xldb9l6o5",
      "titel": "Le Big JOY Project répand la joie auprès de 120 000 personnes",
      "teaser": "Depuis 2021, le Big JOY Project encourage les gens à trouver plus de joie dans leur vie par le biais de séances quotidiennes de sept minutes. Le projet, une collaboration entre Harvard, UC Berkeley et 15 autres universités, est considéré comme la plus grande étude de science citoyenne sur le bonheur jamais réalisée. Plus de 120 000 participants issus de...",
@@ -208,22 +224,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/la-robe-de-mariee-en-parachute-entre-au-smithsonian-1798590038417ch3e1hgdz.html"
-    },
-    {
-     "id": "179858997330025i5esmac",
-     "titel": "Les garde-côtes philippins sauvent des centaines lors d'un drame en mer",
-     "teaser": "Deux membres de la garde côtière philippine, Nick-Nick Udasan et Ian Glenn Morfe, ont été décorés par l'Organisation maritime internationale (IMO) pour leur courage lors de l'évacuation du navire-passagers MV Trisha Kerstin 3 en train de couler. Le navire, transportant 332 passagers et 27 membres d'équipage, a connu des problèmes techniques après minuit en janvier 2026 et a coulé près...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/les-garde-cotes-philippins-sauvent-des-centaines-lors-d-un-drame-en-mer-179858997330025i5esmac.html"
-    },
-    {
-     "id": "1798589913291fc63n4jd3",
-     "titel": "Lee Jung-hoo transforme ses coups sûrs en soutien pour les enfants en situation de handicap",
-     "teaser": "Le joueur des San Francisco Giants Jung Hoo Lee a fait un don d'environ 18 600 dollars à la Purme Foundation Nexon Children's Rehabilitation Hospital de Séoul après ses 149 coups sûrs la saison dernière. Il avait promis environ 75 dollars par coup sûr et a ajouté 7 500 dollars supplémentaires. Naver Happybean a également versé 750 dollars par coup...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/lee-jung-hoo-transforme-ses-coups-surs-en-soutien-pour-les-enfants-en-situation-1798589913291fc63n4jd3.html"
     }
    ],
    "dagoverzichten": [
@@ -254,6 +254,22 @@
      "url": "https://brightnews.online/articles/es/la-incubadora-portatil-incunest-salva-a-miles-de-bebes-en-37-paises-1798589943790e21wflzb5.html"
     },
     {
+     "id": "17986331591384otpzc0g1",
+     "titel": "Plantar frambuesas en invierno produce más fruta en verano",
+     "teaser": "Quien planta frambuesas con raíces desnudas en invierno sienta una base sólida para una cosecha más abundante en verano. Durante el período de reposo invernal no crece follaje, lo que permite que las raíces se adapten tranquilamente a su nuevo lugar. Con las primeras lluvias primaverales, la planta puede entonces crecer con vigor. Es importante que el collet, el punto...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/plantar-frambuesas-en-invierno-produce-mas-fruta-en-verano-17986331591384otpzc0g1.html"
+    },
+    {
+     "id": "1798633132717k47u3ss25",
+     "titel": "Yale elimina la matrícula para familias que ganan menos de 200.000 dólares",
+     "teaser": "A partir del curso académico 2026-2027, las familias que ganen menos de 200.000 dólares anuales no tendrán que pagar matrícula en Yale. Para las familias con ingresos inferiores a 100.000 dólares, la universidad también cubre alojamiento, comidas y otros costos esenciales. Aproximadamente el 50 por ciento de los hogares estadounidenses con hijos en edad escolar se beneficiará de esta medida....",
+     "score": 9,
+     "categorie": "Finance",
+     "url": "https://brightnews.online/articles/es/yale-elimina-la-matricula-para-familias-que-ganan-menos-de-200-000-dolares-1798633132717k47u3ss25.html"
+    },
+    {
      "id": "1798590062164xldb9l6o5",
      "titel": "Big JOY Project difunde la alegría entre 120.000 personas",
      "teaser": "Desde 2021, el Big JOY Project anima a las personas a encontrar más alegría en sus vidas a través de sesiones diarias de siete minutos. El proyecto, una colaboración de Harvard, UC Berkeley y otras 15 universidades, se considera la investigación de ciencia ciudadana más grande jamás realizada sobre la felicidad. Más de 120.000 participantes de 221 países y territorios...",
@@ -268,22 +284,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/el-vestido-de-novia-hecho-de-paracaidas-entra-en-el-smithsonian-1798590038417ch3e1hgdz.html"
-    },
-    {
-     "id": "179858997330025i5esmac",
-     "titel": "Guardacostas filipinos rescatan a cientos en drama de transbordador",
-     "teaser": "Dos miembros de la Guardia Costera de Filipinas, Nick-Nick Udasan e Ian Glenn Morfe, han sido distinguidos por la Organización Marítima Internacional (OMI) por su valentía durante la evacuación del transbordador que se hundía MV Trisha Kerstin 3. El buque, con 332 pasajeros y 27 tripulantes a bordo, sufrió problemas técnicos después de la medianoche en enero de 2026 y...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/guardacostas-filipinos-rescatan-a-cientos-en-drama-de-transbordador-179858997330025i5esmac.html"
-    },
-    {
-     "id": "1798589913291fc63n4jd3",
-     "titel": "Lee Jung-hoo convierte sus hits de béisbol en apoyo para niños con discapacidad",
-     "teaser": "El jugador de San Francisco Giants Jung Hoo Lee donó aproximadamente 18.600 dólares a Purme Foundation Nexon Children's Rehabilitation Hospital en Seúl tras sus 149 hits en la temporada pasada. Había prometido unos 75 dólares por cada hit y añadió otros 7.500 dólares más. Naver Happybean contribuyó además con 750 dólares por cada jonrón. El hospital, que este año cumple...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/lee-jung-hoo-convierte-sus-hits-de-beisbol-en-apoyo-para-ninos-con-discapacidad-1798589913291fc63n4jd3.html"
     }
    ],
    "dagoverzichten": [
