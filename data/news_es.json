@@ -1,5 +1,111 @@
 [
   {
+    "id": "dg-20261230-dag",
+    "type": "digest",
+    "digest_date": "2026-12-30",
+    "title": "De la incubadora al vestido de novia: las buenas noticias de hoy",
+    "summary": "Este día muestra cómo el cuidado mutuo toma forma en lugares muy diferentes. Desde una cama de hospital en India hasta un campo de béisbol en San Francisco, y desde un vestido de novia de 1947 hasta un huerto invernal: en todas partes aparecen personas que transmiten algo bueno. En la sanidad destaca hasta dónde puede llegar una pequeña idea. La IncuNest, una incubadora portátil que cuesta solo 350 euros en materiales y funciona con 130 vatios, ha ayudado ya a más de 5.000 bebés prematuros en 37 países [1]. Su inventor Pablo Sánchez Bergasa recibió este año el Princess...",
+    "image_alt": "De la incubadora al vestido de novia: las buenas noticias de hoy",
+    "meta_description": "De una incubadora económica al vestido de novia en el Smithsonian: las noticias positivas de hoy en un resumen.",
+    "meta_keywords": "Health, Lifestyle, Finance",
+    "link": "",
+    "source": "BrightNews",
+    "image": null,
+    "date": "2026-12-31T00:21:37.580Z",
+    "category": null,
+    "refs": [
+      {
+        "id": "1798589943790e21wflzb5",
+        "title": "La incubadora portátil IncuNest salva a miles de bebés en 37 países"
+      },
+      {
+        "id": "17986331591384otpzc0g1",
+        "title": "Plantar frambuesas en invierno produce más fruta en verano"
+      },
+      {
+        "id": "1798633132717k47u3ss25",
+        "title": "Yale elimina la matrícula para familias que ganan menos de 200.000 dólares"
+      },
+      {
+        "id": "1798590062164xldb9l6o5",
+        "title": "Big JOY Project difunde la alegría entre 120.000 personas"
+      },
+      {
+        "id": "1798590038417ch3e1hgdz",
+        "title": "El vestido de novia hecho de paracaídas entra en el Smithsonian"
+      },
+      {
+        "id": "179858997330025i5esmac",
+        "title": "Guardacostas filipinos rescatan a cientos en drama de transbordador"
+      },
+      {
+        "id": "1798589913291fc63n4jd3",
+        "title": "Lee Jung-hoo convierte sus hits de béisbol en apoyo para niños con discapacidad"
+      }
+    ],
+    "slug": "de-la-incubadora-al-vestido-de-novia-las-buenas-noticias-de-hoy"
+  },
+  {
+    "id": "17986763894986io01gqg2",
+    "title": "Perros de acogida llevan abrazos a una residencia de ancianos en Raleigh",
+    "summary": "Carter Cifelli, una cuidadora de cachorros de acogida en Raleigh, Carolina del Norte, lleva sus perros de acogida a visitar la misma residencia de ancianos desde hace más de tres años. Junto con So Fetch K9, una empresa de socialización de cachorros de Chapel Hill, Carolina del Norte, crea momentos de caricias entre residentes y cachorros rescatados de refugios rurales...",
+    "image_alt": "Una residente de la casa de reposo abraza a un cachorro de acogida en su regazo",
+    "meta_description": "Cachorros de acogida visitan residencia de ancianos en Raleigh para abrazos: beneficioso para residentes y perros.",
+    "meta_keywords": "cachorros de acogida, residencia de ancianos, socialización de cachorros, Carter Cifelli, So Fetch K9, bienestar animal, oxitocina",
+    "link": "https://www.upworthy.com/foster-puppies-take-field-trips-to-an-assisted-living-home-for-snuggles-it-s-an-adorable-win-win-ex1/",
+    "source": "Upworthy.com",
+    "image": "https://s.w.org/images/core/emoji/17.0.2/72x72/2764.png",
+    "date": "2026-12-31T00:19:51.422Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "perros-de-acogida-llevan-abrazos-a-una-residencia-de-ancianos-en-raleigh"
+  },
+  {
+    "id": "179867636485106lkgpwsd",
+    "title": "Magic Potty en Lee's Summit celebra diez años de recolección de alimentos",
+    "summary": "Un inodoro químico abandonado en Missouri se ha convertido en una tradición navideña anual que ha recolectado más de 5 toneladas de alimentos para personas necesitadas. El «Magic Potty» comenzó en 2017 como una broma de Troy Jackson y su hija Parker, después de que la mayoría de sus luces navideñas dejaran de funcionar. El inodoro, abandonado tras trabajos de...",
+    "image_alt": "Un inodoro químico decorado con miles de luces navideñas, conocido como Magic Potty en Lee's Summit",
+    "meta_description": "Magic Potty en Missouri celebra diez años de iluminación navideña y recolección de alimentos para la comunidad local.",
+    "meta_keywords": "Magic Potty, Lee's Summit, recolección de alimentos, iluminación navideña, Coldwater, No Hungry Kids, caridad, Missouri",
+    "link": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/retrieved-from-Magic-Potty-Official-Website.jpg",
+    "date": "2026-12-31T00:19:26.450Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "magic-potty-en-lee-s-summit-celebra-diez-anos-de-recoleccion-de-alimentos"
+  },
+  {
+    "id": "1798676340107js1vx7z14",
+    "title": "El caracal regresa al desierto de Arabia Saudita",
+    "summary": "Conservacionistas han liberado dos caracales árabes, Aziza y Ater, en una reserva en el noroeste de Arabia Saudita, donde la especie no había sido avistada desde los años noventa. Es la primera especie de depredador que se reintroduce dentro del programa ReWild Arabia, que busca restaurar 23 grandes especies de fauna silvestre en la Prince Mohammed Bin Salman Royal Reserve....",
+    "image_alt": "Un caracal árabe con sus características orejas negras en una reserva desértica en Arabia Saudita",
+    "meta_description": "Dos caracales árabes han regresado a una reserva saudita, el primer paso en la restauración de depredadores en la región.",
+    "meta_keywords": "caracal, Arabia Saudita, ReWild Arabia, conservación de la naturaleza, Prince Mohammed Bin Salman Royal Reserve, reintroducción de fauna silvestre, caracal árabe",
+    "link": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Caracal.jpg",
+    "date": "2026-12-31T00:19:02.536Z",
+    "category": "Environment",
+    "score": 9,
+    "slug": "el-caracal-regresa-al-desierto-de-arabia-saudita"
+  },
+  {
+    "id": "1798676309278zeiw4gf36",
+    "title": "Corredor completa 365 medias maratones para St Benedict's Hospice",
+    "summary": "Mark Allison, conocido como «Run Geordie Run», ha corrido una media maratón cada día desde el 1 de enero y completará su carrera número 365 consecutiva en la noche de Año Nuevo. El corredor inglés de Bedlington, Northumberland, ha recaudado aproximadamente 10.300 dólares para St Benedict's Hospice, que ofrece cuidados paliativos gratuitos. Allison corre desde hace décadas como forma de...",
+    "image_alt": "El corredor Mark Allison durante una de sus carreras diarias de media maratón benéfica",
+    "meta_description": "Mark Allison completa 365 días de carrera y recauda $10.300 para hospice, en honor a su familia fallecida.",
+    "meta_keywords": "Mark Allison, Run Geordie Run, media maratón, St Benedict's Hospice, carrera, benéfico, Northumberland",
+    "link": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+    "source": "GoodNewsNetwork.org",
+    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/Mark-Allison-on-Day-24-courtesy-of-Mark-Allison.jpeg",
+    "date": "2026-12-31T00:18:32.209Z",
+    "category": "Lifestyle",
+    "score": 9,
+    "slug": "corredor-completa-365-medias-maratones-para-st-benedict-s-hospice"
+  },
+  {
     "id": "17986331591384otpzc0g1",
     "title": "Plantar frambuesas en invierno produce más fruta en verano",
     "summary": "Quien planta frambuesas con raíces desnudas en invierno sienta una base sólida para una cosecha más abundante en verano. Durante el período de reposo invernal no crece follaje, lo que permite que las raíces se adapten tranquilamente a su nuevo lugar. Con las primeras lluvias primaverales, la planta puede entonces crecer con vigor. Es importante que el collet, el punto...",
@@ -2516,80 +2622,5 @@
     "category": "Health",
     "score": 10,
     "slug": "la-alergia-alimentaria-en-ninos-australianos-desciende-una-tercera-parte"
-  },
-  {
-    "id": "1797466755515z9d7ctw9n",
-    "title": "MacKenzie Scott dona cantidad récord de 1.000 millones de dólares a bancos de alimentos",
-    "summary": "MacKenzie Scott ha realizado una donación récord de 1.000 millones de dólares a Feeding America, la mayor red de bancos de alimentos de Estados Unidos. El dinero se distribuirá sin condiciones entre más de 250 bancos de alimentos afiliados, mientras que Feeding America recibió otros 75 millones de dólares. Entre otros, Los Angeles Regional Food Bank y City Harvest en...",
-    "image_alt": "Voluntarios clasifican alimentos en un banco de alimentos estadounidense tras la donación de millones de dólares de MacKenzie Scott",
-    "meta_description": "MacKenzie Scott dona cantidad récord de 1.000 millones de dólares a Feeding America; bancos de alimentos en todo EE.UU. se benefician.",
-    "meta_keywords": "MacKenzie Scott, Feeding America, banco de alimentos, donación, filantropía, hambre, caridad",
-    "link": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/grocery-shelf-featured-16x9-1.jpg",
-    "date": "2026-12-17T00:19:18.440Z",
-    "category": "Finance",
-    "score": 10,
-    "slug": "mackenzie-scott-dona-cantidad-record-de-1-000-millones-de-dolares-a-bancos-de-al"
-  },
-  {
-    "id": "179746672378420y3th52w",
-    "title": "Servicios de emergencia rescatan conductores segundos antes de bola de fuego en túnel de Nevada",
-    "summary": "Los servicios de emergencia realizaron el viernes una operación de rescate exitosa tras un accidente con 15 vehículos en un túnel de la I-80 cerca de Carlin, Nevada. Un camión cisterna con propano y gasolina estuvo involucrado en la colisión. La policía estatal corrió hacia el túnel e inspeccionó cada automóvil para asegurar que todos los conductores hubieran sido evacuados....",
-    "image_alt": "Restos de automóviles calcinados en un túnel tras una bola de fuego en la I-80 en Nevada",
-    "meta_description": "Servicios de emergencia rescatan conductores de túnel en Nevada segundos antes de que una bola de fuego incendiara todo tras accidente con carga peligrosa.",
-    "meta_keywords": "accidente en túnel, Nevada, servicios de emergencia, operación de rescate, I-80, Carlin, bola de fuego, propano",
-    "link": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-    "source": "GoodNewsNetwork.org",
-    "image": "https://www.goodnewsnetwork.org/wp-content/uploads/2026/12/maxresdefault-19.jpg",
-    "date": "2026-12-17T00:18:47.600Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "servicios-de-emergencia-rescatan-conductores-segundos-antes-de-bola-de-fuego-en"
-  },
-  {
-    "id": "17974236145138flxs9fbn",
-    "title": "Rugbistas sobrevivieron a un accidente aéreo en los Andes",
-    "summary": "En octubre de 1972, un avión fletado con un equipo de rugby uruguayo se estrelló en los Andes argentinos. De los 45 ocupantes, 16 sobrevivieron al accidente y a los meses posteriores, durante los cuales tuvieron que soportar el frío, el hambre y heridas graves. Tras más de dos meses, dos sobrevivientes, Nando Parrado y Roberto Canessa, caminaron durante diez...",
-    "image_alt": "Montañas nevadas de los Andes donde se estrelló el avión en 1972",
-    "meta_description": "Cómo los sobrevivientes del accidente aéreo en los Andes de 1972 desafiaron el frío y el hambre y finalmente encontraron ayuda.",
-    "meta_keywords": "accidente aéreo Andes, equipo de rugby Uruguay, sobrevivientes 1972, Nando Parrado, Roberto Canessa, Society of the Snow",
-    "link": "https://www.bbc.com/culture/article/20261215-the-life-saving-decisions-of-the-1972-andes-plane-crash-survivors?ocid=global_culture_rss",
-    "source": "BBC.com/culture",
-    "image": "https://ychef.files.bbci.co.uk/800x450/p0ptbylk.jpg",
-    "date": "2026-12-16T12:20:16.573Z",
-    "category": "Lifestyle",
-    "score": 9,
-    "slug": "rugbistas-sobrevivieron-a-un-accidente-aereo-en-los-andes"
-  },
-  {
-    "id": "17974235869611hgt8k72h",
-    "title": "El baile de Peanuts vuelve a hacerse viral en redes sociales",
-    "summary": "El icónico baile de «A Charlie Brown Christmas» vuelve a generar diversión en redes sociales. Los jóvenes recrean los movimientos de personajes como Schroeder, Pig-Pen y Snoopy, que alguna vez bailaron al piano, contrabajo y armónica de boca. Desde un alegre saludo matutino en Twitter hasta una familia que ejecutó el baile durante una cena, completo con música de piano...",
-    "image_alt": "Personas recrean los movimientos de baile de A Charlie Brown Christmas",
-    "meta_description": "El icónico baile de Peanuts de A Charlie Brown Christmas vuelve a hacerse viral entre jóvenes en redes sociales.",
-    "meta_keywords": "baile Peanuts, Charlie Brown, Snoopy Stomp, Vince Guaraldi, Charles Schulz, TikTok viral",
-    "link": "https://www.upworthy.com/charlie-brown-recreation-dance-tiktok-ex1/",
-    "source": "Upworthy.com",
-    "image": "https://www.upworthy.com/wp-content/uploads/sites/2/2025/12/origin_60943c.jpg?w=900&quality=82",
-    "date": "2026-12-16T12:19:49.394Z",
-    "category": "Lifestyle",
-    "score": 8,
-    "slug": "el-baile-de-peanuts-vuelve-a-hacerse-viral-en-redes-sociales"
-  },
-  {
-    "id": "1797423561677nh8w8opmj",
-    "title": "Los coches eléctricos superan a los de gasolina en 12 países de la UE",
-    "summary": "En los 12 meses hasta octubre de 2026, los coches completamente eléctricos representaron el 23 por ciento de los nuevos registros de automóviles en la UE, frente al 22 por ciento de los coches de gasolina pura, según cifras del grupo de expertos energético Ember. Es la primera vez que las ventas de coches eléctricos superan las de gasolina durante...",
-    "image_alt": "Un coche eléctrico se carga en un punto de recarga en Europa",
-    "meta_description": "Los coches eléctricos superan a los de gasolina en 12 países de la UE; la UE ahorró miles de millones en importaciones de petróleo gracias al creciente parque automovilístico eléctrico.",
-    "meta_keywords": "coches eléctricos, ventas de vehículos eléctricos, UE, importaciones de petróleo, Ember, movilidad sostenible, coches de gasolina",
-    "link": "https://www.optimistdaily.com/2026/12/europes-drivers-are-going-electric-evs-beat-gas-in-12-eu-countries/",
-    "source": "OptimistDaily.com",
-    "image": "https://www.optimistdaily.com/wp-content/uploads/prague-czech-republic-march-2026-Depositphotos_873030504_S.jpg",
-    "date": "2026-12-16T12:19:23.747Z",
-    "category": "Environment",
-    "score": 9,
-    "slug": "los-coches-electricos-superan-a-los-de-gasolina-en-12-paises-de-la-ue"
   }
 ]
