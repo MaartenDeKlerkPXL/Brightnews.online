@@ -1,5 +1,5 @@
 {
- "gegenereerd": "2026-12-31T00:21:42.556Z",
+ "gegenereerd": "2026-12-31T12:20:19.722Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
@@ -12,6 +12,14 @@
      "score": 10,
      "categorie": "Health",
      "url": "https://brightnews.online/articles/nl/goedkope-couveuse-incunest-redt-duizenden-baby-s-in-37-landen-1798589943790e21wflzb5.html"
+    },
+    {
+     "id": "179871961302145mnkvcc7",
+     "titel": "AutismCertified biedt stille jaarwisseling voor autistische kinderen",
+     "teaser": "AutismCertified, een gratis online overzicht opgezet door de ouder van een autistisch kind, helpt gezinnen 'sensory-friendly' plekken vinden in alle 50 Amerikaanse staten en DC, van inclusieve speelgroepen tot rustige winkeluren. Op 22 december lanceerde de site een nieuwjaarspagina met 'stille' aftelmomenten door het hele land, met bellenblaas en met de hand gestrooide confetti in plaats van vuurwerk en kanonnen....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/autismcertified-biedt-stille-jaarwisseling-voor-autistische-kinderen-179871961302145mnkvcc7.html"
     },
     {
      "id": "17986763894986io01gqg2",
@@ -36,14 +44,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/nl/caracal-keert-terug-in-saoedische-woestijn-1798676340107js1vx7z14.html"
-    },
-    {
-     "id": "1798676309278zeiw4gf36",
-     "titel": "Hardloper rondt 365 halve marathons af voor St Benedict's Hospice",
-     "teaser": "Mark Allison, bekend als 'Run Geordie Run', liep sinds 1 januari elke dag een halve marathon en voltooit zijn 365e opeenvolgende run op oudejaarsavond. De Engelse hardloper uit Bedlington, Northumberland, zamelde hiermee ongeveer 10.300 dollar in voor St Benedict's Hospice, dat gratis palliatieve zorg biedt. Allison rent al decennia als manier om te rouwen om het verlies van zijn vader...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/hardloper-rondt-365-halve-marathons-af-voor-st-benedict-s-hospice-1798676309278zeiw4gf36.html"
     }
    ],
    "dagoverzichten": [
@@ -60,13 +60,6 @@
      "categorie": null,
      "dag": "2026-12-29",
      "url": "https://brightnews.online/articles/nl/oude-plekken-krijgen-nieuw-leven-vol-doorzettingsvermogen-dg-20261229-dag.html"
-    },
-    {
-     "id": "dg-20261228-dag",
-     "titel": "Van bevroren meer tot oude schoolvloer: een dag vol warmte",
-     "categorie": null,
-     "dag": "2026-12-28",
-     "url": "https://brightnews.online/articles/nl/van-bevroren-meer-tot-oude-schoolvloer-een-dag-vol-warmte-dg-20261228-dag.html"
     }
    ]
   },
@@ -79,6 +72,14 @@
      "score": 10,
      "categorie": "Health",
      "url": "https://brightnews.online/articles/en/affordable-incunest-incubator-saves-thousands-of-babies-in-37-countries-1798589943790e21wflzb5.html"
+    },
+    {
+     "id": "179871961302145mnkvcc7",
+     "titel": "AutismCertified offers quiet New Year's celebration for autistic children",
+     "teaser": "AutismCertified, a free online directory created by the parent of an autistic child, helps families find „sensory-friendly\" venues across all 50 U.S. states and DC, from inclusive playgroups to quiet shopping hours. On December 22, the site launched a New Year's page featuring „silent\" countdown moments throughout the country, with bubble machines and hand-scattered confetti instead of fireworks and cannons....",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/autismcertified-offers-quiet-new-year-s-celebration-for-autistic-children-179871961302145mnkvcc7.html"
     },
     {
      "id": "17986763894986io01gqg2",
@@ -103,14 +104,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/en/caracal-returns-to-saudi-arabian-desert-1798676340107js1vx7z14.html"
-    },
-    {
-     "id": "1798676309278zeiw4gf36",
-     "titel": "Runner completes 365 half marathons for St Benedict's Hospice",
-     "teaser": "Mark Allison, known as 'Run Geordie Run', has run a half marathon every day since January 1st and will complete his 365th consecutive run on New Year's Eve. The English runner from Bedlington, Northumberland, has raised approximately $10,300 for St Benedict's Hospice, which provides free palliative care. Allison has been running for decades as a way to grieve the loss...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/runner-completes-365-half-marathons-for-st-benedict-s-hospice-1798676309278zeiw4gf36.html"
     }
    ],
    "dagoverzichten": [
@@ -127,13 +120,6 @@
      "categorie": null,
      "dag": "2026-12-29",
      "url": "https://brightnews.online/articles/en/old-places-get-new-life-full-of-perseverance-dg-20261229-dag.html"
-    },
-    {
-     "id": "dg-20261228-dag",
-     "titel": "From frozen lake to ancient schoolroom floor: a day full of warmth",
-     "categorie": null,
-     "dag": "2026-12-28",
-     "url": "https://brightnews.online/articles/en/from-frozen-lake-to-ancient-schoolroom-floor-a-day-full-of-warmth-dg-20261228-dag.html"
     }
    ]
   },
@@ -146,6 +132,14 @@
      "score": 10,
      "categorie": "Health",
      "url": "https://brightnews.online/articles/de/gunstige-incunest-inkubator-rettet-tausende-babys-in-37-landern-1798589943790e21wflzb5.html"
+    },
+    {
+     "id": "179871961302145mnkvcc7",
+     "titel": "AutismCertified bietet stille Silvesterfeier für autistische Kinder",
+     "teaser": "AutismCertified, ein kostenloses Online-Verzeichnis, das von einem Elternteil eines autistischen Kindes gegründet wurde, hilft Familien, „sensory-friendly\" Orte in allen 50 US-Bundesstaaten und Washington D.C. zu finden – von inklusiven Spielgruppen bis zu ruhigen Einkaufszeiten. Am 22. Dezember startete die Website eine Silvesterseite mit „stillen\" Countdown-Momenten im ganzen Land, mit Seifenblasen und von Hand gestreutem Konfetti statt Feuerwerk und Kanonen. Viele...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/autismcertified-bietet-stille-silvesterfeier-fur-autistische-kinder-179871961302145mnkvcc7.html"
     },
     {
      "id": "17986763894986io01gqg2",
@@ -170,14 +164,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/de/caracal-kehrt-in-die-saudi-arabische-wuste-zuruck-1798676340107js1vx7z14.html"
-    },
-    {
-     "id": "1798676309278zeiw4gf36",
-     "titel": "Läufer absolviert 365 Halbmarathons für St Benedict's Hospice",
-     "teaser": "Mark Allison, bekannt als „Run Geordie Run\", ist seit dem 1. Januar jeden Tag einen Halbmarathon gelaufen und beendet seinen 365. aufeinanderfolgenden Lauf am Silvesterabend. Der englische Läufer aus Bedlington, Northumberland, sammelte damit etwa 10.300 Dollar für St Benedict's Hospice, das kostenlose Palliativpflege anbietet. Allison läuft seit Jahrzehnten als Weg, um die Verluste seines Vaters (Krebs, 1988), seines Bruders (Hirnblutung,...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/laufer-absolviert-365-halbmarathons-fur-st-benedict-s-hospice-1798676309278zeiw4gf36.html"
     }
    ],
    "dagoverzichten": [
@@ -194,13 +180,6 @@
      "categorie": null,
      "dag": "2026-12-29",
      "url": "https://brightnews.online/articles/de/alte-orte-bekommen-neues-leben-voller-durchhaltevermogen-dg-20261229-dag.html"
-    },
-    {
-     "id": "dg-20261228-dag",
-     "titel": "Vom gefrorenen See bis zum alten Schulfußboden: ein Tag voller Wärme",
-     "categorie": null,
-     "dag": "2026-12-28",
-     "url": "https://brightnews.online/articles/de/vom-gefrorenen-see-bis-zum-alten-schulfu-boden-ein-tag-voller-warme-dg-20261228-dag.html"
     }
    ]
   },
@@ -213,6 +192,14 @@
      "score": 10,
      "categorie": "Health",
      "url": "https://brightnews.online/articles/fr/l-incunest-une-couveuse-bon-marche-qui-sauve-des-milliers-de-bebes-dans-37-pays-1798589943790e21wflzb5.html"
+    },
+    {
+     "id": "179871961302145mnkvcc7",
+     "titel": "AutismCertified propose un réveillon silencieux pour les enfants autistes",
+     "teaser": "AutismCertified, un annuaire en ligne gratuit créé par le parent d'un enfant autiste, aide les familles à trouver des lieux « sensory-friendly » dans les 50 États américains et à Washington, des groupes de jeu inclusifs aux heures de magasinage calmes. Le 22 décembre, le site a lancé une page du Nouvel An avec des « comptages à rebours »...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/autismcertified-propose-un-reveillon-silencieux-pour-les-enfants-autistes-179871961302145mnkvcc7.html"
     },
     {
      "id": "17986763894986io01gqg2",
@@ -237,14 +224,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/fr/le-caracal-revient-dans-le-desert-saoudien-1798676340107js1vx7z14.html"
-    },
-    {
-     "id": "1798676309278zeiw4gf36",
-     "titel": "Un coureur termine 365 semi-marathons pour St Benedict's Hospice",
-     "teaser": "Mark Allison, connu sous le nom de « Run Geordie Run », a couru chaque jour depuis le 1er janvier et termine sa 365e course consécutive le jour de la Saint-Sylvestre. Le coureur anglais de Bedlington, Northumberland, a ainsi collecté environ 10 300 dollars pour St Benedict's Hospice, qui offre des soins palliatifs gratuits. Allison court depuis des décennies pour...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/un-coureur-termine-365-semi-marathons-pour-st-benedict-s-hospice-1798676309278zeiw4gf36.html"
     }
    ],
    "dagoverzichten": [
@@ -261,13 +240,6 @@
      "categorie": null,
      "dag": "2026-12-29",
      "url": "https://brightnews.online/articles/fr/les-vieux-lieux-renaissent-portes-par-la-perseverance-dg-20261229-dag.html"
-    },
-    {
-     "id": "dg-20261228-dag",
-     "titel": "Du lac gelé au vieux plancher d'école : une journée riche en humanité",
-     "categorie": null,
-     "dag": "2026-12-28",
-     "url": "https://brightnews.online/articles/fr/du-lac-gele-au-vieux-plancher-d-ecole-une-journee-riche-en-humanite-dg-20261228-dag.html"
     }
    ]
   },
@@ -280,6 +252,14 @@
      "score": 10,
      "categorie": "Health",
      "url": "https://brightnews.online/articles/es/la-incubadora-portatil-incunest-salva-a-miles-de-bebes-en-37-paises-1798589943790e21wflzb5.html"
+    },
+    {
+     "id": "179871961302145mnkvcc7",
+     "titel": "AutismCertified ofrece celebración silenciosa de Año Nuevo para niños autistas",
+     "teaser": "AutismCertified, un directorio en línea gratuito creado por el padre de un niño autista, ayuda a las familias a encontrar lugares «sensory-friendly» en los 50 estados estadounidenses y DC, desde grupos de juego inclusivos hasta horarios comerciales tranquilos. El 22 de diciembre, el sitio lanzó una página de Año Nuevo con momentos de cuenta regresiva «silenciosa» en todo el país,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/autismcertified-ofrece-celebracion-silenciosa-de-ano-nuevo-para-ninos-autistas-179871961302145mnkvcc7.html"
     },
     {
      "id": "17986763894986io01gqg2",
@@ -304,14 +284,6 @@
      "score": 9,
      "categorie": "Environment",
      "url": "https://brightnews.online/articles/es/el-caracal-regresa-al-desierto-de-arabia-saudita-1798676340107js1vx7z14.html"
-    },
-    {
-     "id": "1798676309278zeiw4gf36",
-     "titel": "Corredor completa 365 medias maratones para St Benedict's Hospice",
-     "teaser": "Mark Allison, conocido como «Run Geordie Run», ha corrido una media maratón cada día desde el 1 de enero y completará su carrera número 365 consecutiva en la noche de Año Nuevo. El corredor inglés de Bedlington, Northumberland, ha recaudado aproximadamente 10.300 dólares para St Benedict's Hospice, que ofrece cuidados paliativos gratuitos. Allison corre desde hace décadas como forma de...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/corredor-completa-365-medias-maratones-para-st-benedict-s-hospice-1798676309278zeiw4gf36.html"
     }
    ],
    "dagoverzichten": [
@@ -328,13 +300,6 @@
      "categorie": null,
      "dag": "2026-12-29",
      "url": "https://brightnews.online/articles/es/los-lugares-antiguos-cobran-nueva-vida-llenos-de-perseverancia-dg-20261229-dag.html"
-    },
-    {
-     "id": "dg-20261228-dag",
-     "titel": "Del lago congelado al piso de una escuela antigua: un día lleno de calidez",
-     "categorie": null,
-     "dag": "2026-12-28",
-     "url": "https://brightnews.online/articles/es/del-lago-congelado-al-piso-de-una-escuela-antigua-un-dia-lleno-de-calidez-dg-20261228-dag.html"
     }
    ]
   }
