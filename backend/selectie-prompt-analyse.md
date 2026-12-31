@@ -2719,3 +2719,16 @@ Beoordeeld: 7 artikelen, gepubliceerd tussen 2026-12-29 12:18 en 2026-12-30 00:2
 Niet bright-waardig: 0. Twijfel: 0.
 
 Alle zeven artikelen zijn in orde: historische prestaties, reddingen, filantropie en wetenschappelijk onderbouwd geluksonderzoek, allemaal met een duidelijke menselijke kern en positieve framing. Geen productnieuws, geen verzameleditie, geen politiek geladen onderwerpen en geen listicles aangetroffen. Het ferrydrama gaat over moedige reddingsacties van de kustwacht, niet over de ramp zelf, dus dat valt onder de kernregel en hoort hier terecht.
+
+### 2026-12-31, 09:55 Europe/Amsterdam
+
+Beoordeeld: 6 artikelen, gepubliceerd tussen 2026-12-30 12:18 en 2026-12-31 00:19.
+Niet bright-waardig: 1. Twijfel: 0.
+
+#### Framboisiers planten in de winter geeft meer zomerfruit
+- **Gepubliceerd:** 2026-12-30 12:19 · Lifestyle · Positivr.fr
+- **Waar het over gaat:** Een tuintip die uitlegt dat frambozenstruiken met kale wortels het best in de winter geplant worden, zodat ze bij de eerste lenteregen krachtig kunnen doorgroeien.
+- **Waarom dit niet goed genoeg is:** Dit is praktisch tuinadvies zonder verhaal, mens of gebeurtenis — vergelijkbaar met de "zo doe je…"-zelfhulpcategorie uit de afwijslijst. Er wordt niemand geholpen en er gebeurt niets, het is enkel een instructie. Ook los daarvan is de relevantie beperkt tot wie toevallig frambozen kweekt, waardoor het sowieso niet aan de brede herkenbaarheid voldoet die de selectieprompt vraagt.
+- **Link:** (zie data/news_nl.json, id 17986331591384otpzc0g1)
+
+De overige vijf artikelen — Yale's collegegeldregeling, de hardloper die 365 halve marathons voltooide voor het hospice, de terugkeer van de caracal in Saoedi-Arabië, het jubileum van de Magic Potty-voedselinzameling en de pleeghondjes die een verzorgingshuis bezoeken — voldoen allemaal aan de criteria: ze hebben een duidelijke menselijke of maatschappelijke kern, zijn positief geformuleerd en bevatten geen verborgen productpromotie, politiek of misdaad-als-kern.

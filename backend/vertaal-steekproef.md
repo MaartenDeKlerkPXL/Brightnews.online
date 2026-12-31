@@ -767,3 +767,10 @@ De vertaling volgt het Nederlands nauwkeurig: eigennamen (London Heathrow Airpor
 **Oordeel:** niets aangetroffen.
 
 De titel gebruikt correcte Franse zinsstijl, eigennamen (Fred P. Newton, Ford Dam, Minneapolis, Minnesota, Mississippi) blijven onvertaald, en er zijn geen toegevoegde feiten te zien in het beschikbare fragment. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2026-12-31, Spaans
+
+**Artikel:** Yale schaft collegegeld af voor gezinnen onder 200.000 dollar
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlandse origineel nauwkeurig: de bedragen, de voorwaarden voor huisvesting en maaltijden, en het percentage huishoudens komen overeen. De titelstijl is correcte Spaanse zinsstijl zonder onnodige hoofdletters, de eigennaam Yale blijft onvertaald, en er zijn geen toegevoegde feiten te vinden. De tekst loopt natuurlijk en de kop dekt het verhaal.
