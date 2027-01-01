@@ -1,17 +1,33 @@
 {
- "gegenereerd": "2026-12-31T12:20:19.722Z",
+ "gegenereerd": "2027-01-01T00:20:54.303Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
     {
-     "id": "1798589943790e21wflzb5",
-     "titel": "Goedkope couveuse IncuNest redt duizenden baby's in 37 landen",
-     "teaser": "De IncuNest, een draagbare en goedkope couveuse, heeft sinds de commerciële lancering duizenden te vroeg geboren baby's geholpen in landen als India en Senegal. Het apparaat werd ontwikkeld door de non-profitorganisatie Medical Open World onder leiding van Pablo Sánchez Bergasa, die zich in 2017 bij het project aansloot. Een IncuNest kost slechts €350 aan materiaal en verbruikt maar 130 watt,...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/nl/goedkope-couveuse-incunest-redt-duizenden-baby-s-in-37-landen-1798589943790e21wflzb5.html"
+     "id": "1798762776913pr4cdf9r1",
+     "titel": "Willard Harris (107) is een levende geschiedenisles",
+     "teaser": "Willard Harris werd vorige week 107 jaar. Als kind plukte ze katoen op de boerderij van een sharecropper en werkte ze als hulp in de huishouding, voordat ze op haar 18e koos voor het vak dat haar leven zou veranderen: verpleegkunde. Ze studeerde aan Meharry University, een van de twee zwarte universiteiten in Tennessee, en verhuisde later naar New York,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/willard-harris-107-is-een-levende-geschiedenisles-1798762776913pr4cdf9r1.html"
+    },
+    {
+     "id": "1798762728293jr564as8j",
+     "titel": "Bomen nemen 25% meer CO2 op dan een eeuw geleden",
+     "teaser": "Een internationaal onderzoeksteam heeft ruim honderd jaar aan jaarringgegevens van 144 boomsoorten uit 500 bossen wereldwijd geanalyseerd. Daaruit blijkt dat bomen sinds 1901 veel efficiënter zijn geworden in fotosynthese en nu 25% meer CO2 opnemen dan rond 1900. Volgens hoofdonderzoeker Christopher Still van Oregon State University halen bomen meer atmosferische CO2 binnen om voedsel te maken, te groeien en koolstof...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/bomen-nemen-25-meer-co2-op-dan-een-eeuw-geleden-1798762728293jr564as8j.html"
+    },
+    {
+     "id": "1798762699486y5y7fhu9q",
+     "titel": "Zuid-Afrikaanse grondeigenaren beschermen Bloemenrijk vrijwillig",
+     "teaser": "Particuliere grondeigenaren in de Western Cape Floral Region in Zuid-Afrika hebben dit jaar vrijwillig hun land ingezet voor natuurbescherming. Via het Biodiversity Stewardship Program van CapeNature werden tussen april en december meer dan 22.000 acres aan nieuwe reservaten gevestigd, allemaal op privégrond. Het gebied staat sinds 2004 op de UNESCO-lijst van Werelderfgoed en herbergt ongeveer 9.500 plantensoorten, waarvan 70% nergens...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/nl/zuid-afrikaanse-grondeigenaren-beschermen-bloemenrijk-vrijwillig-1798762699486y5y7fhu9q.html"
     },
     {
      "id": "179871961302145mnkvcc7",
@@ -28,25 +44,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/pleeggezinhondjes-brengen-knuffels-naar-verzorgingshuis-in-raleigh-17986763894986io01gqg2.html"
-    },
-    {
-     "id": "179867636485106lkgpwsd",
-     "titel": "Magic Potty in Lee's Summit viert tien jaar voedselinzameling",
-     "teaser": "Een achtergelaten chemisch toilet in Missouri is uitgegroeid tot een jaarlijkse kersttraditie die meer dan 5 ton aan boodschappen heeft ingezameld voor mensen in nood. De 'Magic Potty' begon in 2017 als een grapje van Troy Jackson en zijn dochter Parker, nadat de meeste van hun kerstlichtjes het niet meer deden. Het toilet, achtergelaten na wegwerkzaamheden bij Blackwell Road en...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/magic-potty-in-lee-s-summit-viert-tien-jaar-voedselinzameling-179867636485106lkgpwsd.html"
-    },
-    {
-     "id": "1798676340107js1vx7z14",
-     "titel": "Caracal keert terug in Saoedische woestijn",
-     "teaser": "Natuurbeschermers hebben twee Arabische caracals, Aziza en Ater, uitgezet in een reservaat in het noordwesten van Saoedi-Arabië, waar de soort sinds de jaren negentig niet meer was waargenomen. Het is de eerste roofdiersoort die wordt teruggebracht binnen het ReWild Arabia-programma, dat 23 grote wilde diersoorten wil herstellen in het Prince Mohammed Bin Salman Royal Reserve. De dieren komen uit het...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/nl/caracal-keert-terug-in-saoedische-woestijn-1798676340107js1vx7z14.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261231-dag",
+     "titel": "Zorg, doorzettingsvermogen en een stille terugkeer in de natuur",
+     "categorie": null,
+     "dag": "2026-12-31",
+     "url": "https://brightnews.online/articles/nl/zorg-doorzettingsvermogen-en-een-stille-terugkeer-in-de-natuur-dg-20261231-dag.html"
+    },
     {
      "id": "dg-20261230-dag",
      "titel": "Van couveuse tot trouwjurk: het goede nieuws van deze dag",
@@ -66,12 +73,28 @@
   "en": {
    "top": [
     {
-     "id": "1798589943790e21wflzb5",
-     "titel": "Affordable IncuNest incubator saves thousands of babies in 37 countries",
-     "teaser": "The IncuNest, a portable and affordable incubator, has helped thousands of premature babies since its commercial launch in countries such as India and Senegal. The device was developed by the non-profit organization Medical Open World under the leadership of Pablo Sánchez Bergasa, who joined the project in 2017. An IncuNest costs just €350 in materials and consumes only 130 watts,...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/en/affordable-incunest-incubator-saves-thousands-of-babies-in-37-countries-1798589943790e21wflzb5.html"
+     "id": "1798762776913pr4cdf9r1",
+     "titel": "Willard Harris (107) is a living history lesson",
+     "teaser": "Willard Harris turned 107 last week. As a child, she picked cotton on a sharecropper's farm and worked as a domestic helper, before choosing at age 18 the profession that would change her life: nursing. She studied at Meharry University, one of two Black universities in Tennessee, and later moved to New York, where she married Johnny Harris after just...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/willard-harris-107-is-a-living-history-lesson-1798762776913pr4cdf9r1.html"
+    },
+    {
+     "id": "1798762728293jr564as8j",
+     "titel": "Trees absorb 25% more CO2 than a century ago",
+     "teaser": "An international research team has analyzed over a hundred years of tree ring data from 144 tree species across 500 forests worldwide. The findings show that trees have become much more efficient at photosynthesis since 1901 and now absorb 25% more CO2 than around 1900. According to lead researcher Christopher Still of Oregon State University, trees are taking in more...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/trees-absorb-25-more-co2-than-a-century-ago-1798762728293jr564as8j.html"
+    },
+    {
+     "id": "1798762699486y5y7fhu9q",
+     "titel": "South African landowners voluntarily protect Floral Kingdom",
+     "teaser": "Private landowners in the Western Cape Floral Region in South Africa have voluntarily committed their land to nature conservation this year. Through CapeNature's Biodiversity Stewardship Program, more than 22,000 acres of new reserves were established between April and December, all on private land. The area has been on UNESCO's World Heritage list since 2004 and is home to approximately 9,500...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/en/south-african-landowners-voluntarily-protect-floral-kingdom-1798762699486y5y7fhu9q.html"
     },
     {
      "id": "179871961302145mnkvcc7",
@@ -88,25 +111,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/foster-puppies-bring-cuddles-to-nursing-home-in-raleigh-17986763894986io01gqg2.html"
-    },
-    {
-     "id": "179867636485106lkgpwsd",
-     "titel": "Magic Potty in Lee's Summit celebrates ten years of food collection",
-     "teaser": "An abandoned portable toilet in Missouri has grown into an annual Christmas tradition that has collected more than 5 tons of groceries for people in need. The 'Magic Potty' started in 2017 as a joke by Troy Jackson and his daughter Parker after most of their Christmas lights stopped working. The toilet, left behind after road work at Blackwell Road...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/magic-potty-in-lee-s-summit-celebrates-ten-years-of-food-collection-179867636485106lkgpwsd.html"
-    },
-    {
-     "id": "1798676340107js1vx7z14",
-     "titel": "Caracal returns to Saudi Arabian desert",
-     "teaser": "Conservation experts have released two Arabian caracals, Aziza and Ater, into a reserve in northwestern Saudi Arabia, where the species had not been seen since the 1990s. It is the first carnivore species to be reintroduced under the ReWild Arabia programme, which aims to restore 23 large wild animal species in the Prince Mohammed Bin Salman Royal Reserve. The animals...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/en/caracal-returns-to-saudi-arabian-desert-1798676340107js1vx7z14.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261231-dag",
+     "titel": "Care, perseverance and a quiet return to nature",
+     "categorie": null,
+     "dag": "2026-12-31",
+     "url": "https://brightnews.online/articles/en/care-perseverance-and-a-quiet-return-to-nature-dg-20261231-dag.html"
+    },
     {
      "id": "dg-20261230-dag",
      "titel": "From incubator to wedding dress: the good news of this day",
@@ -126,12 +140,28 @@
   "de": {
    "top": [
     {
-     "id": "1798589943790e21wflzb5",
-     "titel": "Günstige IncuNest-Inkubator rettet Tausende Babys in 37 Ländern",
-     "teaser": "Die IncuNest, eine tragbare und günstige Inkubator, hat seit ihrer kommerziellen Markteinführung Tausende Frühgeborene in Ländern wie Indien und Senegal geholfen. Das Gerät wurde von der gemeinnützigen Organisation Medical Open World unter der Leitung von Pablo Sánchez Bergasa entwickelt, der 2017 zum Projekt stieß. Eine IncuNest kostet nur 350 Euro an Materialkosten und verbraucht lediglich 130 Watt, wodurch sie auch...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/de/gunstige-incunest-inkubator-rettet-tausende-babys-in-37-landern-1798589943790e21wflzb5.html"
+     "id": "1798762776913pr4cdf9r1",
+     "titel": "Willard Harris (107) ist eine lebende Geschichtsstunde",
+     "teaser": "Willard Harris wurde vergangene Woche 107 Jahre alt. Als Kind pflückte sie Baumwolle auf der Farm eines Sharecroppers und arbeitete als Hausangestellte, bevor sie sich mit 18 Jahren für den Beruf entschied, der ihr Leben verändern sollte: Krankenpflege. Sie studierte an der Meharry University, einer von zwei schwarzen Universitäten in Tennessee, und zog später nach New York, wo sie nach...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/willard-harris-107-ist-eine-lebende-geschichtsstunde-1798762776913pr4cdf9r1.html"
+    },
+    {
+     "id": "1798762728293jr564as8j",
+     "titel": "Bäume nehmen 25% mehr CO2 auf als vor einem Jahrhundert",
+     "teaser": "Ein internationales Forscherteam hat über hundert Jahre an Jahrringsaten von 144 Baumarten aus 500 Wäldern weltweit analysiert. Daraus geht hervor, dass Bäume seit 1901 bei der Fotosynthese viel effizienter geworden sind und nun 25% mehr CO2 aufnehmen als um 1900. Laut Hauptforscher Christopher Still von der Oregon State University nehmen Bäume mehr atmosphärisches CO2 auf, um Nahrung herzustellen, zu wachsen...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/baume-nehmen-25-mehr-co2-auf-als-vor-einem-jahrhundert-1798762728293jr564as8j.html"
+    },
+    {
+     "id": "1798762699486y5y7fhu9q",
+     "titel": "Südafrikanische Grundeigentümer schützen Blütenreich freiwillig",
+     "teaser": "Privatgrundbesitzer in der Western Cape Floral Region in Südafrika haben in diesem Jahr ihr Land freiwillig für den Naturschutz eingesetzt. Über das Biodiversity Stewardship Program von CapeNature wurden zwischen April und Dezember mehr als 22.000 Acres an neuen Schutzgebieten auf Privatland etabliert. Das Gebiet steht seit 2004 auf der UNESCO-Liste des Welterbes und beherbergt etwa 9.500 Pflanzenarten, von denen 70%...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/de/sudafrikanische-grundeigentumer-schutzen-blutenreich-freiwillig-1798762699486y5y7fhu9q.html"
     },
     {
      "id": "179871961302145mnkvcc7",
@@ -148,25 +178,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/pflegehunde-bringen-kuschel-momente-ins-altenheim-in-raleigh-17986763894986io01gqg2.html"
-    },
-    {
-     "id": "179867636485106lkgpwsd",
-     "titel": "Magic Potty in Lee's Summit feiert zehn Jahre Lebensmittelsammlung",
-     "teaser": "Eine verlassene Chemietoilette in Missouri hat sich zu einer jährlichen Weihnachtstradition entwickelt, die mehr als 5 Tonnen Lebensmittel für bedürftige Menschen gesammelt hat. Die „Magic Potty\" begann 2017 als Scherz von Troy Jackson und seiner Tochter Parker, nachdem die meisten ihrer Weihnachtslichter nicht mehr funktioniert hatten. Die Toilette, die nach Straßenarbeiten an der Blackwell Road und Blue Parkway zurückgelassen wurde,...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/magic-potty-in-lee-s-summit-feiert-zehn-jahre-lebensmittelsammlung-179867636485106lkgpwsd.html"
-    },
-    {
-     "id": "1798676340107js1vx7z14",
-     "titel": "Caracal kehrt in die saudi-arabische Wüste zurück",
-     "teaser": "Naturschützer haben zwei Arabische Caracals, Aziza und Ater, in einem Schutzgebiet im Nordwesten Saudi-Arabiens ausgewildert, wo die Art seit den neunziger Jahren nicht mehr beobachtet worden war. Es ist die erste Raubtierart, die im Rahmen des ReWild Arabia-Programms zurückgebracht wird, das 23 große Wildtierarten im Prince Mohammed Bin Salman Royal Reserve wiederherstellen soll. Die Tiere stammen aus dem Zuchtprogramm des...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/de/caracal-kehrt-in-die-saudi-arabische-wuste-zuruck-1798676340107js1vx7z14.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261231-dag",
+     "titel": "Fürsorge, Durchhaltevermögen und eine stille Rückkehr in die Natur",
+     "categorie": null,
+     "dag": "2026-12-31",
+     "url": "https://brightnews.online/articles/de/fursorge-durchhaltevermogen-und-eine-stille-ruckkehr-in-die-natur-dg-20261231-dag.html"
+    },
     {
      "id": "dg-20261230-dag",
      "titel": "Von der Inkubator bis zum Hochzeitskleid: die guten Nachrichten dieses Tages",
@@ -186,12 +207,28 @@
   "fr": {
    "top": [
     {
-     "id": "1798589943790e21wflzb5",
-     "titel": "L'IncuNest, une couveuse bon marché qui sauve des milliers de bébés dans 37 pays",
-     "teaser": "L'IncuNest, une couveuse portable et bon marché, a aidé des milliers de bébés prématurés depuis son lancement commercial dans des pays comme l'Inde et le Sénégal. L'appareil a été développé par l'organisation à but non lucratif Medical Open World sous la direction de Pablo Sánchez Bergasa, qui a rejoint le projet en 2017. Une IncuNest coûte seulement 350 € en...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/fr/l-incunest-une-couveuse-bon-marche-qui-sauve-des-milliers-de-bebes-dans-37-pays-1798589943790e21wflzb5.html"
+     "id": "1798762776913pr4cdf9r1",
+     "titel": "Willard Harris (107) est une leçon d'histoire vivante",
+     "teaser": "Willard Harris a fêté ses 107 ans la semaine dernière. Enfant, elle cueillait du coton à la ferme d'un métayer et travaillait comme aide ménagère, avant de choisir à 18 ans le métier qui changerait sa vie : l'infirmerie. Elle a étudié à Meharry University, l'une des deux universités noires du Tennessee, et a déménagé plus tard à New York,...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/willard-harris-107-est-une-lecon-d-histoire-vivante-1798762776913pr4cdf9r1.html"
+    },
+    {
+     "id": "1798762728293jr564as8j",
+     "titel": "Les arbres absorbent 25% plus de CO2 qu'il y a un siècle",
+     "teaser": "Une équipe internationale de chercheurs a analysé plus d'un siècle de données de cernes de croissance provenant de 144 espèces d'arbres dans 500 forêts à travers le monde. Il en ressort que les arbres sont devenus beaucoup plus efficaces en photosynthèse depuis 1901 et absorbent désormais 25% plus de CO2 qu'environ 1900. Selon le chercheur principal Christopher Still de Oregon...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/les-arbres-absorbent-25-plus-de-co2-qu-il-y-a-un-siecle-1798762728293jr564as8j.html"
+    },
+    {
+     "id": "1798762699486y5y7fhu9q",
+     "titel": "Les propriétaires terriens sud-africains protègent le Royaume floral volontairement",
+     "teaser": "Des propriétaires terriens privés dans la région florale de la Western Cape en Afrique du Sud ont volontairement consacré leurs terres à la conservation de la nature cette année. Par le biais du Biodiversity Stewardship Program de CapeNature, plus de 22 000 acres de nouvelles réserves ont été établies entre avril et décembre, toutes sur des terres privées. La région...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/fr/les-proprietaires-terriens-sud-africains-protegent-le-royaume-floral-volontairem-1798762699486y5y7fhu9q.html"
     },
     {
      "id": "179871961302145mnkvcc7",
@@ -208,25 +245,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/des-chiots-en-famille-d-accueil-apportent-des-calins-a-une-maison-de-retraite-a-17986763894986io01gqg2.html"
-    },
-    {
-     "id": "179867636485106lkgpwsd",
-     "titel": "Magic Potty à Lee's Summit célèbre dix ans de collecte alimentaire",
-     "teaser": "Des toilettes chimiques abandonnées au Missouri se sont transformées en une tradition de Noël annuelle qui a collecté plus de 5 tonnes de provisions pour les personnes dans le besoin. La « Magic Potty » a commencé en 2017 comme une blague de Troy Jackson et sa fille Parker, après que la plupart de leurs guirlandes lumineuses aient cessé de...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/magic-potty-a-lee-s-summit-celebre-dix-ans-de-collecte-alimentaire-179867636485106lkgpwsd.html"
-    },
-    {
-     "id": "1798676340107js1vx7z14",
-     "titel": "Le caracal revient dans le désert saoudien",
-     "teaser": "Des naturalistes ont relâché deux caracals arabes, Aziza et Ater, dans une réserve du nord-ouest de l'Arabie saoudite, où l'espèce n'avait pas été observée depuis les années quatre-vingt-dix. C'est la première espèce de prédateur réintroduite dans le cadre du programme ReWild Arabia, qui vise à restaurer 23 grandes espèces sauvages dans la Prince Mohammed Bin Salman Royal Reserve. Les animaux...",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/fr/le-caracal-revient-dans-le-desert-saoudien-1798676340107js1vx7z14.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261231-dag",
+     "titel": "Soins, persévérance et un retour silencieux dans la nature",
+     "categorie": null,
+     "dag": "2026-12-31",
+     "url": "https://brightnews.online/articles/fr/soins-perseverance-et-un-retour-silencieux-dans-la-nature-dg-20261231-dag.html"
+    },
     {
      "id": "dg-20261230-dag",
      "titel": "De la couveuse à la robe de mariée : les bonnes nouvelles du jour",
@@ -246,12 +274,28 @@
   "es": {
    "top": [
     {
-     "id": "1798589943790e21wflzb5",
-     "titel": "La incubadora portátil IncuNest salva a miles de bebés en 37 países",
-     "teaser": "La IncuNest, una incubadora portátil y económica, ha ayudado a miles de bebés prematuros desde su lanzamiento comercial en países como India y Senegal. El dispositivo fue desarrollado por la organización sin ánimo de lucro Medical Open World bajo la dirección de Pablo Sánchez Bergasa, quien se unió al proyecto en 2017. Una IncuNest cuesta apenas €350 en materiales y...",
-     "score": 10,
-     "categorie": "Health",
-     "url": "https://brightnews.online/articles/es/la-incubadora-portatil-incunest-salva-a-miles-de-bebes-en-37-paises-1798589943790e21wflzb5.html"
+     "id": "1798762776913pr4cdf9r1",
+     "titel": "Willard Harris (107) es una lección de historia viviente",
+     "teaser": "Willard Harris cumplió 107 años la semana pasada. De niña recogía algodón en la granja de un aparcero y trabajaba como empleada doméstica, antes de elegir a los 18 años la profesión que cambiaría su vida: la enfermería. Estudió en Meharry University, una de las dos universidades negras de Tennessee, y se mudó posteriormente a Nueva York, donde se casó...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/willard-harris-107-es-una-leccion-de-historia-viviente-1798762776913pr4cdf9r1.html"
+    },
+    {
+     "id": "1798762728293jr564as8j",
+     "titel": "Los árboles absorben un 25% más de CO2 que hace un siglo",
+     "teaser": "Un equipo internacional de investigación ha analizado más de cien años de datos de anillos de crecimiento de 144 especies de árboles en 500 bosques de todo el mundo. Los resultados muestran que desde 1901 los árboles se han vuelto mucho más eficientes en la fotosíntesis y ahora absorben un 25% más de CO2 que alrededor de 1900. Según el...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/los-arboles-absorben-un-25-mas-de-co2-que-hace-un-siglo-1798762728293jr564as8j.html"
+    },
+    {
+     "id": "1798762699486y5y7fhu9q",
+     "titel": "Propietarios sudafricanos protegen voluntariamente el Reino Floral",
+     "teaser": "Propietarios privados de tierras en la Región Floral de Western Cape en Sudáfrica han dedicado voluntariamente sus terrenos a la conservación de la naturaleza este año. A través del Programa de Administración de la Biodiversidad de CapeNature, entre abril y diciembre se establecieron más de 22.000 acres de nuevas reservas, todas en terrenos privados. El área figura desde 2004 en...",
+     "score": 9,
+     "categorie": "Environment",
+     "url": "https://brightnews.online/articles/es/propietarios-sudafricanos-protegen-voluntariamente-el-reino-floral-1798762699486y5y7fhu9q.html"
     },
     {
      "id": "179871961302145mnkvcc7",
@@ -268,25 +312,16 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/perros-de-acogida-llevan-abrazos-a-una-residencia-de-ancianos-en-raleigh-17986763894986io01gqg2.html"
-    },
-    {
-     "id": "179867636485106lkgpwsd",
-     "titel": "Magic Potty en Lee's Summit celebra diez años de recolección de alimentos",
-     "teaser": "Un inodoro químico abandonado en Missouri se ha convertido en una tradición navideña anual que ha recolectado más de 5 toneladas de alimentos para personas necesitadas. El «Magic Potty» comenzó en 2017 como una broma de Troy Jackson y su hija Parker, después de que la mayoría de sus luces navideñas dejaran de funcionar. El inodoro, abandonado tras trabajos de...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/magic-potty-en-lee-s-summit-celebra-diez-anos-de-recoleccion-de-alimentos-179867636485106lkgpwsd.html"
-    },
-    {
-     "id": "1798676340107js1vx7z14",
-     "titel": "El caracal regresa al desierto de Arabia Saudita",
-     "teaser": "Conservacionistas han liberado dos caracales árabes, Aziza y Ater, en una reserva en el noroeste de Arabia Saudita, donde la especie no había sido avistada desde los años noventa. Es la primera especie de depredador que se reintroduce dentro del programa ReWild Arabia, que busca restaurar 23 grandes especies de fauna silvestre en la Prince Mohammed Bin Salman Royal Reserve....",
-     "score": 9,
-     "categorie": "Environment",
-     "url": "https://brightnews.online/articles/es/el-caracal-regresa-al-desierto-de-arabia-saudita-1798676340107js1vx7z14.html"
     }
    ],
    "dagoverzichten": [
+    {
+     "id": "dg-20261231-dag",
+     "titel": "Cuidado, determinación y un regreso silencioso a la naturaleza",
+     "categorie": null,
+     "dag": "2026-12-31",
+     "url": "https://brightnews.online/articles/es/cuidado-determinacion-y-un-regreso-silencioso-a-la-naturaleza-dg-20261231-dag.html"
+    },
     {
      "id": "dg-20261230-dag",
      "titel": "De la incubadora al vestido de novia: las buenas noticias de hoy",
