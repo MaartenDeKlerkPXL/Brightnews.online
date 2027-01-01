@@ -2732,3 +2732,16 @@ Niet bright-waardig: 1. Twijfel: 0.
 - **Link:** (zie data/news_nl.json, id 17986331591384otpzc0g1)
 
 De overige vijf artikelen — Yale's collegegeldregeling, de hardloper die 365 halve marathons voltooide voor het hospice, de terugkeer van de caracal in Saoedi-Arabië, het jubileum van de Magic Potty-voedselinzameling en de pleeghondjes die een verzorgingshuis bezoeken — voldoen allemaal aan de criteria: ze hebben een duidelijke menselijke of maatschappelijke kern, zijn positief geformuleerd en bevatten geen verborgen productpromotie, politiek of misdaad-als-kern.
+
+### 2027-01-01, 10:15 Europe/Amsterdam
+
+Beoordeeld: 8 artikelen, gepubliceerd tussen 2026-12-31 12:18 en 2027-01-01 00:19.
+Niet bright-waardig: 0. Twijfel: 1.
+
+#### Twijfelgeval: Baltimore zet 400 miljoen dollar in voor nieuwe aanpak van 911
+- **Gepubliceerd:** 2026-12-31 12:19 · Health · OptimistDaily.com
+- **Waar het over gaat:** Baltimore gebruikt geld uit opioïde-schikkingen om 911 anders te laten werken: mobiele crisisteams met een clinicus en een peercounselor moeten voorkomen dat mensen die geen politie, brandweer of ambulance nodig hebben, alsnog gearresteerd worden.
+- **Waarom ik twijfel:** De kern is hulp en herstel — precies het soort verhaal dat volgens de kernregel juist wél beoordeeld moet worden, ook al ligt er een naar probleem (verkeerde afhandeling van hulpvragen, arrestatie in plaats van zorg) aan ten grondslag. Tegelijk raakt dit aan een onderwerp dat in de Amerikaanse context politiek geladen is: de herinrichting van politietaken en crisiszorg ligt gevoelig en wordt niet door iedereen als onverdeeld positief gezien, vergelijkbaar met het ijkvoorbeeld over surveillancecamera's in de selectieprompt. Ik zou het artikel laten staan omdat de nadruk ligt op concrete hulp aan mensen in crisis, maar leg het oordeel aan Erik voor omdat de politieke lading reëel is.
+- **Link:** (zie data/news_nl.json, id 17987195659240sjpyqz5f)
+
+Verder niets aan te merken: de overige zeven artikelen — over gierzwaluwstenen in Schotse nieuwbouw, de zingende 85-jarige Carole Wade, de stille jaarwisseling van AutismCertified, de vrijwillige natuurbescherming in Zuid-Afrika's Bloemenrijk, het onderzoek naar toegenomen CO2-opname door bomen, de zelfgebouwde boodschappen-app van Jess Yin en het portret van de 107-jarige Willard Harris — voldoen ruim aan de maatstaf: geen productpromotie, geen verzameleditie, geen listicle, geen politiek geladen kern, en waar er een naar aanknopingspunt is (zoals bij Willard Harris' jeugd als plukker op een sharecropper-boerderij) ligt de kern duidelijk bij herstel, groei of gemeenschapszin.

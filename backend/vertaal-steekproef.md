@@ -774,3 +774,10 @@ De titel gebruikt correcte Franse zinsstijl, eigennamen (Fred P. Newton, Ford Da
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlandse origineel nauwkeurig: de bedragen, de voorwaarden voor huisvesting en maaltijden, en het percentage huishoudens komen overeen. De titelstijl is correcte Spaanse zinsstijl zonder onnodige hoofdletters, de eigennaam Yale blijft onvertaald, en er zijn geen toegevoegde feiten te vinden. De tekst loopt natuurlijk en de kop dekt het verhaal.
+
+### 2027-01-01, Engels
+
+**Artikel:** Scotland mandates swift bricks in new construction
+**Oordeel:** niets aangetroffen.
+
+De vertaling volgt het Nederlands nauwkeurig: eigennamen (Schotland/Scotland, Mark Ruskell, Groene MSP/Green MSP) zijn correct behandeld, er zijn geen feiten toegevoegd, de titelstijl is gewone zinsstijl zoals het hoort in het Engels, en de tekst loopt natuurlijk. De kop dekt het verhaal.
