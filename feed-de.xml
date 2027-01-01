@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-de.xml" rel="self" type="application/rss+xml"/>
         <description>Jeden Tag eine frische Auswahl guter Nachrichten aus aller Welt. Viel Spaß beim Lesen!</description>
         <language>de-de</language>
-        <lastBuildDate>Fri, 01 Jan 2027 00:20:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 12:18:28 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Deine tägliche Dosis Positivität</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Miniatur-Segelboot Mr. Boat-Jangles erreicht England nach 197 Tagen</title>
+            <link>https://brightnews.online/articles/de/miniatur-segelboot-mr-boat-jangles-erreicht-england-nach-197-tagen-1798805904322cns514knw.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/de/miniatur-segelboot-mr-boat-jangles-erreicht-england-nach-197-tagen-1798805904322cns514knw.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:18:28 GMT</pubDate>
+            <description>Eine Londoner Familie, die Farrellys, fand während eines Strandspaziergangs in Cornwall ein Miniatur-Segelboot namens Mr. Boat-Jangles. Auf dem Deck standen Kontaktdaten, die sie mit der Newport Middle School in North Carolina verbanden. Schüler dieser Schule hatten das Schiffchen über die gemeinnützige Organisation Educational Passages gebaut, die solche Mini-Segelboote weltweit verschickt, um Sc</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Fürsorge, Durchhaltevermögen und eine stille Rückkehr in die Natur</title>
             <link>https://brightnews.online/articles/de/fursorge-durchhaltevermogen-und-eine-stille-ruckkehr-in-die-natur-dg-20261231-dag.html</link>
@@ -240,14 +248,6 @@
             <pubDate>Tue, 29 Dec 2026 00:20:34 GMT</pubDate>
             <description>Ein virales TikTok-Video von November 2025 zeigt einen Mann, der völlig aus dem Häuschen gerät über die Niedlichkeit seines neuen Kätzchens, einer kleinen orange getigerten Katze. Gegenüber der Frau hinter der Kamera sagt er, dass er für das Tier eine Kugel abfangen würde und dass das Kätzchen von nun an über ihr rangiert. Sein aufgeregtes Hin- und Hergehen und Aussagen...</description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2025/12/origin_08a6b7.jpg?w=1200&amp;#038;quality=80" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>London holt vergrabene Flüsse an die Oberfläche zurück</title>
-            <link>https://brightnews.online/articles/de/london-holt-vergrabene-flusse-an-die-oberflache-zuruck-1798503608172bvp0euml8.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/de/london-holt-vergrabene-flusse-an-die-oberflache-zuruck-1798503608172bvp0euml8.html</guid>
-            <pubDate>Tue, 29 Dec 2026 00:20:09 GMT</pubDate>
-            <description>City Hall in London hat einen Plan enthüllt, um verborgene Wasserläufe unter der Stadt wieder freizulegen. Anlass ist der Erfolg der Firs Farm Wetlands, wo 2016 etwa 500 Meter eines Nebenflusses des Pymmes Brook freigelegt wurden. Das Gebiet, einst ein unternutztes Sportfeld, ist nun ein florierendes Lebensraum für Wildtiere und kann bis zu 30.000 Kubikmeter Regenwasser aufnehmen. In London sind..</description>
-            <enclosure url="https://en.wikipedia.org/wiki/File:River_Fleet_-_Saffron_Hill.webm" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

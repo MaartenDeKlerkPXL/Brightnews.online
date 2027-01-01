@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-nl.xml" rel="self" type="application/rss+xml"/>
         <description>Elke dag een verse selectie goed nieuws uit de hele wereld, veel leesplezier!</description>
         <language>nl-nl</language>
-        <lastBuildDate>Fri, 01 Jan 2027 00:20:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 12:18:28 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Jouw Dagelijkse Dosis Positiviteit</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Mini-zeilboot Mr. Boat-Jangles bereikt Engeland na 197 dagen</title>
+            <link>https://brightnews.online/articles/nl/mini-zeilboot-mr-boat-jangles-bereikt-engeland-na-197-dagen-1798805904322cns514knw.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/nl/mini-zeilboot-mr-boat-jangles-bereikt-engeland-na-197-dagen-1798805904322cns514knw.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:18:28 GMT</pubDate>
+            <description>Een Londense familie, de Farrelly&apos;s, vond tijdens een strandwandeling in Cornwall een miniatuurzeilboot genaamd Mr. Boat-Jangles. Op het dek stonden contactgegevens die hen in verbinding brachten met Newport Middle School in North Carolina. Leerlingen van die school hadden het scheepje gebouwd via de non-profitorganisatie Educational Passages, die zulke mini-zeilboten de wereld over stuurt om leer</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Zorg, doorzettingsvermogen en een stille terugkeer in de natuur</title>
             <link>https://brightnews.online/articles/nl/zorg-doorzettingsvermogen-en-een-stille-terugkeer-in-de-natuur-dg-20261231-dag.html</link>
@@ -240,14 +248,6 @@
             <pubDate>Tue, 29 Dec 2026 00:20:34 GMT</pubDate>
             <description>Een viral TikTok-filmpje van november 2025 toont een man die compleet overstuur raakt van de schattigheid van zijn nieuwe kitten, een kleine oranje cyperse kat. Tegen de vrouw achter de camera zegt hij dat hij voor een kogel zou springen voor het dier en dat het kitten voortaan boven haar gaat. Zijn opgewonden geijsbeer en uitspraken als &apos;cute patootie bobooty&apos;...</description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2025/12/origin_08a6b7.jpg?w=1200&amp;#038;quality=80" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Londen haalt begraven rivieren terug naar de oppervlakte</title>
-            <link>https://brightnews.online/articles/nl/londen-haalt-begraven-rivieren-terug-naar-de-oppervlakte-1798503608172bvp0euml8.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/nl/londen-haalt-begraven-rivieren-terug-naar-de-oppervlakte-1798503608172bvp0euml8.html</guid>
-            <pubDate>Tue, 29 Dec 2026 00:20:09 GMT</pubDate>
-            <description>City Hall in Londen heeft een plan onthuld om verborgen waterlopen onder de stad weer bloot te leggen. Aanleiding is het succes van de Firs Farm Wetlands, waar in 2016 zo&apos;n 500 meter van een zijrivier van Pymmes Brook werd blootgelegd. Het gebied, ooit een onderbenut sportveld, is nu een bloeiend leefgebied voor wildlife en kan tot 30.000 kubieke meter...</description>
-            <enclosure url="https://en.wikipedia.org/wiki/File:River_Fleet_-_Saffron_Hill.webm" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

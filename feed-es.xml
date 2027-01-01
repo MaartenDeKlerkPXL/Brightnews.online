@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-es.xml" rel="self" type="application/rss+xml"/>
         <description>Cada día una selección fresca de buenas noticias de todo el mundo. ¡Feliz lectura!</description>
         <language>es-es</language>
-        <lastBuildDate>Fri, 01 Jan 2027 00:20:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 12:18:28 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Tu dosis diaria de positividad</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Mini velero Mr. Boat-Jangles llega a Inglaterra tras 197 días</title>
+            <link>https://brightnews.online/articles/es/mini-velero-mr-boat-jangles-llega-a-inglaterra-tras-197-dias-1798805904322cns514knw.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/es/mini-velero-mr-boat-jangles-llega-a-inglaterra-tras-197-dias-1798805904322cns514knw.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:18:28 GMT</pubDate>
+            <description>Una familia londinense, los Farrelly, encontró durante un paseo por la playa en Cornwall un mini velero llamado Mr. Boat-Jangles. En la cubierta había datos de contacto que los conectaron con Newport Middle School en Carolina del Norte. Estudiantes de esa escuela habían construido el barco a través de la organización sin ánimo de lucro Educational Passages, que envía estos...</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Cuidado, determinación y un regreso silencioso a la naturaleza</title>
             <link>https://brightnews.online/articles/es/cuidado-determinacion-y-un-regreso-silencioso-a-la-naturaleza-dg-20261231-dag.html</link>
@@ -240,14 +248,6 @@
             <pubDate>Tue, 29 Dec 2026 00:20:34 GMT</pubDate>
             <description>Un vídeo viral de TikTok de noviembre de 2025 muestra a un hombre que se desmorona completamente por la ternura de su nuevo gatito, un pequeño gato chipriota naranja. Le dice a la mujer que está grabando que saltaría frente a una bala por el animal y que el gatito pasará a ser su prioridad. Su nerviosismo entusiasta y expresiones...</description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2025/12/origin_08a6b7.jpg?w=1200&amp;#038;quality=80" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Londres recupera los ríos enterrados hacia la superficie</title>
-            <link>https://brightnews.online/articles/es/londres-recupera-los-rios-enterrados-hacia-la-superficie-1798503608172bvp0euml8.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/es/londres-recupera-los-rios-enterrados-hacia-la-superficie-1798503608172bvp0euml8.html</guid>
-            <pubDate>Tue, 29 Dec 2026 00:20:09 GMT</pubDate>
-            <description>City Hall en Londres ha revelado un plan para desenterrar los cursos de agua ocultos bajo la ciudad. El impulso proviene del éxito de Firs Farm Wetlands, donde en 2016 se desenterraron aproximadamente 500 metros de un afluente de Pymmes Brook. La zona, antaño un campo deportivo infrautilizado, es ahora un hábitat próspero para la fauna silvestre y puede retener...</description>
-            <enclosure url="https://en.wikipedia.org/wiki/File:River_Fleet_-_Saffron_Hill.webm" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

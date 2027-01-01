@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-en.xml" rel="self" type="application/rss+xml"/>
         <description>A fresh pick of good news from around the world, every day. Enjoy the read!</description>
         <language>en-us</language>
-        <lastBuildDate>Fri, 01 Jan 2027 00:20:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 12:18:28 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Your Daily Dose of Positivity</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Mini sailing boat Mr. Boat-Jangles reaches England after 197 days</title>
+            <link>https://brightnews.online/articles/en/mini-sailing-boat-mr-boat-jangles-reaches-england-after-197-days-1798805904322cns514knw.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/en/mini-sailing-boat-mr-boat-jangles-reaches-england-after-197-days-1798805904322cns514knw.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:18:28 GMT</pubDate>
+            <description>A London family, the Farrellys, found a miniature sailing boat called Mr. Boat-Jangles during a beach walk in Cornwall. On the deck were contact details that connected them with Newport Middle School in North Carolina. Students from that school had built the vessel through the non-profit organization Educational Passages, which sends such mini sailing boats around the world to connect...</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Care, perseverance and a quiet return to nature</title>
             <link>https://brightnews.online/articles/en/care-perseverance-and-a-quiet-return-to-nature-dg-20261231-dag.html</link>
@@ -240,14 +248,6 @@
             <pubDate>Tue, 29 Dec 2026 00:20:34 GMT</pubDate>
             <description>A viral TikTok video from November 2025 shows a man completely overcome by the cuteness of his new kitten, a small orange tabby cat. To the woman behind the camera, he says he would take a bullet for the animal and that the kitten will now come before her. His excited pacing and remarks like „cute patootie bobooty&quot; and „I&apos;m...</description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2025/12/origin_08a6b7.jpg?w=1200&amp;#038;quality=80" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>London brings buried rivers back to the surface</title>
-            <link>https://brightnews.online/articles/en/london-brings-buried-rivers-back-to-the-surface-1798503608172bvp0euml8.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/en/london-brings-buried-rivers-back-to-the-surface-1798503608172bvp0euml8.html</guid>
-            <pubDate>Tue, 29 Dec 2026 00:20:09 GMT</pubDate>
-            <description>City Hall in London has unveiled a plan to expose hidden waterways beneath the city. The initiative was inspired by the success of Firs Farm Wetlands, where around 500 metres of a tributary of Pymmes Brook were uncovered in 2016. The site, once an underused sports field, is now a thriving wildlife habitat and can capture up to 30,000 cubic...</description>
-            <enclosure url="https://en.wikipedia.org/wiki/File:River_Fleet_-_Saffron_Hill.webm" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

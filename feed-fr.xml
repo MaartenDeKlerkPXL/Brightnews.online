@@ -6,13 +6,21 @@
         <atom:link href="https://brightnews.online/feed-fr.xml" rel="self" type="application/rss+xml"/>
         <description>Chaque jour une sélection fraîche de bonnes nouvelles du monde entier. Bonne lecture !</description>
         <language>fr-fr</language>
-        <lastBuildDate>Fri, 01 Jan 2027 00:20:49 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 12:18:28 GMT</lastBuildDate>
         <ttl>60</ttl>
         <image>
             <url>https://brightnews.online/assets/brightnews-logo.png</url>
             <title>BrightNews | Votre dose quotidienne de positivité</title>
             <link>https://brightnews.online/</link>
         </image>
+        <item>
+            <title>Le mini-voilier Mr. Boat-Jangles atteint l&apos;Angleterre après 197 jours</title>
+            <link>https://brightnews.online/articles/fr/le-mini-voilier-mr-boat-jangles-atteint-l-angleterre-apres-197-jours-1798805904322cns514knw.html</link>
+            <guid isPermaLink="true">https://brightnews.online/articles/fr/le-mini-voilier-mr-boat-jangles-atteint-l-angleterre-apres-197-jours-1798805904322cns514knw.html</guid>
+            <pubDate>Fri, 01 Jan 2027 12:18:28 GMT</pubDate>
+            <description>Une famille londonienne, les Farrelly, a découvert un mini-voilier miniature nommé Mr. Boat-Jangles lors d&apos;une promenade sur la plage en Cornouailles. Sur le pont figuraient des coordonnées qui les ont mis en contact avec Newport Middle School en Caroline du Nord. Des élèves de cette école avaient construit le petit navire par l&apos;intermédiaire de l&apos;organisation à but non lucratif Educational...</description>
+            <enclosure url="https://www.goodnewsnetwork.org/wp-content/uploads/2027/01/credit-Farrelly-family-photo.jpg" type="image/jpeg" length="0"/>
+        </item>
         <item>
             <title>Soins, persévérance et un retour silencieux dans la nature</title>
             <link>https://brightnews.online/articles/fr/soins-perseverance-et-un-retour-silencieux-dans-la-nature-dg-20261231-dag.html</link>
@@ -240,14 +248,6 @@
             <pubDate>Tue, 29 Dec 2026 00:20:34 GMT</pubDate>
             <description>Une vidéo TikTok devenue virale en novembre 2025 montre un homme complètement bouleversé par la mignardise de son nouveau chaton, un petit chat roux cyprien. Face à la femme qui filme, il déclare qu&apos;il se jetterait devant une balle pour l&apos;animal et que le chaton devient désormais sa priorité. Son agitation enthousiaste et ses expressions comme « cute patootie bobooty...</description>
             <enclosure url="https://www.upworthy.com/wp-content/uploads/sites/2/2025/12/origin_08a6b7.jpg?w=1200&amp;#038;quality=80" type="image/jpeg" length="0"/>
-        </item>
-        <item>
-            <title>Londres ramène les rivières souterraines à la surface</title>
-            <link>https://brightnews.online/articles/fr/londres-ramene-les-rivieres-souterraines-a-la-surface-1798503608172bvp0euml8.html</link>
-            <guid isPermaLink="true">https://brightnews.online/articles/fr/londres-ramene-les-rivieres-souterraines-a-la-surface-1798503608172bvp0euml8.html</guid>
-            <pubDate>Tue, 29 Dec 2026 00:20:09 GMT</pubDate>
-            <description>La mairie de Londres a dévoilé un plan visant à mettre au jour les cours d&apos;eau cachés sous la ville. Cette initiative s&apos;inspire du succès des Firs Farm Wetlands, où environ 500 mètres d&apos;un affluent de Pymmes Brook ont été découverts en 2016. Autrefois un terrain de sport sous-utilisé, le site est devenu un habitat florissant pour la faune et...</description>
-            <enclosure url="https://en.wikipedia.org/wiki/File:River_Fleet_-_Saffron_Hill.webm" type="image/jpeg" length="0"/>
         </item>
     </channel>
 </rss>

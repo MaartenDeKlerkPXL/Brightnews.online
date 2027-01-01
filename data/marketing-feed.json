@@ -1,10 +1,18 @@
 {
- "gegenereerd": "2027-01-01T00:20:54.303Z",
+ "gegenereerd": "2027-01-01T12:18:33.249Z",
  "site": "https://brightnews.online",
  "toelichting": "Input voor de marketing-agent: beste artikelen (score ≥ 8) en dagoverzichten van de afgelopen 48 uur, per taal, met kant-en-klare links.",
  "perTaal": {
   "nl": {
    "top": [
+    {
+     "id": "1798805904322cns514knw",
+     "titel": "Mini-zeilboot Mr. Boat-Jangles bereikt Engeland na 197 dagen",
+     "teaser": "Een Londense familie, de Farrelly's, vond tijdens een strandwandeling in Cornwall een miniatuurzeilboot genaamd Mr. Boat-Jangles. Op het dek stonden contactgegevens die hen in verbinding brachten met Newport Middle School in North Carolina. Leerlingen van die school hadden het scheepje gebouwd via de non-profitorganisatie Educational Passages, die zulke mini-zeilboten de wereld over stuurt om leerlingen met elkaar in contact te...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/nl/mini-zeilboot-mr-boat-jangles-bereikt-engeland-na-197-dagen-1798805904322cns514knw.html"
+    },
     {
      "id": "1798762776913pr4cdf9r1",
      "titel": "Willard Harris (107) is een levende geschiedenisles",
@@ -36,14 +44,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/nl/autismcertified-biedt-stille-jaarwisseling-voor-autistische-kinderen-179871961302145mnkvcc7.html"
-    },
-    {
-     "id": "17986763894986io01gqg2",
-     "titel": "Pleeggezinhondjes brengen knuffels naar verzorgingshuis in Raleigh",
-     "teaser": "Carter Cifelli, een pleegouder voor puppy's uit Raleigh, North Carolina, neemt haar pleeghondjes al meer dan drie jaar mee op bezoek bij hetzelfde verzorgingshuis. Samen met So Fetch K9, een puppysocialisatiebedrijf uit Chapel Hill, North Carolina, zorgt ze zo voor knuffelmomenten tussen bewoners en puppy's die gered zijn uit landelijke opvangcentra in North Carolina. De bezoeken blijken een win-win: bewoners,...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/nl/pleeggezinhondjes-brengen-knuffels-naar-verzorgingshuis-in-raleigh-17986763894986io01gqg2.html"
     }
    ],
    "dagoverzichten": [
@@ -60,18 +60,19 @@
      "categorie": null,
      "dag": "2026-12-30",
      "url": "https://brightnews.online/articles/nl/van-couveuse-tot-trouwjurk-het-goede-nieuws-van-deze-dag-dg-20261230-dag.html"
-    },
-    {
-     "id": "dg-20261229-dag",
-     "titel": "Oude plekken krijgen nieuw leven, vol doorzettingsvermogen",
-     "categorie": null,
-     "dag": "2026-12-29",
-     "url": "https://brightnews.online/articles/nl/oude-plekken-krijgen-nieuw-leven-vol-doorzettingsvermogen-dg-20261229-dag.html"
     }
    ]
   },
   "en": {
    "top": [
+    {
+     "id": "1798805904322cns514knw",
+     "titel": "Mini sailing boat Mr. Boat-Jangles reaches England after 197 days",
+     "teaser": "A London family, the Farrellys, found a miniature sailing boat called Mr. Boat-Jangles during a beach walk in Cornwall. On the deck were contact details that connected them with Newport Middle School in North Carolina. Students from that school had built the vessel through the non-profit organization Educational Passages, which sends such mini sailing boats around the world to connect...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/en/mini-sailing-boat-mr-boat-jangles-reaches-england-after-197-days-1798805904322cns514knw.html"
+    },
     {
      "id": "1798762776913pr4cdf9r1",
      "titel": "Willard Harris (107) is a living history lesson",
@@ -103,14 +104,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/en/autismcertified-offers-quiet-new-year-s-celebration-for-autistic-children-179871961302145mnkvcc7.html"
-    },
-    {
-     "id": "17986763894986io01gqg2",
-     "titel": "Foster puppies bring cuddles to nursing home in Raleigh",
-     "teaser": "Carter Cifelli, a puppy foster parent from Raleigh, North Carolina, has been bringing her foster dogs to visit the same nursing home for more than three years. Working alongside So Fetch K9, a puppy socialization company based in Chapel Hill, North Carolina, she creates cuddle moments between residents and puppies rescued from rural shelters across North Carolina. The visits prove...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/en/foster-puppies-bring-cuddles-to-nursing-home-in-raleigh-17986763894986io01gqg2.html"
     }
    ],
    "dagoverzichten": [
@@ -127,18 +120,19 @@
      "categorie": null,
      "dag": "2026-12-30",
      "url": "https://brightnews.online/articles/en/from-incubator-to-wedding-dress-the-good-news-of-this-day-dg-20261230-dag.html"
-    },
-    {
-     "id": "dg-20261229-dag",
-     "titel": "Old places get new life, full of perseverance",
-     "categorie": null,
-     "dag": "2026-12-29",
-     "url": "https://brightnews.online/articles/en/old-places-get-new-life-full-of-perseverance-dg-20261229-dag.html"
     }
    ]
   },
   "de": {
    "top": [
+    {
+     "id": "1798805904322cns514knw",
+     "titel": "Miniatur-Segelboot Mr. Boat-Jangles erreicht England nach 197 Tagen",
+     "teaser": "Eine Londoner Familie, die Farrellys, fand während eines Strandspaziergangs in Cornwall ein Miniatur-Segelboot namens Mr. Boat-Jangles. Auf dem Deck standen Kontaktdaten, die sie mit der Newport Middle School in North Carolina verbanden. Schüler dieser Schule hatten das Schiffchen über die gemeinnützige Organisation Educational Passages gebaut, die solche Mini-Segelboote weltweit verschickt, um Schüler miteinander in Kontakt zu bringen. Naturwissenschaftslehrer Todd Stehle...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/de/miniatur-segelboot-mr-boat-jangles-erreicht-england-nach-197-tagen-1798805904322cns514knw.html"
+    },
     {
      "id": "1798762776913pr4cdf9r1",
      "titel": "Willard Harris (107) ist eine lebende Geschichtsstunde",
@@ -170,14 +164,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/de/autismcertified-bietet-stille-silvesterfeier-fur-autistische-kinder-179871961302145mnkvcc7.html"
-    },
-    {
-     "id": "17986763894986io01gqg2",
-     "titel": "Pflegehunde bringen Kuschel­momente ins Altenheim in Raleigh",
-     "teaser": "Carter Cifelli, eine Pflegemutter für Welpen aus Raleigh, North Carolina, besucht seit mehr als drei Jahren regelmäßig dasselbe Altenheim mit ihren Pflegehunden. Zusammen mit So Fetch K9, einem Welpensozialisa­tionsunternehmen aus Chapel Hill, North Carolina, schafft sie so Kuschelmomente zwischen Bewohnern und Welpen, die aus ländlichen Tierheimen in North Carolina gerettet wurden. Die Besuche erweisen sich als Win-Win-Situation: Bewohner, von denen...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/de/pflegehunde-bringen-kuschel-momente-ins-altenheim-in-raleigh-17986763894986io01gqg2.html"
     }
    ],
    "dagoverzichten": [
@@ -194,18 +180,19 @@
      "categorie": null,
      "dag": "2026-12-30",
      "url": "https://brightnews.online/articles/de/von-der-inkubator-bis-zum-hochzeitskleid-die-guten-nachrichten-dieses-tages-dg-20261230-dag.html"
-    },
-    {
-     "id": "dg-20261229-dag",
-     "titel": "Alte Orte bekommen neues Leben, voller Durchhaltevermögen",
-     "categorie": null,
-     "dag": "2026-12-29",
-     "url": "https://brightnews.online/articles/de/alte-orte-bekommen-neues-leben-voller-durchhaltevermogen-dg-20261229-dag.html"
     }
    ]
   },
   "fr": {
    "top": [
+    {
+     "id": "1798805904322cns514knw",
+     "titel": "Le mini-voilier Mr. Boat-Jangles atteint l'Angleterre après 197 jours",
+     "teaser": "Une famille londonienne, les Farrelly, a découvert un mini-voilier miniature nommé Mr. Boat-Jangles lors d'une promenade sur la plage en Cornouailles. Sur le pont figuraient des coordonnées qui les ont mis en contact avec Newport Middle School en Caroline du Nord. Des élèves de cette école avaient construit le petit navire par l'intermédiaire de l'organisation à but non lucratif Educational...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/fr/le-mini-voilier-mr-boat-jangles-atteint-l-angleterre-apres-197-jours-1798805904322cns514knw.html"
+    },
     {
      "id": "1798762776913pr4cdf9r1",
      "titel": "Willard Harris (107) est une leçon d'histoire vivante",
@@ -237,14 +224,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/fr/autismcertified-propose-un-reveillon-silencieux-pour-les-enfants-autistes-179871961302145mnkvcc7.html"
-    },
-    {
-     "id": "17986763894986io01gqg2",
-     "titel": "Des chiots en famille d'accueil apportent des câlins à une maison de retraite à Raleigh",
-     "teaser": "Carter Cifelli, une famille d'accueil pour chiots à Raleigh, en Caroline du Nord, emmène ses chiots en visite dans la même maison de retraite depuis plus de trois ans. En partenariat avec So Fetch K9, une entreprise de socialisation de chiots basée à Chapel Hill, en Caroline du Nord, elle crée des moments de tendresse entre les résidents et les...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/fr/des-chiots-en-famille-d-accueil-apportent-des-calins-a-une-maison-de-retraite-a-17986763894986io01gqg2.html"
     }
    ],
    "dagoverzichten": [
@@ -261,18 +240,19 @@
      "categorie": null,
      "dag": "2026-12-30",
      "url": "https://brightnews.online/articles/fr/de-la-couveuse-a-la-robe-de-mariee-les-bonnes-nouvelles-du-jour-dg-20261230-dag.html"
-    },
-    {
-     "id": "dg-20261229-dag",
-     "titel": "Les vieux lieux renaissent, portés par la persévérance",
-     "categorie": null,
-     "dag": "2026-12-29",
-     "url": "https://brightnews.online/articles/fr/les-vieux-lieux-renaissent-portes-par-la-perseverance-dg-20261229-dag.html"
     }
    ]
   },
   "es": {
    "top": [
+    {
+     "id": "1798805904322cns514knw",
+     "titel": "Mini velero Mr. Boat-Jangles llega a Inglaterra tras 197 días",
+     "teaser": "Una familia londinense, los Farrelly, encontró durante un paseo por la playa en Cornwall un mini velero llamado Mr. Boat-Jangles. En la cubierta había datos de contacto que los conectaron con Newport Middle School en Carolina del Norte. Estudiantes de esa escuela habían construido el barco a través de la organización sin ánimo de lucro Educational Passages, que envía estos...",
+     "score": 9,
+     "categorie": "Lifestyle",
+     "url": "https://brightnews.online/articles/es/mini-velero-mr-boat-jangles-llega-a-inglaterra-tras-197-dias-1798805904322cns514knw.html"
+    },
     {
      "id": "1798762776913pr4cdf9r1",
      "titel": "Willard Harris (107) es una lección de historia viviente",
@@ -304,14 +284,6 @@
      "score": 9,
      "categorie": "Lifestyle",
      "url": "https://brightnews.online/articles/es/autismcertified-ofrece-celebracion-silenciosa-de-ano-nuevo-para-ninos-autistas-179871961302145mnkvcc7.html"
-    },
-    {
-     "id": "17986763894986io01gqg2",
-     "titel": "Perros de acogida llevan abrazos a una residencia de ancianos en Raleigh",
-     "teaser": "Carter Cifelli, una cuidadora de cachorros de acogida en Raleigh, Carolina del Norte, lleva sus perros de acogida a visitar la misma residencia de ancianos desde hace más de tres años. Junto con So Fetch K9, una empresa de socialización de cachorros de Chapel Hill, Carolina del Norte, crea momentos de caricias entre residentes y cachorros rescatados de refugios rurales...",
-     "score": 9,
-     "categorie": "Lifestyle",
-     "url": "https://brightnews.online/articles/es/perros-de-acogida-llevan-abrazos-a-una-residencia-de-ancianos-en-raleigh-17986763894986io01gqg2.html"
     }
    ],
    "dagoverzichten": [
@@ -328,13 +300,6 @@
      "categorie": null,
      "dag": "2026-12-30",
      "url": "https://brightnews.online/articles/es/de-la-incubadora-al-vestido-de-novia-las-buenas-noticias-de-hoy-dg-20261230-dag.html"
-    },
-    {
-     "id": "dg-20261229-dag",
-     "titel": "Los lugares antiguos cobran nueva vida, llenos de perseverancia",
-     "categorie": null,
-     "dag": "2026-12-29",
-     "url": "https://brightnews.online/articles/es/los-lugares-antiguos-cobran-nueva-vida-llenos-de-perseverancia-dg-20261229-dag.html"
     }
    ]
   }
