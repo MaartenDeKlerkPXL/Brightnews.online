@@ -33,12 +33,17 @@
     const email = $('ct-email');
     const onderwerp = $('ct-onderwerp');
     const bericht = $('ct-bericht');
+    const toestemming = $('ct-toestemming');
+    // Goed nieuws insturen (TODO 91) kan alleen met toestemming om het te
+    // plaatsen; de database weigert het anders ook (tips-2026-12-23.sql).
+    const isTip = () => onderwerp.value === 'tip';
 
     // Elk veld met zijn foutmelding en zijn controle.
     const velden = [
         { veld: email, fout: $('ct-email-fout'), goed: () => VOLLEDIG.test(email.value.trim()) },
         { veld: onderwerp, fout: $('ct-onderwerp-fout'), goed: () => onderwerp.value !== '' },
-        { veld: bericht, fout: $('ct-bericht-fout'), goed: () => [...bericht.value.trim()].length >= MIN_BERICHT, hulp: 'ct-teller' },
+        { veld: bericht, fout: $('ct-bericht-fout'), goed: () => [...bericht.value.trim()].length >= MIN_BERICHT, get hulp() { return isTip() ? 'ct-tip-hulp ct-teller' : 'ct-teller'; } },
+        { veld: toestemming, fout: $('ct-toestemming-fout'), goed: () => !isTip() || toestemming.checked },
     ];
 
     function veldFout({ veld, fout, hulp }, aan) {
@@ -55,6 +60,14 @@
         const regel = $('ct-teller');
         regel.textContent = t('v5_teller', { x: n, n: MAX });
         regel.classList.toggle('invoer__teller--vol', n >= MAX);
+    }
+
+    function tipVelden() {
+        $('ct-tip-hulp').hidden = !isTip();
+        $('ct-tip').hidden = !isTip();
+        const v = velden.find(x => x.veld === bericht);
+        veldFout(v, !v.fout.hidden);
+        $('ct-privacy').replaceChildren(B.zinMetDelen(isTip() ? 'v5_ct_privacy_tip' : 'v5_ct_privacy', { privacy: B.link(B.url.privacy(), null, t('v5_in_privacy')) }));
     }
 
     let antwoordNaar = '';
@@ -75,7 +88,7 @@
         bericht.placeholder = t('v5_ct_bericht_vb');
         teller();
 
-        $('ct-privacy').replaceChildren(B.zinMetDelen('v5_ct_privacy', { privacy: B.link(B.url.privacy(), null, t('v5_in_privacy')) }));
+        tipVelden();
         $('ct-mail').replaceChildren(B.zinMetDelen('v5_ct_liever_mail', { adres: B.link('mailto:info@brightnews.online', null, 'info@brightnews.online') }));
         const naar = { home: B.url.home(), feedback: B.url.feedback(), account: B.url.account(), inloggen: B.url.inloggen() };
         document.querySelectorAll('#inhoud [data-naar]').forEach(a => { a.href = B.metTestdag(naar[a.dataset.naar]); });
@@ -119,6 +132,7 @@
                 onderwerp: onderwerp.value,
                 bericht: bericht.value.trim(),
                 taal: B.taal(),
+                ...(isTip() ? { toestemming: true } : {}),
             });
             if (error) throw error;
             spam.verstuurd();
@@ -133,16 +147,18 @@
     });
 
     velden.forEach(v => {
-        const event = v.veld.tagName === 'SELECT' ? 'change' : 'input';
+        const event = v.veld === onderwerp || v.veld === toestemming ? 'change' : 'input';
         v.veld.addEventListener(event, () => {
             if (v.veld.hasAttribute('aria-invalid') && v.goed()) veldFout(v, false);
         });
     });
 
     bericht.addEventListener('input', teller);
+    onderwerp.addEventListener('change', tipVelden);
 
     $('ct-nog-een').addEventListener('click', () => {
         formulier.reset();
+        tipVelden();
         velden.forEach(v => veldFout(v, false));
         teller();
         $('ct-verstuurd').hidden = true;

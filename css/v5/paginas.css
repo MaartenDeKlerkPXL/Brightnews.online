@@ -66,6 +66,136 @@
 }
 
 
+/* ── Provinciepagina (limburg.html) ────────────────────────────────────
+   Kop met een getekend landschap, daaronder de berichten van de week. De
+   kop is in licht en donker gelijk, net als de beelden op de andere
+   pagina's. */
+
+.streek-kop {
+    position: relative;
+    display: grid;
+    align-content: space-between;
+    margin-block: var(--section-xs);
+    overflow: hidden;
+    border-radius: var(--radius-2xl);
+    background: var(--color-leaf-600);
+    color: var(--text-on-image);
+}
+
+.streek-kop__tekst {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+    max-width: 760px;
+    padding: var(--spacing-3xl) var(--spacing-3xl) 0;
+}
+
+.streek-kop__lead {
+    font-size: var(--font-size-18);
+    line-height: var(--line-height-28);
+}
+
+.streek-kop__landschap {
+    display: block;
+    width: 100%;
+    height: 300px;
+}
+
+/* De vlag wappert drie keer en hangt dan stil. */
+@media (prefers-reduced-motion: no-preference) {
+    .streek-kop__vlag { animation: vlag-wapper 1200ms ease-in-out 3; }
+}
+
+@keyframes vlag-wapper {
+    50% { transform: skewY(-5deg) scaleX(0.94); }
+}
+
+.streek-raster {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--grid-gutter);
+}
+
+.streek-raster--gelijk { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.streek-bericht {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-md);
+    height: 100%;
+    padding: var(--spacing-xl);
+    border: var(--border-width-sm) solid var(--border-default);
+    border-radius: var(--radius-2xl);
+}
+
+.streek-bericht__titel {
+    font-family: var(--font-family-display);
+    font-size: var(--type-heading-md-size);
+    line-height: var(--type-heading-md-line-height);
+    font-weight: 600;
+    text-wrap: pretty;
+}
+
+.streek-bericht__tekst { color: var(--text-secondary); }
+.streek-bericht__tekst strong { color: var(--text-primary); font-weight: 600; }
+.streek-bericht__tekst + .original-link { margin-top: auto; }
+
+/* Het eerste bericht van Limburg is het grootste. */
+@media (min-width: 768px) {
+    .streek-raster:not(.streek-raster--gelijk) > li:first-child { grid-column: span 2; }
+}
+
+.streek-raster:not(.streek-raster--gelijk) > li:first-child .streek-bericht {
+    border-color: transparent;
+    background: var(--surface-brand);
+}
+
+.streek-raster:not(.streek-raster--gelijk) > li:first-child .streek-bericht__titel {
+    font-size: var(--type-heading-lg-size);
+    line-height: var(--type-heading-lg-line-height);
+    font-weight: 500;
+}
+
+.streek-kop__tekst a { color: inherit; }
+
+.streek-weken {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--spacing-sm);
+}
+
+/* limburg.html heeft een eigen nieuwsbriefblok. */
+main:has(.streek-kop) ~ .site-footer .nieuwsbrief-blok { display: none; }
+
+.streek-tip {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--spacing-xl);
+    padding: var(--spacing-3xl);
+    border-radius: var(--radius-2xl);
+    background: var(--surface-subtle);
+}
+
+.streek-tip > div { display: grid; gap: var(--spacing-xs); max-width: 620px; }
+.streek-tip p { color: var(--text-secondary); }
+
+@media (max-width: 1023px) {
+    .streek-raster { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+    .streek-raster,
+    .streek-raster--gelijk { grid-template-columns: minmax(0, 1fr); }
+    .streek-kop__tekst,
+    .streek-tip { padding-inline: var(--spacing-xl); }
+    .streek-kop__tekst { padding-top: var(--spacing-xl); }
+    .streek-kop__landschap { height: 200px; }
+}
+
+
 /* ── Editieraster ──────────────────────────────────────────────────────
    Besluit v5 · 05: één grote kaart met twee kaarten ernaast, daaronder
    rijen van vier (homepage) of drie (eerdere editie). Twee verhalen: één
@@ -644,6 +774,12 @@
     display: flex;
     flex-wrap: wrap;
     gap: var(--spacing-sm);
+}
+
+/* Onder een gecentreerde intro (nieuwsbrief.html). */
+.knoppen-rij--midden {
+    align-self: center;
+    justify-content: center;
 }
 
 .formulier-akkoord {
