@@ -199,6 +199,7 @@
                             <option value="account" data-i18n="v5_ct_o_account">Mijn account of gegevens verwijderen</option>
                             <option value="fout" data-i18n="v5_ct_o_fout">Fout in een artikel</option>
                             <option value="idee" data-i18n="v5_ct_o_idee">Idee of suggestie</option>
+                            <option value="tip" data-i18n="v5_ct_o_tip">Goed nieuws insturen</option>
                             <option value="pers" data-i18n="v5_ct_o_pers">Pers of samenwerking</option>
                             <option value="anders" data-i18n="v5_ct_o_anders">Iets anders</option>
                         </select>
@@ -208,9 +209,18 @@
                 </div>
                 <div class="invoer">
                     <label class="invoer__label" for="ct-bericht" data-i18n="v5_ct_bericht">Bericht</label>
+                    <p class="invoer__hulp" id="ct-tip-hulp" data-i18n="v5_ct_tip_hulp" hidden>Vertel wat er gebeurde, waar en wanneer. Zet erbij welke naam we mogen noemen. Foto’s kun je mailen naar info@brightnews.online.</p>
                     <textarea class="invoer__veld invoer__veld--tekstvak" id="ct-bericht" name="bericht" rows="3" maxlength="2000" required aria-describedby="ct-teller"></textarea>
                     <p class="invoer__teller" id="ct-teller"></p>
                     <p class="field-error" id="ct-bericht-fout" hidden><svg class="icoon" aria-hidden="true"><use href="/assets/iconen.svg#error"/></svg><span data-i18n="v5_ct_fout_bericht">Schrijf een bericht van minstens een paar woorden.</span></p>
+                </div>
+                <div class="invoer" id="ct-tip" hidden>
+                    <label class="checkbox">
+                        <input class="visueel-verborgen" type="checkbox" id="ct-toestemming" name="toestemming">
+                        <span class="checkbox__vak"><svg class="icoon" aria-hidden="true"><use href="/assets/iconen.svg#check"/></svg></span>
+                        <span data-i18n="v5_ct_toestemming">BrightNews mag mijn tekst inkorten en herschrijven, ook met AI, en die met mijn foto’s plaatsen op de site en in de nieuwsbrief. Wie erin voorkomt, vindt dat goed.</span>
+                    </label>
+                    <p class="field-error" id="ct-toestemming-fout" hidden><svg class="icoon" aria-hidden="true"><use href="/assets/iconen.svg#error"/></svg><span data-i18n="v5_ct_fout_toestemming">Vink dit aan om je nieuws in te sturen. Zonder je toestemming mogen we het niet plaatsen.</span></p>
                 </div>
                 <button class="btn btn--primary" type="submit"><span data-i18n="v5_ct_verstuur">Verstuur bericht</span></button>
                 <p class="formulier-akkoord" id="ct-privacy"></p>
