@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Playground: Goed nieuws in beeld</title>
+    <link rel="icon" href="/assets/favicon-brightnews.png">
+    <link rel="stylesheet" href="/css/fonts.css">
+    <link rel="stylesheet" href="/css/tokens.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+    <header class="kop">
+        <h1>Goed nieuws in beeld</h1>
+        <p>Drie ontwerpen voor één goed bericht per dag. Ze tonen hetzelfde cijfer, zodat je alleen het ontwerp vergelijkt.</p>
+        <div class="bediening">
+            <fieldset>
+                <legend>Test met een ander bericht</legend>
+                <label><input type="radio" name="onderwerp" value="stroom" checked><span>Stroom</span></label>
+                <label><input type="radio" name="onderwerp" value="groen"><span>Groene stroom</span></label>
+            </fieldset>
+            <button type="button" id="opnieuw">Speel animatie af</button>
+        </div>
+    </header>
+
+    <section class="varianten" aria-label="De drie varianten">
+        <article data-variant="honderd">
+            <div class="kaart"></div>
+            <h2>1. Honderd</h2>
+            <p>Je ziet honderd vormen en telt mee. Geel is er sinds het begin bij gekomen.</p>
+            <dl>
+                <dt>Sterk</dt><dd>Maakt een percentage tastbaar en vertelt ook wat er nog niet goed gaat.</dd>
+                <dt>Zwak</dt><dd>Vraagt per onderwerp een eigen tekening, en werkt alleen bij "zoveel van de honderd".</dd>
+            </dl>
+        </article>
+        <article data-variant="zon">
+            <div class="kaart"></div>
+            <h2>2. De zon komt op</h2>
+            <p>De zon uit het logo staat zo hoog als het cijfer. Onderaan is 0, bovenaan 100.</p>
+            <dl>
+                <dt>Sterk</dt><dd>Meteen herkenbaar als BrightNews, ook klein in een drukke feed.</dd>
+                <dt>Zwak</dt><dd>Toont alleen begin en eind. Elke dag dezelfde vorm kan gaan vervelen.</dd>
+            </dl>
+        </article>
+        <article data-variant="lijn">
+            <div class="kaart"></div>
+            <h2>3. De lijn</h2>
+            <p>Alle jaren in één lijn. Wijs een jaar aan, of gebruik de pijltjestoetsen, voor het cijfer.</p>
+            <dl>
+                <dt>Sterk</dt><dd>Laat zien hoe het ging, en werkt ook voor prijzen en aantallen.</dd>
+                <dt>Zwak</dt><dd>Valt het minst op en vraagt het meeste leeswerk.</dd>
+            </dl>
+        </article>
+    </section>
+
+    <section class="uitleg">
+        <h2>Cijfers en bron</h2>
+        <p id="toelichting"></p>
+        <details>
+            <summary>Alle jaren in een tabel</summary>
+            <table>
+                <thead><tr><th scope="col">Jaar</th><th scope="col">Van de 100</th></tr></thead>
+                <tbody id="tabel"></tbody>
+            </table>
+        </details>
+    </section>
+
+    <section class="uitleg">
+        <h2>Hoe dit tot stand kwam</h2>
+        <h3>De opdracht</h3>
+        <p>"Maak drie ontwerpvarianten van goed nieuws in beeld" (Maarten, 23 december 2026). Doel: elke dag een reden om terug te komen, en een beeld dat mensen doorsturen.</p>
+        <h3>Referenties</h3>
+        <ul>
+            <li><strong>Isotype van Otto Neurath</strong> voor variant 1. Overgenomen: elk figuurtje is één eenheid. Niet overgenomen: de vaste set pictogrammen.</li>
+            <li><strong>Zwitserse affiches uit de jaren vijftig</strong> voor variant 2. Overgenomen: één grote vorm en vlakke kleur. Niet overgenomen: de strenge, zakelijke toon.</li>
+            <li><strong>Our World in Data</strong> voor variant 3. Overgenomen: de labels staan bij de lijn zelf. Niet overgenomen: de drukte van veel landen tegelijk.</li>
+        </ul>
+        <h3>Behouden in alle drie</h3>
+        <ul>
+            <li>De kleuren en letters van BrightNews, geen foto's en geen AI-beelden.</li>
+            <li>De schaal loopt altijd van 0 tot 100, zodat de vooruitgang niet groter lijkt dan hij is.</li>
+            <li>De bron staat op de kaart, ook als iemand hem doorstuurt.</li>
+        </ul>
+        <h3>Afgevallen</h3>
+        <ul>
+            <li>Een foto als achtergrond: dan hangt elke kaart weer af van fotorechten.</li>
+            <li>Een taartdiagram: het verschil met vroeger is er slecht in te zien.</li>
+            <li>Alleen een groot getal: dat kan elke site maken.</li>
+        </ul>
+        <h3>Gekozen: de zon komt op (versie 2)</h3>
+        <p>"Ik ga voor de zon komt op, werk die uit" (Maarten, 23 december 2026). <a href="zon.html">Bekijk alle zeven kaarten</a>. De drie ontwerpen hierboven zijn versie 1 en blijven staan.</p>
+        <ul>
+            <li>Behouden: de groene lucht, de zon met het cijfer erin en de lijnen met de jaartallen.</li>
+            <li>Nieuw: elk onderwerp heeft een eigen landschap, zodat de kaart niet gaat vervelen.</li>
+            <li>Nieuw: zeven cijfers in vijf talen. Elke dag een ander; na een week begint de lijst opnieuw, tot er meer cijfers bij komen.</li>
+            <li>Afgevallen: andere kleuren per onderwerp. Dan herken je de kaart niet meer als BrightNews.</li>
+            <li>Afgevallen: cijfers waarbij minder juist beter is, zoals kindersterfte. De zon zou dan ondergaan bij goed nieuws.</li>
+            <li>Afgevallen: de "0" bij de horizon. Die stond tussen de gebouwen en voegde niets toe.</li>
+        </ul>
+        <h3>Licenties</h3>
+        <ul>
+            <li>Stroom: Wereldbank, World Development Indicators (EG.ELC.ACCS.ZS), CC BY 4.0.</li>
+            <li>Water (SH.H2O.SMDW.ZS), lezen (SE.ADT.LITR.ZS), internet (IT.NET.USER.ZS), toilet (SH.STA.BASS.ZS) en koken (EG.CFT.ACCS.ZS): ook Wereldbank, World Development Indicators, CC BY 4.0.</li>
+            <li>Groene stroom: Ember, Yearly Electricity Data, CC BY 4.0.</li>
+            <li>Letters: Instrument Sans en Figtree, SIL Open Font License.</li>
+            <li>Tekeningen: zelf gemaakt in code.</li>
+        </ul>
+    </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>

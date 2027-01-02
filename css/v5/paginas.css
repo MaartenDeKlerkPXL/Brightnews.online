@@ -1520,3 +1520,32 @@ button.juridisch__link {
     text-decoration: underline;
     text-underline-offset: 4px;
 }
+
+
+/* ── Goed nieuws in beeld (home) ───────────────────────────────────────
+   Links de kaart, rechts de uitleg en het delen. Onder 1024 px onder
+   elkaar: ernaast zou de tekst op de kaart kleiner dan 14 px worden. */
+
+.beeld-blok {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 560px));
+    align-items: center;
+    gap: var(--spacing-2xl) var(--section-sm);
+}
+
+.beeld-blok__tekst {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    max-width: 520px;
+}
+
+.beeld-blok__uitleg {
+    font-size: var(--font-size-18);
+    line-height: var(--line-height-28);
+}
+
+@media (max-width: 1023px) {
+    .beeld-blok { grid-template-columns: minmax(0, 560px); }
+}

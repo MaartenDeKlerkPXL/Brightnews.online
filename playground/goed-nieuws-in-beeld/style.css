@@ -1,0 +1,104 @@
+* { box-sizing: border-box; margin: 0; }
+
+body {
+    background: var(--surface-default);
+    color: var(--text-primary);
+    font: 400 var(--font-size-16)/var(--line-height-24) var(--font-family-base);
+}
+
+main {
+    max-width: 1360px;
+    margin: 0 auto;
+    padding: var(--layout-section-gap) var(--layout-section-padding-x) var(--section-sm);
+}
+
+h1, h2, h3 { font-family: var(--font-family-display); font-weight: 600; text-wrap: balance; }
+h1 { font-size: var(--type-display-sm-size); line-height: var(--type-display-sm-line-height); }
+h2 { font-size: var(--type-heading-md-size); line-height: var(--type-heading-md-line-height); }
+h3 { font-size: var(--font-size-18); line-height: var(--line-height-28); margin-top: var(--spacing-xl); }
+
+.kop p { max-width: 60ch; margin-top: var(--spacing-xs); color: var(--text-secondary); font-size: var(--font-size-18); line-height: var(--line-height-28); }
+
+.bediening { display: flex; flex-wrap: wrap; align-items: end; gap: var(--spacing-md) var(--spacing-xl); margin-top: var(--spacing-xl); }
+fieldset { border: 0; padding: 0; display: flex; }
+legend { margin-bottom: var(--spacing-xs); font-size: var(--font-size-14); color: var(--text-secondary); }
+fieldset label { cursor: pointer; }
+fieldset input { position: absolute; opacity: 0; }
+fieldset span, button {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0 var(--spacing-md);
+    border: var(--border-width-sm) solid var(--border-strong);
+    background: transparent;
+    color: var(--text-primary);
+    font: 600 var(--font-size-16) var(--font-family-base);
+    transition: background-color var(--motion-duration-fast) var(--motion-easing);
+}
+fieldset label:first-of-type span { border-radius: var(--radius-md) 0 0 var(--radius-md); }
+fieldset label:last-of-type span { border-radius: 0 var(--radius-md) var(--radius-md) 0; border-left: 0; }
+fieldset input:checked + span { background: var(--action-primary-bg); color: var(--text-on-action); }
+button { border-radius: var(--radius-md); cursor: pointer; }
+fieldset span:hover, button:hover { background: var(--surface-muted); }
+fieldset input:checked + span:hover { background: var(--action-primary-bg); }
+fieldset input:focus-visible + span, button:focus-visible, summary:focus-visible { outline: 0; box-shadow: var(--focus-ring); }
+
+.varianten { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--spacing-2xl); margin-top: var(--layout-section-gap); }
+.varianten h2 { margin-top: var(--spacing-lg); }
+.varianten p { margin-top: var(--spacing-xs); }
+dl { margin-top: var(--spacing-md); display: grid; grid-template-columns: auto 1fr; gap: var(--spacing-xs) var(--spacing-md); }
+dt { font-weight: 600; }
+dd { color: var(--text-secondary); }
+
+.uitleg { max-width: var(--layout-reading-width); margin-top: var(--section-sm); }
+.uitleg p, .uitleg ul, details { margin-top: var(--spacing-xs); }
+.uitleg ul { padding-left: var(--spacing-lg); }
+.uitleg li + li { margin-top: var(--spacing-xs); }
+summary { padding: var(--spacing-sm) 0; font-weight: 600; cursor: pointer; }
+table { border-collapse: collapse; font-variant-numeric: tabular-nums; }
+th, td { padding: var(--spacing-2xs) var(--spacing-xl) var(--spacing-2xs) 0; text-align: left; border-bottom: var(--border-width-sm) solid var(--border-default); }
+
+/* De kaarten: vast beeld van 1080 x 1080, in licht en donker gelijk, want ze
+   worden ook als afbeelding gedeeld. */
+.kaart {
+    --inkt: #152019;
+    --nacht: #0a120d;
+    --raam-uit: #646d62;
+    --room: #fff1c7;
+    --wit: #ffffff;
+    --zon: var(--color-sun-400);
+    --blad: var(--color-leaf-600);
+    border: var(--border-width-sm) solid var(--border-default);
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+}
+.kaart svg { display: block; width: 100%; height: auto; }
+.kaart:has(svg:focus-visible) { box-shadow: var(--focus-ring); }
+.kaart svg:focus { outline: 0; }
+.kaart text { font-family: var(--font-family-display); font-weight: 600; }
+.kaart .klein { font-family: var(--font-family-base); font-weight: 500; }
+
+/* Het merkgroen van het logo valt weg op een groen vlak: daar is het wit. */
+.kaart .logo-wit { filter: brightness(0) invert(1); }
+
+/* Vertellende beweging: langer dan de 200-400 ms van de bediening, één keer. */
+.speelt .nieuw { animation: aan 300ms var(--motion-easing) backwards; animation-delay: calc(500ms + var(--i) * 70ms); }
+.speelt .opkomst { animation: opkomst 1400ms var(--motion-easing) backwards 300ms; }
+.speelt .teken { animation: teken 1600ms var(--motion-easing) backwards 300ms; }
+.speelt .eind { animation: verschijn 400ms var(--motion-easing) backwards 1600ms; }
+@keyframes aan { from { fill: var(--raam-uit); } }
+@keyframes opkomst { from { transform: translateY(var(--van)); } }
+@keyframes teken { from { clip-path: inset(0 100% 0 0); } }
+@keyframes verschijn { from { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+    .speelt * { animation: none !important; }
+}
+
+/* Alleen de kaart, voor de export naar PNG. */
+.export, .export main { padding: 0; margin: 0; max-width: none; }
+.export .kaart { border: 0; border-radius: 0; width: 1080px; }
+
+@media (max-width: 1023px) {
+    .varianten { grid-template-columns: minmax(0, 480px); justify-content: center; gap: var(--section-xs); }
+}
