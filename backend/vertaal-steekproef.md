@@ -781,3 +781,12 @@ De vertaling volgt het Nederlandse origineel nauwkeurig: de bedragen, de voorwaa
 **Oordeel:** niets aangetroffen.
 
 De vertaling volgt het Nederlands nauwkeurig: eigennamen (Schotland/Scotland, Mark Ruskell, Groene MSP/Green MSP) zijn correct behandeld, er zijn geen feiten toegevoegd, de titelstijl is gewone zinsstijl zoals het hoort in het Engels, en de tekst loopt natuurlijk. De kop dekt het verhaal.
+
+### 2027-01-02, Duits
+
+**Artikel:** Miniatur-Segelboot Mr. Boat-Jangles erreicht England nach 197 Tagen
+**Oordeel:** één toegevoegd feit.
+
+- **Toegevoegd feit:** de Duitse tekst voegt "Naturwissenschaftslehrer Todd Stehle" toe, een naam en functie die niet in de Nederlandse samenvatting voorkomen. Mogelijk staat dit verderop in het volledige artikel, maar in de aangeleverde samenvatting ontbreekt het, dus is niet te controleren of dit klopt of een verzinsel is.
+
+Verder zijn eigennamen (Mr. Boat-Jangles, Newport Middle School, Educational Passages) correct onvertaald gebleven en dekt de kop het verhaal. Geen problemen met geslacht of titelstijl aangetroffen.

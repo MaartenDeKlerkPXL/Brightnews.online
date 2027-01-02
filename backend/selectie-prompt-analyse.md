@@ -2745,3 +2745,27 @@ Niet bright-waardig: 0. Twijfel: 1.
 - **Link:** (zie data/news_nl.json, id 17987195659240sjpyqz5f)
 
 Verder niets aan te merken: de overige zeven artikelen — over gierzwaluwstenen in Schotse nieuwbouw, de zingende 85-jarige Carole Wade, de stille jaarwisseling van AutismCertified, de vrijwillige natuurbescherming in Zuid-Afrika's Bloemenrijk, het onderzoek naar toegenomen CO2-opname door bomen, de zelfgebouwde boodschappen-app van Jess Yin en het portret van de 107-jarige Willard Harris — voldoen ruim aan de maatstaf: geen productpromotie, geen verzameleditie, geen listicle, geen politiek geladen kern, en waar er een naar aanknopingspunt is (zoals bij Willard Harris' jeugd als plukker op een sharecropper-boerderij) ligt de kern duidelijk bij herstel, groei of gemeenschapszin.
+
+### 2027-01-02, 09:45 Europe/Amsterdam
+
+Beoordeeld: 9 artikelen, gepubliceerd tussen 2027-01-01 12:18 en 2027-01-02 00:21.
+Niet bright-waardig: 1. Twijfel: 2.
+
+#### GoFundMe meldt 84 miljoen donaties in jaaroverzicht
+- **Gepubliceerd:** 2027-01-02 00:21 · Lifestyle · GoodGoodGood.co
+- **Waar het over gaat:** GoFundMe publiceert zijn jaarlijkse "Year in Help"-rapport over 2026, met cijfers over aantal donaties, gedeelde fundraisers en de snelst groeiende categorieën zoals huur en boodschappen.
+- **Waarom dit niet goed genoeg is:** Dit is in de kern een bedrijfsrapport van het platform zelf, opgebouwd uit statistieken zonder één concreet, gevolgd verhaal van een persoon of gemeenschap. Dat maakt het bedrijfsnieuws in positieve verpakking — precies de categorie "commerciële promotie, bedrijfs- of beursnieuws zonder bredere maatschappelijke betekenis" uit de afwijslijst. De cijfers zijn sympathiek, maar er is niemand die je volgt en niets dat is opgelost.
+
+#### Twijfelgeval: Peuter Remi drumt en zingt 'Pocketful of Sunshine' met verbluffende precisie
+- **Gepubliceerd:** 2027-01-02 00:19 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een driejarige gaat viraal met een video waarin hij tegelijk twee ritmes drumt en een liedje "gibberish"-zingt met perfecte melodie en toon.
+- **Waarom ik twijfel:** Het gevoel is onmiskenbaar positief en de formulering ook, maar de relevantie is mager: het is een leuke virale curiositeit zonder maatschappelijke lading en zonder dat een breed publiek zich er echt in herkent (niet iedereen heeft een muzikaal wonderkind). Dat duwt de relevantiescore richting 0-1, waardoor het besluit volgens de rekensom eigenlijk "nee" zou worden. Ik zou het laten staan voor Eriks oordeel, want het voelt niet als misleidend of schadelijk, slechts als dun.
+
+#### Twijfelgeval: Verloren album van The Glass Cage duikt op na vondst in kringloopwinkel
+- **Gepubliceerd:** 2027-01-02 00:20 · Lifestyle · Upworthy.com
+- **Waar het over gaat:** Een onuitgebracht liveoptreden van een Canadese garagerockband uit de jaren zestig wordt na jaren zoekwerk teruggevonden op een acetaatplaat die voor vier dollar in een kringloopwinkel werd gekocht.
+- **Waarom ik twijfel:** Een charmant verhaal van doorzettingsvermogen en toeval, maar de relevantie is smal: het is vooral interessant voor muziekliefhebbers van een vrij onbekende band, zonder bredere maatschappelijke lading en met beperkte herkenbaarheid voor een breed publiek. Daardoor landt het op de grens van criterium relevantie. Ik zou het met lichte twijfel laten staan; het is geen productpromotie of misdaad, slechts een niche-verhaal.
+
+Verder geen bijzonderheden: de artikelen over de wilde katten, het kerkorgel, het kunstmatige rif bij Grenada, de tienercassière bij Walmart en de ingezamelde tourdonaties van Evanescence voldoen duidelijk aan de maatstaf — stuk voor stuk verhalen met herstel, hulp of gemeenschapszin als kern.
+
+**Patroon:** twee van de drie twijfelachtige/afgekeurde items komen van Upworthy.com en draaien om hetzelfde euvel: een op zich leuk, viraal verhaal met weinig maatschappelijke relevantie. Nog geen harde trend, maar het is de tweede nacht op rij dat relevantie het knelpunt is bij overigens onschuldige content.
